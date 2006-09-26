@@ -30,3 +30,10 @@ CategoryWorker.getRelatedCategories(request, "topLevelList", CatalogWorker.getCa
 curCategoryId = UtilFormatOut.checkNull(requestParameters.get("category_id"), requestParameters.get("CATEGORY_ID"));
 request.setAttribute("curCategoryId", curCategoryId);
 CategoryWorker.setTrail(request, curCategoryId);
+
+catIterator = UtilMisc.toIterator(request.getAttribute("topLevelList"));
+if(catIterator != null) {
+    catContentWrappers = new HashMap();
+    catContentWrappers = CategoryWorker.getCategoryContentWrappers(catContentWrappers, catIterator, request);            
+    context.put("catContentWrappers", catContentWrappers);
+}
