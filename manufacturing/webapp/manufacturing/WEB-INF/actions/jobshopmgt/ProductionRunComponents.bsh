@@ -33,14 +33,14 @@ if (UtilValidate.isEmpty(productionRunId)) {
     productionRunId = request.getParameter("workEffortId");
 }
 
-List taskComponents = new ArrayList();
+List taskInfos = new ArrayList();
 List tasks = delegator.findByAnd("WorkEffort", UtilMisc.toMap("workEffortParentId", productionRunId), UtilMisc.toList("workEffortId"));
 Iterator tasksIt = tasks.iterator();
 while (tasksIt.hasNext()) {
     GenericValue task = (GenericValue)tasksIt.next();
-    List components = delegator.findByAnd("WorkEffortGoodStandard", UtilMisc.toMap("workEffortId", task.getString("workEffortId")));
-    HtmlFormWrapper taskComponentsForm = new HtmlFormWrapper("component://manufacturing/webapp/manufacturing/jobshopmgt/ProductionRunForms.xml", "ProductionRunTaskComponents", request, response);
-    taskComponentsForm.putInContext("taskComponents", components);
-    taskComponents.add(UtilMisc.toMap("task", task, "componentsForm", taskComponentsForm));
+    List records = delegator.findByAnd("WorkEffortGoodStandard", UtilMisc.toMap("workEffortId", task.getString("workEffortId")));
+    HtmlFormWrapper taskForm = new HtmlFormWrapper("component://manufacturing/webapp/manufacturing/jobshopmgt/ProductionRunForms.xml", "ProductionRunTaskComponents", request, response);
+    taskForm.putInContext("records", records);
+    taskInfos.add(UtilMisc.toMap("task", task, "taskForm", taskForm));
 }
-context.put("taskComponents", taskComponents);
+context.put("taskInfos", taskInfos);
