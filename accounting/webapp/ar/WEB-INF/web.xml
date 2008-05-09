@@ -21,8 +21,8 @@ under the License.
 -->
 
 <web-app>
-    <display-name>Open For Business - Accounting Manager-AR</display-name>
-    <description>Accounting Manager Module of the Open For Business Project</description>
+    <display-name>Open For Business - Account Receivable</display-name>
+    <description>Accounting Receivable Module of the Open For Business Project</description>
 
     <context-param>
         <param-name>entityDelegatorName</param-name>
