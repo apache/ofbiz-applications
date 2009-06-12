@@ -17,16 +17,12 @@ specific language governing permissions and limitations
 under the License.
 -->
 <#assign extInfo = parameters.extInfo?default("N")>
-<#if roleTypeId=="LEAD">
+<#if partyRelationshipTypeId=="LEAD_OWNER">
   <#assign currentUrl="FindLead"/>
   <#assign title="${uiLabelMap.SfaFindLeads}">
   <#assign currentUrl="FindLeads"/>
   <#assign title="${uiLabelMap.SfaFindLeads}"/>
-<#elseif roleTypeId=="CONTACT">
-  <#assign currentUrl="FindContacts"/>
-  <#assign title="${uiLabelMap.SfaFindContacts}"/>
-</#if>
-<#if roleTypeId == "ACCOUNT">
+<#elseif partyRelationshipTypeId == "ACCOUNT">
   <#assign currentUrl = "FindAccounts"/>
   <#assign title = "${uiLabelMap.MarketingFindAccounts}">
 </#if>
@@ -53,7 +49,7 @@ under the License.
       <form method="post" name="lookupparty" action="<@ofbizUrl>${currentUrl?if_exists}</@ofbizUrl>" class="basic-form">
         <input type="hidden" name="lookupFlag" value="Y"/>
         <input type="hidden" name="hideFields" value="Y"/>
-        <input type="hidden" name="roleTypeId" value="${roleTypeId}"/>
+        <input type="hidden" name="partyRelationshipTypeId" value="${partyRelationshipTypeId}"/>
         <table cellspacing="0">
           <tr>
             <td class="label">${uiLabelMap.PartyContactInformation}</td>
@@ -68,7 +64,7 @@ under the License.
             <td class="label">${uiLabelMap.PartyPartyId}</td>
             <td><input type="text" name="partyId" value="${parameters.partyId?if_exists}"/></td>
           </tr>
-          <#if roleTypeId != "ACCOUNT">
+          <#if partyRelationshipTypeId != "ACCOUNT">
             <tr>
               <td class="label">${uiLabelMap.PartyLastName}</td>
               <td><input type="text" name="lastName" value="${parameters.lastName?if_exists}"/></td>
@@ -78,12 +74,10 @@ under the License.
               <td><input type="text" name="firstName" value="${parameters.firstName?if_exists}"/></td>
             </tr>
           </#if>
-          <#if roleTypeId != "CONTACT">
             <tr>
               <td class="label">${uiLabelMap.PartyPartyGroupName}</td>
               <td><input type="text" name="groupName" value="${parameters.groupName?if_exists}"/></td>
             </tr>
-          </#if>
           <#if extInfo == "P">
             <tr><td colspan="3"><hr/></td></tr>
             <tr>
