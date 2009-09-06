@@ -28,5 +28,5 @@
 			and a introduction paragraph in Accounting
         </para>
 	</section>
-	<xi:include href="../data/helpdata/HELP_ACCOUNTING.xml" />
+	<xi:include href="../data/helpdata/HELP_ACCOUNTING_main.xml" />
 </chapter>
