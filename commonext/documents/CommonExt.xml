@@ -26,4 +26,8 @@
     <title>The Application Common Component.</title>
 
     <xi:include href="../data/helpdata/HELP_COMMONEXT.xml" />
+    
+    <xi:include href="../data/helpdata/HELP_SETUP.xml" />
+    <xi:include href="../data/helpdata/HELP_SETUP_initialsetup.xml" />
+    <xi:include href="../data/helpdata/HELP_SETUP_firstproduct.xml" />
 </chapter>
