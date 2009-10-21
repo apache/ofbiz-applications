@@ -23,9 +23,13 @@ under the License.
     xsi:schemaLocation="http://docbook.org/ns/docbook ../../../content/dtd/docbook.xsd"
     xmlns="http://docbook.org/ns/docbook">
        <title>The Financial Account New Deposit Slip screen.</title>
-        <para></para>
+        <para>This screen allows the user to create an Payment Group and the transactions associated with the Payment Group will generate a deposit slip.</para>
         <section>
-        <title></title>
-        <para></para>
+        <title>How do I create a New Deposit Slip?</title>
+        <para>Press the 'Find' button to list all the available transactions</para>
+        <para>Select the transactions to include in the Payment Group by using the 'Select All' or the check box that corresponds to the transactions required</para>
+        <para>Enter a 'Payment Group Name' if required (If none is entered then by default this will be 'Payment Group Name')</para>
+        <para>Press the 'Create Batch' button</para>
+        <para>A button to print the deposit slip will be displayed as well as the edit screen to make any further changes to the Payment Batch</para>
         </section>
 </section>
