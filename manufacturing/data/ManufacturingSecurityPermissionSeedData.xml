@@ -17,9 +17,15 @@ KIND, either express or implied.  See the License for the
 specific language governing permissions and limitations
 under the License.
 -->
-<entity-engine-xml>
-    <SecurityPermission description="ALL OFBiz Setup operations." permissionId="SETUP_ADMIN"/>
-    <SecurityPermission description="OFBiz Setup View permission." permissionId="SETUP_VIEW"/>
 
-    <SecurityGroupPermission groupId="FULLADMIN" permissionId="SETUP_ADMIN"/>
+<entity-engine-xml>
+    <!-- Manufacturing Manager security -->
+    <SecurityPermission description="View operations in the Manufacturing Manager." permissionId="MANUFACTURING_VIEW"/>
+    <SecurityPermission description="Create operations in the Manufacturing Manager." permissionId="MANUFACTURING_CREATE"/>
+    <SecurityPermission description="Update operations in the Manufacturing Manager." permissionId="MANUFACTURING_UPDATE"/>
+    <SecurityPermission description="Delete operations in the Manufacturing Manager." permissionId="MANUFACTURING_DELETE"/>
+    <SecurityPermission description="ALL operations in the Manufacturing Manager." permissionId="MANUFACTURING_ADMIN"/>
+    
+        <!-- add admin to SUPER permission group -->
+    <SecurityGroupPermission groupId="SUPER" permissionId="MANUFACTURING_ADMIN"/>
 </entity-engine-xml>
