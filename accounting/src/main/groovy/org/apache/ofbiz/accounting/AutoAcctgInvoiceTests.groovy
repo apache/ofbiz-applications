@@ -1,4 +1,4 @@
-/*******************************************************************************
+/*
  * Licensed to the Apache Software Foundation (ASF) under one
  * or more contributor license agreements.  See the NOTICE file
  * distributed with this work for additional information
@@ -15,28 +15,37 @@
  * KIND, either express or implied.  See the License for the
  * specific language governing permissions and limitations
  * under the License.
- *******************************************************************************/
-
+ */
+package org.apache.ofbiz.accounting
 
 import org.apache.ofbiz.base.util.UtilDateTime
 import org.apache.ofbiz.entity.GenericValue
 import org.apache.ofbiz.entity.util.EntityQuery
 import org.apache.ofbiz.service.ServiceUtil
 import org.apache.ofbiz.testtools.GroovyScriptTestCase
+class AutoAcctgInvoiceTests extends GroovyScriptTestCase {
+    void testCreateInvoiceContent() {
+        def userLogin = EntityQuery.use(delegator).from('UserLogin')
+            .where('userLoginId', 'system')
+            .cache()
+            .queryOne()
 
-class ProductTests extends GroovyScriptTestCase {
-    void testUpdateProductCategory() {
-        Map serviceCtx = [:]
-        serviceCtx.categoryName = 'Updated Test Product Category'
-        serviceCtx.longDescription = 'Updated Long Test Product Category Description'
-        serviceCtx.productCategoryId = 'CATALOG1_BEST_SELL'
-        serviceCtx.productCategoryTypeId = 'BEST_SELL_CATEGORY'
-        serviceCtx.userLogin = EntityQuery.use(delegator).from('UserLogin').where('userLoginId', 'system').cache().queryOne()
-        Map serviceResult = dispatcher.runSync('updateProductCategory', serviceCtx)
+        Map serviceCtx = [
+            invoiceId: '1008',
+            contentId: '1000',
+            invoiceContentTypeId: 'COMMENTS',
+            fromDate: UtilDateTime.nowTimestamp(),
+            userLogin: userLogin
+        ]
+        Map serviceResult = dispatcher.runSync('createInvoiceContent', serviceCtx)
         assert ServiceUtil.isSuccess(serviceResult)
 
-        GenericValue prodCategory = EntityQuery.use(delegator).from('ProductCategory').where('productCategoryId', 'CATALOG1_BEST_SELL').queryOne()
-        assert prodCategory.categoryName == 'Updated Test Product Category'
-        assert prodCategory.productCategoryTypeId == 'BEST_SELL_CATEGORY'
+        GenericValue invoiceContent = EntityQuery.use(delegator).from('InvoiceContent')
+            .where('invoiceId', serviceResult.invoiceId,
+                   'contentId', serviceResult.contentId,
+                   'invoiceContentTypeId', serviceResult.invoiceContentTypeId)
+            .queryFirst()
+
+        assert invoiceContent.contentId == serviceResult.contentId
     }
 }

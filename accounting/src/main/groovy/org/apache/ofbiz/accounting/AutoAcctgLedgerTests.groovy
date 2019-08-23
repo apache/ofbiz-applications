@@ -16,7 +16,7 @@
  * specific language governing permissions and limitations
  * under the License.
  *******************************************************************************/
-
+package org.apache.ofbiz.accounting
 
 import org.apache.ofbiz.base.util.UtilDateTime
 import org.apache.ofbiz.entity.GenericValue
@@ -24,14 +24,19 @@ import org.apache.ofbiz.entity.util.EntityQuery
 import org.apache.ofbiz.service.ServiceUtil
 import org.apache.ofbiz.testtools.GroovyScriptTestCase
 
-class ProductTests extends GroovyScriptTestCase {
-    void testGetDataResource() {
+class AutoAcctgLedgerTests extends GroovyScriptTestCase {
+    void testCreateAcctgTrans() {
         Map serviceCtx = [:]
-        serviceCtx.dataResourceId = 'TEST_RESOURCE'
+        serviceCtx.acctgTransTypeId = 'CREDIT_MEMO'
+        serviceCtx.description = 'Test Credit Memo Transaction'
+        serviceCtx.transactionDate = UtilDateTime.nowTimestamp()
+        serviceCtx.glFiscalTypeId = 'BUDGET'
         serviceCtx.userLogin = EntityQuery.use(delegator).from('UserLogin').where('userLoginId', 'system').cache().queryOne()
-        Map serviceResult = dispatcher.runSync('getDataResource', serviceCtx)
+        Map serviceResult = dispatcher.runSync('createAcctgTrans', serviceCtx)
         assert ServiceUtil.isSuccess(serviceResult)
-        assert serviceResult.resultData.dataResource.dataResourceId == 'TEST_RESOURCE'
-        assert serviceResult.resultData.dataResource.dataResourceTypeId == 'TEST_RESOURCE_TYPE'
+
+        GenericValue acctgTrans = EntityQuery.use(delegator).from('AcctgTrans').where('acctgTransId', serviceResult.acctgTransId).queryOne()
+        assert acctgTrans.acctgTransId == serviceResult.acctgTransId
+        assert acctgTrans.acctgTransTypeId == 'CREDIT_MEMO'
     }
 }

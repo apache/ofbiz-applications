@@ -1,4 +1,4 @@
-/*
+/*******************************************************************************
  * Licensed to the Apache Software Foundation (ASF) under one
  * or more contributor license agreements.  See the NOTICE file
  * distributed with this work for additional information
@@ -15,24 +15,23 @@
  * KIND, either express or implied.  See the License for the
  * specific language governing permissions and limitations
  * under the License.
- */
+ *******************************************************************************/
+package org.apache.ofbiz.content
 
 import org.apache.ofbiz.base.util.UtilDateTime
 import org.apache.ofbiz.entity.GenericValue
 import org.apache.ofbiz.entity.util.EntityQuery
 import org.apache.ofbiz.service.ServiceUtil
 import org.apache.ofbiz.testtools.GroovyScriptTestCase
-class AutoAcctgInvoiceTests extends GroovyScriptTestCase {
-    void testCreateInvoiceContent() {
+
+class ContentTests extends GroovyScriptTestCase {
+    void testGetDataResource() {
         Map serviceCtx = [:]
-        serviceCtx.invoiceId = '1008'
-        serviceCtx.contentId = '1000'
-        serviceCtx.invoiceContentTypeId = 'COMMENTS'
-        serviceCtx.fromDate = UtilDateTime.nowTimestamp()
+        serviceCtx.dataResourceId = 'TEST_RESOURCE'
         serviceCtx.userLogin = EntityQuery.use(delegator).from('UserLogin').where('userLoginId', 'system').cache().queryOne()
-        Map serviceResult = dispatcher.runSync('createInvoiceContent', serviceCtx)
+        Map serviceResult = dispatcher.runSync('getDataResource', serviceCtx)
         assert ServiceUtil.isSuccess(serviceResult)
-        GenericValue InvoiceContent = EntityQuery.use(delegator).from('InvoiceContent').where('invoiceId', serviceResult.invoiceId, 'contentId', serviceResult.contentId, 'invoiceContentTypeId', serviceResult.invoiceContentTypeId, 'fromDate',UtilDateTime.nowTimestamp()).queryList()
-        assert invoiceContent.contentId == serviceResult.contentId
+        assert serviceResult.resultData.dataResource.dataResourceId == 'TEST_RESOURCE'
+        assert serviceResult.resultData.dataResource.dataResourceTypeId == 'TEST_RESOURCE_TYPE'
     }
 }

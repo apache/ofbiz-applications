@@ -16,6 +16,7 @@
  * specific language governing permissions and limitations
  * under the License.
  */
+package org.apache.ofbiz.order
 
 import org.apache.ofbiz.testtools.GroovyScriptTestCase
 import org.apache.ofbiz.order.shoppingcart.ShoppingCart

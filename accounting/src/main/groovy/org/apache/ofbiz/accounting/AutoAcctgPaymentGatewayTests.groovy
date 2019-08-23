@@ -16,27 +16,24 @@
  * specific language governing permissions and limitations
  * under the License.
  *******************************************************************************/
+package org.apache.ofbiz.accounting
 
-
-import org.apache.ofbiz.base.util.UtilDateTime
 import org.apache.ofbiz.entity.GenericValue
 import org.apache.ofbiz.entity.util.EntityQuery
 import org.apache.ofbiz.service.ServiceUtil
 import org.apache.ofbiz.testtools.GroovyScriptTestCase
 
-class AutoAcctgLedgerTests extends GroovyScriptTestCase {
-    void testCreateAcctgTrans() {
+class AutoAcctgPaymentGatewayTests extends GroovyScriptTestCase {
+    void testUpdatePaymentGatewayConfig() {
         Map serviceCtx = [:]
-        serviceCtx.acctgTransTypeId = 'CREDIT_MEMO'
-        serviceCtx.description = 'Test Credit Memo Transaction'
-        serviceCtx.transactionDate = UtilDateTime.nowTimestamp()
-        serviceCtx.glFiscalTypeId = 'BUDGET'
+        serviceCtx.paymentGatewayConfigId = 'SAGEPAY_CONFIG'
+        serviceCtx.description = 'Test Payment Gateway Config Id'
         serviceCtx.userLogin = EntityQuery.use(delegator).from('UserLogin').where('userLoginId', 'system').cache().queryOne()
-        Map serviceResult = dispatcher.runSync('createAcctgTrans', serviceCtx)
+        Map serviceResult = dispatcher.runSync('updatePaymentGatewayConfig', serviceCtx)
         assert ServiceUtil.isSuccess(serviceResult)
 
-        GenericValue acctgTrans = EntityQuery.use(delegator).from('AcctgTrans').where('acctgTransId', serviceResult.acctgTransId).queryOne()
-        assert acctgTrans.acctgTransId == serviceResult.acctgTransId
-        assert acctgTrans.acctgTransTypeId == 'CREDIT_MEMO'
+        GenericValue paymentGatewayConfig = EntityQuery.use(delegator).from('PaymentGatewayConfig').where('paymentGatewayConfigId', 'SAGEPAY_CONFIG').queryOne()
+        assert paymentGatewayConfig
+        assert paymentGatewayConfig.description  == 'Test Payment Gateway Config Id'
     }
 }

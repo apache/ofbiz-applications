@@ -16,24 +16,27 @@
  * specific language governing permissions and limitations
  * under the License.
  *******************************************************************************/
+package org.apache.ofbiz.product
 
-
+import org.apache.ofbiz.base.util.UtilDateTime
 import org.apache.ofbiz.entity.GenericValue
 import org.apache.ofbiz.entity.util.EntityQuery
 import org.apache.ofbiz.service.ServiceUtil
 import org.apache.ofbiz.testtools.GroovyScriptTestCase
 
-class AutoAcctgPaymentGatewayTests extends GroovyScriptTestCase {
-    void testUpdatePaymentGatewayConfig() {
+class ProductTests extends GroovyScriptTestCase {
+    void testUpdateProductCategory() {
         Map serviceCtx = [:]
-        serviceCtx.paymentGatewayConfigId = 'SAGEPAY_CONFIG'
-        serviceCtx.description = 'Test Payment Gateway Config Id'
+        serviceCtx.categoryName = 'Updated Test Product Category'
+        serviceCtx.longDescription = 'Updated Long Test Product Category Description'
+        serviceCtx.productCategoryId = 'CATALOG1_BEST_SELL'
+        serviceCtx.productCategoryTypeId = 'BEST_SELL_CATEGORY'
         serviceCtx.userLogin = EntityQuery.use(delegator).from('UserLogin').where('userLoginId', 'system').cache().queryOne()
-        Map serviceResult = dispatcher.runSync('updatePaymentGatewayConfig', serviceCtx)
+        Map serviceResult = dispatcher.runSync('updateProductCategory', serviceCtx)
         assert ServiceUtil.isSuccess(serviceResult)
 
-        GenericValue paymentGatewayConfig = EntityQuery.use(delegator).from('PaymentGatewayConfig').where('paymentGatewayConfigId', 'SAGEPAY_CONFIG').queryOne()
-        assert paymentGatewayConfig
-        assert paymentGatewayConfig.description  == 'Test Payment Gateway Config Id'
+        GenericValue prodCategory = EntityQuery.use(delegator).from('ProductCategory').where('productCategoryId', 'CATALOG1_BEST_SELL').queryOne()
+        assert prodCategory.categoryName == 'Updated Test Product Category'
+        assert prodCategory.productCategoryTypeId == 'BEST_SELL_CATEGORY'
     }
 }
