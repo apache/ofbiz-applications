@@ -1,0 +1,134 @@
+# Licensed to the Apache Software Foundation (ASF) under one or more
+# contributor license agreements.  See the NOTICE file distributed with
+# this work for additional information regarding copyright ownership.
+# The ASF licenses this file to You under the Apache License, Version 2.0
+# (the "License"); you may not use this file except in compliance with
+# the License.  You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# https://docs.github.com/en/free-pro-team@latest/github/finding-security-vulnerabilities-and-errors-in-your-code/configuring-code-scanning
+
+# The applications sources do not build on their own: they are components of the
+# ofbiz-framework Gradle build, which was split into this separate repository in
+# OFBIZ-13456. So, unlike the framework's own CodeQL workflow, the Java analysis
+# here checks out ofbiz-framework as the build root, places this repository's
+# sources in its applications/ directory (exactly as pullAllApplicationsSource.sh
+# would) and compiles from there. The analysis is then restricted to the
+# applications/ paths so the framework's own code, which the framework repository
+# already scans, is not reported again here.
+
+name: "CodeQL"
+
+on:
+  push:
+    branches: [ trunk, release* ]
+    # Changes that cannot affect the analyzed sources (documentation, IDE setup,
+    # other workflows...) don't trigger the analysis: the ubuntu-latest runners
+    # are a limited resource shared by all the ASF projects. The weekly scheduled
+    # analysis runs anyway. GitHub evaluates these patterns in order, so a later
+    # pattern can re-include a path that an earlier "!" pattern excluded.
+    paths: &analysis-paths
+      - '**'
+      - '!**.md'
+      - '!**.adoc'
+      - '!**/src/docs/**'
+      - '!docs/**'
+      - '!**.bat'
+      - '!LICENSE'
+      - '!NOTICE'
+      - '!UPGRADING.md'
+      - '!.asf.yaml'
+      - '!.gitattributes'
+      - '!.gitignore'
+      - '!.github/**'
+      - '.github/workflows/codeql-analysis.yml'
+  pull_request:
+    # The branches below must be a subset of the branches above
+    branches: [ trunk, release* ]
+    paths: *analysis-paths
+  schedule:
+    - cron: '47 15 * * 1'
+
+# A new push to a pull request makes its previous, still running or queued analysis useless.
+# Pushes to trunk and release* are never cancelled so that every commit gets its own result.
+# Each of them gets its own group (run_id): in a shared group a newer run would replace a pending one.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    name: Analyze
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [ 'java', 'javascript' ]
+
+    steps:
+    # ofbiz-framework is the Gradle build root; the applications sources are compiled from within it.
+    - name: Checkout ofbiz-framework (build root)
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        repository: apache/ofbiz-framework
+        # Build against the framework branch that matches this one. applications is
+        # trunk-only today; this also tracks the right branch once a release branch is cut
+        # (the applications and framework branch names, trunk / release*, are kept in step).
+        ref: ${{ github.base_ref || github.ref_name }}
+
+    # The sources to analyze: this repository (the pull request's merge ref on a pull request),
+    # placed where the framework build expects them.
+    - name: Checkout the applications sources into applications/
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        path: applications
+
+    # Initializes the CodeQL tools for scanning. The analysis is restricted to the
+    # applications/ sources so the framework's own code is not reported in this repository.
+    - name: Initialize CodeQL
+      uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
+      with:
+        languages: ${{ matrix.language }}
+        # The analyzed repository is checked out under applications/, below the
+        # ofbiz-framework build root. Set it as the CodeQL source root so alerts
+        # are scoped to this repository with its own paths, and the framework's
+        # code (built here only to satisfy the compile) is not reported.
+        source-root: ${{ github.workspace }}/applications
+
+    # Java is a compiled language: CodeQL extracts it by tracing the compilation,
+    # so the sources must be built between the init and analyze steps.
+    # The build needs the JDK it targets (see build.gradle), not the runner's default JDK.
+    - name: Set up JDK 25
+      if: matrix.language == 'java'
+      uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+      with:
+        java-version: 25
+        distribution: temurin
+
+    # The Gradle wrapper jar is not committed and must be downloaded first.
+    # Only compilation is needed, so tests and other checks are not run.
+    - name: Build with Gradle
+      if: matrix.language == 'java'
+      run: |
+        ./gradle/init-gradle-wrapper.sh
+        ./gradlew compileJava compileTestJava
+
+    - name: Perform CodeQL Analysis
+      uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
+      with:
+        checkout_path: ${{ github.workspace }}/applications
