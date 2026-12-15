@@ -27,6 +27,7 @@
         <value xml:lang="fr">Dupliquée</value>
         <value xml:lang="it">Duplicato</value>
         <value xml:lang="ja">コピー</value>
+        <value xml:lang="ko">중복</value>
         <value xml:lang="nl">Duplicaat</value>
         <value xml:lang="pt-BR">Duplicata</value>
         <value xml:lang="ro">Duplicat</value>
@@ -44,6 +45,7 @@
         <value xml:lang="fr">Corrigée</value>
         <value xml:lang="it">Risolto</value>
         <value xml:lang="ja">修正済</value>
+        <value xml:lang="ko">수정 완료</value>
         <value xml:lang="nl">Gefixt</value>
         <value xml:lang="pt-BR">Resolvido</value>
         <value xml:lang="ro">Solutionat</value>
@@ -61,6 +63,7 @@
         <value xml:lang="fr">Implémentée</value>
         <value xml:lang="it">Implementato</value>
         <value xml:lang="ja">実装済</value>
+        <value xml:lang="ko">구현 완료</value>
         <value xml:lang="nl">Geimplementeerd</value>
         <value xml:lang="pt-BR">Implementado</value>
         <value xml:lang="ro">Implementat</value>
@@ -78,6 +81,7 @@
         <value xml:lang="fr">Rejetée</value>
         <value xml:lang="it">Rifiutato</value>
         <value xml:lang="ja">否認</value>
+        <value xml:lang="ko">반려</value>
         <value xml:lang="nl">Afgewezen</value>
         <value xml:lang="pt-BR">Recusado</value>
         <value xml:lang="ro">Refuzat</value>
@@ -95,6 +99,7 @@
         <value xml:lang="fr">Non corrigée</value>
         <value xml:lang="it">Non verra fissato</value>
         <value xml:lang="ja">修正しない</value>
+        <value xml:lang="ko">수정 안 함</value>
         <value xml:lang="nl">Wordt niet gefixt</value>
         <value xml:lang="pt-BR">Não se resolve</value>
         <value xml:lang="ro">Nu Va fi Fixat</value>
@@ -112,6 +117,7 @@
         <value xml:lang="fr">Fonctionne pour moi</value>
         <value xml:lang="it">Per me funziona</value>
         <value xml:lang="ja">私の作業</value>
+        <value xml:lang="ko">정상 동작</value>
         <value xml:lang="nl">Het werkt voor mij</value>
         <value xml:lang="pt-BR">Funciona para mim</value>
         <value xml:lang="ro">Cred ca Functioneaza</value>
@@ -129,6 +135,7 @@
         <value xml:lang="fr">Correction d'erreur</value>
         <value xml:lang="it">Richiesta di bug fix</value>
         <value xml:lang="ja">不具合修正に対するリクエスト</value>
+        <value xml:lang="ko">버그 수정 요청</value>
         <value xml:lang="nl">Bug fix</value>
         <value xml:lang="pt-BR">Requisição para conserto de Bug</value>
         <value xml:lang="ro">Cerere De Bug Fix</value>
@@ -146,6 +153,7 @@
         <value xml:lang="fr">Demande catalogue</value>
         <value xml:lang="it">Richiesta di catalogo</value>
         <value xml:lang="ja">カタログに対するリクエスト</value>
+        <value xml:lang="ko">카탈로그 요청</value>
         <value xml:lang="nl">Verzoek - Catalogus</value>
         <value xml:lang="pt-BR">Requisição para catálogo</value>
         <value xml:lang="ro">Cerere De Catalog</value>
@@ -163,6 +171,7 @@
         <value xml:lang="fr">Demande de caractéristique</value>
         <value xml:lang="it">Richiesta di caratteristica</value>
         <value xml:lang="ja">機能に対するリクエスト</value>
+        <value xml:lang="ko">기능 요청</value>
         <value xml:lang="nl">Verzoek - Feature</value>
         <value xml:lang="pt-BR">Requisição por característica</value>
         <value xml:lang="ro">Cerere Caracteristica</value>
@@ -180,6 +189,7 @@
         <value xml:lang="fr">Demande d'information</value>
         <value xml:lang="it">Richiesta di informazione</value>
         <value xml:lang="ja">情報に対するリクエスト</value>
+        <value xml:lang="ko">정보 요청</value>
         <value xml:lang="nl">Verzoek - Informatie</value>
         <value xml:lang="pt-BR">Requisição por informação</value>
         <value xml:lang="ro">Cerere Informatie</value>
@@ -197,6 +207,7 @@
         <value xml:lang="fr">Proposition</value>
         <value xml:lang="it">Richiesta di proposta</value>
         <value xml:lang="ja">提案に対するリクエスト</value>
+        <value xml:lang="ko">제안 요청</value>
         <value xml:lang="nl">Verzoek - Offerte/Voorstel</value>
         <value xml:lang="pt-BR">Requisição por proposta</value>
         <value xml:lang="ro">Cerere De Propunere</value>
@@ -215,6 +226,7 @@
         <value xml:lang="fr">Demande de devis pour achat</value>
         <value xml:lang="it">Richiesta Di Preventivo Acquisto</value>
         <value xml:lang="ja">購入見積に対するリクエスト</value>
+        <value xml:lang="ko">구매 견적 요청</value>
         <value xml:lang="nl">Verzoek - Quote inkoop</value>
         <value xml:lang="pt-BR">Requisição por cotação para compra</value>
         <value xml:lang="ru">Запрос закупочных цен</value>
@@ -232,6 +244,7 @@
         <value xml:lang="fr">Demande de devis</value>
         <value xml:lang="it">Richiesta di preventivo</value>
         <value xml:lang="ja">見積に対するリクエスト</value>
+        <value xml:lang="ko">견적 요청</value>
         <value xml:lang="nl">Verzoek - Quote verkoop</value>
         <value xml:lang="pt-BR">Requisição por cotação</value>
         <value xml:lang="ro">Cerere De Oferta</value>
@@ -249,6 +262,7 @@
         <value xml:lang="fr">Demande de support</value>
         <value xml:lang="it">Richiesta di supporto</value>
         <value xml:lang="ja">サポートに対するリクエスト</value>
+        <value xml:lang="ko">지원 요청</value>
         <value xml:lang="nl">Verzoek - Support/Ondersteuning</value>
         <value xml:lang="pt-BR">Requisição por suporte</value>
         <value xml:lang="ro">Cerere De Suport</value>
@@ -266,6 +280,7 @@
         <value xml:lang="fr">Caractéristique additionnelle</value>
         <value xml:lang="it">Caratteristica aggiuntiva</value>
         <value xml:lang="ja">追加機能</value>
+        <value xml:lang="ko">추가 특성</value>
         <value xml:lang="nl">Extra feature</value>
         <value xml:lang="pt-BR">Característica adicional</value>
         <value xml:lang="ro">Caracteristica Suplimentara</value>
@@ -283,6 +298,7 @@
         <value xml:lang="fr">Remise</value>
         <value xml:lang="it">Sconto</value>
         <value xml:lang="ja">割引</value>
+        <value xml:lang="ko">할인</value>
         <value xml:lang="nl">Korting</value>
         <value xml:lang="pt-BR">Desconto</value>
         <value xml:lang="ro">Scont</value>
@@ -300,6 +316,7 @@
         <value xml:lang="fr">Honoraires</value>
         <value xml:lang="it">Tassa</value>
         <value xml:lang="ja">手数料</value>
+        <value xml:lang="ko">수수료</value>
         <value xml:lang="nl">Bedrag</value>
         <value xml:lang="pt-BR">Taxa</value>
         <value xml:lang="ro">Taxa</value>
@@ -317,6 +334,7 @@
         <value xml:lang="fr">Frais divers</value>
         <value xml:lang="it">Ricarico vario</value>
         <value xml:lang="ja">その他費用</value>
+        <value xml:lang="ko">기타 비용</value>
         <value xml:lang="nl">Diverse kosten</value>
         <value xml:lang="pt-BR">Gastos diversos</value>
         <value xml:lang="ro">Incarcare mixta</value>
@@ -334,6 +352,7 @@
         <value xml:lang="fr">Offre marketing (ajustement)</value>
         <value xml:lang="it">Aggiustamento paccho di vendita</value>
         <value xml:lang="ja">パッケージ/セット販売調整</value>
+        <value xml:lang="ko">마케팅 패키지 조정</value>
         <value xml:lang="nl">Aut. aanp. Marketing Pakket</value>
         <value xml:lang="pt-BR">Ajuste de pacote de marketing</value>
         <value xml:lang="ro">Adaptare Pachet Vanzare</value>
@@ -351,6 +370,7 @@
         <value xml:lang="fr">Promotion</value>
         <value xml:lang="it">Promozione</value>
         <value xml:lang="ja">プロモーション</value>
+        <value xml:lang="ko">프로모션</value>
         <value xml:lang="nl">Promo</value>
         <value xml:lang="pt-BR">Promoção</value>
         <value xml:lang="ro">Promotie</value>
@@ -368,6 +388,7 @@
         <value xml:lang="fr">Remplacement</value>
         <value xml:lang="it">Sostituzione</value>
         <value xml:lang="ja">交換</value>
+        <value xml:lang="ko">대체</value>
         <value xml:lang="nl">Vervanging</value>
         <value xml:lang="pt-BR">Reposição</value>
         <value xml:lang="ro">Substituire</value>
@@ -385,6 +406,7 @@
         <value xml:lang="fr">Taxes de vente</value>
         <value xml:lang="it">Tassa di vendita</value>
         <value xml:lang="ja">消費税</value>
+        <value xml:lang="ko">판매세</value>
         <value xml:lang="nl">BTW</value>
         <value xml:lang="pt-BR">Taxas de venda</value>
         <value xml:lang="ro">Taxa Vanzare</value>
@@ -402,6 +424,7 @@
         <value xml:lang="fr">Port et emballage</value>
         <value xml:lang="it">Spesa di spedizione e imballaggio</value>
         <value xml:lang="ja">配送および取扱手数料</value>
+        <value xml:lang="ko">배송 및 취급 수수료</value>
         <value xml:lang="nl">Vracht</value>
         <value xml:lang="pt-BR">Envio e manuseio</value>
         <value xml:lang="ro">Cheltueli cu Expedierea si Ambalarea</value>
@@ -419,6 +442,7 @@
         <value xml:lang="fr">Supplément</value>
         <value xml:lang="it">Sovraccarico</value>
         <value xml:lang="ja">追加料金</value>
+        <value xml:lang="ko">추가 요금</value>
         <value xml:lang="nl">Toeslag</value>
         <value xml:lang="pt-BR">Sobretaxa</value>
         <value xml:lang="ro">Supraincarcare</value>
@@ -431,6 +455,7 @@
     <property key="OrderAdjustmentType.description.VAT_TAX">
         <value xml:lang="de">MwSt</value>
         <value xml:lang="en">VAT</value>
+        <value xml:lang="ko">부가가치세</value>
         <value xml:lang="nl">BTW</value>
     </property>
     <property key="OrderAdjustmentType.description.WARRANTY_ADJUSTMENT">
@@ -441,6 +466,7 @@
         <value xml:lang="fr">Garantie</value>
         <value xml:lang="it">Garanzia</value>
         <value xml:lang="ja">保証</value>
+        <value xml:lang="ko">보증</value>
         <value xml:lang="nl">Garantie</value>
         <value xml:lang="pt-BR">Garantia</value>
         <value xml:lang="ro">Garantie</value>
@@ -458,6 +484,7 @@
         <value xml:lang="fr">Mettre l'adresse en liste noire</value>
         <value xml:lang="it">Indirizzo denylist</value>
         <value xml:lang="ja">ブラックリスト住所</value>
+        <value xml:lang="ko">거부 목록 주소</value>
         <value xml:lang="nl">Denylist - Adres</value>
         <value xml:lang="pt-BR">Lista negra de endereços</value>
         <value xml:lang="th">ที่อยู่</value>
@@ -473,6 +500,7 @@
         <value xml:lang="fr">Mettre la carte de crédit en liste noire</value>
         <value xml:lang="it">Denylist carta di credito</value>
         <value xml:lang="ja">ブラックリストクレジットカード</value>
+        <value xml:lang="ko">거부 목록 신용카드</value>
         <value xml:lang="nl">Denylist - Kredietkaart</value>
         <value xml:lang="pt-BR">Lista negra de cartões de crédito</value>
         <value xml:lang="th">บัตรเครดิต</value>
@@ -488,6 +516,7 @@
         <value xml:lang="fr">Mettre l'addresse de courriel en liste noire</value>
         <value xml:lang="it">Email denylist</value>
         <value xml:lang="ja">ブラックリストEメール</value>
+        <value xml:lang="ko">거부 목록 이메일</value>
         <value xml:lang="nl">Denylist - Email</value>
         <value xml:lang="pt-BR">Lista negra de e-mails</value>
         <value xml:lang="th">อีเมล</value>
@@ -503,6 +532,7 @@
         <value xml:lang="fr">Mettre le n° de téléphone en liste noire</value>
         <value xml:lang="it">Telefono denylist</value>
         <value xml:lang="ja">ブラックリスト電話番号</value>
+        <value xml:lang="ko">거부 목록 전화번호</value>
         <value xml:lang="nl">Denylist - Telefoon</value>
         <value xml:lang="pt-BR">Lista negra de telefones</value>
         <value xml:lang="th">หมายเลขโทรศัพท์</value>
@@ -518,6 +548,7 @@
         <value xml:lang="fr">URL d'image</value>
         <value xml:lang="it">URL immagine</value>
         <value xml:lang="ja">画像URL</value>
+        <value xml:lang="ko">이미지 URL</value>
         <value xml:lang="nl">URL afbeelding</value>
         <value xml:lang="pt-BR">URL de imagem</value>
         <value xml:lang="th">รูปภาพ</value>
@@ -532,6 +563,7 @@
         <value xml:lang="fr">Vrac</value>
         <value xml:lang="it">Riga ordine bulk</value>
         <value xml:lang="ja">バルク注文アイテム</value>
+        <value xml:lang="ko">대량 주문 항목</value>
         <value xml:lang="nl">Bulkorder - item</value>
         <value xml:lang="pt-BR">Item no atacado</value>
         <value xml:lang="th">รายการความจุ</value>
@@ -546,6 +578,7 @@
         <value xml:lang="fr">Article</value>
         <value xml:lang="it">Prodotto riga ordine</value>
         <value xml:lang="ja">製品注文アイテム</value>
+        <value xml:lang="ko">품목 주문 항목</value>
         <value xml:lang="nl">Product</value>
         <value xml:lang="pt-BR">Item de pedido</value>
         <value xml:lang="th">รายการ</value>
@@ -560,6 +593,7 @@
         <value xml:lang="fr">Location</value>
         <value xml:lang="it">Riga ordine di affitto</value>
         <value xml:lang="ja">レンタル注文アイテム</value>
+        <value xml:lang="ko">대여 주문 항목</value>
         <value xml:lang="nl">Huur/Verhuur</value>
         <value xml:lang="pt-BR">Item de aluguel</value>
         <value xml:lang="th">รายการการเช่า</value>
@@ -574,6 +608,7 @@
         <value xml:lang="fr">Tâche</value>
         <value xml:lang="it">Riga ordine di lavoro</value>
         <value xml:lang="ja">作業注文アイテム</value>
+        <value xml:lang="ko">작업 주문 항목</value>
         <value xml:lang="nl">Arbeid</value>
         <value xml:lang="pt-BR">Item de trabalho</value>
         <value xml:lang="th">รายการงาน</value>
@@ -589,6 +624,7 @@
         <value xml:lang="fr">Achats</value>
         <value xml:lang="it">Ordine di acquisto</value>
         <value xml:lang="ja">購買注文</value>
+        <value xml:lang="ko">발주</value>
         <value xml:lang="nl">Inkooporder</value>
         <value xml:lang="pt-BR">Pedido de compra</value>
         <value xml:lang="ro">Cumparare</value>
@@ -606,6 +642,7 @@
         <value xml:lang="fr">Ventes</value>
         <value xml:lang="it">Ordine di vendita</value>
         <value xml:lang="ja">販売注文</value>
+        <value xml:lang="ko">수주</value>
         <value xml:lang="nl">Verkooporder</value>
         <value xml:lang="pt-BR">Pedido de vendas</value>
         <value xml:lang="ro">Vanzare</value>
@@ -622,6 +659,7 @@
         <value xml:lang="fr">Tâche</value>
         <value xml:lang="it">Ordine di lavoro</value>
         <value xml:lang="ja">作業注文</value>
+        <value xml:lang="ko">작업 주문</value>
         <value xml:lang="nl">Werkopdracht</value>
         <value xml:lang="pt-BR">Pedido de trabalho</value>
         <value xml:lang="vi">Đặt hàng Làm việc</value>
@@ -637,6 +675,7 @@
         <value xml:lang="fr">Autres</value>
         <value xml:lang="it">Altro</value>
         <value xml:lang="ja">その他</value>
+        <value xml:lang="ko">기타</value>
         <value xml:lang="nl">Quote - Overig</value>
         <value xml:lang="pt-BR">Outros</value>
         <value xml:lang="ro">Alte</value>
@@ -654,6 +693,7 @@
         <value xml:lang="fr">Produit</value>
         <value xml:lang="it">Prodotto</value>
         <value xml:lang="ja">製品</value>
+        <value xml:lang="ko">품목</value>
         <value xml:lang="nl">Quote - Product</value>
         <value xml:lang="pt-BR">Produto</value>
         <value xml:lang="ro">Produs</value>
@@ -671,6 +711,7 @@
         <value xml:lang="fr">Proposition</value>
         <value xml:lang="it">Proposta</value>
         <value xml:lang="ja">提案</value>
+        <value xml:lang="ko">제안</value>
         <value xml:lang="nl">Voorstel - Verkoop</value>
         <value xml:lang="pt-BR">Proposta</value>
         <value xml:lang="ro">Propunere</value>
@@ -687,6 +728,7 @@
         <value xml:lang="fr">Proposition d'achat</value>
         <value xml:lang="it">Proposta di acquisto</value>
         <value xml:lang="ja">提案購入</value>
+        <value xml:lang="ko">구매 제안</value>
         <value xml:lang="nl">Voorstel - Inkoop</value>
         <value xml:lang="pt-BR">Proposta de compra</value>
         <value xml:lang="th">ข้อเสนอการซื้อ</value>
@@ -701,6 +743,7 @@
         <value xml:lang="fr">Achat</value>
         <value xml:lang="it">Prodotto acquistato</value>
         <value xml:lang="ja">製品購入</value>
+        <value xml:lang="ko">품목 구매</value>
         <value xml:lang="nl">Quote - Inkoop</value>
         <value xml:lang="pt-BR">Compra de produto</value>
         <value xml:lang="ro">Produs Cumparat</value>
@@ -718,6 +761,7 @@
         <value xml:lang="fr">Besoin client</value>
         <value xml:lang="it">Fabbisogno cliente</value>
         <value xml:lang="ja">顧客要求</value>
+        <value xml:lang="ko">고객 소요</value>
         <value xml:lang="nl">Requirement - Klant</value>
         <value xml:lang="pt-BR">Exigência de cliente</value>
         <value xml:lang="ro">Necesar Cliente</value>
@@ -735,6 +779,7 @@
         <value xml:lang="fr">Besoin interne</value>
         <value xml:lang="it">Fabbisogno interno</value>
         <value xml:lang="ja">内部要求</value>
+        <value xml:lang="ko">내부 소요</value>
         <value xml:lang="nl">Requirement - Intern</value>
         <value xml:lang="pt-BR">Exigência interna</value>
         <value xml:lang="ro">Necesar Intern</value>
@@ -751,6 +796,7 @@
         <value xml:lang="fr">Besoins du cycle de production proposé au processus MRP</value>
         <value xml:lang="it">Fabbisogno ciclo produzione proposto dal processo MRP</value>
         <value xml:lang="ja">MRP製品注文</value>
+        <value xml:lang="ko">MRP 생산 주문</value>
         <value xml:lang="nl">MRP - Productie-order</value>
         <value xml:lang="pt-BR">Pedido de produção segundo MRP</value>
         <value xml:lang="ro">Necesar Ciclu Productie propus de procesul MRP</value>
@@ -765,6 +811,7 @@
         <value xml:lang="fr">Besoins d'achat proposé au processus MRP</value>
         <value xml:lang="it">Fabbisogno ordine acquisto proposto dal processo MRP</value>
         <value xml:lang="ja">MRP購買注文</value>
+        <value xml:lang="ko">MRP 구매 주문</value>
         <value xml:lang="nl">MRP - Inkooporder</value>
         <value xml:lang="pt-BR">Pedido de compra segundo MRP</value>
         <value xml:lang="ro">Necesar Comanda Comparare propusa de procesul MRP</value>
@@ -780,6 +827,7 @@
         <value xml:lang="fr">Besoin en produit</value>
         <value xml:lang="it">Fabbisogno prodotto</value>
         <value xml:lang="ja">製品要求</value>
+        <value xml:lang="ko">품목 소요</value>
         <value xml:lang="nl">Requirement - Product</value>
         <value xml:lang="pt-BR">Requisito de produto</value>
         <value xml:lang="ro">Necesar Produs</value>
@@ -797,6 +845,7 @@
         <value xml:lang="fr">Besoin de production</value>
         <value xml:lang="it">Fabbisogno lavoro</value>
         <value xml:lang="ja">作業要求</value>
+        <value xml:lang="ko">작업 소요</value>
         <value xml:lang="nl">Requirement - Arbeid</value>
         <value xml:lang="pt-BR">Requisito de trabalho</value>
         <value xml:lang="ro">Necesar de Lucru</value>
@@ -813,6 +862,7 @@
         <value xml:lang="fr">Caractéristique additionnelle de retour</value>
         <value xml:lang="it">Caratteristiche aggiuntive sul reso</value>
         <value xml:lang="ja">返品-追加機能</value>
+        <value xml:lang="ko">반품 추가 특성</value>
         <value xml:lang="nl">Retour - Extra feature</value>
         <value xml:lang="pt-BR">Devolução de funcionalidade adicional</value>
         <value xml:lang="vi">Tính năng gia tăng Hoàn trả</value>
@@ -825,6 +875,7 @@
         <value xml:lang="en">Return Discount</value>
         <value xml:lang="it">Sconto sul reso</value>
         <value xml:lang="ja">返品-割引</value>
+        <value xml:lang="ko">반품 할인</value>
         <value xml:lang="nl">Retour - Korting</value>
         <value xml:lang="pt-BR">Desconto por devolução</value>
         <value xml:lang="vi">Khấu trừ (hoàn trả)</value>
@@ -837,6 +888,7 @@
         <value xml:lang="en">Return Fee</value>
         <value xml:lang="it">Commissioni sul reso</value>
         <value xml:lang="ja">返品-手数料</value>
+        <value xml:lang="ko">반품 수수료</value>
         <value xml:lang="nl">Retour - Bedrag</value>
         <value xml:lang="pt-BR">Taxa de devolução</value>
         <value xml:lang="vi">Phí (hoàn trả)</value>
@@ -849,6 +901,7 @@
         <value xml:lang="en">Return Manual Adjustment</value>
         <value xml:lang="it">Aggiustamento manuale sul reso</value>
         <value xml:lang="ja">返品-手動調整</value>
+        <value xml:lang="ko">반품 수동 조정</value>
         <value xml:lang="nl">Retour - Handm. aanpassing</value>
         <value xml:lang="pt-BR">Ajuste manual sobre devolução</value>
         <value xml:lang="vi">Điều chỉnh thủ công</value>
@@ -861,6 +914,7 @@
         <value xml:lang="en">Return Miscellaneous Charges</value>
         <value xml:lang="it">Ricarichi vari sul reso</value>
         <value xml:lang="ja">返品-その他費用</value>
+        <value xml:lang="ko">반품 기타 비용</value>
         <value xml:lang="nl">Retour - Diverse kosten</value>
         <value xml:lang="pt-BR">Taxas diversas sobre devolução</value>
         <value xml:lang="vi">Phí hỗn hợp</value>
@@ -873,6 +927,7 @@
         <value xml:lang="en">Return Marketing Package Adjustment</value>
         <value xml:lang="it">Aggiustamento pacco di vendita sul reso</value>
         <value xml:lang="ja">返品-パッケージ/セット販売調整</value>
+        <value xml:lang="ko">반품 마케팅 패키지 조정</value>
         <value xml:lang="nl">Retour - Marketing Product</value>
         <value xml:lang="pt-BR">Ajuste sobre a a devolução de pacote de marketing</value>
         <value xml:lang="vi">Gói marketing điều chỉnh (hoàn trả)</value>
@@ -885,6 +940,7 @@
         <value xml:lang="en">Return Promotion</value>
         <value xml:lang="it">Promozione reso</value>
         <value xml:lang="ja">返品-プロモーション</value>
+        <value xml:lang="ko">반품 프로모션</value>
         <value xml:lang="nl">Retour - Promo</value>
         <value xml:lang="pt-BR">Promoção devolução</value>
         <value xml:lang="vi">Khuyến mại (hoàn trả)</value>
@@ -897,6 +953,7 @@
         <value xml:lang="en">Return Replacement</value>
         <value xml:lang="it">Reso in sostituzione</value>
         <value xml:lang="ja">返品-交換</value>
+        <value xml:lang="ko">반품 대체</value>
         <value xml:lang="nl">Retour - Vervanging</value>
         <value xml:lang="pt-BR">Devolução de reposição</value>
         <value xml:lang="vi">Thay thế (hoàn trả)</value>
@@ -910,6 +967,7 @@
         <value xml:lang="fr">Taxe de vente sur retour</value>
         <value xml:lang="it">Tasse di vendita sul reso</value>
         <value xml:lang="ja">返品-消費税</value>
+        <value xml:lang="ko">반품 판매세</value>
         <value xml:lang="nl">Retour - BTW</value>
         <value xml:lang="pt-BR">Taxa de devolução de venda</value>
         <value xml:lang="vi">Thuế kinh doanh (hoàn trả)</value>
@@ -923,6 +981,7 @@
         <value xml:lang="fr">Transport sur retour</value>
         <value xml:lang="it">Spese di trasporto sul reso</value>
         <value xml:lang="ja">返品-配送および取扱手数料</value>
+        <value xml:lang="ko">반품 배송 및 취급 수수료</value>
         <value xml:lang="nl">Retour - Vracht</value>
         <value xml:lang="pt-BR">Devolução de envio e manuseio</value>
         <value xml:lang="vi">Vận chuyển và Bốc dỡ</value>
@@ -936,6 +995,7 @@
         <value xml:lang="fr">Supplément sur retour</value>
         <value xml:lang="it">Spese supplementari sul reso</value>
         <value xml:lang="ja">返品-追加料金</value>
+        <value xml:lang="ko">반품 추가 요금</value>
         <value xml:lang="nl">Retour - Toeslag</value>
         <value xml:lang="pt-BR">Devolução de sobretaxa</value>
         <value xml:lang="vi">Phí phụ thu</value>
@@ -949,6 +1009,7 @@
         <value xml:lang="fr">Garantie sur retour</value>
         <value xml:lang="it">Garanzia sul reso</value>
         <value xml:lang="ja">返品-保証</value>
+        <value xml:lang="ko">반품 보증</value>
         <value xml:lang="nl">Retour - Garantie</value>
         <value xml:lang="pt-BR">Devolução de garantia</value>
         <value xml:lang="vi">Bảo hành</value>
@@ -963,6 +1024,7 @@
         <value xml:lang="fr">COD paiement rejeté</value>
         <value xml:lang="it">Pagmento contrassegno rifiutato</value>
         <value xml:lang="ja">代金引換配送支払拒否</value>
+        <value xml:lang="ko">착불 결제 거부</value>
         <value xml:lang="pt-BR">Pagamento mediante recebimento rejeitado</value>
         <value xml:lang="ru">COD платеж не принят</value>
         <value xml:lang="th">ปฏิเสธการชำระเงินด่วน</value>
@@ -978,6 +1040,7 @@
         <value xml:lang="fr">Défectueux</value>
         <value xml:lang="it">Prodotto difettoso</value>
         <value xml:lang="ja">欠陥</value>
+        <value xml:lang="ko">불량 품목</value>
         <value xml:lang="pt-BR">Produto defeituoso</value>
         <value xml:lang="ro">Produs Defectuos</value>
         <value xml:lang="ru">Дефектное изделие</value>
@@ -993,6 +1056,7 @@
         <value xml:lang="fr">Erreur de chargement de fichier </value>
         <value xml:lang="it">Soddisfazione digitale fallita</value>
         <value xml:lang="ja">データ執行失敗</value>
+        <value xml:lang="ko">디지털 이행 실패</value>
         <value xml:lang="pt-BR">Falha no processamento eletrônico</value>
         <value xml:lang="ro">Satisfactie Digitala Falita</value>
         <value xml:lang="ru">Выполнение поставки цифр. продукта не удалось</value>
@@ -1008,6 +1072,7 @@
         <value xml:lang="fr">Ligne d'expédition manquante</value>
         <value xml:lang="it">Prodotto non-spedito</value>
         <value xml:lang="ja">誤発送</value>
+        <value xml:lang="ko">오배송 품목</value>
         <value xml:lang="pt-BR">Item enviado errado</value>
         <value xml:lang="ro">Produs Ne-Expediat</value>
         <value xml:lang="ru">Ошибочная поставка</value>
@@ -1024,6 +1089,7 @@
         <value xml:lang="fr">Non demandé</value>
         <value xml:lang="it">Prodotto non voluto</value>
         <value xml:lang="ja">不要</value>
+        <value xml:lang="ko">변심</value>
         <value xml:lang="nl">Retour - Niet gewenst</value>
         <value xml:lang="pt-BR">Não quis o item</value>
         <value xml:lang="ro">Produs Non Volut</value>
@@ -1040,6 +1106,7 @@
         <value xml:lang="fr">Mauvaise taille, échange</value>
         <value xml:lang="it">Cambio taglia</value>
         <value xml:lang="ja">サイズ交換</value>
+        <value xml:lang="ko">사이즈 교환</value>
         <value xml:lang="pt-BR">Troca de tamanho</value>
         <value xml:lang="vi">Chuyển đổi cỡ</value>
         <value xml:lang="zh">更换尺寸</value>
@@ -1053,6 +1120,7 @@
         <value xml:lang="fr">Avoir</value>
         <value xml:lang="it">Credito negozio</value>
         <value xml:lang="ja">店舗信用</value>
+        <value xml:lang="ko">매장 크레딧</value>
         <value xml:lang="nl">Retour - Krediet</value>
         <value xml:lang="pt-BR">Crédito da loja</value>
         <value xml:lang="ro">Credit Magazin</value>
@@ -1069,6 +1137,7 @@
         <value xml:lang="fr">Remplacement à la livraison </value>
         <value xml:lang="it">Sostituzione cross-ship</value>
         <value xml:lang="ja">代替品を発送</value>
+        <value xml:lang="ko">선출고 교환</value>
         <value xml:lang="pt-BR">Troca mediante outro pagamento</value>
         <value xml:lang="ro">Substitutie Cross-Ship</value>
         <value xml:lang="ru">Замена на другой продукт</value>
@@ -1085,6 +1154,7 @@
         <value xml:lang="fr">Remboursement</value>
         <value xml:lang="it">Rimborsato</value>
         <value xml:lang="ja">返金</value>
+        <value xml:lang="ko">환불</value>
         <value xml:lang="nl">Retour - Terugstorting</value>
         <value xml:lang="pt-BR">Reembolso</value>
         <value xml:lang="ro">Rambursat</value>
@@ -1102,6 +1172,7 @@
         <value xml:lang="fr">Réparation</value>
         <value xml:lang="it">Riparato sostituito</value>
         <value xml:lang="ja">修理交換</value>
+        <value xml:lang="ko">수리 교환</value>
         <value xml:lang="pt-BR">Produto sobressalente</value>
         <value xml:lang="ru">Замена при ремонте</value>
         <value xml:lang="th">ชดเชยการทดแทน</value>
@@ -1117,6 +1188,7 @@
         <value xml:lang="fr">Remplacement</value>
         <value xml:lang="it">Sostituito</value>
         <value xml:lang="ja">交換</value>
+        <value xml:lang="ko">교환</value>
         <value xml:lang="pt-BR">Substituto</value>
         <value xml:lang="ro">Substituit</value>
         <value xml:lang="ru">Замена</value>
@@ -1133,6 +1205,7 @@
         <value xml:lang="fr">Commander automatiquement un produit déjà commandé</value>
         <value xml:lang="it">Ri-ordini automatici</value>
         <value xml:lang="ja">自動再注文</value>
+        <value xml:lang="ko">자동 재주문</value>
         <value xml:lang="pt-BR">Refazer pedido automaticamente</value>
         <value xml:lang="ro">Comenzi reordinate Automatic</value>
         <value xml:lang="ru">Автоматический повторный заказ</value>
@@ -1149,6 +1222,7 @@
         <value xml:lang="fr">Achats fréquents</value>
         <value xml:lang="it">Acquisti frequenti</value>
         <value xml:lang="ja">頻繁に購入</value>
+        <value xml:lang="ko">자주 구매</value>
         <value xml:lang="pt-BR">Compras frequentes</value>
         <value xml:lang="ro">Cumparari Frecvente</value>
         <value xml:lang="ru">Частые покупки</value>
@@ -1165,6 +1239,7 @@
         <value xml:lang="fr">Liste de cadeaux</value>
         <value xml:lang="it">Registro omaggi</value>
         <value xml:lang="ja">ギフト登録</value>
+        <value xml:lang="ko">선물 등록</value>
         <value xml:lang="pt-BR">Lista de presentes</value>
         <value xml:lang="ro">Registru Omagiu</value>
         <value xml:lang="ru">Реестр подарков</value>
@@ -1181,6 +1256,7 @@
         <value xml:lang="fr">Occasions spéciales</value>
         <value xml:lang="it">Funzione speciale</value>
         <value xml:lang="ja">特別な目的</value>
+        <value xml:lang="ko">특수 목적</value>
         <value xml:lang="pt-BR">Propósito especial</value>
         <value xml:lang="ro">Functie Speciala</value>
         <value xml:lang="ru">Специальное назначение</value>
@@ -1197,6 +1273,7 @@
         <value xml:lang="fr">Liste de souhaits</value>
         <value xml:lang="it">Lista dei desideri</value>
         <value xml:lang="ja">購入予定一覧</value>
+        <value xml:lang="ko">위시리스트</value>
         <value xml:lang="pt-BR">Lista de desejos</value>
         <value xml:lang="ro">Lista Dorintelor</value>
         <value xml:lang="ru">Список пожеланий</value>
@@ -1213,6 +1290,7 @@
         <value xml:lang="fr">Livraisons</value>
         <value xml:lang="it">Consegna</value>
         <value xml:lang="ja">配送</value>
+        <value xml:lang="ko">배송</value>
         <value xml:lang="pt-BR">Entrega</value>
         <value xml:lang="ro">Livreaza</value>
         <value xml:lang="ru">Доставка</value>
@@ -1229,6 +1307,7 @@
         <value xml:lang="fr">Déployements</value>
         <value xml:lang="it">Distribuisci</value>
         <value xml:lang="ja">配置</value>
+        <value xml:lang="ko">배포</value>
         <value xml:lang="pt-BR">Utiliza</value>
         <value xml:lang="ro">Distribuie</value>
         <value xml:lang="ru">Развертывание</value>
@@ -1245,6 +1324,7 @@
         <value xml:lang="fr">Corrections</value>
         <value xml:lang="it">Fissa</value>
         <value xml:lang="ja">修正</value>
+        <value xml:lang="ko">수리</value>
         <value xml:lang="pt-BR">Conserta</value>
         <value xml:lang="ro">Fixeaza</value>
         <value xml:lang="ru">Исправления</value>
@@ -1261,6 +1341,7 @@
         <value xml:lang="fr">Implémentations</value>
         <value xml:lang="it">Implementa</value>
         <value xml:lang="ja">実装</value>
+        <value xml:lang="ko">구현</value>
         <value xml:lang="pt-BR">Implementa</value>
         <value xml:lang="ro">Implementeaza</value>
         <value xml:lang="ru">Реализация</value>
@@ -1277,6 +1358,7 @@
         <value xml:lang="fr">Tests</value>
         <value xml:lang="it">Testa</value>
         <value xml:lang="ja">テスト</value>
+        <value xml:lang="ko">테스트</value>
         <value xml:lang="pt-BR">Testa</value>
         <value xml:lang="ro">Testeaza</value>
         <value xml:lang="ru">Тестирование</value>
