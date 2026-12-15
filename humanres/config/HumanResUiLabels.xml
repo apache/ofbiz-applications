@@ -26,6 +26,7 @@
         <value xml:lang="fr">N° de compte</value>
         <value xml:lang="it">Numero Conto</value>
         <value xml:lang="ja">アカウント番号</value>
+        <value xml:lang="ko">계좌번호</value>
         <value xml:lang="pt-BR">Número de conta</value>
         <value xml:lang="th">หมายเลขบัญชี</value>
         <value xml:lang="vi">Số tài khoản</value>
@@ -39,6 +40,7 @@
         <value xml:lang="fr">Pourcentage payé par l'employeur actuel</value>
         <value xml:lang="it">Percentuale Pagata Attualmente all'Impiegato</value>
         <value xml:lang="ja">実績従業員支払割合(%)</value>
+        <value xml:lang="ko">실제 회사 부담 비율</value>
         <value xml:lang="pt-BR">Porcentagem efetivamente paga ao empregado</value>
         <value xml:lang="th">เปอร์เซ็นต์ที่ผู้ว่าจ้างจ่ายจริง</value>
         <value xml:lang="vi">Tỷ lệ (%) thực Nhân viên phải trả</value>
@@ -52,6 +54,7 @@
         <value xml:lang="fr">Date réelle de début</value>
         <value xml:lang="it">Data Inizio Attuale</value>
         <value xml:lang="ja">実績開始日</value>
+        <value xml:lang="ko">실적 시작일</value>
         <value xml:lang="pt-BR">Data de início real</value>
         <value xml:lang="th">จากวันตามความเป็นจริง</value>
         <value xml:lang="vi">Thực tế từ ngày</value>
@@ -65,6 +68,7 @@
         <value xml:lang="fr">Date réelle de fin</value>
         <value xml:lang="it">Data Fine Attuale</value>
         <value xml:lang="ja">実績終了日</value>
+        <value xml:lang="ko">실적 종료일</value>
         <value xml:lang="pt-BR">Data final real</value>
         <value xml:lang="th">ถึงวันตามความเป็นจริง</value>
         <value xml:lang="vi">Thực tế đến ngày</value>
@@ -78,6 +82,7 @@
         <value xml:lang="fr">Date de demande d'emploi</value>
         <value xml:lang="it">Data Applicazione</value>
         <value xml:lang="ja">申請日</value>
+        <value xml:lang="ko">신청일</value>
         <value xml:lang="pt-BR">Data de requerimento</value>
         <value xml:lang="th">โปรแกรมประยุกต์วันที่</value>
         <value xml:lang="vi">Ngày xin việc</value>
@@ -91,6 +96,7 @@
         <value xml:lang="fr">Demande d'emploi</value>
         <value xml:lang="it">Numero Applicazione</value>
         <value xml:lang="ja">申請ID</value>
+        <value xml:lang="ko">신청 ID</value>
         <value xml:lang="pt-BR">Id do requerimento</value>
         <value xml:lang="th">รหัสโปรแกรมประยุกต์</value>
         <value xml:lang="vi">Id Hồ sơ</value>
@@ -104,6 +110,7 @@
         <value xml:lang="fr">Acteur en demande</value>
         <value xml:lang="it">Soggetto Applicato</value>
         <value xml:lang="ja">申請者ID</value>
+        <value xml:lang="ko">신청자 ID</value>
         <value xml:lang="pt-BR">Id do requerente</value>
         <value xml:lang="th">รหัสกลุ่มผู้ใช้</value>
         <value xml:lang="vi">Người xin việc</value>
@@ -116,6 +123,7 @@
         <value xml:lang="es">Estado de aprobación</value>
         <value xml:lang="fr">Etat d'approbation</value>
         <value xml:lang="ja">承認ステータス</value>
+        <value xml:lang="ko">승인 상태</value>
         <value xml:lang="vi">Trạng thái duyệt</value>
         <value xml:lang="zh">批准人状态</value>
         <value xml:lang="zh-TW">核准人狀態</value>
@@ -126,6 +134,7 @@
         <value xml:lang="es">Aprobador</value>
         <value xml:lang="fr">Approbateur</value>
         <value xml:lang="ja">承認者</value>
+        <value xml:lang="ko">승인자</value>
         <value xml:lang="pt-BR">Participante responsável</value>
         <value xml:lang="vi">Người duyệt</value>
         <value xml:lang="zh">批准人会员</value>
@@ -137,6 +146,7 @@
         <value xml:lang="es">Participante aprobador</value>
         <value xml:lang="fr">Approbateur</value>
         <value xml:lang="ja">承認者</value>
+        <value xml:lang="ko">승인자</value>
         <value xml:lang="pt-BR">Participante responsável</value>
         <value xml:lang="vi">Người duyệt</value>
         <value xml:lang="zh">批准人会员</value>
@@ -149,6 +159,7 @@
         <value xml:lang="fr">Nom de la banque</value>
         <value xml:lang="it">Nome Banca</value>
         <value xml:lang="ja">銀行名</value>
+        <value xml:lang="ko">은행명</value>
         <value xml:lang="pt-BR">Nome do banco</value>
         <value xml:lang="th">ชื่อธนาคาร</value>
         <value xml:lang="vi">Tên ngân hàng</value>
@@ -162,6 +173,7 @@
         <value xml:lang="fr">Type d'avantage</value>
         <value xml:lang="it">Codice Tipo Benefit</value>
         <value xml:lang="ja">福利厚生種類ID</value>
+        <value xml:lang="ko">복리후생 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de benefício</value>
         <value xml:lang="th">รหัสประเภทผลประโยชน์</value>
         <value xml:lang="vi">Id loại lợi nhuận</value>
@@ -175,6 +187,7 @@
         <value xml:lang="fr">Budget</value>
         <value xml:lang="it">Codice Budget</value>
         <value xml:lang="ja">予算ID</value>
+        <value xml:lang="ko">예산 ID</value>
         <value xml:lang="pt-BR">Orçamento</value>
         <value xml:lang="th">รหัสงบประมาณ</value>
         <value xml:lang="vi">Ngân sách</value>
@@ -188,6 +201,7 @@
         <value xml:lang="fr">Ligne budgétaire</value>
         <value xml:lang="it">Numero Seq. Riga Budget</value>
         <value xml:lang="ja">予算アイテム連番ID</value>
+        <value xml:lang="ko">예산 항목 일련번호 ID</value>
         <value xml:lang="pt-BR">Número do Id de sequência do Item</value>
         <value xml:lang="th">รหัสรายการงบประมาณ</value>
         <value xml:lang="vi">Id thứ tự ngân sách cho hàng hóa</value>
@@ -201,6 +215,7 @@
         <value xml:lang="fr">Type de ligne budgétaire</value>
         <value xml:lang="it">Tipo Budget Riga</value>
         <value xml:lang="ja">予算アイテム種類ID</value>
+        <value xml:lang="ko">예산 항목 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de item de orçamento</value>
         <value xml:lang="th">รหัสประเภทรายการงบประมาณ</value>
         <value xml:lang="vi">Id kiểu ngân sách cho hàng hóa</value>
@@ -214,6 +229,7 @@
         <value xml:lang="fr">Type de budget</value>
         <value xml:lang="it">Tipo Budget</value>
         <value xml:lang="ja">予算種類ID</value>
+        <value xml:lang="ko">예산 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de orçamento</value>
         <value xml:lang="th">รหัสประเภทงบประมาณ</value>
         <value xml:lang="vi">Id loại ngân sách</value>
@@ -226,6 +242,7 @@
         <value xml:lang="es">Fecha de comunicación</value>
         <value xml:lang="it">Data comunicazione</value>
         <value xml:lang="ja">通信日</value>
+        <value xml:lang="ko">통보일</value>
         <value xml:lang="pt-BR">Data de comunicação</value>
         <value xml:lang="vi">Ngày giao tiếp</value>
         <value xml:lang="zh">沟通日期</value>
@@ -237,6 +254,7 @@
         <value xml:lang="es">Compañía</value>
         <value xml:lang="it">Azienda</value>
         <value xml:lang="ja">会社</value>
+        <value xml:lang="ko">회사</value>
         <value xml:lang="pt-BR">Companhia</value>
         <value xml:lang="vi">Doanh nghiệp</value>
         <value xml:lang="zh">公司</value>
@@ -249,6 +267,7 @@
         <value xml:lang="fr">Date modifiée</value>
         <value xml:lang="it">Data Modifica</value>
         <value xml:lang="ja">更新日</value>
+        <value xml:lang="ko">수정일</value>
         <value xml:lang="pt-BR">Data de modificação</value>
         <value xml:lang="th">วันที่ปรับปรุง</value>
         <value xml:lang="vi">Ngày cập nhật</value>
@@ -262,6 +281,7 @@
         <value xml:lang="fr">Réf. dy type de déduction</value>
         <value xml:lang="it">Tipo Deduzione</value>
         <value xml:lang="ja">控除種類ID</value>
+        <value xml:lang="ko">공제 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de dedução</value>
         <value xml:lang="th">รหัสประเภทการหักลบ</value>
         <value xml:lang="vi">Kiểu khấu trừ</value>
@@ -274,6 +294,7 @@
         <value xml:lang="es">Razón del tipo de salida</value>
         <value xml:lang="fr">Raison du congé</value>
         <value xml:lang="ja">休職理由種類</value>
+        <value xml:lang="ko">휴직 사유 유형</value>
         <value xml:lang="pt-BR">Tipo da razão de licença</value>
         <value xml:lang="vi">Kiểu lí do</value>
         <value xml:lang="zh">离职原因类型</value>
@@ -286,6 +307,7 @@
         <value xml:lang="fr">Employé</value>
         <value xml:lang="it">Soggetto Impiegato</value>
         <value xml:lang="ja">従業員ID</value>
+        <value xml:lang="ko">직원 ID</value>
         <value xml:lang="pt-BR">Id do empregado</value>
         <value xml:lang="th">รหัสกลุ่มพนักงาน</value>
         <value xml:lang="vi">Id nhân sự</value>
@@ -299,6 +321,7 @@
         <value xml:lang="fr">Type de rôle de l'employé</value>
         <value xml:lang="it">Tipo Ruolo Impiegato</value>
         <value xml:lang="ja">従業員ロール種類ID</value>
+        <value xml:lang="ko">직원 역할 유형 ID</value>
         <value xml:lang="pt-BR">Id do tipo de papel do empregado</value>
         <value xml:lang="th">รหัสประเภทสถานะพนักงาน</value>
         <value xml:lang="vi">Loại vai trò nhân sự</value>
@@ -312,6 +335,7 @@
         <value xml:lang="fr">Type d'origine de demande d'emploi</value>
         <value xml:lang="it">Tipo Origine Applicazione Impiegato</value>
         <value xml:lang="ja">雇用申請元種類ID</value>
+        <value xml:lang="ko">채용 지원 출처 유형 ID</value>
         <value xml:lang="pt-BR">Id do tipo fonte de candidatura do emprego</value>
         <value xml:lang="th">รหัสประเภทแหล่งที่มาการจ้างงาน</value>
         <value xml:lang="vi">Xin việc từ Nguồn</value>
@@ -325,6 +349,7 @@
         <value xml:lang="fr">Position de l'employé</value>
         <value xml:lang="it">Posizione Impiegato</value>
         <value xml:lang="ja">従業員職位ID</value>
+        <value xml:lang="ko">직위 ID</value>
         <value xml:lang="pt-BR">Id da posição do empregado</value>
         <value xml:lang="th">รหัสตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Vị trí nhân sự</value>
@@ -338,6 +363,7 @@
         <value xml:lang="fr">Position de l'employé contrôlé par</value>
         <value xml:lang="it">Codice Posizione Impiegato Gestita Da</value>
         <value xml:lang="ja">管理者従業員職位ID</value>
+        <value xml:lang="ko">관리 직위 ID</value>
         <value xml:lang="pt-BR">Id de posição do empregado gerenciado por</value>
         <value xml:lang="th">โดยการจัดการรหัสตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Quản lý bởi Vị trí</value>
@@ -350,6 +376,7 @@
         <value xml:lang="es">ID Cargo de empleado reportado A</value>
         <value xml:lang="it">Posizione impiegato gestito da</value>
         <value xml:lang="ja">報告者従業員職位ID</value>
+        <value xml:lang="ko">보고 대상 직위 ID</value>
         <value xml:lang="pt-BR">Id de posição de empregado reportando-se para</value>
         <value xml:lang="vi">Báo cáo đến Vị trí</value>
         <value xml:lang="zh">该职位上级</value>
@@ -363,6 +390,7 @@
         <value xml:lang="fr">Date de début estimée</value>
         <value xml:lang="it">Data Inizio Stimata</value>
         <value xml:lang="ja">予定開始日</value>
+        <value xml:lang="ko">예정 시작일</value>
         <value xml:lang="pt-BR">Data estimada para o início</value>
         <value xml:lang="th">จากประมาณวันที่</value>
         <value xml:lang="vi">Ước lượng Từ ngày</value>
@@ -376,6 +404,7 @@
         <value xml:lang="fr">Date de fin estimée</value>
         <value xml:lang="it">Data Fine Stimata</value>
         <value xml:lang="ja">予定終了日</value>
+        <value xml:lang="ko">예정 종료일</value>
         <value xml:lang="pt-BR">Data estimada par ao fim</value>
         <value xml:lang="th">ถึงประมาณวันที่</value>
         <value xml:lang="vi">Ước lượng Đến ngày</value>
@@ -388,6 +417,7 @@
         <value xml:lang="es">Exam Tipo Enum Id</value>
         <value xml:lang="fr">Type d'examen</value>
         <value xml:lang="ja">検査種類ID</value>
+        <value xml:lang="ko">검사 유형 Enum ID</value>
         <value xml:lang="vi">Các kiểu thi</value>
         <value xml:lang="zh">考试类型枚举标识</value>
         <value xml:lang="zh-TW">考試類型列舉標識</value>
@@ -398,6 +428,7 @@
         <value xml:lang="fr">Balise d'exemption</value>
         <value xml:lang="it">Flag Esenzione</value>
         <value xml:lang="ja">免税フラグ</value>
+        <value xml:lang="ko">면제 여부</value>
         <value xml:lang="pt-BR">Sinal de isenção</value>
         <value xml:lang="th">Exempt Flag</value>
         <value xml:lang="vi">Được miễn thuế</value>
@@ -411,6 +442,7 @@
         <value xml:lang="fr">Expérience en mois</value>
         <value xml:lang="it">Esperienza in mesi</value>
         <value xml:lang="ja">経験月数</value>
+        <value xml:lang="ko">경력 개월 수</value>
         <value xml:lang="vi">Số Tháng kinh nghiệm</value>
         <value xml:lang="zh">按月计算的经验</value>
         <value xml:lang="zh-TW">按月計算的經驗</value>
@@ -422,6 +454,7 @@
         <value xml:lang="fr">Expérience en années</value>
         <value xml:lang="it">Esperienza in anni</value>
         <value xml:lang="ja">経験年数</value>
+        <value xml:lang="ko">경력 연수</value>
         <value xml:lang="vi">Số Năm kinh nghiệm</value>
         <value xml:lang="zh">按年计算的经验</value>
         <value xml:lang="zh-TW">按年計算的經驗</value>
@@ -433,6 +466,7 @@
         <value xml:lang="fr">Montant fixe</value>
         <value xml:lang="it">Importo fisso</value>
         <value xml:lang="ja">固定金額</value>
+        <value xml:lang="ko">정액</value>
         <value xml:lang="pt-BR">Quantia fixa</value>
         <value xml:lang="th">จำนวนระดับ</value>
         <value xml:lang="vi">Lương cố định</value>
@@ -446,6 +480,7 @@
         <value xml:lang="fr">Balise de plein temps</value>
         <value xml:lang="it">Flag tempo pieno</value>
         <value xml:lang="ja">フルタイムフラグ</value>
+        <value xml:lang="ko">정규 여부</value>
         <value xml:lang="pt-BR">Sinal de período integral</value>
         <value xml:lang="th">เครื่องหมายเต็มเวลา</value>
         <value xml:lang="vi">Làm toàn thời gian</value>
@@ -459,6 +494,7 @@
         <value xml:lang="fr">Lieu de travail</value>
         <value xml:lang="it">Luogo di lavoro</value>
         <value xml:lang="ja">職務場所</value>
+        <value xml:lang="ko">근무지</value>
         <value xml:lang="vi">Nơi làm việc</value>
         <value xml:lang="zh">工作地点</value>
         <value xml:lang="zh-TW">工作地點</value>
@@ -470,6 +506,7 @@
         <value xml:lang="fr">Référence d'offre d'emploi</value>
         <value xml:lang="it">Codice offerta di impiego</value>
         <value xml:lang="ja">職務配置ID</value>
+        <value xml:lang="ko">채용공고 Enum ID</value>
         <value xml:lang="vi">Thông báo tuyển nhân sự</value>
         <value xml:lang="zh">工作公告枚举标识</value>
         <value xml:lang="zh-TW">工作公告列舉標識</value>
@@ -481,6 +518,7 @@
         <value xml:lang="fr">Type d'offre d'emploi</value>
         <value xml:lang="it">Tipo di offerta di impiego</value>
         <value xml:lang="ja">職務配置種類</value>
+        <value xml:lang="ko">채용공고 유형</value>
         <value xml:lang="vi">Loại thông báo tuyển nhân sự</value>
         <value xml:lang="zh">工作公告类型</value>
         <value xml:lang="zh-TW">工作公告類型</value>
@@ -491,6 +529,7 @@
         <value xml:lang="es">Id requisito de empleo</value>
         <value xml:lang="fr">Demande d'emploi</value>
         <value xml:lang="ja">職務辞令ID</value>
+        <value xml:lang="ko">채용요청 ID</value>
         <value xml:lang="pt-BR">Id de requisição de emprego</value>
         <value xml:lang="vi">Nghề nghiệp tuyển dụng</value>
         <value xml:lang="zh">工作单标识</value>
@@ -503,6 +542,7 @@
         <value xml:lang="fr">Justification</value>
         <value xml:lang="it">Giustificazione</value>
         <value xml:lang="ja">根拠</value>
+        <value xml:lang="ko">사유</value>
         <value xml:lang="pt-BR">Justificativa</value>
         <value xml:lang="th">การให้เหตุผล</value>
         <value xml:lang="vi">Biện luận</value>
@@ -515,6 +555,7 @@
         <value xml:lang="es">Estado de Evento</value>
         <value xml:lang="fr">Etat de congé</value>
         <value xml:lang="ja">休職ステータス</value>
+        <value xml:lang="ko">휴직 상태</value>
         <value xml:lang="pt-BR">Estado da licença</value>
         <value xml:lang="vi">Trạng thái Nghỉ phép</value>
         <value xml:lang="zh">离职状态</value>
@@ -527,6 +568,7 @@
         <value xml:lang="fr">Type de congé</value>
         <value xml:lang="it">Tipo di licenziamento</value>
         <value xml:lang="ja">休職種類ID</value>
+        <value xml:lang="ko">휴직 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de licença</value>
         <value xml:lang="vi">Kiểu Nghỉ phép</value>
         <value xml:lang="zh">请假类型编号</value>
@@ -539,6 +581,7 @@
         <value xml:lang="fr">Directeur</value>
         <value xml:lang="it">Manager</value>
         <value xml:lang="ja">管理者ID</value>
+        <value xml:lang="ko">관리자 ID</value>
         <value xml:lang="pt-BR">Id do Diretor</value>
         <value xml:lang="th">การจัดการรหัสกลุ่มผู้ใช้</value>
         <value xml:lang="vi">Nhà quản lý</value>
@@ -552,6 +595,7 @@
         <value xml:lang="fr">Type de rôle directeur</value>
         <value xml:lang="it">Tipo Ruolo Manager</value>
         <value xml:lang="ja">管理者ロール種類ID</value>
+        <value xml:lang="ko">관리자 역할 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de papel de diretor</value>
         <value xml:lang="th">การจัดการประเภทสถานะ</value>
         <value xml:lang="vi">Kiểu vai trò quản lý</value>
@@ -565,6 +609,7 @@
         <value xml:lang="fr">Diplôme</value>
         <value xml:lang="it">Tipo qualifica soggetto</value>
         <value xml:lang="ja">資格種類ID</value>
+        <value xml:lang="ko">자격 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo qualificação de participante</value>
         <value xml:lang="vi">Mức trình độ chuyên môn</value>
         <value xml:lang="zh">会员资质类型</value>
@@ -577,6 +622,7 @@
         <value xml:lang="fr">Catégorie de salaire</value>
         <value xml:lang="it">Grado Paga</value>
         <value xml:lang="ja">給与等級ID</value>
+        <value xml:lang="ko">급여 등급 ID</value>
         <value xml:lang="pt-BR">Id de degrau salarial</value>
         <value xml:lang="th">รหัสระดับการจ่าย</value>
         <value xml:lang="vi">Bậc trả lương</value>
@@ -590,6 +636,7 @@
         <value xml:lang="fr">Nom de catégorie de salaire</value>
         <value xml:lang="it">Nome Grado Paga</value>
         <value xml:lang="ja">給与等級名称</value>
+        <value xml:lang="ko">급여 등급명</value>
         <value xml:lang="pt-BR">Nome do Degrau salarial</value>
         <value xml:lang="th">ชื่อระดับการจ่าย</value>
         <value xml:lang="vi">Tên bậc trả lương</value>
@@ -603,6 +650,7 @@
         <value xml:lang="fr">Date de début</value>
         <value xml:lang="it">Storia Data Pagamento Da</value>
         <value xml:lang="ja">給与履歴開始日</value>
+        <value xml:lang="ko">급여 이력 시작일</value>
         <value xml:lang="pt-BR">Histórico de Data de início</value>
         <value xml:lang="th">จ่ายข้อมูลจากวันที่</value>
         <value xml:lang="vi">Từ ngày</value>
@@ -616,6 +664,7 @@
         <value xml:lang="fr">Réf. d'acteur depuis</value>
         <value xml:lang="it">Storia Soggetto Pagamento Da</value>
         <value xml:lang="ja">給与履歴取引先ID(元)</value>
+        <value xml:lang="ko">급여 이력 관계자 ID(원본)</value>
         <value xml:lang="pt-BR">Id do Histórico de pagamento do participante de</value>
         <value xml:lang="th">จ่ายรหัสกลุ่มข้อมูลจาก</value>
         <value xml:lang="vi">Từ Người</value>
@@ -629,6 +678,7 @@
         <value xml:lang="fr">Réf. d'acteur vers</value>
         <value xml:lang="it">Storia Soggetto Pagamento A</value>
         <value xml:lang="ja">給与履歴取引先ID(先)</value>
+        <value xml:lang="ko">급여 이력 관계자 ID(대상)</value>
         <value xml:lang="pt-BR">Id do histórico de pagamento do participante para</value>
         <value xml:lang="th">จ่ายรหัสกลุ่มข้อมูลถึง</value>
         <value xml:lang="vi">Đến Người</value>
@@ -642,6 +692,7 @@
         <value xml:lang="fr">Type de rôle depuis</value>
         <value xml:lang="it">Storia Tipo Ruolo Pagamento Da</value>
         <value xml:lang="ja">給与履歴ロール種類ID(元)</value>
+        <value xml:lang="ko">급여 이력 역할 유형 ID(원본)</value>
         <value xml:lang="pt-BR">Id do papel de histórico de pagamento para</value>
         <value xml:lang="th">จ่ายรหัสประเภทสถานะข้อมูลจาก</value>
         <value xml:lang="vi">Từ Vai trò</value>
@@ -655,6 +706,7 @@
         <value xml:lang="fr">Type de rôle vers</value>
         <value xml:lang="it">Storia Tipo Ruolo Pagamento A</value>
         <value xml:lang="ja">給与履歴ロール種類ID(先)</value>
+        <value xml:lang="ko">급여 이력 역할 유형 ID(대상)</value>
         <value xml:lang="pt-BR">Id de papel de histórico de pagamento de</value>
         <value xml:lang="th">จ่ายรหัสประเภทสถานะข้อมูลถึง</value>
         <value xml:lang="vi">Đến Vai trò</value>
@@ -667,6 +719,7 @@
         <value xml:lang="es">Id. De tipo de clasificación de rendimiento</value>
         <value xml:lang="it">Tipo percentuale prestazioni</value>
         <value xml:lang="ja">業績評価種類ID</value>
+        <value xml:lang="ko">성과평가 등급 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de avaliação de desempenho</value>
         <value xml:lang="vi">Kiểu đánh giá</value>
         <value xml:lang="zh">绩效评级类型标识</value>
@@ -679,6 +732,7 @@
         <value xml:lang="fr">Évaluation des performances</value>
         <value xml:lang="it">Rassegna Prestazioni</value>
         <value xml:lang="ja">業績評価ID</value>
+        <value xml:lang="ko">성과평가 ID</value>
         <value xml:lang="pt-BR">Id da avaliação de desempenho</value>
         <value xml:lang="th">Perf Review ID</value>
         <value xml:lang="vi">Xem xét</value>
@@ -691,6 +745,7 @@
         <value xml:lang="es">Id de Seq de artículo de revisión Perf.</value>
         <value xml:lang="it">Riga rassegna prestazioni</value>
         <value xml:lang="ja">業績評価アイテム連番ID</value>
+        <value xml:lang="ko">성과평가 항목 일련번호 ID</value>
         <value xml:lang="pt-BR">Id de Item de sequência da avaliação de desempenho</value>
         <value xml:lang="vi">Thứ tự hạng mục</value>
         <value xml:lang="zh">绩效评定明细子标识</value>
@@ -702,6 +757,7 @@
         <value xml:lang="es">ID de tipo de artículo de revisión Perf.</value>
         <value xml:lang="it">Tipo riga rassegna prestazioni</value>
         <value xml:lang="ja">業績評価アイテム種類ID</value>
+        <value xml:lang="ko">성과평가 항목 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de Item de avaliação de desempenho</value>
         <value xml:lang="vi">Loại hạng mục</value>
         <value xml:lang="zh">绩效评定明细类型标识</value>
@@ -713,6 +769,7 @@
         <value xml:lang="es">Cargo</value>
         <value xml:lang="it">Posizione</value>
         <value xml:lang="ja">職位</value>
+        <value xml:lang="ko">직위</value>
         <value xml:lang="pt-BR">Posição</value>
         <value xml:lang="vi">Vị trí</value>
         <value xml:lang="zh">职位</value>
@@ -725,6 +782,7 @@
         <value xml:lang="fr">Balise primaire</value>
         <value xml:lang="it">Flag Primario</value>
         <value xml:lang="ja">プライマリフラグ</value>
+        <value xml:lang="ko">기본 여부</value>
         <value xml:lang="pt-BR">Sinal primário</value>
         <value xml:lang="th">เครื่องหมายเเรก</value>
         <value xml:lang="vi">Đầu tiên</value>
@@ -738,6 +796,7 @@
         <value xml:lang="fr">But</value>
         <value xml:lang="it">Funzione</value>
         <value xml:lang="ja">目的</value>
+        <value xml:lang="ko">목적</value>
         <value xml:lang="pt-BR">Meta</value>
         <value xml:lang="th">จุดมุ่งหมาย</value>
         <value xml:lang="vi">Mục đích</value>
@@ -751,6 +810,7 @@
         <value xml:lang="fr">Desc. compl.</value>
         <value xml:lang="it">Descrizione qualifica</value>
         <value xml:lang="ja">資格詳細</value>
+        <value xml:lang="ko">자격 설명</value>
         <value xml:lang="pt-BR">Descrição de qualificação</value>
         <value xml:lang="vi">Miêu tả phẩm chất</value>
         <value xml:lang="zh">资质描述</value>
@@ -763,6 +823,7 @@
         <value xml:lang="fr">Envoyé par l'acteur</value>
         <value xml:lang="it">Riferito Dal Soggetto</value>
         <value xml:lang="ja">推薦者ID</value>
+        <value xml:lang="ko">추천 관계자 ID</value>
         <value xml:lang="pt-BR">Referido por participante com ID</value>
         <value xml:lang="th">อ้างอิงโดยรหัสกลุ่มผู้ใช้</value>
         <value xml:lang="vi">Giới thiệu bởi Tác nhân</value>
@@ -776,6 +837,7 @@
         <value xml:lang="fr">Type de responsabilité</value>
         <value xml:lang="it">Tipo Responsibilità</value>
         <value xml:lang="ja">職責種類ID</value>
+        <value xml:lang="ko">책임 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de responsabilidade</value>
         <value xml:lang="th">รหัสประเภทหน้าที่</value>
         <value xml:lang="vi">Kiểu Trách nhiệm</value>
@@ -789,6 +851,7 @@
         <value xml:lang="fr">Date de CV</value>
         <value xml:lang="it">Data curriculum vitae</value>
         <value xml:lang="ja">復帰日</value>
+        <value xml:lang="ko">복직일</value>
         <value xml:lang="pt-BR">Data do currículo</value>
         <value xml:lang="vi">Ngày Hồ sơ</value>
         <value xml:lang="zh">交简历日期</value>
@@ -801,6 +864,7 @@
         <value xml:lang="fr">CV</value>
         <value xml:lang="it">Rif. curriculum vitae</value>
         <value xml:lang="ja">復帰ID</value>
+        <value xml:lang="ko">복직 ID</value>
         <value xml:lang="pt-BR">Id do currículo</value>
         <value xml:lang="vi">Hồ sơ</value>
         <value xml:lang="zh">简历编号</value>
@@ -813,6 +877,7 @@
         <value xml:lang="fr">Texte de CV</value>
         <value xml:lang="it">Testo curriculum vitae</value>
         <value xml:lang="ja">復帰内容</value>
+        <value xml:lang="ko">복직 내용</value>
         <value xml:lang="pt-BR">Texto do currículo</value>
         <value xml:lang="vi">Nội dung hồ sơ</value>
         <value xml:lang="zh">简历正文</value>
@@ -824,6 +889,7 @@
         <value xml:lang="es">Salario</value>
         <value xml:lang="it">Salario</value>
         <value xml:lang="ja">給与</value>
+        <value xml:lang="ko">급여</value>
         <value xml:lang="pt-BR">Salário</value>
         <value xml:lang="vi">Lương</value>
         <value xml:lang="zh">薪水</value>
@@ -836,6 +902,7 @@
         <value xml:lang="fr">Balise de salaire</value>
         <value xml:lang="it">Flag Salario</value>
         <value xml:lang="ja">給与フラグ</value>
+        <value xml:lang="ko">급여 여부</value>
         <value xml:lang="pt-BR">Sinal de salário</value>
         <value xml:lang="th">เครื่องหมายเงินเดือน</value>
         <value xml:lang="vi">Đã hưởng Lương</value>
@@ -849,6 +916,7 @@
         <value xml:lang="fr">Niveau de compétence</value>
         <value xml:lang="it">Livello Abilità</value>
         <value xml:lang="ja">スキルレベル</value>
+        <value xml:lang="ko">기술 수준</value>
         <value xml:lang="pt-BR">Nível de habilidade</value>
         <value xml:lang="th">ระดับทักษะ</value>
         <value xml:lang="vi">Cấp độ chuyên môn</value>
@@ -862,6 +930,7 @@
         <value xml:lang="fr">Compétence</value>
         <value xml:lang="it">Codice Tipo Abilità</value>
         <value xml:lang="ja">スキル種類ID</value>
+        <value xml:lang="ko">기술 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de habilidade</value>
         <value xml:lang="th">รหัสประเภททักษะ</value>
         <value xml:lang="vi">Loại kỹ năng</value>
@@ -875,6 +944,7 @@
         <value xml:lang="fr">Débutant depuis</value>
         <value xml:lang="it">Data di Inizio Usata</value>
         <value xml:lang="ja">雇用開始日</value>
+        <value xml:lang="ko">고용 시작일</value>
         <value xml:lang="pt-BR">Data do início do uso</value>
         <value xml:lang="th">เริ่มใช้วันที่</value>
         <value xml:lang="vi">Bắt đầu sử dụng ngày</value>
@@ -888,6 +958,7 @@
         <value xml:lang="fr">Balise temporaire</value>
         <value xml:lang="it">Flag Temporaneo</value>
         <value xml:lang="ja">一時フラグ</value>
+        <value xml:lang="ko">임시 여부</value>
         <value xml:lang="pt-BR">Sinal de temporário</value>
         <value xml:lang="th">เครื่องหมายชั่วคราว</value>
         <value xml:lang="vi">Dùng tạm thời</value>
@@ -901,6 +972,7 @@
         <value xml:lang="fr">Motif de la fin de contrat</value>
         <value xml:lang="it">Motivazione Licenziamento</value>
         <value xml:lang="ja">終了理由フラグ</value>
+        <value xml:lang="ko">퇴직 사유 ID</value>
         <value xml:lang="pt-BR">Id da razão de encerramento</value>
         <value xml:lang="th">รหัสขอบเขตเหตุผล</value>
         <value xml:lang="vi">Lý do cho Ngừng công việc</value>
@@ -914,6 +986,7 @@
         <value xml:lang="fr">Type de fin de contrat</value>
         <value xml:lang="it">Tipo Licenziamento</value>
         <value xml:lang="ja">終了種類ID</value>
+        <value xml:lang="ko">퇴직 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de encerramento</value>
         <value xml:lang="th">รหัสประเภทขอบเขตเหตุผล</value>
         <value xml:lang="vi">Loại Ngừng công việc</value>
@@ -926,6 +999,7 @@
         <value xml:lang="es">Título</value>
         <value xml:lang="fr">Titre</value>
         <value xml:lang="ja">タイトル</value>
+        <value xml:lang="ko">직함</value>
         <value xml:lang="vi">Tiêu đề</value>
         <value xml:lang="zh">标题</value>
         <value xml:lang="zh-TW">標題</value>
@@ -937,6 +1011,7 @@
         <value xml:lang="fr">Type de formation</value>
         <value xml:lang="it">Tipo classe corso</value>
         <value xml:lang="ja">トレーニングクラス種類ID</value>
+        <value xml:lang="ko">교육 과정 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de classe de treinamento</value>
         <value xml:lang="vi">Kiểu lớp đào tạo</value>
         <value xml:lang="zh">培训课程类型编号</value>
@@ -948,6 +1023,7 @@
         <value xml:lang="es">ID de solicitud de capacitación</value>
         <value xml:lang="fr">Approbation</value>
         <value xml:lang="ja">トレーニングリクエストID</value>
+        <value xml:lang="ko">교육 요청 ID</value>
         <value xml:lang="vi">Yêu cầu đào tạo</value>
         <value xml:lang="zh">培训请求标识</value>
         <value xml:lang="zh-TW">教育訓練請求標識</value>
@@ -959,6 +1035,7 @@
         <value xml:lang="fr">Date de demande du chômage</value>
         <value xml:lang="it">Data Reclamo Disoccupazione</value>
         <value xml:lang="ja">解雇申請日</value>
+        <value xml:lang="ko">실업 수당 청구일</value>
         <value xml:lang="pt-BR">Data de reivindicação de desemprego</value>
         <value xml:lang="th">จำนวนผู้ว่างงานเรียกร้องวันที่</value>
         <value xml:lang="vi">Ngày khiếu nại thất nghiệp</value>
@@ -972,6 +1049,7 @@
         <value xml:lang="fr">Date de demande du chômage</value>
         <value xml:lang="it">Reclamo Disoccupazione</value>
         <value xml:lang="ja">解雇申請ID</value>
+        <value xml:lang="ko">실업 수당 청구 ID</value>
         <value xml:lang="pt-BR">Id de reivindicação de desemprego</value>
         <value xml:lang="th">รหัสจำนวนผู้ว่างงานเรียกร้อง</value>
         <value xml:lang="vi">Khiếu nại thất nghiệp</value>
@@ -985,6 +1063,7 @@
         <value xml:lang="fr">Verifié</value>
         <value xml:lang="it">Stato verifica</value>
         <value xml:lang="ja">確認ステータスID</value>
+        <value xml:lang="ko">검증 상태 ID</value>
         <value xml:lang="pt-BR">Id de estado de verificação</value>
         <value xml:lang="vi">Tình trạng</value>
         <value xml:lang="zh">审核状态</value>
@@ -997,6 +1076,7 @@
         <value xml:lang="fr">Années d'expérience</value>
         <value xml:lang="it">Anni di Esperienza</value>
         <value xml:lang="ja">経験年数</value>
+        <value xml:lang="ko">경력 연수</value>
         <value xml:lang="pt-BR">Anos de experiência</value>
         <value xml:lang="th">ประสบการณ์(ปี)</value>
         <value xml:lang="vi">Số năm kinh nghiệm</value>
@@ -1008,6 +1088,7 @@
         <value xml:lang="en">Holiday Name</value>
         <value xml:lang="es">Nombre del día de festivo</value>
         <value xml:lang="ja">休日名</value>
+        <value xml:lang="ko">휴일명</value>
         <value xml:lang="vi">Tên kỳ Xin nghỉ</value>
         <value xml:lang="zh">假日名称</value>
         <value xml:lang="zh-TW">假日名稱</value>
@@ -1019,6 +1100,7 @@
         <value xml:lang="fr">Ajouter le congé</value>
         <value xml:lang="it">Aggiungi uscita di un'impiegato</value>
         <value xml:lang="ja">従業員休職を追加</value>
+        <value xml:lang="ko">직원 휴직 추가</value>
         <value xml:lang="pt-BR">Adicionar licença de empregado</value>
         <value xml:lang="vi">Thêm nhân sự Nghỉ phép</value>
         <value xml:lang="zh">新建雇员请假</value>
@@ -1030,6 +1112,7 @@
         <value xml:lang="es">Añadir rason de permiso</value>
         <value xml:lang="fr">Ajouter un type de congé</value>
         <value xml:lang="ja">従業員休職理由を追加</value>
+        <value xml:lang="ko">직원 휴직 사유 추가</value>
         <value xml:lang="pt-BR">Adicionar razão para licença de empregado</value>
         <value xml:lang="vi">Thêm Lý do nghỉ phép</value>
         <value xml:lang="zh">添加雇员离职原因</value>
@@ -1042,6 +1125,7 @@
         <value xml:lang="fr">Ajouter un type de congé</value>
         <value xml:lang="it">Aggiungi tipo licenziamento impiegato</value>
         <value xml:lang="ja">従業員休職種類を追加</value>
+        <value xml:lang="ko">직원 휴직 유형 추가</value>
         <value xml:lang="pt-BR">Adicionar tipos de licença de empregado</value>
         <value xml:lang="vi">Thêm kiểu Nghỉ việc</value>
         <value xml:lang="zh">新建雇员请假类型</value>
@@ -1054,6 +1138,7 @@
         <value xml:lang="fr">Ajouter l'acquisition de position</value>
         <value xml:lang="it">Aggiungi posizione soddisfazione</value>
         <value xml:lang="ja">職位遂行を追加</value>
+        <value xml:lang="ko">직위 충원 추가</value>
         <value xml:lang="pt-BR">Adicionar desempenho de posição</value>
         <value xml:lang="vi">Thêm hoàn thành tuyển dụng</value>
         <value xml:lang="zh">新建属于该职位雇员</value>
@@ -1066,6 +1151,7 @@
         <value xml:lang="fr">Ajouter la responsabilité de la position</value>
         <value xml:lang="it">Aggiungi posizione responsabilità</value>
         <value xml:lang="ja">職位職責を追加</value>
+        <value xml:lang="ko">직위 책임 추가</value>
         <value xml:lang="pt-BR">Adicionar responsabilidade de posição</value>
         <value xml:lang="vi">Thêm Trách nhiệm</value>
         <value xml:lang="zh">新建职位职责</value>
@@ -1077,6 +1163,7 @@
         <value xml:lang="es">Añadir tipo de entrevista de trabajo</value>
         <value xml:lang="fr">Ajouter un type d'entretien</value>
         <value xml:lang="ja">職務面談種類を追加</value>
+        <value xml:lang="ko">채용 면접 유형 추가</value>
         <value xml:lang="pt-BR">Adicionar tipo de entrevista de emprego</value>
         <value xml:lang="vi">Thêm Kiểu phỏng vấn</value>
         <value xml:lang="zh">添加工作面试类型</value>
@@ -1089,6 +1176,7 @@
         <value xml:lang="fr">Ajouter l'avantage</value>
         <value xml:lang="it">Aggiungi benefit soggetto</value>
         <value xml:lang="ja">取引先福利厚生を追加</value>
+        <value xml:lang="ko">관계자 복리후생 추가</value>
         <value xml:lang="pt-BR">Adicionar benefício de participante</value>
         <value xml:lang="vi">Thêm điểm Tốt</value>
         <value xml:lang="zh">新建会员福利</value>
@@ -1101,6 +1189,7 @@
         <value xml:lang="fr">Ajouter la qualification</value>
         <value xml:lang="it">Aggiungi qualifica soggetto</value>
         <value xml:lang="ja">取引先資格を追加</value>
+        <value xml:lang="ko">관계자 자격 추가</value>
         <value xml:lang="pt-BR">Adicionar qualificação de participante</value>
         <value xml:lang="vi">Thêm Trình độ chuyên môn</value>
         <value xml:lang="zh">添加会员资质</value>
@@ -1113,6 +1202,7 @@
         <value xml:lang="fr">Ajoutez la compétence</value>
         <value xml:lang="it">Aggiungi abilità soggetto</value>
         <value xml:lang="ja">取引先スキルを追加</value>
+        <value xml:lang="ko">관계자 기술 추가</value>
         <value xml:lang="pt-BR">Adicionar habilidade de participante</value>
         <value xml:lang="vi">Thêm Kỹ năng</value>
         <value xml:lang="zh">添加会员技能</value>
@@ -1125,6 +1215,7 @@
         <value xml:lang="fr">Ajouter la préférence de registre du personnel</value>
         <value xml:lang="it">Aggiungi preferenze paghe</value>
         <value xml:lang="ja">ペイロール設定を追加</value>
+        <value xml:lang="ko">급여 설정 추가</value>
         <value xml:lang="pt-BR">Adicionar preferência de folha de pagamento</value>
         <value xml:lang="vi">Thêm tham chiếu bảng lương</value>
         <value xml:lang="zh">新建薪水支付方式</value>
@@ -1137,6 +1228,7 @@
         <value xml:lang="fr">Ajouter la note de performance</value>
         <value xml:lang="it">Aggiungi note di valutazione</value>
         <value xml:lang="ja">業績連絡を追加</value>
+        <value xml:lang="ko">성과 메모 추가</value>
         <value xml:lang="pt-BR">Adicionar nota de desempenho</value>
         <value xml:lang="vi">Thêm ghi chú độ Hiệu quả</value>
         <value xml:lang="zh">新建绩效注释</value>
@@ -1149,6 +1241,7 @@
         <value xml:lang="fr">Ajouter des lignes d'évaluation de performance</value>
         <value xml:lang="it">Aggiungi righe di valutazione</value>
         <value xml:lang="ja">業績評価アイテムを追加</value>
+        <value xml:lang="ko">성과 평가 항목 추가</value>
         <value xml:lang="pt-BR">Adicionar itens de avaliação de desempenho</value>
         <value xml:lang="vi">Thêm hạng mục xem xét hiệu quả</value>
         <value xml:lang="zh">新建绩效评定项</value>
@@ -1161,6 +1254,7 @@
         <value xml:lang="fr">Ajouter le compte-rendu de position [en rapport avec ${parameters.emplPositionId}</value>
         <value xml:lang="it">Aggiungi posizione impiegato per le competenze [competenze di ${parameters.emplPositionId}]</value>
         <value xml:lang="ja">従業員職位報告階層を追加 [${parameters.emplPositionId} に報告]</value>
+        <value xml:lang="ko">직원 직위 보고 체계 추가 [${parameters.emplPositionId}에 보고]</value>
         <value xml:lang="pt-BR">Adicionar estrutura de relatório de posição de empregado [Relatado para ${parameters.emplPositionId}]</value>
         <value xml:lang="vi">Thêm Cấu trúc báo cáo vị trí nhân sự [Báo cáo đến ${parameters.emplPositionId}]</value>
         <value xml:lang="zh">新建雇员职位级别结构 [上级为 ${parameters.emplPositionId}]</value>
@@ -1173,6 +1267,7 @@
         <value xml:lang="fr">Ajouter le compte-rendu de position [${parameters.emplPositionId} qui se rapporte à]</value>
         <value xml:lang="it">Aggiungi posizione impiegato per le competenze [${parameters.emplPositionId} competenze a]</value>
         <value xml:lang="ja">従業員職位報告階層を追加 [${parameters.emplPositionId} から報告]</value>
+        <value xml:lang="ko">직원 직위 보고 체계 추가 [${parameters.emplPositionId}에 보고]</value>
         <value xml:lang="pt-BR">Adicionar estrutura de relatório de posição de empregado [${parameters.emplPositionId} se relata a]</value>
         <value xml:lang="vi">Thêm Cấu trúc báo cáo vị trí nhân sự [${parameters.emplPositionId} Báo cáo đến]</value>
         <value xml:lang="zh">新建雇员职位级别结构 [${parameters.emplPositionId}的上级为]</value>
@@ -1185,6 +1280,7 @@
         <value xml:lang="fr">Ajouter l'augmentation de salaire</value>
         <value xml:lang="it">Aggiungi avanzamento di salario</value>
         <value xml:lang="ja">昇給を追加</value>
+        <value xml:lang="ko">급여 단계 추가</value>
         <value xml:lang="pt-BR">Adicionar aumento salarial</value>
         <value xml:lang="vi">Thêm bậc lương</value>
         <value xml:lang="zh">新建薪水等级</value>
@@ -1197,6 +1293,7 @@
         <value xml:lang="fr">Ajouter un type de compétence</value>
         <value xml:lang="it">Aggiungi tipo abilità</value>
         <value xml:lang="ja">スキル種類を追加</value>
+        <value xml:lang="ko">기술 유형 추가</value>
         <value xml:lang="pt-BR">Adicionar tipo de habilidade</value>
         <value xml:lang="vi">Thêm loại kỹ năng</value>
         <value xml:lang="zh">新建技能类型</value>
@@ -1209,6 +1306,7 @@
         <value xml:lang="fr">Ajouter le motif de la fin de contrat</value>
         <value xml:lang="it">Aggiungi motivazione licenziamento</value>
         <value xml:lang="ja">終了理由を追加</value>
+        <value xml:lang="ko">퇴직 사유 추가</value>
         <value xml:lang="pt-BR">Adicionar razão para encerramento</value>
         <value xml:lang="vi">Thêm lý do Ngừng công việc</value>
         <value xml:lang="zh">新建雇佣关系终止原因</value>
@@ -1221,6 +1319,7 @@
         <value xml:lang="fr">Ajouter un type de fin de contrat</value>
         <value xml:lang="it">Aggiungi tipo terminazione</value>
         <value xml:lang="ja">終了種類を追加</value>
+        <value xml:lang="ko">퇴직 유형 추가</value>
         <value xml:lang="pt-BR">Adicionar tipo de encerramento</value>
         <value xml:lang="vi">Thêm kiểu Ngừng công việc</value>
         <value xml:lang="zh">新建雇佣关系终止类型</value>
@@ -1233,6 +1332,7 @@
         <value xml:lang="fr">Ajouter la demande de chômage</value>
         <value xml:lang="it">Aggiungi richiesta di disoccupazione</value>
         <value xml:lang="ja">解雇申請を追加</value>
+        <value xml:lang="ko">실업 수당 청구 추가</value>
         <value xml:lang="pt-BR">Adicionar reivindicação de desemprego</value>
         <value xml:lang="vi">Thêm khiếu nại thất nghiệp</value>
         <value xml:lang="zh">新建解除雇佣关系声明</value>
@@ -1245,6 +1345,7 @@
         <value xml:lang="fr">Ajouter une responsabilité valable</value>
         <value xml:lang="it">Aggiungi responsibilità valida</value>
         <value xml:lang="ja">有効な職責を追加</value>
+        <value xml:lang="ko">유효 책임 추가</value>
         <value xml:lang="pt-BR">Adicionar responsabilidade válida</value>
         <value xml:lang="vi">Thêm trách nhiệm đã kiểm nghiệm</value>
         <value xml:lang="zh">新建有效责任</value>
@@ -1257,6 +1358,7 @@
         <value xml:lang="fr">Application d'accord d'emploi</value>
         <value xml:lang="it">Applicazione contratti d'impiego</value>
         <value xml:lang="ja">雇用契約申請</value>
+        <value xml:lang="ko">고용 계약 신청</value>
         <value xml:lang="pt-BR">Candidatura ao acordo empregatício</value>
         <value xml:lang="vi">Hợp đồng lao động</value>
         <value xml:lang="zh">雇佣合同</value>
@@ -1269,6 +1371,7 @@
         <value xml:lang="fr">Demande d'emploi</value>
         <value xml:lang="it">Codice Applicazione</value>
         <value xml:lang="ja">申請ID</value>
+        <value xml:lang="ko">신청 ID</value>
         <value xml:lang="pt-BR">Id de candidatura</value>
         <value xml:lang="th">รหัสโปรแกรมประยุกต์</value>
         <value xml:lang="vi">Hồ sơ xin việc</value>
@@ -1281,6 +1384,7 @@
         <value xml:lang="es">Aprobación</value>
         <value xml:lang="fr">Approbation</value>
         <value xml:lang="ja">承認</value>
+        <value xml:lang="ko">승인</value>
         <value xml:lang="pt-BR">Aprovação</value>
         <value xml:lang="vi">Duyệt</value>
         <value xml:lang="zh">批准</value>
@@ -1293,6 +1397,7 @@
         <value xml:lang="fr">Budget</value>
         <value xml:lang="it">Codice Budget</value>
         <value xml:lang="ja">予算ID</value>
+        <value xml:lang="ko">예산 ID</value>
         <value xml:lang="pt-BR">orçamento</value>
         <value xml:lang="th">รหัสงบประมาณ</value>
         <value xml:lang="vi">Ngân sách</value>
@@ -1306,6 +1411,7 @@
         <value xml:lang="fr">Ligne budgétaire</value>
         <value xml:lang="it">Riga Budget</value>
         <value xml:lang="ja">予算アイテムID</value>
+        <value xml:lang="ko">예산 항목 ID</value>
         <value xml:lang="pt-BR">Id de item de orçamento</value>
         <value xml:lang="th">รหัสรายการงบประมาณ</value>
         <value xml:lang="vi">Hạng mục ngân sách</value>
@@ -1319,6 +1425,7 @@
         <value xml:lang="fr">OFBiz: gestion de ressources humaines</value>
         <value xml:lang="it">OFBiz: Gestione Risorse Umane</value>
         <value xml:lang="ja">OFBiz: 人事管理</value>
+        <value xml:lang="ko">OFBiz: 인사 관리자</value>
         <value xml:lang="pt-BR">OFBiz: Gestão de recursos humanos</value>
         <value xml:lang="th">OFBiz: การจัดการบุคคล</value>
         <value xml:lang="vi">OFBiz: Ứng dụng quản trị Nhân sự</value>
@@ -1332,6 +1439,7 @@
         <value xml:lang="fr">Partie de l'ouverture pour la famille d'affaires du logiciel libre</value>
         <value xml:lang="it">Un modulo della famiglia di software open source Apache OFBiz</value>
         <value xml:lang="ja">Part of the Apache OFBiz Family of Open Source Software</value>
+        <value xml:lang="ko">Apache OFBiz 오픈 소스 소프트웨어 제품군의 일부</value>
         <value xml:lang="pt-BR">Parte da Família Apache OFBiz de Software livre</value>
         <value xml:lang="th">เป็นส่วนหนึ่งของธุรกิจแบบครอบครัวที่เป็นซอฟต์แวร์โอเพนซอส</value>
         <value xml:lang="vi">Thành viên của gia đình mã nguồn mở Ofbiz</value>
@@ -1345,6 +1453,7 @@
         <value xml:lang="fr">Informations actuelles sur l'emploi</value>
         <value xml:lang="it">Informazioni attuali sull'impiego</value>
         <value xml:lang="ja">現在の雇用情報</value>
+        <value xml:lang="ko">현재 고용 정보</value>
         <value xml:lang="pt-BR">Informação atual de empregado</value>
         <value xml:lang="vi">Thông tin Việc làm hiện tại</value>
         <value xml:lang="zh">当前雇佣关系信息</value>
@@ -1357,6 +1466,7 @@
         <value xml:lang="fr">Modifier l'accord d'application d'emploi</value>
         <value xml:lang="it">Aggiorna applicazione contratto d'impiego</value>
         <value xml:lang="ja">雇用契約申請を編集</value>
+        <value xml:lang="ko">고용 계약 신청 편집</value>
         <value xml:lang="pt-BR">Alterar acordo de candidatura ao emprego</value>
         <value xml:lang="vi">Sửa đổi Hợp đồng lao động</value>
         <value xml:lang="zh">编辑雇佣合同</value>
@@ -1368,6 +1478,7 @@
         <value xml:lang="es">Editar estado de aprobación</value>
         <value xml:lang="fr">Modifier un status d'approbation</value>
         <value xml:lang="ja">承認ステータスを編集</value>
+        <value xml:lang="ko">승인 상태 편집</value>
         <value xml:lang="pt-BR">Editar estado de aprovação</value>
         <value xml:lang="vi">Sửa đổi Trạng thái duyệt</value>
         <value xml:lang="zh">编辑批准状态</value>
@@ -1380,6 +1491,7 @@
         <value xml:lang="fr">Modifier une demande de congé</value>
         <value xml:lang="it">Aggiorna licenziamento impiegato</value>
         <value xml:lang="ja">従業員休職を編集</value>
+        <value xml:lang="ko">직원 휴직 편집</value>
         <value xml:lang="pt-BR">Alterar licença de empregado</value>
         <value xml:lang="vi">Cập nhật nhân sự Xin nghỉ phép</value>
         <value xml:lang="zh">编辑雇员请假</value>
@@ -1392,6 +1504,7 @@
         <value xml:lang="fr">Modifier un type de congé</value>
         <value xml:lang="it">Aggiorna tipo licenziamento impiegato</value>
         <value xml:lang="ja">従業員休職種類を編集</value>
+        <value xml:lang="ko">직원 휴직 유형 편집</value>
         <value xml:lang="pt-BR">Alterar tipo de licença de empregado</value>
         <value xml:lang="vi">Sửa đổi kiểu Xin nghỉ phép</value>
         <value xml:lang="zh">编辑雇员请假类型</value>
@@ -1404,6 +1517,7 @@
         <value xml:lang="fr">Modifier l'emploi</value>
         <value xml:lang="it">Aggiorna impiego</value>
         <value xml:lang="ja">雇用を編集</value>
+        <value xml:lang="ko">고용 편집</value>
         <value xml:lang="pt-BR">Alterar emprego</value>
         <value xml:lang="th">แก้ไขการจ้างงาน</value>
         <value xml:lang="vi">Cập nhật Việc làm</value>
@@ -1417,6 +1531,7 @@
         <value xml:lang="fr">Modifier la position de l'employé</value>
         <value xml:lang="it">Aggiorna posizione impiegato</value>
         <value xml:lang="ja">従業員職位を編集</value>
+        <value xml:lang="ko">직원 직위 편집</value>
         <value xml:lang="pt-BR">Alterar posição de empregado</value>
         <value xml:lang="vi">Cập nhật Vị trí</value>
         <value xml:lang="zh">编辑雇员职位</value>
@@ -1429,6 +1544,7 @@
         <value xml:lang="fr">Modifier la structure du rapport de position des employés</value>
         <value xml:lang="it">Aggiorna Struttura Stampa Posizione Impiegati</value>
         <value xml:lang="ja">従業員職位報告階層を編集</value>
+        <value xml:lang="ko">직원 직위 보고 체계 편집</value>
         <value xml:lang="pt-BR">Alterar estrutura de relatórios de posição de empregados</value>
         <value xml:lang="th">แก้ไขโครงสร้างรายงานตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Cập nhật Cấu trúc báo cáo vị trí nhân sự</value>
@@ -1442,6 +1558,7 @@
         <value xml:lang="fr">Modifier les types de position</value>
         <value xml:lang="it">Aggiorna tipi posizione</value>
         <value xml:lang="ja">職位種類を編集</value>
+        <value xml:lang="ko">직위 유형 편집</value>
         <value xml:lang="pt-BR">Alterar tipos de posição</value>
         <value xml:lang="vi">Sửa đổi Kiểu vị trí</value>
         <value xml:lang="zh">编辑职位类型</value>
@@ -1453,6 +1570,7 @@
         <value xml:lang="es">Editar entrevista de trabajo</value>
         <value xml:lang="fr">Modifier un entretien</value>
         <value xml:lang="ja">職務面談を編集</value>
+        <value xml:lang="ko">채용 면접 편집</value>
         <value xml:lang="pt-BR">Editar entrevista de emprego</value>
         <value xml:lang="vi">Cập nhật phỏng vấn công việc</value>
         <value xml:lang="zh">编辑工作面试</value>
@@ -1464,6 +1582,7 @@
         <value xml:lang="es">Editar la solicitud de trabajo</value>
         <value xml:lang="fr">Editer une demande de poste</value>
         <value xml:lang="ja">職務辞令を編集</value>
+        <value xml:lang="ko">채용 요청 편집</value>
         <value xml:lang="pt-BR">Editar requisição de emprego</value>
         <value xml:lang="vi">Cập nhật Yêu cầu tuyển dụng</value>
         <value xml:lang="zh">编辑工作单</value>
@@ -1474,6 +1593,7 @@
         <value xml:lang="en">Edit Leave Approval Status</value>
         <value xml:lang="es">Editar estado de aprobación de licencia o salida</value>
         <value xml:lang="ja">休職承認ステータスを編集</value>
+        <value xml:lang="ko">휴직 승인 상태 편집</value>
         <value xml:lang="pt-BR">Editar Estado de aprovação de licença</value>
         <value xml:lang="vi">Cập nhật trạng thái duyệt cho Nghỉ phép</value>
         <value xml:lang="zh">编辑离职批准状态</value>
@@ -1486,6 +1606,7 @@
         <value xml:lang="fr">Avantages</value>
         <value xml:lang="it">Benefit soggetto</value>
         <value xml:lang="ja">取引先福利厚生</value>
+        <value xml:lang="ko">관계자 복리후생</value>
         <value xml:lang="pt-BR">Benefícios do participante</value>
         <value xml:lang="vi">Lợi ích nhân sự</value>
         <value xml:lang="zh">会员福利</value>
@@ -1498,6 +1619,7 @@
         <value xml:lang="fr">Modifier la qualification de l'acteur</value>
         <value xml:lang="it">Aggiorna Qualifica Soggetto</value>
         <value xml:lang="ja">取引先資格を編集</value>
+        <value xml:lang="ko">관계자 자격 편집</value>
         <value xml:lang="pt-BR">Alterar qualificação de participante</value>
         <value xml:lang="th">แก้ไขกลุ่มคุณสมบัติ</value>
         <value xml:lang="vi">Chỉnh sửa Chuyên môn</value>
@@ -1511,6 +1633,7 @@
         <value xml:lang="fr">Modifier le CV de l'acteur</value>
         <value xml:lang="it">Aggiorna Riassunto Soggetto</value>
         <value xml:lang="ja">取引先復帰を編集</value>
+        <value xml:lang="ko">관계자 이력서 편집</value>
         <value xml:lang="pt-BR">Alterar currículo de participante</value>
         <value xml:lang="th">แก้ไขประวัติย่อ</value>
         <value xml:lang="vi">Chỉnh sửa Sơ yếu lý lịch</value>
@@ -1524,6 +1647,7 @@
         <value xml:lang="fr">Modifier les compétences de l'acteur</value>
         <value xml:lang="it">Aggiorna Abilità Soggetto</value>
         <value xml:lang="ja">取引先スキルを編集</value>
+        <value xml:lang="ko">관계자 기술 편집</value>
         <value xml:lang="pt-BR">Alterar habilidade de participante</value>
         <value xml:lang="th">แก้ไขกลุ่มทักษะ</value>
         <value xml:lang="vi">Chỉnh sửa Kỹ năng</value>
@@ -1537,6 +1661,7 @@
         <value xml:lang="fr">Modifier l'échelon de salaire</value>
         <value xml:lang="it">Aggiorna grado paga</value>
         <value xml:lang="ja">給与等級を編集</value>
+        <value xml:lang="ko">급여 등급 편집</value>
         <value xml:lang="pt-BR">Alterar degrau salarial</value>
         <value xml:lang="vi">Chỉnh sửa Bậc</value>
         <value xml:lang="zh">编辑薪水等级</value>
@@ -1549,6 +1674,7 @@
         <value xml:lang="fr">Historique de salaire</value>
         <value xml:lang="it">Storia paghe</value>
         <value xml:lang="ja">給与履歴</value>
+        <value xml:lang="ko">급여 이력</value>
         <value xml:lang="pt-BR">Histórico salarial</value>
         <value xml:lang="vi">Lịch sử lương nhận</value>
         <value xml:lang="zh">编辑薪水历史</value>
@@ -1561,6 +1687,7 @@
         <value xml:lang="fr">Préférences de registre du personnel</value>
         <value xml:lang="it">Preferenze paghe</value>
         <value xml:lang="ja">ペイロール設定</value>
+        <value xml:lang="ko">급여 환경설정</value>
         <value xml:lang="pt-BR">Preferências da folha de pagamentos</value>
         <value xml:lang="vi">Tham chiếu Bảng lương</value>
         <value xml:lang="zh">薪水支付方式</value>
@@ -1573,6 +1700,7 @@
         <value xml:lang="fr">Lignes d'évaluation des performances</value>
         <value xml:lang="it">Righe performance</value>
         <value xml:lang="ja">業績評価アイテム</value>
+        <value xml:lang="ko">성과평가 항목</value>
         <value xml:lang="pt-BR">Itens de avaliação de desempenho</value>
         <value xml:lang="vi">Hạng mục xem xét hiệu quả</value>
         <value xml:lang="zh">绩效评定项</value>
@@ -1585,6 +1713,7 @@
         <value xml:lang="fr">Augmentations de salaire</value>
         <value xml:lang="it">Aggiorna Passi Salario</value>
         <value xml:lang="ja">昇給</value>
+        <value xml:lang="ko">호봉</value>
         <value xml:lang="pt-BR">Degraus salariais</value>
         <value xml:lang="th">แก้ไขขั้นเงินเดือน</value>
         <value xml:lang="vi">Bậc lương</value>
@@ -1598,6 +1727,7 @@
         <value xml:lang="fr">Demandes de chômage</value>
         <value xml:lang="it">Richiesta di disoccupazione</value>
         <value xml:lang="ja">解雇申請</value>
+        <value xml:lang="ko">실업 수당 청구</value>
         <value xml:lang="pt-BR">Reivindicações de desemprego</value>
         <value xml:lang="vi">Khiếu kiện thất nghiệp</value>
         <value xml:lang="zh">解除雇佣关系声明</value>
@@ -1610,6 +1740,7 @@
         <value xml:lang="fr">Congé</value>
         <value xml:lang="it">Licenziamento</value>
         <value xml:lang="ja">休職</value>
+        <value xml:lang="ko">휴가</value>
         <value xml:lang="pt-BR">Licença</value>
         <value xml:lang="vi">Nghỉ phép</value>
         <value xml:lang="zh">考勤管理</value>
@@ -1622,6 +1753,7 @@
         <value xml:lang="fr">Type de congé des employés</value>
         <value xml:lang="it">Tipo licenziamento impiegato</value>
         <value xml:lang="ja">従業員休職種類</value>
+        <value xml:lang="ko">직원 휴가 유형</value>
         <value xml:lang="pt-BR">Tipo de licença de empregado</value>
         <value xml:lang="vi">Kiểu Nghỉ phép</value>
         <value xml:lang="zh">雇员请假类型类型</value>
@@ -1634,6 +1766,7 @@
         <value xml:lang="fr">un employé</value>
         <value xml:lang="it">un'impiegato</value>
         <value xml:lang="ja">従業員</value>
+        <value xml:lang="ko">직원</value>
         <value xml:lang="pt-BR">um empregado</value>
         <value xml:lang="vi">Nhân viên</value>
         <value xml:lang="zh">雇员</value>
@@ -1645,6 +1778,7 @@
         <value xml:lang="es">Evento de empleado</value>
         <value xml:lang="fr">Congés d'employés</value>
         <value xml:lang="ja">従業員休職</value>
+        <value xml:lang="ko">직원 휴가</value>
         <value xml:lang="pt-BR">Licença de empregado</value>
         <value xml:lang="vi">Nhân viên Nghỉ phép</value>
         <value xml:lang="zh">员工离职</value>
@@ -1655,6 +1789,7 @@
         <value xml:lang="en">Leave Type</value>
         <value xml:lang="es">Tipo de Evento</value>
         <value xml:lang="ja">休職種類</value>
+        <value xml:lang="ko">휴가 유형</value>
         <value xml:lang="pt-BR">Tipo de Licença</value>
         <value xml:lang="vi">Kiểu Nghỉ phép</value>
         <value xml:lang="zh">离职类型</value>
@@ -1667,6 +1802,7 @@
         <value xml:lang="fr">Réf. d'acteur de l'employé</value>
         <value xml:lang="it">Codice Soggetto A</value>
         <value xml:lang="ja">従業員ID</value>
+        <value xml:lang="ko">직원 관계자 ID</value>
         <value xml:lang="pt-BR">Id do participante empregado</value>
         <value xml:lang="th">ถึงรหัสกลุ่มผู้ใช้</value>
         <value xml:lang="vi">Id Nhân sự</value>
@@ -1680,6 +1816,7 @@
         <value xml:lang="fr">Positions d'employé</value>
         <value xml:lang="it">Posizione Impiegato</value>
         <value xml:lang="ja">従業員職位</value>
+        <value xml:lang="ko">직원 직위</value>
         <value xml:lang="pt-BR">Posição do empregado</value>
         <value xml:lang="th">ตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Vị trí</value>
@@ -1693,6 +1830,7 @@
         <value xml:lang="fr">Poste</value>
         <value xml:lang="it">Codice Posizione Impiegato</value>
         <value xml:lang="ja">従業員職位ID</value>
+        <value xml:lang="ko">직원 직위 ID</value>
         <value xml:lang="pt-BR">Id da posição do empregado</value>
         <value xml:lang="th">รหัสตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Id</value>
@@ -1706,6 +1844,7 @@
         <value xml:lang="fr">Type de poste</value>
         <value xml:lang="it">Codice Tipo Posizione Impiegato</value>
         <value xml:lang="ja">従業員職位種類ID</value>
+        <value xml:lang="ko">직원 직위 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de posição do empregado</value>
         <value xml:lang="th">รหัสประเภทตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Loại</value>
@@ -1717,6 +1856,7 @@
         <value xml:lang="en">Reason Type</value>
         <value xml:lang="es">Tipo de motivo</value>
         <value xml:lang="ja">理由種類</value>
+        <value xml:lang="ko">사유 유형</value>
         <value xml:lang="pt-BR">Tipo de razão</value>
         <value xml:lang="vi">Kiểu nguyên nhân</value>
         <value xml:lang="zh">原因类型</value>
@@ -1729,6 +1869,7 @@
         <value xml:lang="fr">Employés</value>
         <value xml:lang="it">Impiegati</value>
         <value xml:lang="ja">従業員</value>
+        <value xml:lang="ko">직원</value>
         <value xml:lang="pt-BR">Empregados</value>
         <value xml:lang="vi">Nhân viên</value>
         <value xml:lang="zh">人事管理</value>
@@ -1741,6 +1882,7 @@
         <value xml:lang="fr">Emplois</value>
         <value xml:lang="it">Impieghi</value>
         <value xml:lang="ja">雇用</value>
+        <value xml:lang="ko">고용</value>
         <value xml:lang="pt-BR">Empregos</value>
         <value xml:lang="th">การจ้างงาน</value>
         <value xml:lang="vi">Việc làm</value>
@@ -1754,6 +1896,7 @@
         <value xml:lang="fr">Demandes d'emploi</value>
         <value xml:lang="it">Candidature d'impiego</value>
         <value xml:lang="ja">雇用申請</value>
+        <value xml:lang="ko">채용 지원</value>
         <value xml:lang="pt-BR">Candidaturas a emprego</value>
         <value xml:lang="th">โปรแกรมประยุกต์ใช้การจ้างงาน</value>
         <value xml:lang="vi">Ứng dụng Việc làm</value>
@@ -1767,6 +1910,7 @@
         <value xml:lang="fr">Organisation interne</value>
         <value xml:lang="it">Organizzazione interna</value>
         <value xml:lang="ja">内部組織</value>
+        <value xml:lang="ko">내부 조직</value>
         <value xml:lang="pt-BR">Organização interna</value>
         <value xml:lang="th">จากรหัสกลุ่มผู้ใช้</value>
         <value xml:lang="vi">Tổ chức nội bộ</value>
@@ -1780,6 +1924,7 @@
         <value xml:lang="fr">Organisation interne où l'employé travaille</value>
         <value xml:lang="it">Organizzazione interna per cui lavora l'impiegato</value>
         <value xml:lang="ja">従業員が職務する内部組織</value>
+        <value xml:lang="ko">직원이 근무하는 내부 조직</value>
         <value xml:lang="pt-BR">Organização interna para a qual o empregado trabalha</value>
         <value xml:lang="vi">Làm việc tại</value>
         <value xml:lang="zh">雇员工作的内部组织</value>
@@ -1791,6 +1936,7 @@
         <value xml:lang="es">No especificado</value>
         <value xml:lang="it">Non specificato</value>
         <value xml:lang="ja">指定なし</value>
+        <value xml:lang="ko">미지정</value>
         <value xml:lang="pt-BR">Não especificado</value>
         <value xml:lang="vi">Chưa xác định</value>
         <value xml:lang="zh">未指定</value>
@@ -1803,6 +1949,7 @@
         <value xml:lang="fr">Position des employés</value>
         <value xml:lang="it">Codice Posizione Impiegato</value>
         <value xml:lang="ja">従業員職位ID</value>
+        <value xml:lang="ko">직원 직위 ID</value>
         <value xml:lang="pt-BR">Id de posição de empregado</value>
         <value xml:lang="th">รหัสตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Vị trí nhân sự</value>
@@ -1816,6 +1963,7 @@
         <value xml:lang="fr">Structure de rapport</value>
         <value xml:lang="it">Struttura delle competenze</value>
         <value xml:lang="ja">報告階層</value>
+        <value xml:lang="ko">보고 체계</value>
         <value xml:lang="pt-BR">Estrutura de relatórios</value>
         <value xml:lang="vi">Cấu trúc báo cáo</value>
         <value xml:lang="zh">级别结构</value>
@@ -1828,6 +1976,7 @@
         <value xml:lang="fr">Position "rapportant à"</value>
         <value xml:lang="it">Codice Posizione Impiegato Stampato Da</value>
         <value xml:lang="ja">従業員職位ID(報告する人)</value>
+        <value xml:lang="ko">보고 대상 직원 직위 ID</value>
         <value xml:lang="pt-BR">Id de Posição de empregado se reportando a</value>
         <value xml:lang="th">ถึงรายงานรหัสตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Báo cáo Đến</value>
@@ -1841,6 +1990,7 @@
         <value xml:lang="fr">Les positions "rapportant à" et "dirigée par" doivent être différentes</value>
         <value xml:lang="it">emplPositionIdReportingTo e emplPositionIdManagedBy sono differenti</value>
         <value xml:lang="ja">従業員職位ID(報告する人)と従業員職位ID(管理される人)は別の人である必要があります</value>
+        <value xml:lang="ko">emplPositionIdReportingTo와 emplPositionIdManagedBy는 서로 달라야 합니다.</value>
         <value xml:lang="pt-BR">Participante ao qual se reporta e o que gerencia devem ser diferentes</value>
         <value xml:lang="vi">Thông tin 'Báo cáo đến' và thông tin 'Quản lý bởi' cần phải khác nhau</value>
         <value xml:lang="zh">职位上级与职位下级必须不同</value>
@@ -1853,6 +2003,7 @@
         <value xml:lang="fr">Responsabilités</value>
         <value xml:lang="it">Responsibilità</value>
         <value xml:lang="ja">職責</value>
+        <value xml:lang="ko">직무 책임</value>
         <value xml:lang="pt-BR">Responsabilidades</value>
         <value xml:lang="vi">Trách nhiệm</value>
         <value xml:lang="zh">责任</value>
@@ -1864,6 +2015,7 @@
         <value xml:lang="es">sumario de cargo de empleado</value>
         <value xml:lang="it">Sommario posizione impiegato</value>
         <value xml:lang="ja">従業員職位サマリ</value>
+        <value xml:lang="ko">직원 직위 요약</value>
         <value xml:lang="pt-BR">Resumo da posição do empregado</value>
         <value xml:lang="vi">Tổng quan vị trí</value>
         <value xml:lang="zh">职位汇总</value>
@@ -1876,6 +2028,7 @@
         <value xml:lang="fr">Types de position</value>
         <value xml:lang="it">Tipi posizione</value>
         <value xml:lang="ja">職位種類</value>
+        <value xml:lang="ko">직위 유형</value>
         <value xml:lang="pt-BR">Tipos de posição</value>
         <value xml:lang="vi">Loại</value>
         <value xml:lang="zh">职位类型</value>
@@ -1888,6 +2041,7 @@
         <value xml:lang="fr">Taux par type de position</value>
         <value xml:lang="it">Tipo posizione percentuale</value>
         <value xml:lang="ja">職位種類レート</value>
+        <value xml:lang="ko">직위 유형 요율</value>
         <value xml:lang="pt-BR">Classe de Tipo de posição</value>
         <value xml:lang="vi">Kiểu đánh giá</value>
         <value xml:lang="zh">职位薪水管理</value>
@@ -1898,6 +2052,7 @@
         <value xml:lang="en">EmplLeave Reason Type</value>
         <value xml:lang="es">Razon de tipo de salida de empleado</value>
         <value xml:lang="ja">従業員休職理由種類</value>
+        <value xml:lang="ko">휴가 사유 유형</value>
         <value xml:lang="pt-BR">Tipo de razão de licença de empregado</value>
         <value xml:lang="vi">Loại lí do</value>
         <value xml:lang="zh">员工离职原因类型</value>
@@ -1910,6 +2065,7 @@
         <value xml:lang="fr">Date de début estimée</value>
         <value xml:lang="it">Data Inizio Stimata</value>
         <value xml:lang="ja">予定開始日</value>
+        <value xml:lang="ko">예정 시작일</value>
         <value xml:lang="pt-BR">Data estimada de início</value>
         <value xml:lang="th">จากประมาณวันที่</value>
         <value xml:lang="vi">Lượng giá Từ ngày</value>
@@ -1923,6 +2079,7 @@
         <value xml:lang="fr">Rechercher un congé de l'employé</value>
         <value xml:lang="it">Ricerca licenziamenti impiegato</value>
         <value xml:lang="ja">従業員休職を検索</value>
+        <value xml:lang="ko">직원 휴가 조회</value>
         <value xml:lang="pt-BR">Encontrar licença de empregado</value>
         <value xml:lang="vi">Tra cứu nhân sự đã Nghỉ phép</value>
         <value xml:lang="zh">查找雇员请假</value>
@@ -1935,6 +2092,7 @@
         <value xml:lang="fr">Rechercher un emploi</value>
         <value xml:lang="it">Ricerca impieghi</value>
         <value xml:lang="ja">雇用を検索</value>
+        <value xml:lang="ko">고용 조회</value>
         <value xml:lang="pt-BR">Encontrar emprego</value>
         <value xml:lang="vi">Tra cứu Việc làm</value>
         <value xml:lang="zh">查找雇佣关系</value>
@@ -1947,6 +2105,7 @@
         <value xml:lang="fr">Rechercher la demande d'emploi</value>
         <value xml:lang="it">Ricerca candidature d'impiego</value>
         <value xml:lang="ja">雇用申請を検索</value>
+        <value xml:lang="ko">채용 지원 조회</value>
         <value xml:lang="pt-BR">Encontrar candidatura a emprego</value>
         <value xml:lang="vi">Tìm Xin việc làm</value>
         <value xml:lang="zh">查找求职应聘申请</value>
@@ -1959,6 +2118,7 @@
         <value xml:lang="fr">Rechercher la position de l'employé</value>
         <value xml:lang="it">Ricerca posizioni impiegato</value>
         <value xml:lang="ja">従業員職位を検索</value>
+        <value xml:lang="ko">직원 직위 조회</value>
         <value xml:lang="pt-BR">Encontrar posição de empregado</value>
         <value xml:lang="vi">Tra cứu vị trí nhân sự</value>
         <value xml:lang="zh">查找雇员职位</value>
@@ -1971,6 +2131,7 @@
         <value xml:lang="fr">Rechercher la qualification de l'acteur</value>
         <value xml:lang="it">Ricerca qualifica soggetto</value>
         <value xml:lang="ja">取引先資格を検索</value>
+        <value xml:lang="ko">관계자 자격 조회</value>
         <value xml:lang="pt-BR">Encontrar qualificação do participante</value>
         <value xml:lang="vi">Tra cứu Phẩm chất của nhân sự</value>
         <value xml:lang="zh">查找会员资质</value>
@@ -1983,6 +2144,7 @@
         <value xml:lang="fr">Rechercher le CV de l'acteur</value>
         <value xml:lang="it">Ricerca riassunto soggetto</value>
         <value xml:lang="ja">取引先復帰を検索</value>
+        <value xml:lang="ko">관계자 이력서 조회</value>
         <value xml:lang="pt-BR">Encontrar currículo do participante</value>
         <value xml:lang="vi">Tra cứu Sơ yếu lý lịch</value>
         <value xml:lang="zh">查找会员履历</value>
@@ -1995,6 +2157,7 @@
         <value xml:lang="fr">Rechercher les compétences de l'acteur</value>
         <value xml:lang="it">Ricerca abilità soggetto</value>
         <value xml:lang="ja">取引先スキルを検索</value>
+        <value xml:lang="ko">관계자 기술 조회</value>
         <value xml:lang="pt-BR">Encontrar habilidades do participante</value>
         <value xml:lang="vi">Tra cứu Kỹ năng</value>
         <value xml:lang="zh">查找会员技能</value>
@@ -2007,6 +2170,7 @@
         <value xml:lang="fr">Rechercher l'échelon de salaire</value>
         <value xml:lang="it">Ricerca grado paga</value>
         <value xml:lang="ja">給与等級を検索</value>
+        <value xml:lang="ko">급여 등급 조회</value>
         <value xml:lang="pt-BR">Encontrar degrau salarial</value>
         <value xml:lang="vi">Tra cứu Bậc lương</value>
         <value xml:lang="zh">查找薪水等级</value>
@@ -2019,6 +2183,7 @@
         <value xml:lang="fr">Rechercher l'évaluation de performance</value>
         <value xml:lang="it">Ricerca verifica performance</value>
         <value xml:lang="ja">業績評価を検索</value>
+        <value xml:lang="ko">성과평가 조회</value>
         <value xml:lang="pt-BR">Encontrar avaliação de desempenho</value>
         <value xml:lang="vi">Tra cứu Xem xét</value>
         <value xml:lang="zh">查找绩效</value>
@@ -2031,6 +2196,7 @@
         <value xml:lang="fr">Rechercher la formation de la personne</value>
         <value xml:lang="it">Ricerca corsi persona</value>
         <value xml:lang="ja">個人トレーニングを検索</value>
+        <value xml:lang="ko">개인 교육 조회</value>
         <value xml:lang="pt-BR">Encontrar treinamento de pessoa</value>
         <value xml:lang="vi">Tra cứu Đào tạo</value>
         <value xml:lang="zh">查找个人培训</value>
@@ -2043,6 +2209,7 @@
         <value xml:lang="fr">Rechercher les types de position</value>
         <value xml:lang="it">Ricerca tipi posizione</value>
         <value xml:lang="ja">職位種類を検索</value>
+        <value xml:lang="ko">직위 유형 조회</value>
         <value xml:lang="pt-BR">Encontrar tipos de posição</value>
         <value xml:lang="vi">Tra cứu Kiểu vị trí</value>
         <value xml:lang="zh">查找职位类型</value>
@@ -2055,6 +2222,7 @@
         <value xml:lang="fr">Configuration globales des ressources humaines</value>
         <value xml:lang="it">Impostazioni globali risorse umane</value>
         <value xml:lang="ja">グローバルHR設定</value>
+        <value xml:lang="ko">전사 인사 설정</value>
         <value xml:lang="pt-BR">Configurações globais de recursos humanos</value>
         <value xml:lang="vi">Thiết lập chung ứng dụng Nhân sự</value>
         <value xml:lang="zh">参数设置</value>
@@ -2065,6 +2233,7 @@
         <value xml:lang="en">IJP Status</value>
         <value xml:lang="es">Estado IJP</value>
         <value xml:lang="ja">内部職務配置ステータス</value>
+        <value xml:lang="ko">IJP 상태</value>
         <value xml:lang="pt-BR">Estado de IJP</value>
         <value xml:lang="vi">Trạng thái IJP</value>
         <value xml:lang="zh">内部职位公开招聘状态</value>
@@ -2076,6 +2245,7 @@
         <value xml:lang="es">Publicación interna de trabajo</value>
         <value xml:lang="fr">Offre d'emploi interne</value>
         <value xml:lang="ja">内部職務配置</value>
+        <value xml:lang="ko">사내 채용 공고</value>
         <value xml:lang="pt-BR">Oferta interna de emprego</value>
         <value xml:lang="vi">Thông báo công việc nội bộ</value>
         <value xml:lang="zh">内部职位公开招聘</value>
@@ -2087,6 +2257,7 @@
         <value xml:lang="es">Entrevista de trabajo</value>
         <value xml:lang="fr">Entretien</value>
         <value xml:lang="ja">職務面談</value>
+        <value xml:lang="ko">면접</value>
         <value xml:lang="pt-BR">Entrevista de emprego</value>
         <value xml:lang="vi">Phỏng vấn</value>
         <value xml:lang="zh">工作面试</value>
@@ -2098,6 +2269,7 @@
         <value xml:lang="es">Tipo de entrevista de trabajo</value>
         <value xml:lang="fr">Type d'entretien</value>
         <value xml:lang="ja">職務面談種類</value>
+        <value xml:lang="ko">면접 유형</value>
         <value xml:lang="pt-BR">Tipo de entrevista de emprego</value>
         <value xml:lang="vi">Kiểu phỏng vấn</value>
         <value xml:lang="zh">工作面试类型</value>
@@ -2109,6 +2281,7 @@
         <value xml:lang="es">Solicitud de trabajo</value>
         <value xml:lang="fr">Demande de poste</value>
         <value xml:lang="ja">職務辞令</value>
+        <value xml:lang="ko">채용 요청</value>
         <value xml:lang="pt-BR">Petição de emprego</value>
         <value xml:lang="vi">Yêu cầu công việc</value>
         <value xml:lang="zh">工作单</value>
@@ -2120,6 +2293,7 @@
         <value xml:lang="es">Aprobación de permiso</value>
         <value xml:lang="fr">Approbation de congés</value>
         <value xml:lang="ja">休職承認</value>
+        <value xml:lang="ko">휴가 승인</value>
         <value xml:lang="pt-BR">Aprovação de licença</value>
         <value xml:lang="vi">Duyệt cho Nghỉ phép</value>
         <value xml:lang="zh">批准离职</value>
@@ -2131,6 +2305,7 @@
         <value xml:lang="es">Solicitud de permiso creada exitosamente</value>
         <value xml:lang="fr">Demande de congés créée avec succès</value>
         <value xml:lang="ja">休暇リクエストが正しく作成されました</value>
+        <value xml:lang="ko">휴가 요청이 성공적으로 생성되었습니다.</value>
         <value xml:lang="vi">Yêu cầu Nghỉ phép đã được gửi đi thành công</value>
         <value xml:lang="zh">离职请求创建成功</value>
         <value xml:lang="zh-TW">離職請求新建成功</value>
@@ -2140,6 +2315,7 @@
         <value xml:lang="en">Leave</value>
         <value xml:lang="es">Evento</value>
         <value xml:lang="ja">休職</value>
+        <value xml:lang="ko">휴가</value>
         <value xml:lang="pt-BR">Licença</value>
         <value xml:lang="vi">Nghỉ phép</value>
         <value xml:lang="zh">离职</value>
@@ -2152,6 +2328,7 @@
         <value xml:lang="fr">Liste d'emplois</value>
         <value xml:lang="it">Lista impieghi</value>
         <value xml:lang="ja">雇用一覧</value>
+        <value xml:lang="ko">고용 목록</value>
         <value xml:lang="pt-BR">Listar empregos</value>
         <value xml:lang="th">รายการการจ้างงาน</value>
         <value xml:lang="vi">Danh sách Việc làm</value>
@@ -2165,6 +2342,7 @@
         <value xml:lang="fr">Liste d'avantages de l'acteur</value>
         <value xml:lang="it">Lista Benefits Soggetto</value>
         <value xml:lang="ja">取引先福利厚生一覧</value>
+        <value xml:lang="ko">관계자 복리후생 목록</value>
         <value xml:lang="pt-BR">Listar benefícios de participante</value>
         <value xml:lang="th">รายการกลุ่มผลประโยชน์</value>
         <value xml:lang="vi">Danh sách Lợi ích nhân sự</value>
@@ -2178,6 +2356,7 @@
         <value xml:lang="fr">Liste d'historique de salaires</value>
         <value xml:lang="it">Lista Storia Paghe</value>
         <value xml:lang="ja">給与履歴一覧</value>
+        <value xml:lang="ko">급여 이력 목록</value>
         <value xml:lang="pt-BR">Listar histórico de pagamentos</value>
         <value xml:lang="th">รายการจ่ายข้อมูล</value>
         <value xml:lang="vi">Danh sách lịch sử trả lương</value>
@@ -2191,6 +2370,7 @@
         <value xml:lang="fr">Liste des préférences de registre du personnel</value>
         <value xml:lang="it">Lista Preferenze Paghe</value>
         <value xml:lang="ja">ペイロール設定一覧</value>
+        <value xml:lang="ko">급여 환경설정 목록</value>
         <value xml:lang="pt-BR">Listar preferências de folha de pagamento</value>
         <value xml:lang="th">รายการอ้างอิงเงินเดือน</value>
         <value xml:lang="vi">Danh sách bảng lương tham chiếu</value>
@@ -2204,6 +2384,7 @@
         <value xml:lang="fr">Liste de types de compétence</value>
         <value xml:lang="it">Lista tipi abilità</value>
         <value xml:lang="ja">スキル種類一覧</value>
+        <value xml:lang="ko">기술 유형 목록</value>
         <value xml:lang="pt-BR">Listar tipos de habilidades</value>
         <value xml:lang="th">รายการประเภททักษะ</value>
         <value xml:lang="vi">Danh sách kiểu kỹ năng</value>
@@ -2217,6 +2398,7 @@
         <value xml:lang="fr">Liste de responsabilité valide</value>
         <value xml:lang="it">Lista Validità Responsibilità</value>
         <value xml:lang="ja">有効な職責一覧</value>
+        <value xml:lang="ko">유효 직무책임 목록</value>
         <value xml:lang="pt-BR">Listar responsabilidades válidas</value>
         <value xml:lang="th">รายการหน้าที่รับผิดชอบ</value>
         <value xml:lang="vi">Danh sách Trách nhiệm đã xem xét</value>
@@ -2230,6 +2412,7 @@
         <value xml:lang="fr">Consultation d'accord</value>
         <value xml:lang="it">Ricerca contratto</value>
         <value xml:lang="ja">契約を検索</value>
+        <value xml:lang="ko">계약 조회</value>
         <value xml:lang="pt-BR">Procurar por acordos</value>
         <value xml:lang="vi">Chọn Hợp đồng lao động</value>
         <value xml:lang="zh">合同查询</value>
@@ -2242,6 +2425,7 @@
         <value xml:lang="fr">Consultation d'accord sur demande d'emploi</value>
         <value xml:lang="it">Ricerca contratti d'impiego</value>
         <value xml:lang="ja">雇用契約申請を検索</value>
+        <value xml:lang="ko">고용 계약 신청 조회</value>
         <value xml:lang="pt-BR">Procurar acordo de candidatura ao emprego</value>
         <value xml:lang="vi">Chọn Hợp đồng việc làm</value>
         <value xml:lang="zh">雇佣合同查询</value>
@@ -2254,6 +2438,7 @@
         <value xml:lang="fr">Consultation d'accord</value>
         <value xml:lang="it">Ricerca contratto</value>
         <value xml:lang="ja">契約IDを検索</value>
+        <value xml:lang="ko">계약 ID 조회</value>
         <value xml:lang="pt-BR">Procurar de Id de acordo</value>
         <value xml:lang="vi">Chọn Hợp đồng</value>
         <value xml:lang="zh">合同编号查询</value>
@@ -2266,6 +2451,7 @@
         <value xml:lang="fr">Consultation de ligne séq. d'accord</value>
         <value xml:lang="it">Ricerca riga contratto</value>
         <value xml:lang="ja">契約アイテム連番IDを検索</value>
+        <value xml:lang="ko">계약 항목 Seq ID 조회</value>
         <value xml:lang="pt-BR">Procurar por Id de sequencia de acordo</value>
         <value xml:lang="vi">Chọn Thứ tự hạng mục hợp đồng</value>
         <value xml:lang="zh">合同项序号查询</value>
@@ -2279,6 +2465,7 @@
         <value xml:lang="fr">Consultation de réf. d'application</value>
         <value xml:lang="it">Ricerca applicazione</value>
         <value xml:lang="ja">申請IDを検索</value>
+        <value xml:lang="ko">신청 ID 조회</value>
         <value xml:lang="pt-BR">Procurar por Id de candidatura</value>
         <value xml:lang="vi">Chọn Hồ sơ</value>
         <value xml:lang="zh">应聘求职编号查询</value>
@@ -2291,6 +2478,7 @@
         <value xml:lang="fr">Consultation de budget par nom</value>
         <value xml:lang="it">Ricerca Budget per Nome</value>
         <value xml:lang="ja">名称で予算を検索</value>
+        <value xml:lang="ko">예산명 조회</value>
         <value xml:lang="pt-BR">Procurar orçamento por nome</value>
         <value xml:lang="th">ค้นหางบประมาณโดยชื่อ</value>
         <value xml:lang="vi">Tra cứu Ngân sách theo Tên</value>
@@ -2305,6 +2493,7 @@
         <value xml:lang="fr">Consultation de ligne budgétaire par nom</value>
         <value xml:lang="it">Ricerca Riga Budget per Nome</value>
         <value xml:lang="ja">名称で予算アイテムを検索</value>
+        <value xml:lang="ko">예산 항목명 조회</value>
         <value xml:lang="pt-BR">Procurar item de orçamento por nome</value>
         <value xml:lang="th">ค้นหารายการงบประมาณโดยชื่อ</value>
         <value xml:lang="vi">Tra cứu Hạng mục ngân sách theo Tên</value>
@@ -2318,6 +2507,7 @@
         <value xml:lang="fr">Consultation des demandes d'emploi</value>
         <value xml:lang="it">Ricerca candidature d'impiego</value>
         <value xml:lang="ja">雇用申請を検索</value>
+        <value xml:lang="ko">고용 신청 조회</value>
         <value xml:lang="pt-BR">Procurar candidatura de emprego</value>
         <value xml:lang="vi">Chọn Xin việc làm</value>
         <value xml:lang="zh">雇佣关系申请查询</value>
@@ -2329,6 +2519,7 @@
         <value xml:lang="fr">Consultation des positions par nom</value>
         <value xml:lang="it">Ricerca Posizione Impiegato per Nome</value>
         <value xml:lang="ja">名称で従業員職位を検索</value>
+        <value xml:lang="ko">직위명 조회</value>
         <value xml:lang="pt-BR">Procurar posição por nome</value>
         <value xml:lang="th">ค้นหาตำแหน่งพนักงานโดยชื่อ</value>
         <value xml:lang="vi">Chọn Nhân sự theo Tên</value>
@@ -2342,6 +2533,7 @@
         <value xml:lang="fr">Consultation de CV</value>
         <value xml:lang="it">Ricerca riassunto soggetto</value>
         <value xml:lang="ja">取引先復帰を検索</value>
+        <value xml:lang="ko">이력서 조회</value>
         <value xml:lang="pt-BR">Procurar currículo de participante</value>
         <value xml:lang="vi">Chọn Sơ yếu lý lịch</value>
         <value xml:lang="zh">会员履历查询</value>
@@ -2354,6 +2546,7 @@
         <value xml:lang="fr">Consultation de catégorie de salaire</value>
         <value xml:lang="it">Ricerca Grado Paga</value>
         <value xml:lang="ja">給与等級を検索</value>
+        <value xml:lang="ko">급여 등급 조회</value>
         <value xml:lang="pt-BR">Procurar degrau salarial</value>
         <value xml:lang="th">ค้นหาการจ่ายข้อมูล</value>
         <value xml:lang="vi">Chọn Bậc lương</value>
@@ -2367,6 +2560,7 @@
         <value xml:lang="fr">Consultation de catégorie de salaire</value>
         <value xml:lang="it">Ricerca Codice Grado Paga</value>
         <value xml:lang="ja">給与等級IDを検索</value>
+        <value xml:lang="ko">급여 등급 ID 조회</value>
         <value xml:lang="pt-BR">Procurar Id de degrau salarial</value>
         <value xml:lang="th">ค้นหารหัสการจ่ายข้อมูล</value>
         <value xml:lang="vi">Chọn Bậc lương</value>
@@ -2380,6 +2574,7 @@
         <value xml:lang="fr">Consultation de préférence de registre du personnel</value>
         <value xml:lang="it">Ricerca preferenza paghe</value>
         <value xml:lang="ja">ペイロール設定を検索</value>
+        <value xml:lang="ko">급여 설정 조회</value>
         <value xml:lang="pt-BR">Procurar configuração de folha de pagamento</value>
         <value xml:lang="vi">Chọn Bảng lương tham chiếu</value>
         <value xml:lang="zh">薪水支付方式查询</value>
@@ -2392,6 +2587,7 @@
         <value xml:lang="fr">Consultation de préférence séq. de registre du personnel</value>
         <value xml:lang="it">Ricerca preferenza riga paghe</value>
         <value xml:lang="ja">ペイロール設定連番IDを検索</value>
+        <value xml:lang="ko">급여 설정 Seq ID 조회</value>
         <value xml:lang="pt-BR">Procurar Id de Sequência de configuração de folha de pagamento</value>
         <value xml:lang="vi">Chọn Thứ tự bảng lương tham chiếu</value>
         <value xml:lang="zh">薪水支付方式序号查询</value>
@@ -2404,6 +2600,7 @@
         <value xml:lang="fr">Consultation d'évaluation de performance</value>
         <value xml:lang="it">Ricerca verifica performance</value>
         <value xml:lang="ja">業績評価を検索</value>
+        <value xml:lang="ko">성과평가 조회</value>
         <value xml:lang="pt-BR">Procurar avaliação de desempenho</value>
         <value xml:lang="vi">Chọn Xem xét hiệu quả</value>
         <value xml:lang="zh">绩效查询</value>
@@ -2416,6 +2613,7 @@
         <value xml:lang="fr">Consultation de réf. d'évaluation de performance</value>
         <value xml:lang="it">Ricerca verifica performance</value>
         <value xml:lang="ja">業績評価IDを検索</value>
+        <value xml:lang="ko">성과평가 ID 조회</value>
         <value xml:lang="pt-BR">Procurar Id de avaliação de desempenho</value>
         <value xml:lang="vi">Chọn Xem xét hiệu quả</value>
         <value xml:lang="zh">绩效评定编号查询</value>
@@ -2428,6 +2626,7 @@
         <value xml:lang="fr">Consultation de CV</value>
         <value xml:lang="it">Ricerca riassunto</value>
         <value xml:lang="ja">復帰IDを検索</value>
+        <value xml:lang="ko">이력서 ID 조회</value>
         <value xml:lang="pt-BR">Procurar por de currículo</value>
         <value xml:lang="vi">Chọn Sơ yếu lý lịch</value>
         <value xml:lang="zh">履历编号查询</value>
@@ -2440,6 +2639,7 @@
         <value xml:lang="fr">Consultation des augmentations de salaire</value>
         <value xml:lang="it">Ricerca Sequenza Passo Salario</value>
         <value xml:lang="ja">昇給連番IDを検索</value>
+        <value xml:lang="ko">급여 단계 Seq ID 조회</value>
         <value xml:lang="pt-BR">Procurar por Id de aumentos salariais</value>
         <value xml:lang="th">ค้นหารหัสรายการขั้นเงินเดือน</value>
         <value xml:lang="vi">Chọn thứ tự bậc lương</value>
@@ -2453,6 +2653,7 @@
         <value xml:lang="fr">Consultation de motif de fin de contrat</value>
         <value xml:lang="it">Ricerca Motivazioni Licenziamento</value>
         <value xml:lang="ja">終了理由を検索</value>
+        <value xml:lang="ko">퇴사 사유 조회</value>
         <value xml:lang="pt-BR">Procurar razão de encerramento</value>
         <value xml:lang="th">ค้นหาขอบเขตเหตุผล</value>
         <value xml:lang="vi">Chọn Lý do Ngừng công việc</value>
@@ -2466,6 +2667,7 @@
         <value xml:lang="fr">Consultation des demandes de chômage</value>
         <value xml:lang="it">Ricerca richiesta di disoccupazione</value>
         <value xml:lang="ja">解雇申請を検索</value>
+        <value xml:lang="ko">실업 청구 조회</value>
         <value xml:lang="pt-BR">Procurar por reivindicação de desemprego</value>
         <value xml:lang="vi">Chọn Khiếu nại thất nghiệp</value>
         <value xml:lang="zh">解除雇佣关系声明查询</value>
@@ -2478,6 +2680,7 @@
         <value xml:lang="fr">Consultation de demande de chômage</value>
         <value xml:lang="it">Ricerca richiesta di disoccupazione</value>
         <value xml:lang="ja">解雇申請IDを検索</value>
+        <value xml:lang="ko">실업 청구 ID 조회</value>
         <value xml:lang="pt-BR">Procurar por Id de reivindicação de desemprego</value>
         <value xml:lang="vi">Chọn Khiếu nại thất nghiệp</value>
         <value xml:lang="zh">解除雇佣关系声明编号查询</value>
@@ -2490,6 +2693,7 @@
         <value xml:lang="fr">Application de gestion des ressources humaines</value>
         <value xml:lang="it">Gestione risorse umane</value>
         <value xml:lang="ja">人事管理</value>
+        <value xml:lang="ko">인사</value>
         <value xml:lang="pt-BR">Recursos Humanos</value>
         <value xml:lang="th">โปรแกรมประยุกต์ใช้การจัดการบุคคล</value>
         <value xml:lang="vi">Nguồn lực Nhân sự</value>
@@ -2503,6 +2707,7 @@
         <value xml:lang="fr">Application de gestion des ressources humaines</value>
         <value xml:lang="it">Applicazione Gestione Risorse Umane</value>
         <value xml:lang="ja">人事管理業務</value>
+        <value xml:lang="ko">인사 관리</value>
         <value xml:lang="pt-BR">Aplicativo de recursos humanos</value>
         <value xml:lang="th">โปรแกรมประยุกต์ใช้การจัดการบุคคล</value>
         <value xml:lang="vi">Ứng dụng Quản trị Nguồn lực Nhân sự</value>
@@ -2515,6 +2720,7 @@
         <value xml:lang="es">Mis salidas</value>
         <value xml:lang="fr">Mes congés</value>
         <value xml:lang="ja">私の休暇</value>
+        <value xml:lang="ko">내 휴가</value>
         <value xml:lang="vi">Nghỉ phép của Bạn</value>
         <value xml:lang="zh">我的休假</value>
         <value xml:lang="zh-TW">我的休假</value>
@@ -2525,6 +2731,7 @@
         <value xml:lang="es">Mis capacitaciones</value>
         <value xml:lang="fr">Mes formations</value>
         <value xml:lang="ja">私のトレーニング</value>
+        <value xml:lang="ko">내 교육</value>
         <value xml:lang="vi">Đào tạo của Bạn</value>
         <value xml:lang="zh">我的培训</value>
         <value xml:lang="zh-TW">我的教育訓練</value>
@@ -2536,6 +2743,7 @@
         <value xml:lang="fr">Nouvel employé</value>
         <value xml:lang="it">Nuovo impiegato</value>
         <value xml:lang="ja">新規従業員</value>
+        <value xml:lang="ko">신규 직원</value>
         <value xml:lang="pt-BR">Novo empregado</value>
         <value xml:lang="vi">Thêm mới Nhân sự</value>
         <value xml:lang="zh">新建雇员</value>
@@ -2548,6 +2756,7 @@
         <value xml:lang="fr">Nouvel emploi</value>
         <value xml:lang="it">Nuovo impiego</value>
         <value xml:lang="ja">新規雇用</value>
+        <value xml:lang="ko">신규 고용</value>
         <value xml:lang="pt-BR">Novo emprego</value>
         <value xml:lang="th">การจ้างงานใหม่</value>
         <value xml:lang="vi">Thêm mới Việc làm</value>
@@ -2561,6 +2770,7 @@
         <value xml:lang="fr">Nouvelle demande d'emploi</value>
         <value xml:lang="it">Nuova candidatura d'impiego</value>
         <value xml:lang="ja">新規雇用申請</value>
+        <value xml:lang="ko">신규 고용 신청</value>
         <value xml:lang="pt-BR">Nova candidatura a emprego</value>
         <value xml:lang="th">โปรแกรมประยุกต์ใช้การจ้างงานใหม่</value>
         <value xml:lang="vi">Thêm mới Xin việc làm</value>
@@ -2574,6 +2784,7 @@
         <value xml:lang="fr">Nouveau poste</value>
         <value xml:lang="it">Nuova Posizione Impiegato</value>
         <value xml:lang="ja">新規従業員職位</value>
+        <value xml:lang="ko">신규 직원 직위</value>
         <value xml:lang="pt-BR">Nova posição de empregado</value>
         <value xml:lang="th">ตำแหน่งพนักงานใหม่</value>
         <value xml:lang="vi">Thêm mới Vị trí nhân sự</value>
@@ -2587,6 +2798,7 @@
         <value xml:lang="fr">Nouvelle offre d'emploi</value>
         <value xml:lang="it">Nuova Posizione Impiegato Adempimento</value>
         <value xml:lang="ja">新規従業員職位遂行</value>
+        <value xml:lang="ko">신규 직원 직위 배치</value>
         <value xml:lang="pt-BR">Novo Preenchimento de posição de empregado</value>
         <value xml:lang="th">ตำแหน่งพนักงานที่ปฏิบัติภารกิจใหม่</value>
         <value xml:lang="vi">Thêm mới Hoàn thành vị trí nhân sự</value>
@@ -2600,6 +2812,7 @@
         <value xml:lang="fr">Nouvelle Structure de rapport de position d'emploi</value>
         <value xml:lang="it">Nuova Posizione Impiegato Struttura Stampa</value>
         <value xml:lang="ja">新規従業員職位報告階層</value>
+        <value xml:lang="ko">신규 직위 보고체계</value>
         <value xml:lang="pt-BR">Nova estrutura de relatórios de posições de empregados</value>
         <value xml:lang="th">รายงานโครงสร้างตำแหน่งพนักงานใหม่</value>
         <value xml:lang="vi">Thêm mới Cấu trúc báo cáo vị trí nhân sự</value>
@@ -2613,6 +2826,7 @@
         <value xml:lang="fr">Nouvelle responsabilité de position d'emploi</value>
         <value xml:lang="it">Nuova Posizione Responsabilità Impiegato</value>
         <value xml:lang="ja">新規従業員職位職責</value>
+        <value xml:lang="ko">신규 직위 직무책임</value>
         <value xml:lang="pt-BR">Nova responsabilidade para posição de empregado</value>
         <value xml:lang="th">ตำแหน่งหน้าที่รับผิดชอบพนักงานใหม่</value>
         <value xml:lang="vi">Thêm mới Trách nhiệm</value>
@@ -2626,6 +2840,7 @@
         <value xml:lang="fr">Nouveau type de position</value>
         <value xml:lang="it">Nuovo tipo posizione</value>
         <value xml:lang="ja">新規職位種類</value>
+        <value xml:lang="ko">신규 직위 유형</value>
         <value xml:lang="pt-BR">Novo tipo de posição</value>
         <value xml:lang="vi">Thêm mới kiểu vị trí</value>
         <value xml:lang="zh">新建职位类型</value>
@@ -2637,6 +2852,7 @@
         <value xml:lang="es">Nueva publicacion interna de empleo</value>
         <value xml:lang="fr">Nouvelle offre d'emploi interne</value>
         <value xml:lang="ja">新規内部職務配置</value>
+        <value xml:lang="ko">신규 내부 채용공고</value>
         <value xml:lang="pt-BR">Nova oferta interna de emprego</value>
         <value xml:lang="vi">Thêm mới thông báo công việc nội bộ</value>
         <value xml:lang="zh">新建内部职位公开招聘</value>
@@ -2648,6 +2864,7 @@
         <value xml:lang="es">Nueva entrevista de trabajo</value>
         <value xml:lang="fr">Nouvel entretien</value>
         <value xml:lang="ja">新規職務面談</value>
+        <value xml:lang="ko">신규 면접</value>
         <value xml:lang="pt-BR">Nova entrevista de emprego</value>
         <value xml:lang="vi">Thêm mới phỏng vấn</value>
         <value xml:lang="zh">新建工作面试</value>
@@ -2659,6 +2876,7 @@
         <value xml:lang="es">Nuevo requisito de trabajo</value>
         <value xml:lang="fr">Nouvelle demande de poste</value>
         <value xml:lang="ja">新規職務辞令</value>
+        <value xml:lang="ko">신규 채용요청</value>
         <value xml:lang="pt-BR">Nova petição de emprego</value>
         <value xml:lang="vi">Thêm mới Yêu cầu nhân sự</value>
         <value xml:lang="zh">新建工作单</value>
@@ -2671,6 +2889,7 @@
         <value xml:lang="fr">Nouveau congé</value>
         <value xml:lang="it">Nuovo licenziamento</value>
         <value xml:lang="ja">新規休職</value>
+        <value xml:lang="ko">신규 휴가</value>
         <value xml:lang="pt-BR">Nova licença</value>
         <value xml:lang="vi">Thêm mới Xin nghỉ phép</value>
         <value xml:lang="zh">新建请假</value>
@@ -2683,6 +2902,7 @@
         <value xml:lang="fr">Nouvel d'avantage d'acteur</value>
         <value xml:lang="it">Nuovo Benefit Soggetto</value>
         <value xml:lang="ja">新規取引先福利厚生</value>
+        <value xml:lang="ko">신규 복리후생</value>
         <value xml:lang="pt-BR">Novo benefício de participante</value>
         <value xml:lang="th">กลุ่มผลประโยชน์ใหม่</value>
         <value xml:lang="vi">Thêm mới Lợi ích</value>
@@ -2696,6 +2916,7 @@
         <value xml:lang="fr">Nouvelle qualification d'acteur</value>
         <value xml:lang="it">Nuova Qualifica Soggetto</value>
         <value xml:lang="ja">新規資格</value>
+        <value xml:lang="ko">신규 자격</value>
         <value xml:lang="pt-BR">Nova qualificação de participante</value>
         <value xml:lang="th">กลุ่มคุณสมบัติใหม่</value>
         <value xml:lang="vi">Thêm mới Trình độ chuyên môn</value>
@@ -2709,6 +2930,7 @@
         <value xml:lang="fr">Nouveau CV d'acteur</value>
         <value xml:lang="it">Nuovo Riassunto Soggetto</value>
         <value xml:lang="ja">新規取引先復帰</value>
+        <value xml:lang="ko">신규 이력서</value>
         <value xml:lang="pt-BR">Novo currículo de participante</value>
         <value xml:lang="th">กลุ่มประวัติย่อใหม่</value>
         <value xml:lang="vi">Thêm mới Sơ yếu lý lịch</value>
@@ -2722,6 +2944,7 @@
         <value xml:lang="fr">Nouvelle évaluation de performances</value>
         <value xml:lang="it">Nuova Rassegna Prestazioni</value>
         <value xml:lang="ja">新規業績評価</value>
+        <value xml:lang="ko">신규 성과평가</value>
         <value xml:lang="pt-BR">Nova avaliação de desempenho</value>
         <value xml:lang="th">การตรวจสอบสิทธิพิเศษใหม่</value>
         <value xml:lang="vi">Thêm mới Xem xét hiệu quả</value>
@@ -2735,6 +2958,7 @@
         <value xml:lang="fr">Création/Actualisation d'une évaluation de performances</value>
         <value xml:lang="it">Crea/Aggiorna Rassegna Prestazioni</value>
         <value xml:lang="ja">業績評価を作成/更新</value>
+        <value xml:lang="ko">성과평가 생성/수정</value>
         <value xml:lang="pt-BR">Criar/Atualizar avaliação de desempenho</value>
         <value xml:lang="th">สร้าง/แก้ไข การตรวจสอบสิทธิพิเศษ</value>
         <value xml:lang="vi">Thêm mới/Sửa đổi Xem xét hiệu quả</value>
@@ -2748,6 +2972,7 @@
         <value xml:lang="fr">Nouvelle ligne d'évaluation de performances</value>
         <value xml:lang="it">Nuova Riga Rassegna Prestazioni</value>
         <value xml:lang="ja">新規業績評価アイテム</value>
+        <value xml:lang="ko">신규 성과평가 항목</value>
         <value xml:lang="pt-BR">Novo item de avaliação de desempenho</value>
         <value xml:lang="th">รายการการตวจสอบสิทธิพิเศษใหม่</value>
         <value xml:lang="vi">Thêm mới Hạng mục xem xét</value>
@@ -2761,6 +2986,7 @@
         <value xml:lang="fr">Création/Actualisation d'une ligne d'évaluation de performances</value>
         <value xml:lang="it">Crea/Aggiorna Riga Rassegna Prestazioni</value>
         <value xml:lang="ja">業績評価アイテムを作成/更新</value>
+        <value xml:lang="ko">성과평가 항목 생성/수정</value>
         <value xml:lang="pt-BR">Criar/Atualizar Item de avaliação de desempenho</value>
         <value xml:lang="th">สร้าง/แก้ไข รายการการตรวจสอบสิทธิพิเศษ</value>
         <value xml:lang="vi">Thêm mới/Sửa đổi Hạng mục xem xét</value>
@@ -2774,6 +3000,7 @@
         <value xml:lang="fr">Nouvelle compétence de l'acteur</value>
         <value xml:lang="it">Nuova Abilità Soggetto</value>
         <value xml:lang="ja">新規取引先スキル</value>
+        <value xml:lang="ko">신규 기술</value>
         <value xml:lang="pt-BR">Nova habilidade de participante</value>
         <value xml:lang="th">กลุ่มทักษะใหม่</value>
         <value xml:lang="vi">Thêm mới Kỹ năng</value>
@@ -2787,6 +3014,7 @@
         <value xml:lang="fr">Nouvel échelon de salaire</value>
         <value xml:lang="it">Nuovo Grado Paga</value>
         <value xml:lang="ja">新規給与等級</value>
+        <value xml:lang="ko">신규 급여 등급</value>
         <value xml:lang="pt-BR">Novo degrau salarial</value>
         <value xml:lang="th">ระดับการจ่ายใหม่</value>
         <value xml:lang="vi">Thêm mới Bậc lương</value>
@@ -2800,6 +3028,7 @@
         <value xml:lang="fr">Nouvel historique de salaire</value>
         <value xml:lang="it">Nuovo Storia Paghe</value>
         <value xml:lang="ja">新規給与履歴</value>
+        <value xml:lang="ko">신규 급여 이력</value>
         <value xml:lang="pt-BR">Novo histórico de pagamentos</value>
         <value xml:lang="th">การจ่ายข้อมูลใหม่</value>
         <value xml:lang="vi">Thêm mới lịch sử nhận lương</value>
@@ -2813,6 +3042,7 @@
         <value xml:lang="fr">Nouvelles préférences de registre du personnel</value>
         <value xml:lang="it">Nuove Preferenze Paghe</value>
         <value xml:lang="ja">新規ペイロール設定</value>
+        <value xml:lang="ko">신규 급여 설정</value>
         <value xml:lang="pt-BR">Novas preferências de folha de pagamento</value>
         <value xml:lang="th">เงินเดือนสิทธิพิเศษใหม่</value>
         <value xml:lang="vi">Thêm mới Tham chiếu bảng lương</value>
@@ -2826,6 +3056,7 @@
         <value xml:lang="fr">Nouvelle formation</value>
         <value xml:lang="it">Nuovo corso persona</value>
         <value xml:lang="ja">新規個人トレーニング</value>
+        <value xml:lang="ko">신규 개인 교육</value>
         <value xml:lang="pt-BR">Novo treinamento de pessoal</value>
         <value xml:lang="vi">Thêm đào tạo nhân sự</value>
         <value xml:lang="zh">新建个人培训</value>
@@ -2838,6 +3069,7 @@
         <value xml:lang="fr">Nouvelle augmentation de salaire</value>
         <value xml:lang="it">Nuova argomentazione salario</value>
         <value xml:lang="ja">新規昇給</value>
+        <value xml:lang="ko">신규 급여 단계</value>
         <value xml:lang="pt-BR">Novo aumento salarial</value>
         <value xml:lang="th">ขั้นเงินเดือนใหม่</value>
         <value xml:lang="vi">Thêm bậc lương</value>
@@ -2851,6 +3083,7 @@
         <value xml:lang="fr">Nouveau type de compétence</value>
         <value xml:lang="it">Nuovo Tipo Abilità</value>
         <value xml:lang="ja">新規スキル種類</value>
+        <value xml:lang="ko">신규 기술 유형</value>
         <value xml:lang="pt-BR">Novo tipo de habilidade</value>
         <value xml:lang="th">ประเภททักษะใหม่</value>
         <value xml:lang="vi">Thêm loại kỹ năng</value>
@@ -2864,6 +3097,7 @@
         <value xml:lang="fr">Nouveau motif de fin de contrat</value>
         <value xml:lang="it">Nuova Motivazione Licenziamento</value>
         <value xml:lang="ja">新規終了理由</value>
+        <value xml:lang="ko">신규 퇴사 사유</value>
         <value xml:lang="pt-BR">Nova razão de encerramento</value>
         <value xml:lang="th">ขอบเขตเหตุผลใหม่</value>
         <value xml:lang="vi">Thêm lý do Ngừng công việc</value>
@@ -2877,6 +3111,7 @@
         <value xml:lang="fr">Nouvelle demande de chômage</value>
         <value xml:lang="it">Nuovo Reclamo Disoccupazione</value>
         <value xml:lang="ja">新規解雇申請</value>
+        <value xml:lang="ko">신규 실업 청구</value>
         <value xml:lang="pt-BR">Nova reivindicação de desemprego</value>
         <value xml:lang="th">จำนวนผู้ว่างงานเรียกร้องใหม่</value>
         <value xml:lang="vi">Thêm khiếu kiện thất nghiệp</value>
@@ -2890,6 +3125,7 @@
         <value xml:lang="fr">Avantage de l'acteur</value>
         <value xml:lang="it">Benifit Soggetto</value>
         <value xml:lang="ja">取引先福利厚生</value>
+        <value xml:lang="ko">복리후생</value>
         <value xml:lang="pt-BR">Benefício de participante</value>
         <value xml:lang="th">กลุ่มผลประโยชน์</value>
         <value xml:lang="vi">Lợi ích nhân sự</value>
@@ -2903,6 +3139,7 @@
         <value xml:lang="fr">Acteur de</value>
         <value xml:lang="it">Codice Soggetto Da</value>
         <value xml:lang="ja">取引先ID(元)</value>
+        <value xml:lang="ko">관계자 ID(From)</value>
         <value xml:lang="pt-BR">Id de participante remetente</value>
         <value xml:lang="th">จากรหัสกลุ่มผู้ใช้</value>
         <value xml:lang="vi">Nhân sự Từ</value>
@@ -2916,6 +3153,7 @@
         <value xml:lang="fr">Acteur à</value>
         <value xml:lang="it">Codice Soggetto A</value>
         <value xml:lang="ja">取引先ID(先)</value>
+        <value xml:lang="ko">관계자 ID(To)</value>
         <value xml:lang="pt-BR">Id do participante destinatário</value>
         <value xml:lang="th">ถึงรหัสกลุ่มผู้ใช้</value>
         <value xml:lang="vi">Nhân sự Đến</value>
@@ -2929,6 +3167,7 @@
         <value xml:lang="fr">Qualifications</value>
         <value xml:lang="it">Qualifiche</value>
         <value xml:lang="ja">資格</value>
+        <value xml:lang="ko">자격</value>
         <value xml:lang="pt-BR">Qualificações</value>
         <value xml:lang="vi">Trình độ chuyên môn</value>
         <value xml:lang="zh">资质管理</value>
@@ -2941,6 +3180,7 @@
         <value xml:lang="fr">CV</value>
         <value xml:lang="it">Curriculum vitae</value>
         <value xml:lang="ja">復帰</value>
+        <value xml:lang="ko">이력서</value>
         <value xml:lang="pt-BR">Currículos</value>
         <value xml:lang="vi">Sơ yếu lý lịch</value>
         <value xml:lang="zh">履历管理</value>
@@ -2953,6 +3193,7 @@
         <value xml:lang="fr">évaluation de l'acteur</value>
         <value xml:lang="it">Rassegna Soggetto</value>
         <value xml:lang="ja">取引先評価</value>
+        <value xml:lang="ko">관계자 평가</value>
         <value xml:lang="pt-BR">Avaliação de participante</value>
         <value xml:lang="th">การตรวจสอบกลุ่มผู้ใช้</value>
         <value xml:lang="vi">Xem xét</value>
@@ -2966,6 +3207,7 @@
         <value xml:lang="fr">Compétences de l'acteur</value>
         <value xml:lang="it">Abilità soggetto</value>
         <value xml:lang="ja">取引先スキル</value>
+        <value xml:lang="ko">관계자 기술</value>
         <value xml:lang="pt-BR">Habilidades do participante</value>
         <value xml:lang="vi">Kỹ năng</value>
         <value xml:lang="zh">会员技能</value>
@@ -2977,6 +3219,7 @@
         <value xml:lang="es">Registro con la conbinación seleccionada ya existe. Pro favor intente con otra conbinación</value>
         <value xml:lang="it">Un record con la combinazione selezionata esiste già.Per favore provare con altre combinazioni.</value>
         <value xml:lang="ja">選択された組み合わせのレコードはすでに存在します。別の組み合わせを試してください。</value>
+        <value xml:lang="ko">선택한 조합의 레코드가 이미 존재합니다. 다른 조합으로 다시 시도하십시오.</value>
         <value xml:lang="vi">Bản ghi được chọn để kết hợp đã tồn tại, mời bạn thử lại với sự kết hợp khác.</value>
         <value xml:lang="zh">带有所选组合的记录已经存在。请尝试其它组合。</value>
         <value xml:lang="zh-TW">帶有所選組合的記錄已經存在.請嘗試其它組合.</value>
@@ -2988,6 +3231,7 @@
         <value xml:lang="fr">Echelon de salaire</value>
         <value xml:lang="it">Grado Paga</value>
         <value xml:lang="ja">給与等級</value>
+        <value xml:lang="ko">급여 등급</value>
         <value xml:lang="pt-BR">Degrau salarial</value>
         <value xml:lang="th">ระดับการจ่าย</value>
         <value xml:lang="vi">Bậc lương</value>
@@ -3001,6 +3245,7 @@
         <value xml:lang="fr">Réf. d'échelon de salaire</value>
         <value xml:lang="it">Codice Grado Paga</value>
         <value xml:lang="ja">給与等級ID</value>
+        <value xml:lang="ko">급여 등급 ID</value>
         <value xml:lang="pt-BR">Id de grau salarial</value>
         <value xml:lang="th">รหัสระดับการจ่าย</value>
         <value xml:lang="vi">Bậc lương</value>
@@ -3014,6 +3259,7 @@
         <value xml:lang="fr">Historiques des salaires</value>
         <value xml:lang="it">Storia Paghe</value>
         <value xml:lang="ja">給与履歴</value>
+        <value xml:lang="ko">급여 이력</value>
         <value xml:lang="pt-BR">Históricos de pagamentos</value>
         <value xml:lang="th">การจ่ายข้อมูล</value>
         <value xml:lang="vi">Lịch sử thanh toán</value>
@@ -3027,6 +3273,7 @@
         <value xml:lang="fr">Historique de salaire</value>
         <value xml:lang="it">Storia Paga</value>
         <value xml:lang="ja">給与履歴</value>
+        <value xml:lang="ko">급여 이력</value>
         <value xml:lang="pt-BR">Histórico de pagamento</value>
         <value xml:lang="th">การจ่ายข้อมูล</value>
         <value xml:lang="vi">Lịch sử thanh toán</value>
@@ -3039,6 +3286,7 @@
         <value xml:lang="es">Registro de nómina de sueldos</value>
         <value xml:lang="fr">Historiques des paiements</value>
         <value xml:lang="ja">ペイロール履歴</value>
+        <value xml:lang="ko">급여 이력</value>
         <value xml:lang="vi">Lịch sử lương</value>
         <value xml:lang="zh">薪水支付历史</value>
         <value xml:lang="zh-TW">薪水支付歷史</value>
@@ -3050,6 +3298,7 @@
         <value xml:lang="fr">Préférences de registre du personnel</value>
         <value xml:lang="it">Preferenze Paghe</value>
         <value xml:lang="ja">ペイロール設定</value>
+        <value xml:lang="ko">급여 설정</value>
         <value xml:lang="pt-BR">Preferências da folha de pagamento</value>
         <value xml:lang="th">เงินเดือนสิทธิพิเศษ</value>
         <value xml:lang="vi">Tham chiếu lương</value>
@@ -3063,6 +3312,7 @@
         <value xml:lang="fr">Réf. séq. de préférence de registre du personnel</value>
         <value xml:lang="it">Sequenza Preferenze Paghe</value>
         <value xml:lang="ja">ペイロール設定連番ID</value>
+        <value xml:lang="ko">급여 설정 순번 ID</value>
         <value xml:lang="pt-BR">Id de sequência de preferência de folha de pagamento</value>
         <value xml:lang="th">รหัสรายการเงินเดือนสิทธิพิเศษ</value>
         <value xml:lang="vi">Thứ tự tham chiếu Bảng lương</value>
@@ -3076,6 +3326,7 @@
         <value xml:lang="fr">Note de performance</value>
         <value xml:lang="it">Nota performance</value>
         <value xml:lang="ja">業績連絡</value>
+        <value xml:lang="ko">성과 메모</value>
         <value xml:lang="pt-BR">Nota de desempenho</value>
         <value xml:lang="vi">Ghi chú về hiệu quả</value>
         <value xml:lang="zh">绩效注释</value>
@@ -3088,6 +3339,7 @@
         <value xml:lang="fr">Évaluation des performances</value>
         <value xml:lang="it">Verifica performance</value>
         <value xml:lang="ja">業績評価</value>
+        <value xml:lang="ko">성과 평가</value>
         <value xml:lang="pt-BR">Avaliação de desempenho</value>
         <value xml:lang="vi">Xem xét về hiệu quả</value>
         <value xml:lang="zh">绩效评定</value>
@@ -3100,6 +3352,7 @@
         <value xml:lang="fr">Offres de postes</value>
         <value xml:lang="it">Adempimento</value>
         <value xml:lang="ja">遂行</value>
+        <value xml:lang="ko">이행</value>
         <value xml:lang="pt-BR">Execuções</value>
         <value xml:lang="vi">Đã hoàn thành</value>
         <value xml:lang="zh">职责</value>
@@ -3110,6 +3363,7 @@
         <value xml:lang="en">Pre Requisite Skill</value>
         <value xml:lang="es">Pre Requisito de habilidad</value>
         <value xml:lang="ja">辞令前スキル</value>
+        <value xml:lang="ko">선수 기술</value>
         <value xml:lang="pt-BR">Pré-requisitos de habilidade</value>
         <value xml:lang="vi">Các kỹ năng yêu cầu cơ bản</value>
         <value xml:lang="zh">必备技能</value>
@@ -3122,6 +3376,7 @@
         <value xml:lang="fr">Recrutement</value>
         <value xml:lang="it">Reclutamento</value>
         <value xml:lang="ja">採用活動</value>
+        <value xml:lang="ko">채용</value>
         <value xml:lang="pt-BR">Recrutamento</value>
         <value xml:lang="vi">Tuyển dụng</value>
         <value xml:lang="zh">招聘</value>
@@ -3132,6 +3387,7 @@
         <value xml:lang="en">Relocation</value>
         <value xml:lang="es">Reubicación</value>
         <value xml:lang="ja">配置転換</value>
+        <value xml:lang="ko">배치전환</value>
         <value xml:lang="pt-BR">Realocação</value>
         <value xml:lang="vi">Chuyển địa điểm</value>
         <value xml:lang="zh">再分配</value>
@@ -3144,6 +3400,7 @@
         <value xml:lang="fr">Rapporté à</value>
         <value xml:lang="it">a cui riportare</value>
         <value xml:lang="ja">報告済(先)</value>
+        <value xml:lang="ko">보고 완료 대상</value>
         <value xml:lang="pt-BR">Relatado a</value>
         <value xml:lang="vi">Báo cáo Đến</value>
         <value xml:lang="zh">接受汇报</value>
@@ -3156,6 +3413,7 @@
         <value xml:lang="fr">Rapports à</value>
         <value xml:lang="it">Riporta a</value>
         <value xml:lang="ja">報告(先)</value>
+        <value xml:lang="ko">보고 대상</value>
         <value xml:lang="pt-BR">Relata-se a</value>
         <value xml:lang="vi">Báo cáo Đến</value>
         <value xml:lang="zh">汇报给</value>
@@ -3168,6 +3426,7 @@
         <value xml:lang="fr">Types de responsabilité</value>
         <value xml:lang="it">Tipi responsabilità</value>
         <value xml:lang="ja">職責種類</value>
+        <value xml:lang="ko">책임 유형</value>
         <value xml:lang="pt-BR">Tipos de responsabilidade</value>
         <value xml:lang="vi">Loại Trách nhiệm</value>
         <value xml:lang="zh">职责类型</value>
@@ -3180,6 +3439,7 @@
         <value xml:lang="fr">Type de responsabilité</value>
         <value xml:lang="it">Tipo Responsabilità</value>
         <value xml:lang="ja">職責種類ID</value>
+        <value xml:lang="ko">책임 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de responsabilidade</value>
         <value xml:lang="th">รหัสประเภทหน้าที่ที่ต้องรับผิดชอบ</value>
         <value xml:lang="vi">Loại Trách nhiệm</value>
@@ -3193,6 +3453,7 @@
         <value xml:lang="fr">CV</value>
         <value xml:lang="it">Verifica</value>
         <value xml:lang="ja">復帰ID</value>
+        <value xml:lang="ko">이력서 ID</value>
         <value xml:lang="pt-BR">Id do currículo</value>
         <value xml:lang="vi">Sơ yếu lý lịch</value>
         <value xml:lang="zh">简历编号</value>
@@ -3205,6 +3466,7 @@
         <value xml:lang="fr">Réf. séq. d'augmentation de salaire</value>
         <value xml:lang="it">Sequenza Passo Salario</value>
         <value xml:lang="ja">昇給連番ID</value>
+        <value xml:lang="ko">급여 단계 순번 ID</value>
         <value xml:lang="pt-BR">Id de sequência de passo salarial</value>
         <value xml:lang="th">รหัสรายการขั้นเงินเดือน</value>
         <value xml:lang="vi">Thứ tự bậc thu nhập</value>
@@ -3218,6 +3480,7 @@
         <value xml:lang="fr">Types de compétence</value>
         <value xml:lang="it">Tipo Abilità</value>
         <value xml:lang="ja">スキル種類</value>
+        <value xml:lang="ko">기술 유형</value>
         <value xml:lang="pt-BR">Tipos de habilidade</value>
         <value xml:lang="th">ประเภททักษะ</value>
         <value xml:lang="vi">Kiểu kỹ năng</value>
@@ -3231,6 +3494,7 @@
         <value xml:lang="fr">Compétence</value>
         <value xml:lang="it">Codice Tipo Abilità</value>
         <value xml:lang="ja">スキル種類ID</value>
+        <value xml:lang="ko">기술 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de habilidade</value>
         <value xml:lang="th">รหัสประเภททักษะ</value>
         <value xml:lang="vi">Kiểu kỹ năng</value>
@@ -3240,6 +3504,7 @@
     <property key="HumanResSkill">
         <value xml:lang="de">Fähigkeit</value>
         <value xml:lang="en">Skill</value>
+        <value xml:lang="ko">기술</value>
         <value xml:lang="nl">Vaardigheid</value>
     </property>
     <property key="HumanResSkills">
@@ -3249,6 +3514,7 @@
         <value xml:lang="fr">Compétences</value>
         <value xml:lang="it">Abilità</value>
         <value xml:lang="ja">スキル</value>
+        <value xml:lang="ko">기술</value>
         <value xml:lang="nl">Vaardigheden</value>
         <value xml:lang="pt-BR">Habilidades</value>
         <value xml:lang="vi">Kỹ năng</value>
@@ -3262,6 +3528,7 @@
         <value xml:lang="fr">Raisons de fin de contrat</value>
         <value xml:lang="it">Motivazione Licenziamento</value>
         <value xml:lang="ja">終了理由</value>
+        <value xml:lang="ko">퇴사 사유</value>
         <value xml:lang="pt-BR">Razões do encerramento</value>
         <value xml:lang="th">ขอบเขตเหตุผล</value>
         <value xml:lang="vi">Nguyên nhân Ngừng công việc</value>
@@ -3275,6 +3542,7 @@
         <value xml:lang="fr">Raisons de fin de contrat</value>
         <value xml:lang="it">Codice Motivazione Licenziamento</value>
         <value xml:lang="ja">終了理由ID</value>
+        <value xml:lang="ko">퇴사 사유 ID</value>
         <value xml:lang="pt-BR">Id da razão do encerramento</value>
         <value xml:lang="th">รหัสขอบเขตเหตุผล</value>
         <value xml:lang="vi">Nguyên nhân Ngừng công việc</value>
@@ -3288,6 +3556,7 @@
         <value xml:lang="fr">Types de fin de contrat</value>
         <value xml:lang="it">Tipo Licenziamento</value>
         <value xml:lang="ja">終了種類ID</value>
+        <value xml:lang="ko">퇴사 유형 ID</value>
         <value xml:lang="pt-BR">Id de tipo de encerramento</value>
         <value xml:lang="th">รหัสประเภทขอบเขตเหตุผล</value>
         <value xml:lang="vi">Kiểu Ngừng công việc</value>
@@ -3301,6 +3570,7 @@
         <value xml:lang="fr">Types de fin de contrat</value>
         <value xml:lang="it">Tipi di termine rapporto di lavoro</value>
         <value xml:lang="ja">終了種類</value>
+        <value xml:lang="ko">퇴사 유형</value>
         <value xml:lang="pt-BR">Tipos de encerramento</value>
         <value xml:lang="vi">Kiểu Ngừng công việc</value>
         <value xml:lang="zh">雇佣关系终止类型</value>
@@ -3313,6 +3583,7 @@
         <value xml:lang="fr">Formation</value>
         <value xml:lang="it">Corsi</value>
         <value xml:lang="ja">トレーニング</value>
+        <value xml:lang="ko">교육</value>
         <value xml:lang="pt-BR">Treinamento</value>
         <value xml:lang="vi">Đào tạo / Tập huấn</value>
         <value xml:lang="zh">培训管理</value>
@@ -3324,6 +3595,7 @@
         <value xml:lang="es">Aprobaciones de Formación</value>
         <value xml:lang="fr">Accords de formation</value>
         <value xml:lang="ja">トレーニング承認</value>
+        <value xml:lang="ko">교육 승인</value>
         <value xml:lang="pt-BR">Aprovações de treinamento</value>
         <value xml:lang="vi">Duyệt đào tạo</value>
         <value xml:lang="zh">批准培训</value>
@@ -3335,6 +3607,7 @@
         <value xml:lang="es">Tipo de clase de Formación</value>
         <value xml:lang="fr">Catégorie de formation</value>
         <value xml:lang="ja">トレーニングクラス種類</value>
+        <value xml:lang="ko">교육 클래스 유형</value>
         <value xml:lang="pt-BR">Tipo de aula de treinamento</value>
         <value xml:lang="vi">Kiểu lớp đào tạo</value>
         <value xml:lang="zh">培训课程类型</value>
@@ -3346,6 +3619,7 @@
         <value xml:lang="es">Formación</value>
         <value xml:lang="fr">Formation</value>
         <value xml:lang="ja">トレーニング</value>
+        <value xml:lang="ko">교육</value>
         <value xml:lang="pt-BR">Treinamento</value>
         <value xml:lang="vi">Đào tạo / Tập huấn</value>
         <value xml:lang="zh">培训</value>
@@ -3357,6 +3631,7 @@
         <value xml:lang="es">Estado de capacitación</value>
         <value xml:lang="fr">Etat de la formation</value>
         <value xml:lang="ja">トレーニングステータス</value>
+        <value xml:lang="ko">교육 상태</value>
         <value xml:lang="pt-BR">Estado do treinamento</value>
         <value xml:lang="vi">Trạng thái</value>
         <value xml:lang="zh">培训状态</value>
@@ -3368,6 +3643,7 @@
         <value xml:lang="es">Tipo de capacitación</value>
         <value xml:lang="fr">Types de formation</value>
         <value xml:lang="ja">トレーニング種類</value>
+        <value xml:lang="ko">교육 유형</value>
         <value xml:lang="pt-BR">Tipos de treinamento</value>
         <value xml:lang="vi">Kiểu</value>
         <value xml:lang="zh">培训类型</value>
@@ -3380,6 +3656,7 @@
         <value xml:lang="fr">Erreur d'autorisation de visualisation</value>
         <value xml:lang="it">Errore Permesso di Visualizzazione</value>
         <value xml:lang="ja">表示権限エラー</value>
+        <value xml:lang="ko">조회 권한 오류</value>
         <value xml:lang="pt-BR">Ver erros de permissão</value>
         <value xml:lang="th">แสดงการอนุญาติผิดพลาด</value>
         <value xml:lang="vi">Quyền xem thông tin chưa có</value>
@@ -3392,6 +3669,7 @@
         <value xml:lang="es">Ver entrevista de trabajo</value>
         <value xml:lang="fr">Rechercher un entretien d'embauche</value>
         <value xml:lang="ja">職務面談を検索</value>
+        <value xml:lang="ko">면접 조회</value>
         <value xml:lang="pt-BR">Procurar por entrevista de emprego</value>
         <value xml:lang="vi">Tra cứu Phỏng vấn</value>
         <value xml:lang="zh">查找工作面试</value>
@@ -3403,6 +3681,7 @@
         <value xml:lang="es">Ver solicitud de trabajo</value>
         <value xml:lang="fr">Rechercher une demande d'emploi</value>
         <value xml:lang="ja">職務辞令を検索</value>
+        <value xml:lang="ko">채용요청 조회</value>
         <value xml:lang="pt-BR">Procurar pro petição de emrpego</value>
         <value xml:lang="vi">Tra cứu Yêu cầu công việc</value>
         <value xml:lang="zh">查找工作单</value>
@@ -3414,6 +3693,7 @@
         <value xml:lang="es">Añadir día festivo</value>
         <value xml:lang="fr">Ajouter un jour de vacances</value>
         <value xml:lang="ja">祝日を追加</value>
+        <value xml:lang="ko">공휴일 추가</value>
         <value xml:lang="vi">Thêm Kỳ nghỉ công cộng</value>
         <value xml:lang="zh">添加公众假日</value>
         <value xml:lang="zh-TW">增加公眾假日</value>
@@ -3424,6 +3704,7 @@
         <value xml:lang="es">Editar estado de aprobación</value>
         <value xml:lang="fr">Modifier les approbations</value>
         <value xml:lang="ja">承認ステータスを検索</value>
+        <value xml:lang="ko">승인 상태 편집</value>
         <value xml:lang="pt-BR">Editar estado de aprovação</value>
         <value xml:lang="vi">Thêm trạng thái duyệt</value>
         <value xml:lang="zh">编辑批准状态</value>
@@ -3436,6 +3717,7 @@
         <value xml:lang="fr">Modifier la position d'emploi</value>
         <value xml:lang="it">Aggiorna Posizione Impiegato</value>
         <value xml:lang="ja">従業員職位を編集</value>
+        <value xml:lang="ko">직원 직위 편집</value>
         <value xml:lang="pt-BR">Editar posição de empregado</value>
         <value xml:lang="th">แก้ไขตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Cập nhật Vị trí</value>
@@ -3448,6 +3730,7 @@
         <value xml:lang="es">Editar oferta interna de trabajo</value>
         <value xml:lang="fr">Modifier une offre de travail interne</value>
         <value xml:lang="ja">内部職務配置を編集</value>
+        <value xml:lang="ko">내부 채용공고 편집</value>
         <value xml:lang="pt-BR">Editar oferta interna de emprego</value>
         <value xml:lang="vi">Cập nhật Thông báo công việc nội bộ</value>
         <value xml:lang="zh">编辑内部职位公开招聘</value>
@@ -3459,6 +3742,7 @@
         <value xml:lang="es">Editar entrevista</value>
         <value xml:lang="fr">Modifier un entretien</value>
         <value xml:lang="ja">面談を編集</value>
+        <value xml:lang="ko">면접 편집</value>
         <value xml:lang="pt-BR">Editar entrevista</value>
         <value xml:lang="vi">Cập nhật Phỏng vấn</value>
         <value xml:lang="zh">编辑面试</value>
@@ -3470,6 +3754,7 @@
         <value xml:lang="es">Editar tipo de entrevista de trabajo</value>
         <value xml:lang="fr">Modifier les types d'entretiens</value>
         <value xml:lang="ja">職務面談を編集</value>
+        <value xml:lang="ko">면접 유형 편집</value>
         <value xml:lang="pt-BR">Editar tipo de entrevista de emprego</value>
         <value xml:lang="vi">Cập nhật Kiểu phỏng vấn</value>
         <value xml:lang="zh">编辑工作面试类型</value>
@@ -3481,6 +3766,7 @@
         <value xml:lang="es">Editar Solicitud de trabajo</value>
         <value xml:lang="fr">Modifier une demande de poste</value>
         <value xml:lang="ja">職務辞令を編集</value>
+        <value xml:lang="ko">채용요청 편집</value>
         <value xml:lang="pt-BR">Editar petição de emprego</value>
         <value xml:lang="vi">Cập nhật Phỏng vấn</value>
         <value xml:lang="zh">编辑工作单</value>
@@ -3493,6 +3779,7 @@
         <value xml:lang="fr">Modifier l'évaluation des performances</value>
         <value xml:lang="it">Aggiorna Rassegna Prestazioni</value>
         <value xml:lang="ja">業績評価を編集</value>
+        <value xml:lang="ko">성과 평가 편집</value>
         <value xml:lang="pt-BR">Editar avaliações de desempenho</value>
         <value xml:lang="th">แก้ไขการตรวจสอบสิทธิพิเศษ</value>
         <value xml:lang="vi">Cập nhật Xem xét</value>
@@ -3506,6 +3793,7 @@
         <value xml:lang="fr">Modifier la ligne d'évaluation de performances</value>
         <value xml:lang="it">Aggiorna Riga Rassegna Prestazioni</value>
         <value xml:lang="ja">業績評価アイテムを編集</value>
+        <value xml:lang="ko">성과 평가 항목 편집</value>
         <value xml:lang="pt-BR">Editar item de avaliação de desempenho</value>
         <value xml:lang="th">=แก้ไขรายการการตรวจสอบสิทธิพิเศษ</value>
         <value xml:lang="vi">Cập nhật Hạng mục xem xét</value>
@@ -3519,6 +3807,7 @@
         <value xml:lang="fr">Modifier le type de responsabilité</value>
         <value xml:lang="it">Aggiorna tipo responsibilità</value>
         <value xml:lang="ja">職責種類を編集</value>
+        <value xml:lang="ko">책임 유형 편집</value>
         <value xml:lang="pt-BR">Editar tipo de responsabilidade</value>
         <value xml:lang="vi">Cập nhật Loại trách nhiệm</value>
         <value xml:lang="zh">编辑职责类型</value>
@@ -3531,6 +3820,7 @@
         <value xml:lang="fr">Modifier le type de compétence</value>
         <value xml:lang="it">Aggiorna Tipo Abilità</value>
         <value xml:lang="ja">スキル種類を編集</value>
+        <value xml:lang="ko">기술 유형 편집</value>
         <value xml:lang="pt-BR">Editar tipo de habilidade</value>
         <value xml:lang="th">แก้ไขประเภททักษะ</value>
         <value xml:lang="vi">Cập nhật Loại kỹ năng</value>
@@ -3542,6 +3832,7 @@
         <value xml:lang="en">Edit Training Types</value>
         <value xml:lang="es">Editar tipo de capacitación</value>
         <value xml:lang="ja">トレーニング種類を編集</value>
+        <value xml:lang="ko">교육 유형 편집</value>
         <value xml:lang="pt-BR">Editar tipos de treinamento</value>
         <value xml:lang="vi">Cập nhật Loại đào tạo</value>
         <value xml:lang="zh">编辑培训类型</value>
@@ -3554,6 +3845,7 @@
         <value xml:lang="fr">Modifier la validité de responsabilité</value>
         <value xml:lang="it">Aggiorna Validità Responsibilità</value>
         <value xml:lang="ja">有効な職責を編集</value>
+        <value xml:lang="ko">유효 책임 편집</value>
         <value xml:lang="pt-BR">Editar validade da responsabilidade</value>
         <value xml:lang="th">แก้ไขหน้าที่รับผิดชอบ</value>
         <value xml:lang="vi">Cập nhật Trách nhiệm đã xem xét</value>
@@ -3566,6 +3858,7 @@
         <value xml:lang="es">Buscar aprobaciones</value>
         <value xml:lang="fr">Rechercher des approbations</value>
         <value xml:lang="ja">承認を検索</value>
+        <value xml:lang="ko">승인 조회</value>
         <value xml:lang="pt-BR">Procurar aprovações</value>
         <value xml:lang="vi">Tra cứu Duyệt</value>
         <value xml:lang="zh">查找批准</value>
@@ -3577,6 +3870,7 @@
         <value xml:lang="es">Buscar publicaciones internas de trabajo</value>
         <value xml:lang="fr">Rechercher des offres d'emploi internes</value>
         <value xml:lang="ja">内部職務配置を検索</value>
+        <value xml:lang="ko">내부 채용공고 조회</value>
         <value xml:lang="pt-BR">Procurar oferta interna de emprego</value>
         <value xml:lang="vi">Tra cứu Thông báo công việc nội bộ</value>
         <value xml:lang="zh">查找内部岗位公开招聘</value>
@@ -3588,6 +3882,7 @@
         <value xml:lang="es">Buscar los detalles de la entrevista</value>
         <value xml:lang="fr">Rechercher des détails d'entretiens</value>
         <value xml:lang="ja">面談詳細を検索</value>
+        <value xml:lang="ko">면접 상세 조회</value>
         <value xml:lang="pt-BR">Procurar detalhes de entrevista</value>
         <value xml:lang="vi">Tra cứu Phỏng vấn chi tiết</value>
         <value xml:lang="zh">查找面试详细信息</value>
@@ -3599,6 +3894,7 @@
         <value xml:lang="es">Buscar solicitudes de trabajo</value>
         <value xml:lang="fr">Rechercher une demande de poste</value>
         <value xml:lang="ja">職務辞令を検索</value>
+        <value xml:lang="ko">채용요청 조회</value>
         <value xml:lang="pt-BR">Procurar petição de emprego</value>
         <value xml:lang="vi">Tra cứu Yêu cầu công việc</value>
         <value xml:lang="zh">查找工作单</value>
@@ -3609,6 +3905,7 @@
         <value xml:lang="en">Find Relocation Details</value>
         <value xml:lang="es">Buscar detalles de reubicaión</value>
         <value xml:lang="ja">配置転換詳細を検索</value>
+        <value xml:lang="ko">배치전환 상세 조회</value>
         <value xml:lang="pt-BR">Procurar detalhes de realocação</value>
         <value xml:lang="vi">Tra cứu Địa điểm chi tiết</value>
         <value xml:lang="zh">查找再分配详细信息</value>
@@ -3621,6 +3918,7 @@
         <value xml:lang="fr">Rechercher le type de responsabilité</value>
         <value xml:lang="it">Ricerca tipo responsibilità</value>
         <value xml:lang="ja">職責種類を検索</value>
+        <value xml:lang="ko">책임 유형 조회</value>
         <value xml:lang="pt-BR">Procurar tipo de responsabilidade</value>
         <value xml:lang="vi">Tra cứu Kiểu trách nhiệm</value>
         <value xml:lang="zh">查找职责类型</value>
@@ -3632,6 +3930,7 @@
         <value xml:lang="es">Buscar entrenamientos aprobados</value>
         <value xml:lang="fr">Rechercher des accords de formation</value>
         <value xml:lang="ja">トレーニング承認を検索</value>
+        <value xml:lang="ko">교육 승인 조회</value>
         <value xml:lang="pt-BR">Procurar aprovações de treinamento</value>
         <value xml:lang="vi">Tra cứu duyệt đào tạo</value>
         <value xml:lang="zh">查找培训批准</value>
@@ -3643,6 +3942,7 @@
         <value xml:lang="es">Buscar calendario de capacitaciones</value>
         <value xml:lang="fr">Calendrier de formation</value>
         <value xml:lang="ja">トレーニングのカレンダを検索</value>
+        <value xml:lang="ko">교육 일정 조회</value>
         <value xml:lang="vi">Tra cứu lịch đào tạo</value>
         <value xml:lang="zh">查找培训日历</value>
         <value xml:lang="zh-TW">尋找教育訓練日曆</value>
@@ -3653,6 +3953,7 @@
         <value xml:lang="es">Buscar estado de capacitación</value>
         <value xml:lang="fr">Rechercher les états de formation</value>
         <value xml:lang="ja">トレーニングステータスを検索</value>
+        <value xml:lang="ko">교육 상태 조회</value>
         <value xml:lang="pt-BR">Procurar estados de treinamento</value>
         <value xml:lang="vi">Tra cứu trạng thái đào tạo</value>
         <value xml:lang="zh">查找培训状态</value>
@@ -3665,6 +3966,7 @@
         <value xml:lang="fr">Liste de positions</value>
         <value xml:lang="it">Lista Posizione Impiegato</value>
         <value xml:lang="ja">従業員職位一覧</value>
+        <value xml:lang="ko">직원 직위 목록</value>
         <value xml:lang="pt-BR">Listar Posições de empregado</value>
         <value xml:lang="th">รายการตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Danh sách Vị trí nhân sự</value>
@@ -3678,6 +3980,7 @@
         <value xml:lang="fr">Liste des offres de postes</value>
         <value xml:lang="it">Lista Posizione Impiegato Adempimenti</value>
         <value xml:lang="ja">従業員職位遂行一覧</value>
+        <value xml:lang="ko">직원 직위 수행 목록</value>
         <value xml:lang="pt-BR">Listar preenchimento de posições de empregado</value>
         <value xml:lang="th">รายการตำแหน่งพนักงานที่ปฏิบัติภารกิจ</value>
         <value xml:lang="vi">Danh sách Hoàn thành vị trí nhân sự</value>
@@ -3691,6 +3994,7 @@
         <value xml:lang="fr">Liste des structures de rapport de position d'emploi</value>
         <value xml:lang="it">Lista Posizione Impiegato Struttura Stampe</value>
         <value xml:lang="ja">従業員職位報告階層一覧</value>
+        <value xml:lang="ko">직원 직위 보고 체계 목록</value>
         <value xml:lang="pt-BR">Listar estrutura de relatórios de posições de empregados</value>
         <value xml:lang="th">แสดงรายงานโครงสร้างตำแหน่งพนักงาน</value>
         <value xml:lang="vi">Danh sách Cấu trúc báo cáo vị trí nhân sự</value>
@@ -3704,6 +4008,7 @@
         <value xml:lang="fr">Liste des responsabilités de position d'emploi</value>
         <value xml:lang="it">Lista Posizione Responsabilità Impiegato</value>
         <value xml:lang="ja">従業員職位職責一覧</value>
+        <value xml:lang="ko">직원 직위 책임 목록</value>
         <value xml:lang="pt-BR">Listar responsabilidades de posição de empregado</value>
         <value xml:lang="th">รายการตำแหน่งพนักงานที่มีหน้าที่รับผิดชอบ</value>
         <value xml:lang="vi">Danh sách Trách nhiệm vị trí nhân sự</value>
@@ -3717,6 +4022,7 @@
         <value xml:lang="fr">Liste des évaluations de performances</value>
         <value xml:lang="it">Lista Rassegna Prestazioni</value>
         <value xml:lang="ja">業績評価一覧</value>
+        <value xml:lang="ko">성과평가 목록</value>
         <value xml:lang="pt-BR">Listar avaliações de desempenho</value>
         <value xml:lang="th">รายการตรวจสอบสิทธิพิเศษ</value>
         <value xml:lang="vi">Danh sách Xem xét</value>
@@ -3730,6 +4036,7 @@
         <value xml:lang="fr">Liste d'article d'évaluations de performances</value>
         <value xml:lang="it">Lista Riga Rassegna Prestazioni</value>
         <value xml:lang="ja">業績評価アイテム一覧</value>
+        <value xml:lang="ko">성과평가 항목 목록</value>
         <value xml:lang="pt-BR">Listar itens de avaliação de desempenho</value>
         <value xml:lang="th">รายการรายการตรวจสอบสิทธิพิเศษ</value>
         <value xml:lang="vi">Danh sách Hạng mục xem xét</value>
@@ -3743,6 +4050,7 @@
         <value xml:lang="fr">Liste de types de compétence</value>
         <value xml:lang="it">Lista Tipi Abilità</value>
         <value xml:lang="ja">スキル種類一覧</value>
+        <value xml:lang="ko">기술 유형 목록</value>
         <value xml:lang="pt-BR">Listar tipos de habilidades</value>
         <value xml:lang="th">รายการประเภททักษะ</value>
         <value xml:lang="vi">Danh sách loại kỹ năng</value>
@@ -3756,6 +4064,7 @@
         <value xml:lang="fr">Liste de validité des responsabilités</value>
         <value xml:lang="it">Lista Validità Responsibilità</value>
         <value xml:lang="ja">有効な職責一覧</value>
+        <value xml:lang="ko">유효 책임 목록</value>
         <value xml:lang="pt-BR">Listar validades de responsabilidades</value>
         <value xml:lang="th">รายการหน้าที่รับผิดชอบ</value>
         <value xml:lang="vi">Danh sách Trách nhiệm đã xem xét</value>
@@ -3768,6 +4077,7 @@
         <value xml:lang="es">Día festivo</value>
         <value xml:lang="fr">Jours de vacances</value>
         <value xml:lang="ja">祝日</value>
+        <value xml:lang="ko">공휴일</value>
         <value xml:lang="vi">Kỳ nghỉ công cộng</value>
         <value xml:lang="zh">公众假日</value>
         <value xml:lang="zh-TW">公眾假日</value>
@@ -3778,6 +4088,7 @@
         <value xml:lang="es">Lista de días festivos</value>
         <value xml:lang="fr">Liste des jours de vacances</value>
         <value xml:lang="ja">祝日一覧</value>
+        <value xml:lang="ko">공휴일 목록</value>
         <value xml:lang="vi">Danh sách kỳ nghỉ công cộng</value>
         <value xml:lang="zh">公众假日列表</value>
         <value xml:lang="zh-TW">公眾假日清單</value>
@@ -3789,6 +4100,7 @@
         <value xml:lang="fr">Voir les demandes d'emploi</value>
         <value xml:lang="it">Mostra candidature d'impiego</value>
         <value xml:lang="ja">雇用申請を表示</value>
+        <value xml:lang="ko">채용 지원서 조회</value>
         <value xml:lang="pt-BR">Visualizar candidatura de emprego</value>
         <value xml:lang="vi">Xem Xin việc làm</value>
         <value xml:lang="zh">查看应聘求职申请</value>
@@ -3801,6 +4113,7 @@
         <value xml:lang="fr">Voir les compétences de l'acteur</value>
         <value xml:lang="it">Mostra abilità soggetto</value>
         <value xml:lang="ja">取引先スキルを表示</value>
+        <value xml:lang="ko">관계자 기술 조회</value>
         <value xml:lang="pt-BR">Visualizar habilidade de participante</value>
         <value xml:lang="vi">Xem kỹ năng nhân sự</value>
         <value xml:lang="zh">查看会员技能</value>
@@ -3813,6 +4126,7 @@
         <value xml:lang="fr">Voir l'expérience de l'acteur</value>
         <value xml:lang="it">Mostra corsi persona</value>
         <value xml:lang="ja">個人トレーニングを表示</value>
+        <value xml:lang="ko">개인 교육 조회</value>
         <value xml:lang="pt-BR">Visualizar treinamento de pessoa</value>
         <value xml:lang="vi">Xem Đào tạo nhân sự</value>
         <value xml:lang="zh">查看个人培训</value>
