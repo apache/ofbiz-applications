@@ -81,7 +81,7 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
     private void checkFailure(String method, BigDecimal requested) {
         boolean began = TransactionUtil.begin()
         assert began
-        Map<STring, String> fixture
+        Map<String, String> fixture
         try {
             if (method == 'COGS_UNSUPPORTED') {
                 delegator.create('Enumeration', [enumId: method, enumTypeId: 'COGS_METHODS', description: 'Test unsupported method'])
@@ -97,7 +97,7 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
             assert ServiceUtil.isError(result): result
             assert !result.acctgTransId
             assert quantity(fixture.inventoryId as String) == 5.0G
-            def details = from('InventoryItemDetail').where('inventoryItemId', fixture.inventoryId).queryList()
+            List<GenericValue> details = from('InventoryItemDetail').where('inventoryItemId', fixture.inventoryId).queryList()
             assert details.size() == 1
             assert details[0].accountingQuantityDiff == 5.0G
             assert from('AcctgTrans').where('inventoryItemId', fixture.inventoryId).queryList().isEmpty()
