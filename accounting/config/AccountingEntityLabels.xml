@@ -27,6 +27,7 @@
         <value xml:lang="hi-IN">परिशोधन</value>
         <value xml:lang="it">Ammortamento</value>
         <value xml:lang="ja">償却(アモチゼーション)</value>
+        <value xml:lang="ko">상각</value>
         <value xml:lang="nl">Amortisatie</value>
         <value xml:lang="pt-BR">Amortização</value>
         <value xml:lang="ro">Amortizare</value>
@@ -44,6 +45,7 @@
         <value xml:lang="hi-IN">कुल पूंजी</value>
         <value xml:lang="it">Capitalizzazioni</value>
         <value xml:lang="ja">資本金</value>
+        <value xml:lang="ko">자본금</value>
         <value xml:lang="nl">Kapitalisatie</value>
         <value xml:lang="pt-BR">Capitalização</value>
         <value xml:lang="ro">Capitalizare</value>
@@ -61,6 +63,7 @@
         <value xml:lang="hi-IN">क्रेडिट सीमा</value>
         <value xml:lang="it">Riga Nota Credito</value>
         <value xml:lang="ja">信用与信枠</value>
+        <value xml:lang="ko">신용한도</value>
         <value xml:lang="nl">Kredietlijn</value>
         <value xml:lang="pt-BR">Linha de Crédito</value>
         <value xml:lang="ro">Linie Nota de Credit</value>
@@ -78,6 +81,7 @@
         <value xml:lang="hi-IN">क्रेडिट मेमो</value>
         <value xml:lang="it">Nota Credito</value>
         <value xml:lang="ja">返金伝票</value>
+        <value xml:lang="ko">대변 메모</value>
         <value xml:lang="nl">Creditnota</value>
         <value xml:lang="pt-BR">Nota de Crédito</value>
         <value xml:lang="ro">Nota de Credit</value>
@@ -95,6 +99,7 @@
         <value xml:lang="hi-IN">मूल्यह्रास</value>
         <value xml:lang="it">Deprecato</value>
         <value xml:lang="ja">減価償却</value>
+        <value xml:lang="ko">감가상각</value>
         <value xml:lang="nl">Afschrijving</value>
         <value xml:lang="pt-BR">Depreciação</value>
         <value xml:lang="ro">Depreciat</value>
@@ -112,6 +117,7 @@
         <value xml:lang="hi-IN">अदायगी</value>
         <value xml:lang="it">Esborso</value>
         <value xml:lang="ja">支払金</value>
+        <value xml:lang="ko">지급</value>
         <value xml:lang="nl">Uitbelating</value>
         <value xml:lang="pt-BR">Desembolso</value>
         <value xml:lang="ro">Rambursari</value>
@@ -129,6 +135,7 @@
         <value xml:lang="hi-IN">बाहरी</value>
         <value xml:lang="it">Esterno</value>
         <value xml:lang="ja">外部</value>
+        <value xml:lang="ko">외부</value>
         <value xml:lang="nl">Extern</value>
         <value xml:lang="pt-BR">Externo</value>
         <value xml:lang="ro">Extern</value>
@@ -146,6 +153,7 @@
         <value xml:lang="hi-IN">आवक भुगतान</value>
         <value xml:lang="it">Pagamento in entrata</value>
         <value xml:lang="ja">入金</value>
+        <value xml:lang="ko">입금</value>
         <value xml:lang="nl">Inkomende betaling</value>
         <value xml:lang="pt-BR">Pagamento na Entrada</value>
         <value xml:lang="vi">Thanh toán Đến</value>
@@ -160,6 +168,7 @@
         <value xml:lang="hi-IN">आंतरिक</value>
         <value xml:lang="it">Interno</value>
         <value xml:lang="ja">内部</value>
+        <value xml:lang="ko">내부</value>
         <value xml:lang="nl">Intern</value>
         <value xml:lang="pt-BR">Interno</value>
         <value xml:lang="ro">Intern</value>
@@ -177,6 +186,7 @@
         <value xml:lang="hi-IN">वस्तुसूची(Inventory)</value>
         <value xml:lang="it">Inventario</value>
         <value xml:lang="ja">在庫</value>
+        <value xml:lang="ko">재고</value>
         <value xml:lang="nl">Voorraad</value>
         <value xml:lang="pt-BR">Inventário</value>
         <value xml:lang="vi">Kho hàng</value>
@@ -191,6 +201,7 @@
         <value xml:lang="hi-IN">वस्तुसूची(Inventory) में वापसी से</value>
         <value xml:lang="it">Inventario dal Reso</value>
         <value xml:lang="ja">返品在庫</value>
+        <value xml:lang="ko">반품 재고</value>
         <value xml:lang="nl">Voorraad retour</value>
         <value xml:lang="pt-BR">Inventário de Retornos</value>
         <value xml:lang="ro">Inventarul Returnarilor</value>
@@ -208,6 +219,7 @@
         <value xml:lang="hi-IN">मद विचरण</value>
         <value xml:lang="it">Riga Varianza</value>
         <value xml:lang="ja">アイテムの別型</value>
+        <value xml:lang="ko">품목 차이</value>
         <value xml:lang="nl">Regelafwijking</value>
         <value xml:lang="pt-BR">Variância do Item</value>
         <value xml:lang="ro">Linie Variere</value>
@@ -225,6 +237,7 @@
         <value xml:lang="hi-IN">विनिर्माण</value>
         <value xml:lang="it">Produzione</value>
         <value xml:lang="ja">生産</value>
+        <value xml:lang="ko">생산</value>
         <value xml:lang="nl">Productie</value>
         <value xml:lang="pt-BR">Produção</value>
         <value xml:lang="vi">Sản xuất</value>
@@ -239,6 +252,7 @@
         <value xml:lang="hi-IN">टिप्पणी</value>
         <value xml:lang="it">Nota</value>
         <value xml:lang="ja">注釈</value>
+        <value xml:lang="ko">비고</value>
         <value xml:lang="nl">Notitie</value>
         <value xml:lang="pt-BR">Nota</value>
         <value xml:lang="ro">Nota</value>
@@ -256,6 +270,7 @@
         <value xml:lang="hi-IN">दायित्व</value>
         <value xml:lang="it">Obbligazione</value>
         <value xml:lang="ja">債務</value>
+        <value xml:lang="ko">채무</value>
         <value xml:lang="nl">Verplichting</value>
         <value xml:lang="pt-BR">Obrigação</value>
         <value xml:lang="ro">Obligatii</value>
@@ -273,6 +288,7 @@
         <value xml:lang="hi-IN">अन्य आंतरिक</value>
         <value xml:lang="it">Altri Interni</value>
         <value xml:lang="ja">その他内部</value>
+        <value xml:lang="ko">기타 내부</value>
         <value xml:lang="nl">Andere intern</value>
         <value xml:lang="pt-BR">Outro Interno</value>
         <value xml:lang="ro">Alt Intern</value>
@@ -290,6 +306,7 @@
         <value xml:lang="hi-IN">अन्य दायित्व</value>
         <value xml:lang="it">Altra Obbligazione</value>
         <value xml:lang="ja">その他債務</value>
+        <value xml:lang="ko">기타 채무</value>
         <value xml:lang="nl">Andere verplichtingen</value>
         <value xml:lang="pt-BR">Outra Obrigação</value>
         <value xml:lang="ro">Alta Obligatie</value>
@@ -307,6 +324,7 @@
         <value xml:lang="hi-IN">निर्गामी भुगतान</value>
         <value xml:lang="it">Pagamento in uscita</value>
         <value xml:lang="ja">支払</value>
+        <value xml:lang="ko">지급</value>
         <value xml:lang="nl">Uitgaande betaling</value>
         <value xml:lang="pt-BR">Pagamento na Saída</value>
         <value xml:lang="vi">Thanh toán Đi</value>
@@ -321,6 +339,7 @@
         <value xml:lang="hi-IN">भुगतान</value>
         <value xml:lang="it">Pagamento</value>
         <value xml:lang="ja">支払</value>
+        <value xml:lang="ko">결제</value>
         <value xml:lang="nl">Betaling</value>
         <value xml:lang="pt-BR">Pagamento</value>
         <value xml:lang="ro">Plati</value>
@@ -338,6 +357,7 @@
         <value xml:lang="hi-IN">भुगतान लागू</value>
         <value xml:lang="it">Pagamento applicato</value>
         <value xml:lang="ja">支払消込</value>
+        <value xml:lang="ko">결제 적용</value>
         <value xml:lang="nl">Betaling toegepast</value>
         <value xml:lang="pt-BR">Pagamento Executado</value>
         <value xml:lang="vi">Thanh toán đã Khớp lệnh</value>
@@ -352,6 +372,7 @@
         <value xml:lang="hi-IN">अवधि समापन</value>
         <value xml:lang="it">Chiusura di Periodo Fiscale</value>
         <value xml:lang="ja">期末処理</value>
+        <value xml:lang="ko">기간 마감</value>
         <value xml:lang="nl">Periode afsluiting</value>
         <value xml:lang="pt-BR">Fechamento do Período</value>
         <value xml:lang="ro">Perioada Inchisa</value>
@@ -369,6 +390,7 @@
         <value xml:lang="hi-IN">खरीद चालान</value>
         <value xml:lang="it">Fattura di acquisto</value>
         <value xml:lang="ja">購入請求</value>
+        <value xml:lang="ko">매입 송장</value>
         <value xml:lang="nl">Inkoopfactuur</value>
         <value xml:lang="pt-BR">Fatura de Compra</value>
         <value xml:lang="vi">Hóa đơn mua</value>
@@ -383,6 +405,7 @@
         <value xml:lang="hi-IN">रसीद</value>
         <value xml:lang="it">Ricevute</value>
         <value xml:lang="ja">領収</value>
+        <value xml:lang="ko">영수증</value>
         <value xml:lang="nl">Bon</value>
         <value xml:lang="pt-BR">Recibo</value>
         <value xml:lang="ro">Chitanta</value>
@@ -400,6 +423,7 @@
         <value xml:lang="hi-IN">बिक्री</value>
         <value xml:lang="it">Vendite</value>
         <value xml:lang="ja">販売</value>
+        <value xml:lang="ko">매출</value>
         <value xml:lang="nl">Verkopen</value>
         <value xml:lang="pt-BR">Vendas</value>
         <value xml:lang="ro">Vanzari</value>
@@ -418,6 +442,7 @@
         <value xml:lang="hi-IN">बिक्री चालान</value>
         <value xml:lang="it">Fattura di vendita</value>
         <value xml:lang="ja">販売請求</value>
+        <value xml:lang="ko">매출 송장</value>
         <value xml:lang="nl">Verkoopfactuur</value>
         <value xml:lang="pt-BR">Fatura da Venda</value>
         <value xml:lang="vi">Hóa đơn bán</value>
@@ -432,6 +457,7 @@
         <value xml:lang="hi-IN">बिक्री शिपमेंट</value>
         <value xml:lang="it">Spedizione di vendita</value>
         <value xml:lang="ja">販売発送</value>
+        <value xml:lang="ko">매출 출하</value>
         <value xml:lang="nl">Verkoop verzending</value>
         <value xml:lang="pt-BR">Entrega</value>
         <value xml:lang="vi">Chuyển hàng</value>
@@ -446,6 +472,7 @@
         <value xml:lang="hi-IN">शिपमेंट रसीद</value>
         <value xml:lang="it">Ricevuta di spedizione</value>
         <value xml:lang="ja">発送受取</value>
+        <value xml:lang="ko">출하 입고</value>
         <value xml:lang="nl">Verzending bon</value>
         <value xml:lang="pt-BR">Recibo da Entrega</value>
         <value xml:lang="vi">Biên nhận chuyển</value>
@@ -460,6 +487,7 @@
         <value xml:lang="hi-IN">देय कर</value>
         <value xml:lang="it">Tasse Dovute</value>
         <value xml:lang="ja">納税額</value>
+        <value xml:lang="ko">납부세액</value>
         <value xml:lang="nl">Verschuldigde belasting</value>
         <value xml:lang="pt-BR">Imposto devido</value>
         <value xml:lang="ro">Taxe Expirate</value>
@@ -477,6 +505,7 @@
         <value xml:lang="hi-IN">समायोजन</value>
         <value xml:lang="it">Aggiustamento</value>
         <value xml:lang="ja">調整</value>
+        <value xml:lang="ko">조정</value>
         <value xml:lang="nl">Aanpassing</value>
         <value xml:lang="pt-BR">Ajuste</value>
         <value xml:lang="ru">Поправка</value>
@@ -493,6 +522,7 @@
         <value xml:lang="hi-IN">जमा</value>
         <value xml:lang="it">Deposito</value>
         <value xml:lang="ja">前払金</value>
+        <value xml:lang="ko">예치금</value>
         <value xml:lang="nl">Storting</value>
         <value xml:lang="pt-BR">Depósito</value>
         <value xml:lang="ru">Взнос</value>
@@ -509,6 +539,7 @@
         <value xml:lang="hi-IN">निकालना</value>
         <value xml:lang="it">Prelievo</value>
         <value xml:lang="ja">払出</value>
+        <value xml:lang="ko">출금</value>
         <value xml:lang="nl">Opname</value>
         <value xml:lang="pt-BR">Saque</value>
         <value xml:lang="ru">Отмена</value>
@@ -525,6 +556,7 @@
         <value xml:lang="hi-IN">बैंक खाता</value>
         <value xml:lang="it">Conto Bancario</value>
         <value xml:lang="ja">銀行口座</value>
+        <value xml:lang="ko">은행 계좌</value>
         <value xml:lang="nl">Bankrekening</value>
         <value xml:lang="pt-BR">Conta Bancária</value>
         <value xml:lang="ru">Банковский счет</value>
@@ -541,6 +573,7 @@
         <value xml:lang="hi-IN">जमा खाता</value>
         <value xml:lang="it">Conto Deposito</value>
         <value xml:lang="ja">預金口座</value>
+        <value xml:lang="ko">예금 계좌</value>
         <value xml:lang="nl">Spaarrekening</value>
         <value xml:lang="pt-BR">Conta de depósito</value>
         <value xml:lang="ru">Депозитный счет</value>
@@ -557,6 +590,7 @@
         <value xml:lang="hi-IN">उपहार प्रमाण पत्र(GiftCertificate)</value>
         <value xml:lang="it">Certificato Omaggio</value>
         <value xml:lang="ja">ギフトカード</value>
+        <value xml:lang="ko">상품권</value>
         <value xml:lang="nl">Cadeaubon</value>
         <value xml:lang="pt-BR">Vale Presente</value>
         <value xml:lang="ru">Подарочный сертификат</value>
@@ -573,6 +607,7 @@
         <value xml:lang="hi-IN">निवेश खाता</value>
         <value xml:lang="it">Conto Investimento</value>
         <value xml:lang="ja">投資口座</value>
+        <value xml:lang="ko">투자 계좌</value>
         <value xml:lang="nl">Beleggingsrekening</value>
         <value xml:lang="pt-BR">Conta Investimento</value>
         <value xml:lang="ru">Инвестиционный счет</value>
@@ -589,6 +624,7 @@
         <value xml:lang="hi-IN">रेप्लेनिश(Replenish) खाता</value>
         <value xml:lang="it">Conto Rifornimento</value>
         <value xml:lang="ja">チャージアカウント</value>
+        <value xml:lang="ko">충전 계정</value>
         <value xml:lang="nl">Rekening aanvullen</value>
         <value xml:lang="pt-BR">Conta de estoque</value>
         <value xml:lang="ru">Пополняемый счет</value>
@@ -605,6 +641,7 @@
         <value xml:lang="hi-IN">सेवा जमा खाता</value>
         <value xml:lang="it">Conto Servizio Credito</value>
         <value xml:lang="ja">サービスクレジットアカウント</value>
+        <value xml:lang="ko">서비스 크레딧 계정</value>
         <value xml:lang="nl">Kredietservice rekening</value>
         <value xml:lang="pt-BR">Conta de Serviço de Crédito</value>
         <value xml:lang="ru">Сервисный кредитный счет</value>
@@ -621,6 +658,7 @@
         <value xml:lang="hi-IN">गैस कार्ड नंबर 1</value>
         <value xml:lang="it">Numero Carta Carburante 1</value>
         <value xml:lang="ja">給油カード番号1</value>
+        <value xml:lang="ko">주유 카드 번호 1</value>
         <value xml:lang="nl">Tankpas 1</value>
         <value xml:lang="pt-BR">Cartão de Abastecimento 1</value>
         <value xml:lang="ro">Nr.Card Carburant 1</value>
@@ -638,6 +676,7 @@
         <value xml:lang="hi-IN">गैस कार्ड नंबर 2</value>
         <value xml:lang="it">Numero Carta Carburante 2</value>
         <value xml:lang="ja">給油カード番号2</value>
+        <value xml:lang="ko">주유 카드 번호 2</value>
         <value xml:lang="nl">Tankpas 2</value>
         <value xml:lang="pt-BR">Cartão de Abastecimento 2</value>
         <value xml:lang="ro">Nr.Card Carburant 2</value>
@@ -655,6 +694,7 @@
         <value xml:lang="hi-IN">गैस कार्ड नंबर 3</value>
         <value xml:lang="it">Numero Carta Carburante 3</value>
         <value xml:lang="ja">給油カード番号3</value>
+        <value xml:lang="ko">주유 카드 번호 3</value>
         <value xml:lang="nl">Tankpas 3</value>
         <value xml:lang="pt-BR">Cartão de Abastecimento 3</value>
         <value xml:lang="ro">Nr.Card Carburant 3</value>
@@ -672,6 +712,7 @@
         <value xml:lang="hi-IN">Mfg क्रम संख्या</value>
         <value xml:lang="it">Numero Seriale Mfg</value>
         <value xml:lang="ja">製造シリアル番号</value>
+        <value xml:lang="ko">제조 일련번호</value>
         <value xml:lang="nl">Serienummer</value>
         <value xml:lang="pt-BR">Número de Série Mfg</value>
         <value xml:lang="ro">Nr.Serial Mfg</value>
@@ -689,6 +730,7 @@
         <value xml:lang="hi-IN">आंतरिक ट्रैकिंग लेबल संख्या</value>
         <value xml:lang="it">Numero Interno Tracciatura Etichetta</value>
         <value xml:lang="ja">内部追跡ラベル番号</value>
+        <value xml:lang="ko">내부 추적 라벨 번호</value>
         <value xml:lang="nl">Intern volglabelnummer</value>
         <value xml:lang="pt-BR">Número de Controle Interno</value>
         <value xml:lang="ro">Date Interne Nr.Eticheta </value>
@@ -706,6 +748,7 @@
         <value xml:lang="hi-IN">विक्रेता ट्रैकिंग/सूची संख्या</value>
         <value xml:lang="it">Numero Tracciatura/Inventario Fornitore</value>
         <value xml:lang="ja">ベンダ追跡/在庫番号</value>
+        <value xml:lang="ko">공급업체 추적/재고 번호</value>
         <value xml:lang="nl">Extern volgnummer</value>
         <value xml:lang="pt-BR">Controle de fornecedor/Número de Inventário</value>
         <value xml:lang="ro">Traseu Vanzare/Nr.Inventar</value>
@@ -723,6 +766,7 @@
         <value xml:lang="hi-IN">वाहन पहचान संख्या (VIN)</value>
         <value xml:lang="it">Numero Identificazione Veicolo (VIN)</value>
         <value xml:lang="ja">車両識別番号(VIN)</value>
+        <value xml:lang="ko">차량 식별 번호 (VIN)</value>
         <value xml:lang="nl">Voertuig Identificatie Nummer (VIN)</value>
         <value xml:lang="pt-BR">Numeração do Chassi (VIN)</value>
         <value xml:lang="ro">Nr Identificare Vehicol (VIN)</value>
@@ -740,6 +784,7 @@
         <value xml:lang="hi-IN">परिसंपत्ति की बिक्री</value>
         <value xml:lang="it">Vendita Cespite</value>
         <value xml:lang="ja">資産の売却</value>
+        <value xml:lang="ko">자산 매각</value>
         <value xml:lang="nl">Verkoop van activa</value>
         <value xml:lang="pt-BR">Venda de Ativo</value>
         <value xml:lang="ro">Bunuri in vanzare</value>
@@ -757,6 +802,7 @@
         <value xml:lang="hi-IN">परिसंपत्ति का उपयोग</value>
         <value xml:lang="it">Uso Cespite</value>
         <value xml:lang="ja">資産の使用</value>
+        <value xml:lang="ko">자산 사용</value>
         <value xml:lang="nl">Gebruik van activa</value>
         <value xml:lang="pt-BR">Uso de Ativo</value>
         <value xml:lang="ro">Bunuri in uz</value>
@@ -774,6 +820,7 @@
         <value xml:lang="hi-IN">मानक स्थापना लागत</value>
         <value xml:lang="it">Costo Standard Iniziale</value>
         <value xml:lang="ja">標準初期原価</value>
+        <value xml:lang="ko">표준 설정 원가</value>
         <value xml:lang="nl">Standaard initiele kosten</value>
         <value xml:lang="pt-BR">Custo de Instalação Padrão</value>
         <value xml:lang="ro">Cost Standard Initial</value>
@@ -791,6 +838,7 @@
         <value xml:lang="hi-IN">मानक उपयोग की लागत</value>
         <value xml:lang="it">Costo Standard Uso</value>
         <value xml:lang="ja">標準使用原価</value>
+        <value xml:lang="ko">표준 사용 원가</value>
         <value xml:lang="nl">Standaard gebruikskosten</value>
         <value xml:lang="pt-BR">Custo de Uso Padrão</value>
         <value xml:lang="ro">Cost Standard in Uz</value>
@@ -808,6 +856,7 @@
         <value xml:lang="hi-IN">कंप्यूटर हार्डवेयर</value>
         <value xml:lang="it">Hardware per computer</value>
         <value xml:lang="ja">コンピュータハードウェア</value>
+        <value xml:lang="ko">컴퓨터 하드웨어</value>
         <value xml:lang="nl">Computer hardware</value>
         <value xml:lang="pt-BR">Hardware de Computador</value>
         <value xml:lang="vi">Phần cứng máy tính</value>
@@ -822,6 +871,7 @@
         <value xml:lang="hi-IN">कंप्यूटर सॉफ्टवेयर</value>
         <value xml:lang="it">Software per computer</value>
         <value xml:lang="ja">コンピュータソフトウェア</value>
+        <value xml:lang="ko">컴퓨터 소프트웨어</value>
         <value xml:lang="nl">Computer software</value>
         <value xml:lang="pt-BR">Software</value>
         <value xml:lang="vi">Phần mềm máy tính</value>
@@ -836,6 +886,7 @@
         <value xml:lang="hi-IN">उपकरण</value>
         <value xml:lang="it">Attrezzature</value>
         <value xml:lang="ja">設備</value>
+        <value xml:lang="ko">설비</value>
         <value xml:lang="nl">Uitrusting</value>
         <value xml:lang="pt-BR">Equipamento</value>
         <value xml:lang="ro">Echipamente</value>
@@ -853,6 +904,7 @@
         <value xml:lang="hi-IN">मशीनों का समूह कार्य और परिभाषा अनुमार्गण के लिए प्रयोग किया जाता है</value>
         <value xml:lang="it">Gruppo di macchine, usato nelle operazioni e cicli di produzione</value>
         <value xml:lang="ja">機器のグループ、タスクおよび経路制御定義で使用</value>
+        <value xml:lang="ko">생산용 설비 그룹</value>
         <value xml:lang="nl">Machinegroep, voor MFG</value>
         <value xml:lang="pt-BR">Grupo de Máquinas, usado para definição de tarefas e rota</value>
         <value xml:lang="ro">Grupuri de masini, folosite in sarcini cotidiene</value>
@@ -870,6 +922,7 @@
         <value xml:lang="hi-IN">अन्य अचल संपत्ति</value>
         <value xml:lang="it">Altri Cespiti</value>
         <value xml:lang="ja">その他固定資産</value>
+        <value xml:lang="ko">기타 고정자산</value>
         <value xml:lang="nl">Andere vaste activa</value>
         <value xml:lang="pt-BR">Outro Ativo Fixo</value>
         <value xml:lang="ro">Alte Mijloace Fixe</value>
@@ -887,6 +940,7 @@
         <value xml:lang="hi-IN">आपरेशन-परिभाषा अनुमार्गण में अचल संपत्ति का उपयोग</value>
         <value xml:lang="it">Attrezzature usate nelle operazioni e cicli di produzione</value>
         <value xml:lang="ja">運用-経路制御定義で使用される固定資産</value>
+        <value xml:lang="ko">생산용 설비</value>
         <value xml:lang="nl">Productiemiddel, voor MFG</value>
         <value xml:lang="pt-BR">Ativo fixo usado na definição de rota operacional</value>
         <value xml:lang="ro">Mijloace fixe utilizzate in operatti uzuale</value>
@@ -904,6 +958,7 @@
         <value xml:lang="hi-IN">संपत्ति</value>
         <value xml:lang="it">Proprietà</value>
         <value xml:lang="ja">財産</value>
+        <value xml:lang="ko">자산</value>
         <value xml:lang="nl">Eigendom</value>
         <value xml:lang="pt-BR">Propriedade</value>
         <value xml:lang="ro">Proprietati</value>
@@ -921,6 +976,7 @@
         <value xml:lang="hi-IN">रियल एस्टेट</value>
         <value xml:lang="it">Immobiliare</value>
         <value xml:lang="ja">不動産</value>
+        <value xml:lang="ko">부동산</value>
         <value xml:lang="nl">Onroerend goed</value>
         <value xml:lang="pt-BR">Imóvel</value>
         <value xml:lang="ro">Imobile</value>
@@ -938,6 +994,7 @@
         <value xml:lang="hi-IN">वाहन</value>
         <value xml:lang="it">Veicolo</value>
         <value xml:lang="ja">車両</value>
+        <value xml:lang="ko">차량</value>
         <value xml:lang="nl">Voertuig</value>
         <value xml:lang="pt-BR">Veículo</value>
         <value xml:lang="ro">Vehicol</value>
@@ -955,6 +1012,7 @@
         <value xml:lang="hi-IN">संचित परिशोधन</value>
         <value xml:lang="it">Fondo Ammortamento Beni Intangibili</value>
         <value xml:lang="ja">償却(アモチゼーション)累計</value>
+        <value xml:lang="ko">누적상각</value>
         <value xml:lang="nl">Cumulatieve amortisatie</value>
         <value xml:lang="pt-BR">Amortização Acumulada</value>
         <value xml:lang="ro">Amortizare Acumulata</value>
@@ -972,6 +1030,7 @@
         <value xml:lang="hi-IN">संचित मूल्यह्रास</value>
         <value xml:lang="it">Fondo Ammortamento Beni Tangibili</value>
         <value xml:lang="ja">減価償却累計</value>
+        <value xml:lang="ko">누적감가상각</value>
         <value xml:lang="nl">Cumulatieve afschrijvingen</value>
         <value xml:lang="pt-BR">Depreciação Acumulada</value>
         <value xml:lang="ro">Devalorizare Acumulata</value>
@@ -989,6 +1048,7 @@
         <value xml:lang="hi-IN">ऋण परिशोधन</value>
         <value xml:lang="it">Ammortamento Beni Intangibili</value>
         <value xml:lang="ja">償却(アモチゼーション)</value>
+        <value xml:lang="ko">상각</value>
         <value xml:lang="nl">Amortisatie</value>
         <value xml:lang="pt-BR">Amortização</value>
         <value xml:lang="ro">Amortizari</value>
@@ -1005,6 +1065,7 @@
         <value xml:lang="hi-IN">परिसंपत्ति</value>
         <value xml:lang="it">Attivo</value>
         <value xml:lang="ja">資産</value>
+        <value xml:lang="ko">자산</value>
         <value xml:lang="nl">Activa</value>
         <value xml:lang="pt-BR">Ativo</value>
         <value xml:lang="ro">Bunuri</value>
@@ -1022,6 +1083,7 @@
         <value xml:lang="hi-IN">नकद और समतुल्य</value>
         <value xml:lang="it">Cassa e Banca</value>
         <value xml:lang="ja">現金および現金同等物</value>
+        <value xml:lang="ko">현금및현금성자산</value>
         <value xml:lang="nl">Liquide middelen</value>
         <value xml:lang="pt-BR">Caixa e equivalente</value>
         <value xml:lang="ro">Casa si Echivalente</value>
@@ -1039,6 +1101,7 @@
         <value xml:lang="hi-IN">नकद व्यय</value>
         <value xml:lang="it">Spese Di Cassa</value>
         <value xml:lang="ja">現金支払</value>
+        <value xml:lang="ko">현금 비용</value>
         <value xml:lang="nl">Cash betaling</value>
         <value xml:lang="pt-BR">Despesa em Dinheiro</value>
         <value xml:lang="ro">Cheltuieli Casa</value>
@@ -1056,6 +1119,7 @@
         <value xml:lang="hi-IN">नकद आय</value>
         <value xml:lang="it">Ricavi di Cassa</value>
         <value xml:lang="ja">現金収入</value>
+        <value xml:lang="ko">현금 수익</value>
         <value xml:lang="nl">Cash ontvangst</value>
         <value xml:lang="pt-BR">Renda em Dinheiro</value>
         <value xml:lang="ro">Venituri din Casa</value>
@@ -1073,6 +1137,7 @@
         <value xml:lang="hi-IN">बेचे हुए माल के व्यय की लागत</value>
         <value xml:lang="it">Costo dela Merce Venduta</value>
         <value xml:lang="ja">商品販売支払原価</value>
+        <value xml:lang="ko">매출원가</value>
         <value xml:lang="nl">Kosten Kostprijs Verkopen</value>
         <value xml:lang="pt-BR">Custo de Mercadoria Vendida</value>
         <value xml:lang="ro">Cost de Vinzare Cumparare</value>
@@ -1090,6 +1155,7 @@
         <value xml:lang="hi-IN">जमा</value>
         <value xml:lang="it">Avere</value>
         <value xml:lang="ja">貸方</value>
+        <value xml:lang="ko">대변</value>
         <value xml:lang="nl">Credit</value>
         <value xml:lang="pt-BR">Crédito</value>
         <value xml:lang="ro">Credit</value>
@@ -1107,6 +1173,7 @@
         <value xml:lang="hi-IN">वर्तमान परिसंपत्ति</value>
         <value xml:lang="it">Attivo Circolante</value>
         <value xml:lang="ja">流動資産</value>
+        <value xml:lang="ko">유동자산</value>
         <value xml:lang="nl">Vlottende activa</value>
         <value xml:lang="pt-BR">Ativo Circulante</value>
         <value xml:lang="ro">Bunuri Actuale</value>
@@ -1124,6 +1191,7 @@
         <value xml:lang="hi-IN">चालू दायित्व</value>
         <value xml:lang="it">Debiti a Breve Termine</value>
         <value xml:lang="ja">流動負債</value>
+        <value xml:lang="ko">유동부채</value>
         <value xml:lang="nl">Kortlopende schulden</value>
         <value xml:lang="pt-BR">Passivo Circulante</value>
         <value xml:lang="ro">Pasivitati Actuale</value>
@@ -1141,6 +1209,7 @@
         <value xml:lang="hi-IN">नामे</value>
         <value xml:lang="it">Dare</value>
         <value xml:lang="ja">借方</value>
+        <value xml:lang="ko">차변</value>
         <value xml:lang="nl">Debit</value>
         <value xml:lang="pt-BR">Débito</value>
         <value xml:lang="ro">Debit</value>
@@ -1158,6 +1227,7 @@
         <value xml:lang="hi-IN">मूल्यह्रास</value>
         <value xml:lang="it">Ammortamento Beni Tangibili</value>
         <value xml:lang="ja">減価償却</value>
+        <value xml:lang="ko">감가상각</value>
         <value xml:lang="nl">Afschrijving</value>
         <value xml:lang="pt-BR">Depreciação</value>
         <value xml:lang="ro">Devalorizari</value>
@@ -1175,6 +1245,7 @@
         <value xml:lang="hi-IN">इक्विटी वितरण</value>
         <value xml:lang="it">Distribuzione Azioni</value>
         <value xml:lang="ja">利益分配</value>
+        <value xml:lang="ko">자본 분배</value>
         <value xml:lang="nl">Eigen vermogen distributie</value>
         <value xml:lang="pt-BR">Distribuição de Bens</value>
         <value xml:lang="ro">Distributie de Actiuni</value>
@@ -1192,6 +1263,7 @@
         <value xml:lang="hi-IN">लाभांश</value>
         <value xml:lang="it">Dividendi</value>
         <value xml:lang="ja">配当金</value>
+        <value xml:lang="ko">배당금</value>
         <value xml:lang="nl">Dividenden</value>
         <value xml:lang="pt-BR">Dividendos</value>
         <value xml:lang="ro">Dividente</value>
@@ -1209,6 +1281,7 @@
         <value xml:lang="hi-IN">इक्विटी</value>
         <value xml:lang="it">Patrimonio Netto</value>
         <value xml:lang="ja">純利益</value>
+        <value xml:lang="ko">자본</value>
         <value xml:lang="nl">Vermogen</value>
         <value xml:lang="pt-BR">Bens</value>
         <value xml:lang="ro">Actiuni</value>
@@ -1226,6 +1299,7 @@
         <value xml:lang="hi-IN">व्यय</value>
         <value xml:lang="it">Costi</value>
         <value xml:lang="ja">支払</value>
+        <value xml:lang="ko">비용</value>
         <value xml:lang="nl">Kosten</value>
         <value xml:lang="pt-BR">Despesa</value>
         <value xml:lang="ro">Cheltuieli</value>
@@ -1243,6 +1317,7 @@
         <value xml:lang="hi-IN">आय</value>
         <value xml:lang="it">Ricavi</value>
         <value xml:lang="ja">収入</value>
+        <value xml:lang="ko">수익</value>
         <value xml:lang="nl">Opbrengsten</value>
         <value xml:lang="pt-BR">Renda</value>
         <value xml:lang="ro">Venit</value>
@@ -1260,6 +1335,7 @@
         <value xml:lang="hi-IN">ब्याज व्यय</value>
         <value xml:lang="it">Costi per Interessi</value>
         <value xml:lang="ja">支払利息</value>
+        <value xml:lang="ko">이자비용</value>
         <value xml:lang="nl">Rentekosten</value>
         <value xml:lang="pt-BR">Custo sobre Juros</value>
         <value xml:lang="ro">Dobanda Cheltuieli</value>
@@ -1277,6 +1353,7 @@
         <value xml:lang="hi-IN">सूची समायोजन</value>
         <value xml:lang="it">Modifiche di Inventario</value>
         <value xml:lang="ja">在庫調整</value>
+        <value xml:lang="ko">재고 조정</value>
         <value xml:lang="nl">Voorraad aanpassing</value>
         <value xml:lang="pt-BR">Ajuste do Inventário</value>
         <value xml:lang="ro">Reglaj Inventar</value>
@@ -1294,6 +1371,7 @@
         <value xml:lang="hi-IN">सूची परिसंपत्ति</value>
         <value xml:lang="it">Inventario cespite</value>
         <value xml:lang="ja">在庫資産</value>
+        <value xml:lang="ko">재고자산</value>
         <value xml:lang="nl">Voorraden</value>
         <value xml:lang="pt-BR">Inventário de Ativo</value>
         <value xml:lang="vi">Tài sản kho</value>
@@ -1308,6 +1386,7 @@
         <value xml:lang="hi-IN">दायित्व</value>
         <value xml:lang="it">Passività</value>
         <value xml:lang="ja">負債</value>
+        <value xml:lang="ko">부채</value>
         <value xml:lang="nl">Schulden</value>
         <value xml:lang="pt-BR">Passivo</value>
         <value xml:lang="ro">Pasivitati</value>
@@ -1325,6 +1404,7 @@
         <value xml:lang="hi-IN">दीर्घकालिक परिसंपत्ति</value>
         <value xml:lang="it">Cespiti</value>
         <value xml:lang="ja">長期資産</value>
+        <value xml:lang="ko">비유동자산</value>
         <value xml:lang="nl">Vaste activa</value>
         <value xml:lang="pt-BR">Ativo Operacional de Longo Prazo</value>
         <value xml:lang="ro">Bunuri pe Termen Lung</value>
@@ -1342,6 +1422,7 @@
         <value xml:lang="hi-IN">दीर्घकालिक दायित्व</value>
         <value xml:lang="it">Finanziamenti e Altri Debiti a Lungo Termine</value>
         <value xml:lang="ja">長期負債</value>
+        <value xml:lang="ko">비유동부채</value>
         <value xml:lang="nl">Langlopende schulden</value>
         <value xml:lang="pt-BR">Passivo Exigível a Londo Prazo</value>
         <value xml:lang="ro">Pasivitati pe Termen Lung</value>
@@ -1358,6 +1439,7 @@
         <value xml:lang="fr">Charge non décaissée</value>
         <value xml:lang="hi-IN">गैर नकद व्यय</value>
         <value xml:lang="it">Spesa Non-Cassa</value>
+        <value xml:lang="ko">비현금 비용</value>
         <value xml:lang="nl">Non-Cash Kosten</value>
         <value xml:lang="ja">非現金支払</value>
         <value xml:lang="pt">Despesas sem dinheiro</value>
@@ -1375,6 +1457,7 @@
         <value xml:lang="fr">Revenu non décaissé</value>
         <value xml:lang="hi-IN">गैर नकद आय</value>
         <value xml:lang="it">Reddito Non-Cassa</value>
+        <value xml:lang="ko">비현금 수익</value>
         <value xml:lang="nl">Non-Cash Opbrengsten</value>
         <value xml:lang="ja">非現金収入</value>
         <value xml:lang="pt">Receita não espécie</value>
@@ -1393,6 +1476,7 @@
         <value xml:lang="hi-IN">नॉन पोस्टिंग</value>
         <value xml:lang="it">Non-Contabilizzata</value>
         <value xml:lang="ja">非転記</value>
+        <value xml:lang="ko">미전기</value>
         <value xml:lang="nl">Niet geboekt</value>
         <value xml:lang="pt">Naõ enviar</value>
         <value xml:lang="ro">Ne-Contabilizata</value>
@@ -1410,6 +1494,7 @@
         <value xml:lang="hi-IN">स्वामी की इक्विटी</value>
         <value xml:lang="it">Capitale Sociale</value>
         <value xml:lang="ja">所有者利益</value>
+        <value xml:lang="ko">소유주지분</value>
         <value xml:lang="nl">Eigen vermogen</value>
         <value xml:lang="pt">Proprietários de bens</value>
         <value xml:lang="ro">Actiuni Proprii</value>
@@ -1427,6 +1512,7 @@
         <value xml:lang="hi-IN">संसाधन</value>
         <value xml:lang="it">Risorsa</value>
         <value xml:lang="ja">資源</value>
+        <value xml:lang="ko">자원</value>
         <value xml:lang="pt">Recursos</value>
         <value xml:lang="ro">Resurse</value>
         <value xml:lang="ru">Материальные запасы</value>
@@ -1443,6 +1529,7 @@
         <value xml:lang="hi-IN">प्रतिधारित कमाई</value>
         <value xml:lang="it">Utili a Nuovo</value>
         <value xml:lang="ja">内部留保</value>
+        <value xml:lang="ko">이익잉여금</value>
         <value xml:lang="nl">Ingehouden winst(en)</value>
         <value xml:lang="pt">Lucros Retidos</value>
         <value xml:lang="ro">Beneficii Retinute</value>
@@ -1460,6 +1547,7 @@
         <value xml:lang="hi-IN">वापसी पूंजी</value>
         <value xml:lang="it">Ritorno di Capitale</value>
         <value xml:lang="ja">資本回収率</value>
+        <value xml:lang="ko">자본 환급</value>
         <value xml:lang="nl">Terugstorting kapitaal</value>
         <value xml:lang="pt">Retorno do Capital</value>
         <value xml:lang="ro">Inapoiere de Capital</value>
@@ -1477,6 +1565,7 @@
         <value xml:lang="hi-IN">राजस्व</value>
         <value xml:lang="it">Ricavi</value>
         <value xml:lang="ja">総収入</value>
+        <value xml:lang="ko">매출</value>
         <value xml:lang="nl">Opbrengsten</value>
         <value xml:lang="pt">Receita</value>
         <value xml:lang="ro">Profit</value>
@@ -1494,6 +1583,7 @@
         <value xml:lang="hi-IN">बिक्री, जनरल, और प्रशासनिक व्यय</value>
         <value xml:lang="it">Spese Commerciali, Generali, e Amministrative</value>
         <value xml:lang="ja">販売、一般、および管理費用</value>
+        <value xml:lang="ko">판매비와관리비</value>
         <value xml:lang="nl">Algemene kosten</value>
         <value xml:lang="pt">Vendas, Gerais e Despesas Administrativas</value>
         <value xml:lang="ro">Cheltuieli de Vanzare, Generale, si  Administrative</value>
@@ -1511,6 +1601,7 @@
         <value xml:lang="hi-IN">देय लेखा</value>
         <value xml:lang="it">Conto debiti</value>
         <value xml:lang="ja">買掛金</value>
+        <value xml:lang="ko">매입채무</value>
         <value xml:lang="nl">Crediteuren</value>
         <value xml:lang="pt">Contas a Pagar</value>
         <value xml:lang="ro">Conturi Plati</value>
@@ -1528,6 +1619,7 @@
         <value xml:lang="hi-IN">प्राप्य लेखा</value>
         <value xml:lang="it">Conto crediti</value>
         <value xml:lang="ja">売掛金</value>
+        <value xml:lang="ko">매출채권</value>
         <value xml:lang="nl">Debiteuren</value>
         <value xml:lang="pt">Contas a Receber</value>
         <value xml:lang="ro">Credite pe termen scurt</value>
@@ -1544,6 +1636,7 @@
         <value xml:lang="hi-IN">देय लेखा राइट ऑफ</value>
         <value xml:lang="it">Conti debiti ammortizzati</value>
         <value xml:lang="ja">買掛金償却</value>
+        <value xml:lang="ko">매입채무 상각</value>
         <value xml:lang="nl">Afboeking Crediteuren</value>
         <value xml:lang="pt">Baixas do Contas a pagar</value>
         <value xml:lang="vi">Chốt sổ Tài khoản Phải Nhận</value>
@@ -1557,6 +1650,7 @@
         <value xml:lang="hi-IN">प्राप्य लेखा राइट ऑफ</value>
         <value xml:lang="it">Conto crediti ammortizzati</value>
         <value xml:lang="ja">売掛金償却</value>
+        <value xml:lang="ko">매출채권 상각</value>
         <value xml:lang="nl">Afboeking Debiteuren</value>
         <value xml:lang="pt">Baixas do Contas a Receber</value>
         <value xml:lang="vi">Chốt sổ Tài khoản khả Trả</value>
@@ -1571,6 +1665,7 @@
         <value xml:lang="hi-IN">शेष</value>
         <value xml:lang="it">Bilancio</value>
         <value xml:lang="ja">残高</value>
+        <value xml:lang="ko">잔액</value>
         <value xml:lang="nl">Saldo</value>
         <value xml:lang="pt">Balanço</value>
         <value xml:lang="ro">Balanta</value>
@@ -1588,6 +1683,7 @@
         <value xml:lang="hi-IN">बैंक समाधान</value>
         <value xml:lang="it">Estratto Conto Bancario</value>
         <value xml:lang="ja">銀行決済</value>
+        <value xml:lang="ko">은행 결제</value>
         <value xml:lang="nl">Bankschikking</value>
         <value xml:lang="pt">Banco Liquidante</value>
         <value xml:lang="ro">Extract de Cont Bancar</value>
@@ -1604,6 +1700,7 @@
         <value xml:lang="fr">Coût des marchandises vendues</value>
         <value xml:lang="hi-IN">बेचे हुए माल का मूल्य</value>
         <value xml:lang="it">Costo delle Merci Vendute </value>
+        <value xml:lang="ko">매출원가</value>
         <value xml:lang="nl">Kostprijs Verkopen</value>
         <value xml:lang="ja">商品販売原価</value>
         <value xml:lang="pt">Custo dos Produtos Vendidos</value>
@@ -1622,6 +1719,7 @@
         <value xml:lang="hi-IN">COGS - औसत मूल्य समायोजन(Adjustment)</value>
         <value xml:lang="it">COGS - Costo Medio Aggiustamento</value>
         <value xml:lang="ja">COGS - 平均原価調整</value>
+        <value xml:lang="ko">COGS - 평균원가 조정</value>
         <value xml:lang="nl">COGS - Aanpassing gemiddelde kosten</value>
         <value xml:lang="pt">CPV - Ajuste de Custo Médio</value>
         <value xml:lang="ro">COGS - Cost Mediu Actualizat</value>
@@ -1639,6 +1737,7 @@
         <value xml:lang="hi-IN">देय दलाली</value>
         <value xml:lang="it">Provvigioni a debito</value>
         <value xml:lang="ja">委託費用</value>
+        <value xml:lang="ko">미지급수수료</value>
         <value xml:lang="nl">Verschuldigde commissie</value>
         <value xml:lang="pt">Comissões a Pagar</value>
         <value xml:lang="vi">Thanh toán hoa hồng</value>
@@ -1652,6 +1751,7 @@
         <value xml:lang="hi-IN">देय दलाली राइट ऑफ</value>
         <value xml:lang="it">Provvigioni a credito</value>
         <value xml:lang="ja">委託費用償却</value>
+        <value xml:lang="ko">미지급수수료 상각</value>
         <value xml:lang="nl">Afboeking commissie</value>
         <value xml:lang="pt">Baixas do Contas a pagar comissões</value>
         <value xml:lang="vi">Chốt sổ Thanh toán hoa hồng</value>
@@ -1666,6 +1766,7 @@
         <value xml:lang="hi-IN">दलाली व्यय</value>
         <value xml:lang="it">Provvigioni sulle spese</value>
         <value xml:lang="ja">委託支払</value>
+        <value xml:lang="ko">수수료 비용</value>
         <value xml:lang="nl">Kosten commissie</value>
         <value xml:lang="pt">Despesas de Comissão</value>
         <value xml:lang="vi">Chi tiêu hoa hồng</value>
@@ -1680,6 +1781,7 @@
         <value xml:lang="hi-IN">क्रेडिट कार्ड</value>
         <value xml:lang="it">Carta di Credito</value>
         <value xml:lang="ja">クレジットカード</value>
+        <value xml:lang="ko">신용카드</value>
         <value xml:lang="nl">Kredietkaart</value>
         <value xml:lang="pt">Cartão de Crédito</value>
         <value xml:lang="ro">Carte de Credit</value>
@@ -1697,6 +1799,7 @@
         <value xml:lang="hi-IN">वर्तमान परिसंपत्ति</value>
         <value xml:lang="it">Bene Attuale</value>
         <value xml:lang="ja">流動資産</value>
+        <value xml:lang="ko">유동자산</value>
         <value xml:lang="nl">Vlottende activa</value>
         <value xml:lang="pt">Ativo circulante</value>
         <value xml:lang="ro">Mijloc Curent</value>
@@ -1714,6 +1817,7 @@
         <value xml:lang="hi-IN">चालू दायित्व</value>
         <value xml:lang="it">Responsabilità Attuale</value>
         <value xml:lang="ja">流動負債</value>
+        <value xml:lang="ko">유동부채</value>
         <value xml:lang="nl">Vlottende passiva</value>
         <value xml:lang="pt">Passivo Circulante</value>
         <value xml:lang="ro">Responsabilitate Actuala</value>
@@ -1731,6 +1835,7 @@
         <value xml:lang="hi-IN">ग्राहक</value>
         <value xml:lang="it">Cliente</value>
         <value xml:lang="ja">顧客</value>
+        <value xml:lang="ko">고객</value>
         <value xml:lang="nl">Klant</value>
         <value xml:lang="pt">Cliente</value>
         <value xml:lang="ro">Client</value>
@@ -1748,6 +1853,7 @@
         <value xml:lang="hi-IN">ग्राहक क्रेडिट्स</value>
         <value xml:lang="it">Crediti Cliente</value>
         <value xml:lang="ja">顧客信用</value>
+        <value xml:lang="ko">고객 대변</value>
         <value xml:lang="nl">Krediet klant</value>
         <value xml:lang="pt">Créditos de Clientes</value>
         <value xml:lang="ro">Credite Clienti</value>
@@ -1765,6 +1871,7 @@
         <value xml:lang="hi-IN">ग्राहक के जमा</value>
         <value xml:lang="it">Depositi Cliente</value>
         <value xml:lang="ja">顧客前払金</value>
+        <value xml:lang="ko">고객 선수금</value>
         <value xml:lang="nl">Stortingen klant</value>
         <value xml:lang="pt">Depósitos de Clientes</value>
         <value xml:lang="ro">Deposite Clienti</value>
@@ -1782,6 +1889,7 @@
         <value xml:lang="hi-IN">ग्राहक उपहार प्रमाणपत्र(Gift Certificate) शेष</value>
         <value xml:lang="it">Bilanci Certificato Omaggio Cliente</value>
         <value xml:lang="ja">顧客ギフトカード残高</value>
+        <value xml:lang="ko">고객 상품권 잔액</value>
         <value xml:lang="pt">Saldo do cartão de presente do cliente</value>
         <value xml:lang="ro">Balante Certificat Omagiu Client</value>
         <value xml:lang="ru">Балансы подарочных сертификатов заказчиков</value>
@@ -1798,6 +1906,7 @@
         <value xml:lang="hi-IN">छूट</value>
         <value xml:lang="it">Sconti</value>
         <value xml:lang="ja">割引</value>
+        <value xml:lang="ko">할인</value>
         <value xml:lang="nl">Kortingen</value>
         <value xml:lang="pt">Descontos</value>
         <value xml:lang="ro">Reduceri de pret</value>
@@ -1814,6 +1923,7 @@
         <value xml:lang="fr">Frais</value>
         <value xml:lang="hi-IN">व्यय</value>
         <value xml:lang="it">Spese</value>
+        <value xml:lang="ko">비용</value>
         <value xml:lang="nl">Kosten</value>
         <value xml:lang="ja">支払</value>
         <value xml:lang="pt">Despesa</value>
@@ -1828,6 +1938,7 @@
         <value xml:lang="fr">Actifs immobilisés</value>
         <value xml:lang="hi-IN">अचल संपत्ति</value>
         <value xml:lang="it">Cespite</value>
+        <value xml:lang="ko">고정자산</value>
         <value xml:lang="nl">Vaste Activa</value>
         <value xml:lang="ja">固定資産</value>
         <value xml:lang="pt">Ativo Fixo</value>
@@ -1845,6 +1956,7 @@
         <value xml:lang="fr">Maintenance des immobilisations</value>
         <value xml:lang="hi-IN">अचल संपत्ति रखरखाव</value>
         <value xml:lang="it">Manutenzione cespiti</value>
+        <value xml:lang="ko">고정자산 유지보수</value>
         <value xml:lang="nl">Onderhoud vaste activa</value>
         <value xml:lang="ja">固定資産維持</value>
         <value xml:lang="pt">Manutenção de Ativos Fixos</value>
@@ -1859,6 +1971,7 @@
         <value xml:lang="hi-IN">विदेशी मुद्रा लाभ</value>
         <value xml:lang="it">Profitti da cambio di valuta</value>
         <value xml:lang="ja">為替差益</value>
+        <value xml:lang="ko">외환차익</value>
         <value xml:lang="pt">Lucro com Variação Cambial</value>
         <value xml:lang="vi">Lợi nhuận quy đồi ngoại tệ</value>
         <value xml:lang="zh">外汇交易盈利</value>
@@ -1871,6 +1984,7 @@
         <value xml:lang="hi-IN">विदेशी मुद्रा लाभ/घाटाः</value>
         <value xml:lang="it">Profitti/perdite da cambio di valuta</value>
         <value xml:lang="ja">為替差益/差損</value>
+        <value xml:lang="ko">외환차손익</value>
         <value xml:lang="pt">Ganho/Perda com Variação Cambial</value>
         <value xml:lang="vi">Lợi nhuận/Thiệt hại quy đồi ngoại tệ</value>
         <value xml:lang="zh">外汇交易盈利/损失</value>
@@ -1883,6 +1997,7 @@
         <value xml:lang="hi-IN">विदेशी मुद्रा घाटाः</value>
         <value xml:lang="it">Perdite da cambio di valuta</value>
         <value xml:lang="ja">為替差損</value>
+        <value xml:lang="ko">외환차손</value>
         <value xml:lang="pt">Perda com Variação Cambial</value>
         <value xml:lang="vi">Thiệt hại quy đồi ngoại tệ</value>
         <value xml:lang="zh">外汇交易损失</value>
@@ -1896,6 +2011,7 @@
         <value xml:lang="hi-IN">आय</value>
         <value xml:lang="it">Reddito</value>
         <value xml:lang="ja">収入</value>
+        <value xml:lang="ko">수익</value>
         <value xml:lang="nl">Inkomsten</value>
         <value xml:lang="pt">Renda</value>
         <value xml:lang="vi">Thu nhập</value>
@@ -1909,6 +2025,7 @@
         <value xml:lang="hi-IN">ब्याज आय</value>
         <value xml:lang="it">Reddito da interessi</value>
         <value xml:lang="ja">受取利息</value>
+        <value xml:lang="ko">이자수익</value>
         <value xml:lang="nl">Inkomsten uit rente</value>
         <value xml:lang="pt">Receita de Juros</value>
         <value xml:lang="vi">Thu nhập thường xuyên</value>
@@ -1922,6 +2039,7 @@
         <value xml:lang="hi-IN">ब्याज आय प्राप्तियों</value>
         <value xml:lang="it">Reddito da interessi a credito</value>
         <value xml:lang="ja">未収利息</value>
+        <value xml:lang="ko">미수이자</value>
         <value xml:lang="nl">Te ontvangen rente</value>
         <value xml:lang="pt">Juros a receber</value>
         <value xml:lang="vi">Phải Nhận</value>
@@ -1935,6 +2053,7 @@
         <value xml:lang="hi-IN">ब्याज आय राइट ऑफ</value>
         <value xml:lang="it">Reddito da interessi a debito</value>
         <value xml:lang="ja">受取利息償却</value>
+        <value xml:lang="ko">이자수익 상각</value>
         <value xml:lang="nl">Afboeking rente</value>
         <value xml:lang="pt">Baixa nos juros a juros</value>
         <value xml:lang="vi">Chốt sổ</value>
@@ -1949,6 +2068,7 @@
         <value xml:lang="hi-IN">वस्तुसूची(Inventory)</value>
         <value xml:lang="it">Inventario</value>
         <value xml:lang="ja">在庫</value>
+        <value xml:lang="ko">재고</value>
         <value xml:lang="nl">Voorraad</value>
         <value xml:lang="pt">Inventário</value>
         <value xml:lang="ro">Inventar</value>
@@ -1966,6 +2086,7 @@
         <value xml:lang="hi-IN">वस्तुसूची स्थानांतरित से देय</value>
         <value xml:lang="it">Pagabile dai Trasferimento di Inventario In</value>
         <value xml:lang="ja">仕入債務</value>
+        <value xml:lang="ko">이동입고 미지급금</value>
         <value xml:lang="nl">Te betalen inzake ontvangen goederen</value>
         <value xml:lang="pt">Devidos a partir do inventário transferido</value>
         <value xml:lang="ro">Platibil prin Transfer de Inventar  Intern</value>
@@ -1983,6 +2104,7 @@
         <value xml:lang="hi-IN">वस्तुसूची स्थानांतरित से प्राप्य</value>
         <value xml:lang="it">Ricevibile dai Trasferimento di Inventario Out</value>
         <value xml:lang="ja">納品債権</value>
+        <value xml:lang="ko">이동출고 미수금</value>
         <value xml:lang="nl">Te ontvangen inzake verzonden goederen</value>
         <value xml:lang="pt">Recebíveis pelo Inventário transferido</value>
         <value xml:lang="ro">Primibil prin Trasfer de Inventar Extern</value>
@@ -2000,6 +2122,7 @@
         <value xml:lang="hi-IN">औसत मूल्य से समायोजन वस्तुसूची</value>
         <value xml:lang="it">Inventario Aggiustamenti dai Costi Medi</value>
         <value xml:lang="ja">平均原価から在庫調整</value>
+        <value xml:lang="ko">평균원가 재고 조정</value>
         <value xml:lang="nl">Voorraad aanpassing inzake Gemiddelde Kosten</value>
         <value xml:lang="pt">Inventário de Ajustes de Custo Médio</value>
         <value xml:lang="ro">Inventarul Costurilor Medii Actualizate</value>
@@ -2016,6 +2139,7 @@
         <value xml:lang="hi-IN">वस्तुसूची मद मूल्य समायोजन</value>
         <value xml:lang="it">Aggiustamento valore riga inventario</value>
         <value xml:lang="ja">在庫金額調整</value>
+        <value xml:lang="ko">재고 항목 평가 조정</value>
         <value xml:lang="nl">Aanpassing Voorraad regel</value>
         <value xml:lang="pt">Ajuste do valor do item de inventário</value>
         <value xml:lang="vi">Giá trị điều chỉnh hạng mục kho</value>
@@ -2030,6 +2154,7 @@
         <value xml:lang="hi-IN">वस्तुसूची बदलें</value>
         <value xml:lang="it">Cambio Inventario</value>
         <value xml:lang="ja">在庫変動</value>
+        <value xml:lang="ko">재고 증감</value>
         <value xml:lang="nl">Verandering voorraad</value>
         <value xml:lang="pt">Alteração de inventário</value>
         <value xml:lang="ro">Schimb de Inventar</value>
@@ -2047,6 +2172,7 @@
         <value xml:lang="hi-IN">दीर्घकालिक दायित्व</value>
         <value xml:lang="it">Responsabilità  Lungo Termine</value>
         <value xml:lang="ja">長期負債</value>
+        <value xml:lang="ko">장기부채</value>
         <value xml:lang="nl">Langlopende schulden</value>
         <value xml:lang="pt">Passivo de longo prazo</value>
         <value xml:lang="ro">Responsabilitate  pe Termen Lung</value>
@@ -2064,6 +2190,7 @@
         <value xml:lang="hi-IN">व्यापारी खाता समाधान</value>
         <value xml:lang="it">Estratto Conto Commerciante</value>
         <value xml:lang="ja">マーチャントアカウント決済</value>
+        <value xml:lang="ko">가맹점 계정 정산</value>
         <value xml:lang="pt">Conta de Liquidação do comerciante</value>
         <value xml:lang="ro">Extract de Cont Comercial</value>
         <value xml:lang="ru">Торговые счета</value>
@@ -2080,6 +2207,7 @@
         <value xml:lang="hi-IN">संचालन व्यय</value>
         <value xml:lang="it">Spese Operative</value>
         <value xml:lang="ja">営業費用</value>
+        <value xml:lang="ko">영업비용</value>
         <value xml:lang="nl">Operationele kosten</value>
         <value xml:lang="pt">Despesa Operacional</value>
         <value xml:lang="ro">Cheltuieli Operative</value>
@@ -2097,6 +2225,7 @@
         <value xml:lang="hi-IN">अन्य परिसंपत्ति</value>
         <value xml:lang="it">Altro Cespite</value>
         <value xml:lang="ja">その他資産</value>
+        <value xml:lang="ko">기타자산</value>
         <value xml:lang="nl">Overige activa</value>
         <value xml:lang="pt">Outro Ativo</value>
         <value xml:lang="ro">Alt Mijloc</value>
@@ -2114,6 +2243,7 @@
         <value xml:lang="hi-IN">अन्य व्यय</value>
         <value xml:lang="it">Altre Spese</value>
         <value xml:lang="ja">その他支払</value>
+        <value xml:lang="ko">기타비용</value>
         <value xml:lang="nl">Overige kosten</value>
         <value xml:lang="pt">Outra despesa</value>
         <value xml:lang="ro">Alte Cheltuieli</value>
@@ -2131,6 +2261,7 @@
         <value xml:lang="hi-IN">अन्य आय</value>
         <value xml:lang="it">Altri redditi</value>
         <value xml:lang="ja">その他収入</value>
+        <value xml:lang="ko">기타수익</value>
         <value xml:lang="nl">Overige opbrengsten</value>
         <value xml:lang="pt">Outras Receitas</value>
         <value xml:lang="vi">Thu nhập khác</value>
@@ -2145,6 +2276,7 @@
         <value xml:lang="hi-IN">स्वामी की इक्विटी</value>
         <value xml:lang="it">Azioni Proprietarie</value>
         <value xml:lang="ja">所有者利益</value>
+        <value xml:lang="ko">자본금</value>
         <value xml:lang="nl">Eigen vermogen</value>
         <value xml:lang="pt">Patrimônio Líquido</value>
         <value xml:lang="ro">Actiuni Proprietarie</value>
@@ -2162,6 +2294,7 @@
         <value xml:lang="hi-IN">प्रीपेड खर्च</value>
         <value xml:lang="it">Spese Prepagate</value>
         <value xml:lang="ja">前払費用</value>
+        <value xml:lang="ko">선급비용</value>
         <value xml:lang="nl">Vooruitbet. kosten</value>
         <value xml:lang="pt">Despesas Antecipadas</value>
         <value xml:lang="ro">Cheltuieli Anticipate</value>
@@ -2179,6 +2312,7 @@
         <value xml:lang="hi-IN">उत्पाद</value>
         <value xml:lang="it">Prodotto</value>
         <value xml:lang="ja">商品</value>
+        <value xml:lang="ko">품목</value>
         <value xml:lang="nl">Product</value>
         <value xml:lang="pt">Produto</value>
         <value xml:lang="ro">Produs</value>
@@ -2196,6 +2330,7 @@
         <value xml:lang="hi-IN">लाभ घाटाः</value>
         <value xml:lang="it">Perdita Profitto</value>
         <value xml:lang="ja">損益</value>
+        <value xml:lang="ko">손익</value>
         <value xml:lang="nl">Winst en Verlies</value>
         <value xml:lang="pt">Perda sobre lucros</value>
         <value xml:lang="ro">Pierdere Profit</value>
@@ -2213,6 +2348,7 @@
         <value xml:lang="hi-IN">क्रय</value>
         <value xml:lang="it">Acquisto</value>
         <value xml:lang="ja">購入</value>
+        <value xml:lang="ko">매입</value>
         <value xml:lang="nl">Inkopen</value>
         <value xml:lang="pt">Compra</value>
         <value xml:lang="ro">Cumparari</value>
@@ -2230,6 +2366,7 @@
         <value xml:lang="hi-IN">खरीद मूल्य विचरण</value>
         <value xml:lang="it">Varianza Prezzo Acquisto</value>
         <value xml:lang="ja">購入価格不一致</value>
+        <value xml:lang="ko">매입가격차이</value>
         <value xml:lang="nl">Prijsafwijking inkopen</value>
         <value xml:lang="pt">Variação do preço de compra</value>
         <value xml:lang="ro">Variante Pret Cumparare </value>
@@ -2247,6 +2384,7 @@
         <value xml:lang="hi-IN">कच्चे माल की वस्तुसूची(Inventory)</value>
         <value xml:lang="it">Inventario Materie Prime</value>
         <value xml:lang="ja">原材料在庫</value>
+        <value xml:lang="ko">원자재 재고</value>
         <value xml:lang="nl">Voorraad grondstoffen</value>
         <value xml:lang="pt">Inventário de Matérias-Primas</value>
         <value xml:lang="ro">Inventarul Materiilor Prime</value>
@@ -2264,6 +2402,7 @@
         <value xml:lang="hi-IN">प्रतिधारित कमाई</value>
         <value xml:lang="it">Guadagni Mantenuti</value>
         <value xml:lang="ja">留保利益</value>
+        <value xml:lang="ko">이익잉여금</value>
         <value xml:lang="nl">Ingehouden winst</value>
         <value xml:lang="pt">Lucros Retidos</value>
         <value xml:lang="ro">Beneficii Mentinute</value>
@@ -2281,6 +2420,7 @@
         <value xml:lang="hi-IN">बिक्री</value>
         <value xml:lang="it">Vendita</value>
         <value xml:lang="ja">販売</value>
+        <value xml:lang="ko">매출</value>
         <value xml:lang="nl">Verkopen</value>
         <value xml:lang="pt">Vendas</value>
         <value xml:lang="ro">Vanzare</value>
@@ -2298,6 +2438,7 @@
         <value xml:lang="hi-IN">ग्राहक रिटर्न</value>
         <value xml:lang="it">Resi Cliente</value>
         <value xml:lang="ja">顧客返品</value>
+        <value xml:lang="ko">고객 반품</value>
         <value xml:lang="nl">Retouren klant</value>
         <value xml:lang="pt">Devoluções do Cliente</value>
         <value xml:lang="ro">Returnari Clienti</value>
@@ -2315,6 +2456,7 @@
         <value xml:lang="hi-IN">प्रदायक</value>
         <value xml:lang="it">Fornitore</value>
         <value xml:lang="ja">サプライヤ</value>
+        <value xml:lang="ko">공급업체</value>
         <value xml:lang="nl">Leverancier</value>
         <value xml:lang="pt">Fornecedor</value>
         <value xml:lang="ro">Furnizor</value>
@@ -2332,6 +2474,7 @@
         <value xml:lang="hi-IN">टैक्स</value>
         <value xml:lang="it">Tassa</value>
         <value xml:lang="ja">税</value>
+        <value xml:lang="ko">세금</value>
         <value xml:lang="nl">Belastingen</value>
         <value xml:lang="pt">Imposto</value>
         <value xml:lang="ro">Taxa</value>
@@ -2348,6 +2491,7 @@
         <value xml:lang="hi-IN">गैर जमा रसीदे</value>
         <value xml:lang="it">Ricevute non depositate</value>
         <value xml:lang="ja">手元領収書</value>
+        <value xml:lang="ko">미예치 입금</value>
         <value xml:lang="nl">Niet gestorte ontvangsten (geld)</value>
         <value xml:lang="pt">Recibos não depositados</value>
         <value xml:lang="vi">Khoản Thu (AR) khoản chưa gửi</value>
@@ -2362,6 +2506,7 @@
         <value xml:lang="hi-IN">गैरचालान शिपमेंट रसीदे</value>
         <value xml:lang="it">Spedizioni Ricevute Non Fatturate</value>
         <value xml:lang="ja">未請求発送領収書</value>
+        <value xml:lang="ko">미송장 출하 입고</value>
         <value xml:lang="nl">Ontvangst voorraad - niet gefakt.</value>
         <value xml:lang="pt">Recibos de envios sem fatura</value>
         <value xml:lang="ro">Chitante Expedieri NeFacturate</value>
@@ -2378,6 +2523,7 @@
         <value xml:lang="fr">En-cours de production</value>
         <value xml:lang="hi-IN">वस्तुसूची(Inventory) में कार्य प्रगति पर</value>
         <value xml:lang="it">Inventario WIP</value>
+        <value xml:lang="ko">재공품 재고</value>
         <value xml:lang="nl">Voorraad werk in uitvoering</value>
         <value xml:lang="ja">仕掛品在庫</value>
         <value xml:lang="pt">Inventário em curso</value>
@@ -2395,6 +2541,7 @@
         <value xml:lang="hi-IN">राइट ऑफ</value>
         <value xml:lang="it">Perdite</value>
         <value xml:lang="ja">償却</value>
+        <value xml:lang="ko">대손상각</value>
         <value xml:lang="nl">Afschrijving</value>
         <value xml:lang="pt">Dar baixa</value>
         <value xml:lang="vi">Chốt sổ</value>
@@ -2409,6 +2556,7 @@
         <value xml:lang="hi-IN">वास्तविक</value>
         <value xml:lang="it">Attuale</value>
         <value xml:lang="ja">実績</value>
+        <value xml:lang="ko">실적</value>
         <value xml:lang="nl">Werkelijk</value>
         <value xml:lang="pt">Real</value>
         <value xml:lang="ro">Actual</value>
@@ -2426,6 +2574,7 @@
         <value xml:lang="hi-IN">बजट</value>
         <value xml:lang="it">Bilancio Preventivo</value>
         <value xml:lang="ja">予算</value>
+        <value xml:lang="ko">예산</value>
         <value xml:lang="nl">Budget</value>
         <value xml:lang="pt">Orçamento</value>
         <value xml:lang="ro">Bilant Preventiv</value>
@@ -2443,6 +2592,7 @@
         <value xml:lang="hi-IN">पूर्वानुमान</value>
         <value xml:lang="it">Previsione</value>
         <value xml:lang="ja">予測</value>
+        <value xml:lang="ko">예측</value>
         <value xml:lang="nl">Prognose</value>
         <value xml:lang="pt">Previsão</value>
         <value xml:lang="ro">Previziuni</value>
@@ -2460,6 +2610,7 @@
         <value xml:lang="hi-IN">योजना</value>
         <value xml:lang="it">Piano</value>
         <value xml:lang="ja">計画</value>
+        <value xml:lang="ko">계획</value>
         <value xml:lang="nl">Planning</value>
         <value xml:lang="pt">Plano</value>
         <value xml:lang="ro">Plan</value>
@@ -2477,6 +2628,7 @@
         <value xml:lang="hi-IN">परिदृश्य</value>
         <value xml:lang="it">Scenario</value>
         <value xml:lang="ja">シナリオ</value>
+        <value xml:lang="ko">시나리오</value>
         <value xml:lang="nl">Scenario</value>
         <value xml:lang="pt">Cenário</value>
         <value xml:lang="ro">Scenariu</value>
@@ -2494,6 +2646,7 @@
         <value xml:lang="hi-IN">वितरित सामग्री</value>
         <value xml:lang="it">Beni Consegnabili</value>
         <value xml:lang="ja">配送済商品</value>
+        <value xml:lang="ko">납품 완료 품목</value>
         <value xml:lang="nl">Geleverde goederen</value>
         <value xml:lang="pt">Mercadorias entregues</value>
         <value xml:lang="ro">Bunuri Livrabile</value>
@@ -2511,6 +2664,7 @@
         <value xml:lang="hi-IN">संपूर्ण माल</value>
         <value xml:lang="it">Beni Finiti</value>
         <value xml:lang="ja">完成品</value>
+        <value xml:lang="ko">완제품</value>
         <value xml:lang="nl">Gereed product</value>
         <value xml:lang="pt">Produtos Acabados</value>
         <value xml:lang="ro">Bunuri Finite</value>
@@ -2528,6 +2682,7 @@
         <value xml:lang="hi-IN">परिश्रम</value>
         <value xml:lang="it">Manodopera</value>
         <value xml:lang="ja">債務</value>
+        <value xml:lang="ko">노무</value>
         <value xml:lang="nl">Arbeid</value>
         <value xml:lang="pt">Trabalho</value>
         <value xml:lang="ro">Manopera</value>
@@ -2545,6 +2700,7 @@
         <value xml:lang="hi-IN">धन</value>
         <value xml:lang="it">Soldi</value>
         <value xml:lang="ja">資金</value>
+        <value xml:lang="ko">자금</value>
         <value xml:lang="nl">Geld</value>
         <value xml:lang="pt">Dinheiro</value>
         <value xml:lang="ro">Bani</value>
@@ -2562,6 +2718,7 @@
         <value xml:lang="hi-IN">कच्चे माल</value>
         <value xml:lang="it">Materie Prime</value>
         <value xml:lang="ja">原材料</value>
+        <value xml:lang="ko">원자재</value>
         <value xml:lang="nl">Grondstoffen</value>
         <value xml:lang="pt">Matérias-primas</value>
         <value xml:lang="ro">Materii Prime</value>
@@ -2579,6 +2736,7 @@
         <value xml:lang="hi-IN">सेवाएँ</value>
         <value xml:lang="it">Servizi</value>
         <value xml:lang="ja">サービス</value>
+        <value xml:lang="ko">서비스</value>
         <value xml:lang="nl">Diensten</value>
         <value xml:lang="pt">Serviços</value>
         <value xml:lang="ro">Servicii</value>
@@ -2596,6 +2754,7 @@
         <value xml:lang="hi-IN">दलाली चालान समायोजन</value>
         <value xml:lang="it">Aggiustamenti fattura provvigioni</value>
         <value xml:lang="ja">委託手数料請求調整</value>
+        <value xml:lang="ko">수수료 송장 조정</value>
         <value xml:lang="nl">Aanpassing commissie-factuur</value>
         <value xml:lang="pt">Ajuste de fatura de comissão</value>
         <value xml:lang="vi">Điều chỉnh hoa hồng hóa đơn</value>
@@ -2610,6 +2769,7 @@
         <value xml:lang="hi-IN">चालान मद समायोजन</value>
         <value xml:lang="it">Fattura Riga Aggiustamento</value>
         <value xml:lang="ja">請求 アイテム調整</value>
+        <value xml:lang="ko">송장 항목 조정(매출)</value>
         <value xml:lang="nl">Aanpassing factuurregel</value>
         <value xml:lang="pt">Ajuste de Item de fatura</value>
         <value xml:lang="ro">Factura Linie Actualizare</value>
@@ -2627,6 +2787,7 @@
         <value xml:lang="hi-IN">दलाली चालान लाइन आइटम</value>
         <value xml:lang="it">Riga fattura provvigioni</value>
         <value xml:lang="ja">委託手数料請求行アイテム</value>
+        <value xml:lang="ko">수수료 송장 항목</value>
         <value xml:lang="nl">Commissie-factuur regel</value>
         <value xml:lang="pt">Comissão do item de linha da fatura</value>
         <value xml:lang="vi">Hạng mục hoa hồng hóa đơn</value>
@@ -2641,6 +2802,7 @@
         <value xml:lang="hi-IN">रिटर्न अडिशनल फ़ीचर</value>
         <value xml:lang="it">Reso Caratteristica Addizionale</value>
         <value xml:lang="ja">返品 追加機能</value>
+        <value xml:lang="ko">반품 추가 특성</value>
         <value xml:lang="nl">Retouren extra feature</value>
         <value xml:lang="pt">Característica adicional de retorno</value>
         <value xml:lang="ro">Returnari Caracteristici Aditionale</value>
@@ -2658,6 +2820,7 @@
         <value xml:lang="hi-IN">रिटर्न डिस्काउंट</value>
         <value xml:lang="it">Reso Sconto</value>
         <value xml:lang="ja">返品 割引</value>
+        <value xml:lang="ko">반품 할인</value>
         <value xml:lang="nl">Retouren kortingen</value>
         <value xml:lang="pt">Desconto de retorno</value>
         <value xml:lang="ro">Returnare Reducere</value>
@@ -2674,6 +2837,7 @@
         <value xml:lang="hi-IN">रिटर्न डिजिटल सामग्री मद </value>
         <value xml:lang="it">Reso Riga Bene Digitale</value>
         <value xml:lang="ja">返品 デジタル商品アイテム</value>
+        <value xml:lang="ko">반품 디지털 상품 항목</value>
         <value xml:lang="nl">Retouren Digitaal Product</value>
         <value xml:lang="pt">Devolver item digital</value>
         <value xml:lang="ro">Returnare Linie Bun Digital</value>
@@ -2691,6 +2855,7 @@
         <value xml:lang="hi-IN">रिटर्न संपूर्ण/डिजिटल सामग्री मद </value>
         <value xml:lang="it">Reso Riga Bene Finito/Digitale</value>
         <value xml:lang="ja">返品 完成品/デジタル商品アイテム</value>
+        <value xml:lang="ko">반품 완제품/디지털 상품 항목</value>
         <value xml:lang="nl">Retouren Gereed/Digitaal Product</value>
         <value xml:lang="pt">Devolução de Item acabado/Digital</value>
         <value xml:lang="ro">Returnare Linie Bun Finit/Digital</value>
@@ -2703,6 +2868,7 @@
     <property key="InvoiceItemType.description.CRT_RPROD_ITEM">
         <value xml:lang="de">Retoure Rohmaterial</value>
         <value xml:lang="en">Return Raw Material Good Item</value>
+        <value xml:lang="ko">반품 원자재 품목 항목</value>
         <value xml:lang="zh">退货的原料商品明细</value>
     </property>
     <property key="InvoiceItemType.description.CRT_FEE_ADJ">
@@ -2713,6 +2879,7 @@
         <value xml:lang="hi-IN">रिटर्न शुल्क</value>
         <value xml:lang="it">Reso Onorario</value>
         <value xml:lang="ja">返品 手数料</value>
+        <value xml:lang="ko">반품 수수료</value>
         <value xml:lang="nl">VerkoopRetour - Bedrag</value>
         <value xml:lang="pt">Taxa de devolução</value>
         <value xml:lang="ro">Returnare Onorariu</value>
@@ -2730,6 +2897,7 @@
         <value xml:lang="hi-IN">रिटर्न संपूर्ण माल मद</value>
         <value xml:lang="it">Reso Riga Bene Finito</value>
         <value xml:lang="ja">返品 完成品アイテム</value>
+        <value xml:lang="ko">반품 완제품 항목</value>
         <value xml:lang="nl">VerkoopRetour - Gereed product</value>
         <value xml:lang="pt">Devolução de item acabado</value>
         <value xml:lang="ro">Returnare Linie Bun Finit</value>
@@ -2747,6 +2915,7 @@
         <value xml:lang="hi-IN">रिटर्न मैनुअल समायोजन</value>
         <value xml:lang="it">Reso Aggiustamento Manuale</value>
         <value xml:lang="ja">返品 手動調整</value>
+        <value xml:lang="ko">반품 수동 조정</value>
         <value xml:lang="nl">VerkoopRetour - Handm. aanpassing</value>
         <value xml:lang="pt">Ajuste manual de devolução</value>
         <value xml:lang="ro">Returnare Actualizare Manuaala</value>
@@ -2764,6 +2933,7 @@
         <value xml:lang="hi-IN">रिटर्न विविध प्रभार</value>
         <value xml:lang="it">Reso Commissioni Varie</value>
         <value xml:lang="ja">返品 その他手数料</value>
+        <value xml:lang="ko">반품 기타 비용</value>
         <value xml:lang="nl">VerkoopRetour - Overige kosten</value>
         <value xml:lang="pt">Devolver Encargos Diversos</value>
         <value xml:lang="ro">Returnare Comisioane Varii</value>
@@ -2781,6 +2951,7 @@
         <value xml:lang="hi-IN">रिटर्न विपणन पैकेज समायोजन</value>
         <value xml:lang="it">Reso Aggiustamento Pacco Vendita</value>
         <value xml:lang="ja">返品 販売パッケージ調整</value>
+        <value xml:lang="ko">반품 마케팅 패키지 조정</value>
         <value xml:lang="nl">VerkoopRetour - Marketing Pakket</value>
         <value xml:lang="pt">Ajustes de devolução de pacote de marketing</value>
         <value xml:lang="ro">Returnare Actualizare Colet Vanzare</value>
@@ -2798,6 +2969,7 @@
         <value xml:lang="hi-IN">रिटर्न उत्पाद फ़ीचर मद</value>
         <value xml:lang="it">Reso Riga Prodotto-Caratteristica</value>
         <value xml:lang="ja">返品 製品機能アイテム</value>
+        <value xml:lang="ko">반품 품목 특성 항목</value>
         <value xml:lang="nl">VerkoopRetour - Product-feature item</value>
         <value xml:lang="pt">Devolver item de produto-função</value>
         <value xml:lang="ro">Returnare Linie Produs-Caracteristica</value>
@@ -2815,6 +2987,7 @@
         <value xml:lang="hi-IN">रिटर्न उत्पाद मद</value>
         <value xml:lang="it">Reso Riga Prodotto</value>
         <value xml:lang="ja">返品 製品アイテム</value>
+        <value xml:lang="ko">반품 품목 항목</value>
         <value xml:lang="nl">VerkoopRetour - Product</value>
         <value xml:lang="pt">Devolver produto</value>
         <value xml:lang="ro">Returnare Linie Produs</value>
@@ -2832,6 +3005,7 @@
         <value xml:lang="hi-IN">रिटर्न संवर्धन</value>
         <value xml:lang="it">Reso Promozione</value>
         <value xml:lang="ja">返品 プロモーション</value>
+        <value xml:lang="ko">반품 프로모션</value>
         <value xml:lang="nl">VerkoopRetour - Promo</value>
         <value xml:lang="pt">Devolver Promoção</value>
         <value xml:lang="ro">Returnare Promovare</value>
@@ -2849,6 +3023,7 @@
         <value xml:lang="hi-IN">रिटर्न प्रतिस्थापन</value>
         <value xml:lang="it">Reso Sostituzione</value>
         <value xml:lang="ja">返品 交換</value>
+        <value xml:lang="ko">반품 대체</value>
         <value xml:lang="nl">VerkoopRetour - Vervanging</value>
         <value xml:lang="pt">Devolução de Substituição</value>
         <value xml:lang="ro">Returnare Substituire</value>
@@ -2866,6 +3041,7 @@
         <value xml:lang="hi-IN">रिटर्न बिक्री टैक्स</value>
         <value xml:lang="it">Reso Tasse Vendita</value>
         <value xml:lang="ja">返品 消費税</value>
+        <value xml:lang="ko">반품 매출세</value>
         <value xml:lang="nl">VerkoopRetour - BTW</value>
         <value xml:lang="pt">Devolver impostos sobre venda</value>
         <value xml:lang="ro">Returnare Taxe Vanzari</value>
@@ -2883,6 +3059,7 @@
         <value xml:lang="hi-IN">रिटर्न शिपिंग और हैंडलिंग</value>
         <value xml:lang="it">Reso Spese di Spedizione e Imballaggio</value>
         <value xml:lang="ja">返品 配送および取扱手数料</value>
+        <value xml:lang="ko">반품 배송 및 취급 수수료</value>
         <value xml:lang="nl">VerkoopRetour - Vracht</value>
         <value xml:lang="pt">Devolver envio e manuseio</value>
         <value xml:lang="ro">Returnare Cheltuieli de Expediere si de Ambalaj</value>
@@ -2900,6 +3077,7 @@
         <value xml:lang="hi-IN">रिटर्न सेवा उत्पाद मद</value>
         <value xml:lang="it">Reso Riga Prodotto Servizio</value>
         <value xml:lang="ja">返品 サービス製品アイテム</value>
+        <value xml:lang="ko">반품 서비스 품목 항목</value>
         <value xml:lang="nl">VerkoopRetour - Service</value>
         <value xml:lang="pt">Devolver item de serviço de produto</value>
         <value xml:lang="ro">Returnare Linie Produs Servicii</value>
@@ -2917,6 +3095,7 @@
         <value xml:lang="hi-IN">रिटर्न अधिभार</value>
         <value xml:lang="it">Reso Supplementare</value>
         <value xml:lang="ja">返品 追加手数料</value>
+        <value xml:lang="ko">반품 추가요금</value>
         <value xml:lang="nl">VerkoopRetour - Toeslag</value>
         <value xml:lang="pt">Devolver sobretaxa</value>
         <value xml:lang="ro">Returnari Suplimentare</value>
@@ -2934,6 +3113,7 @@
         <value xml:lang="hi-IN">रिटर्न समय-प्रवेश मद</value>
         <value xml:lang="it">Reso Riga Voce-Tempo</value>
         <value xml:lang="ja">返品 予約アイテム</value>
+        <value xml:lang="ko">반품 시간 입력 항목</value>
         <value xml:lang="nl">VerkoopRetour - Tijd</value>
         <value xml:lang="pt">Devolver item registro-tempo</value>
         <value xml:lang="ro">Returnare Linie Date-Timp</value>
@@ -2951,6 +3131,7 @@
         <value xml:lang="hi-IN">रिटर्न वारंटी</value>
         <value xml:lang="it">Reso Garanzia</value>
         <value xml:lang="ja">返品 保証</value>
+        <value xml:lang="ko">반품 보증</value>
         <value xml:lang="nl">VerkoopRetour - Garantie</value>
         <value xml:lang="pt">Devolver garantia</value>
         <value xml:lang="ro">Returnare Garantie</value>
@@ -2968,6 +3149,7 @@
         <value xml:lang="hi-IN">रिटर्न कार्य-प्रयास मद</value>
         <value xml:lang="it">Reso Riga Impegno di Lavoro</value>
         <value xml:lang="ja">返品 作業成果アイテム</value>
+        <value xml:lang="ko">반품 작업 항목</value>
         <value xml:lang="nl">VerkoopRetour - Arbeid</value>
         <value xml:lang="pt">Devolver item de esforço de trabalho</value>
         <value xml:lang="ro">Returnare Linie Sarcini de Lucru</value>
@@ -2985,6 +3167,7 @@
         <value xml:lang="hi-IN">चालान शुल्क</value>
         <value xml:lang="it">Fattura Onorario</value>
         <value xml:lang="ja">請求 手数料</value>
+        <value xml:lang="ko">송장 수수료(매출)</value>
         <value xml:lang="nl">Bedrag</value>
         <value xml:lang="pt">Taxa de fatura</value>
         <value xml:lang="ro">Factura Onorariu</value>
@@ -3002,6 +3185,7 @@
         <value xml:lang="hi-IN">चालान समायोजन</value>
         <value xml:lang="it">Fattura </value>
         <value xml:lang="ja">請求 調整</value>
+        <value xml:lang="ko">송장 조정</value>
         <value xml:lang="nl">Aanpassing factuur</value>
         <value xml:lang="pt">Ajuste de fatura</value>
         <value xml:lang="ro">Modificare Facura </value>
@@ -3019,6 +3203,7 @@
         <value xml:lang="hi-IN">चालान मद समायोजन</value>
         <value xml:lang="it">Fattura Riga Aggiustamento</value>
         <value xml:lang="ja">請求 アイテム調整</value>
+        <value xml:lang="ko">송장 항목 조정</value>
         <value xml:lang="nl">Aanpassing factuurregel</value>
         <value xml:lang="pt">Ajuste de Item de fatura</value>
         <value xml:lang="ro">Factura Linie Actualizare</value>
@@ -3036,6 +3221,7 @@
         <value xml:lang="hi-IN">चालान अतिरिक्त सुविधा</value>
         <value xml:lang="it">Fattura Caratteristica Addizionale</value>
         <value xml:lang="ja">請求 追加機能</value>
+        <value xml:lang="ko">송장 추가 특성(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Extra feature</value>
         <value xml:lang="pt">Fatura de recursos adicionais</value>
         <value xml:lang="ro">Factura Caracteristica Aditionala</value>
@@ -3053,6 +3239,7 @@
         <value xml:lang="hi-IN">चालान डिस्काउंट</value>
         <value xml:lang="it">Fattura Sconto</value>
         <value xml:lang="ja">請求 割引</value>
+        <value xml:lang="ko">송장 할인(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Korting</value>
         <value xml:lang="pt">Desconto de Fatura</value>
         <value xml:lang="ro">Factura Reducere de pret</value>
@@ -3070,6 +3257,7 @@
         <value xml:lang="hi-IN">चालान डिजिटल सामग्री मद</value>
         <value xml:lang="it">Fattura Riga Bene Digitale</value>
         <value xml:lang="ja">請求 デジタル商品アイテム</value>
+        <value xml:lang="ko">송장 디지털 상품 항목(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Digitaal product</value>
         <value xml:lang="pt">Nota Fiscal de item digital</value>
         <value xml:lang="ro">Factura Linie Bun Digitale</value>
@@ -3087,6 +3275,7 @@
         <value xml:lang="hi-IN">चालान तैयार/डिजिटल सामग्री मद</value>
         <value xml:lang="it">Fattura Riga Bene Finito/Digitale</value>
         <value xml:lang="ja">請求 完成品/デジタル商品アイテム</value>
+        <value xml:lang="ko">송장 완제품/디지털 상품 항목(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Digitaal/Gereed product</value>
         <value xml:lang="pt">Fatura do item de protduto final/digital</value>
         <value xml:lang="ro">Factura Linie Bun Finit/Digital</value>
@@ -3104,6 +3293,7 @@
         <value xml:lang="hi-IN">चालान संपूर्ण सामग्री मद</value>
         <value xml:lang="it">Fattura Riga Bene Finito</value>
         <value xml:lang="ja">請求 完成品アイテム</value>
+        <value xml:lang="ko">송장 완제품 항목(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Gereed product</value>
         <value xml:lang="pt">Fatura de item de produto final</value>
         <value xml:lang="ro">Factura Linie Bun Finit</value>
@@ -3120,6 +3310,7 @@
         <value xml:lang="hi-IN">चालान ब्याज मूल्य</value>
         <value xml:lang="it">Interesse ricaricato fattura</value>
         <value xml:lang="ja">請求 利息手数料</value>
+        <value xml:lang="ko">송장 이자</value>
         <value xml:lang="nl">VerkoopFactuur - Rentekosten</value>
         <value xml:lang="pt">Fatura de juros a cobrar</value>
         <value xml:lang="vi">Phí thường xuyên</value>
@@ -3134,6 +3325,7 @@
         <value xml:lang="hi-IN">चालान विविध प्रभार</value>
         <value xml:lang="it">Fattura Commissioni Varie</value>
         <value xml:lang="ja">請求 その他手数料</value>
+        <value xml:lang="ko">송장 기타 수수료(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Diverse kosten</value>
         <value xml:lang="pt">Encargos Diversos da fatura</value>
         <value xml:lang="ro">Factura Comisioane Varie</value>
@@ -3151,6 +3343,7 @@
         <value xml:lang="hi-IN">चालान उत्पाद फ़ीचर मद</value>
         <value xml:lang="it">Fattura Riga Prodotto-Caratteristica</value>
         <value xml:lang="ja">請求 製品機能アイテム</value>
+        <value xml:lang="ko">송장 품목 특성 항목(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Product feature regel</value>
         <value xml:lang="pt">Fatura de itens por produto-características</value>
         <value xml:lang="ro">Factura linie Produs-Caracteristica</value>
@@ -3168,6 +3361,7 @@
         <value xml:lang="hi-IN">चालान उत्पाद मद</value>
         <value xml:lang="it">Fattura Riga Prodotto</value>
         <value xml:lang="ja">請求 製品アイテム</value>
+        <value xml:lang="ko">송장 품목 항목(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Product regel/</value>
         <value xml:lang="pt">Fatura do Item de Produto</value>
         <value xml:lang="ro">Factura Linie Produs</value>
@@ -3185,6 +3379,7 @@
         <value xml:lang="hi-IN">चालान संवर्धन</value>
         <value xml:lang="it">Fattura Promozione</value>
         <value xml:lang="ja">請求 プロモーション</value>
+        <value xml:lang="ko">송장 프로모션(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Promo</value>
         <value xml:lang="pt">Fatura de Promoção</value>
         <value xml:lang="ro">Factura de Promovare</value>
@@ -3202,6 +3397,7 @@
         <value xml:lang="hi-IN">चालान बिक्री टैक्स</value>
         <value xml:lang="it">Fattura Tasse Vendita</value>
         <value xml:lang="ja">請求 消費税</value>
+        <value xml:lang="ko">송장 매출세(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - BTW</value>
         <value xml:lang="pt">Fatura de impostos de Vendas</value>
         <value xml:lang="ro">Factura Taxe Vanzare</value>
@@ -3219,6 +3415,7 @@
         <value xml:lang="hi-IN">चालान शिपिंग और हैंडलिंग</value>
         <value xml:lang="it">Fattura Spese di Spedizione e Imballaggio</value>
         <value xml:lang="ja">請求 配送および取扱手数料</value>
+        <value xml:lang="ko">송장 배송 및 취급 수수료(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Vracht</value>
         <value xml:lang="pt">Fatura de Envio e manuseio</value>
         <value xml:lang="ro">Factura Cheltuieli de Expediere si Ambalaj</value>
@@ -3236,6 +3433,7 @@
         <value xml:lang="hi-IN">चालान सेवा उत्पाद मद</value>
         <value xml:lang="it">Fattura Riga Prodotto Servizio</value>
         <value xml:lang="ja">請求 サービス製品アイテム</value>
+        <value xml:lang="ko">송장 서비스 품목 항목(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Service</value>
         <value xml:lang="pt">Fatura de Item de serviço produto</value>
         <value xml:lang="ro">Factura Linie Prestari Servicii</value>
@@ -3253,6 +3451,7 @@
         <value xml:lang="hi-IN">चालान अधिभार</value>
         <value xml:lang="it">Fattura Supplementare</value>
         <value xml:lang="ja">請求 追加手数料</value>
+        <value xml:lang="ko">송장 할증(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Toeslag</value>
         <value xml:lang="pt">Sobretaxa da Fatura</value>
         <value xml:lang="ro">Factura Suplimentara</value>
@@ -3270,6 +3469,7 @@
         <value xml:lang="hi-IN">चालान समय-प्रवेश मद</value>
         <value xml:lang="it">Fattura Riga Voce-Tempo</value>
         <value xml:lang="ja">請求 予約アイテム</value>
+        <value xml:lang="ko">송장 시간 입력 항목(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Tijd</value>
         <value xml:lang="pt">Fatura de item por registro-tempo</value>
         <value xml:lang="ro">Fattura Linie -Timp</value>
@@ -3287,6 +3487,7 @@
         <value xml:lang="hi-IN">चालान वारंटी</value>
         <value xml:lang="it">Fattura Garanzia</value>
         <value xml:lang="ja">請求 保証</value>
+        <value xml:lang="ko">송장 보증(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Garantie</value>
         <value xml:lang="pt">Fatura de Garantia</value>
         <value xml:lang="ro">Factura de Garantie</value>
@@ -3304,6 +3505,7 @@
         <value xml:lang="hi-IN">चालान कार्य-प्रयास मद</value>
         <value xml:lang="it">Fattura Riga Impegno di Lavoro</value>
         <value xml:lang="ja">請求 作業成果アイテム</value>
+        <value xml:lang="ko">송장 작업 항목(매출)</value>
         <value xml:lang="nl">VerkoopFactuur - Arbeid</value>
         <value xml:lang="pt">Fatura de Item de esforço de trabalho,</value>
         <value xml:lang="ro">Factura Linie Indatoriri de Serviciu</value>
@@ -3321,6 +3523,7 @@
         <value xml:lang="hi-IN">चालान मद अतिरिक्त फ़ीचर</value>
         <value xml:lang="it">Invoice Riga Caratteristica Addizionale</value>
         <value xml:lang="ja">請求 アイテム追加機能</value>
+        <value xml:lang="ko">송장 항목 추가 특성(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Extra feature</value>
         <value xml:lang="pt">Fatura de itens com recursos adicionais</value>
         <value xml:lang="ro">Factura Linie Caracteristica Aditionala</value>
@@ -3338,6 +3541,7 @@
         <value xml:lang="hi-IN">चालान मद डिस्काउंट</value>
         <value xml:lang="it">Fattura Riga Sconto</value>
         <value xml:lang="ja">請求 アイテム割引</value>
+        <value xml:lang="ko">송장 항목 할인(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Korting</value>
         <value xml:lang="pt">Fatura de Desconto de Item</value>
         <value xml:lang="ro">Factura Linie Reducere Pret</value>
@@ -3355,6 +3559,7 @@
         <value xml:lang="hi-IN">चालान मद शुल्क</value>
         <value xml:lang="it">Fattura Riga Onorario</value>
         <value xml:lang="ja">請求 アイテム手数料</value>
+        <value xml:lang="ko">송장 항목 수수료(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Bedrag</value>
         <value xml:lang="pt">Fatura de Taxa sobre Item</value>
         <value xml:lang="ro">Factura Linea  Onorario</value>
@@ -3372,6 +3577,7 @@
         <value xml:lang="hi-IN">चालान मद विविध व्यय</value>
         <value xml:lang="it">Fattura Riga Commissioni Varie</value>
         <value xml:lang="ja">請求 アイテムその他手数料</value>
+        <value xml:lang="ko">송장 항목 기타 수수료(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Diverse kosten</value>
         <value xml:lang="pt">Item de Fatura de Encargos Diversos</value>
         <value xml:lang="ro">Factura Linie Comisioane Varie</value>
@@ -3389,6 +3595,7 @@
         <value xml:lang="hi-IN">चालान मद संवर्धन</value>
         <value xml:lang="it">Fattura Riga Promozione</value>
         <value xml:lang="ja">請求 アイテムプロモーション</value>
+        <value xml:lang="ko">송장 항목 프로모션(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Promo</value>
         <value xml:lang="pt">Item de Fatura de promoção</value>
         <value xml:lang="ro">Factura Linie Promovare</value>
@@ -3406,6 +3613,7 @@
         <value xml:lang="hi-IN">चालान मद प्रतिस्थापन</value>
         <value xml:lang="it">Fattura Riga Sostituzione</value>
         <value xml:lang="ja">請求 アイテム交換</value>
+        <value xml:lang="ko">송장 항목 대체(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Vervanging</value>
         <value xml:lang="pt">Substituição de Item de fatura</value>
         <value xml:lang="ro">Factura Linie de Substituire</value>
@@ -3423,6 +3631,7 @@
         <value xml:lang="hi-IN">चालान मद बिक्री टैक्स</value>
         <value xml:lang="it">Fattura Riga Tasse Vendita</value>
         <value xml:lang="ja">請求 アイテム消費税</value>
+        <value xml:lang="ko">송장 항목 매출세(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - BTW</value>
         <value xml:lang="pt">Item de fatura de impostos de venda</value>
         <value xml:lang="ro">Factura Linie Taxe Vanzare</value>
@@ -3440,6 +3649,7 @@
         <value xml:lang="hi-IN">चालान मद शिपिंग और हैंडलिंग</value>
         <value xml:lang="it">Fattura Riga Spese di Spedizione e Imballaggio</value>
         <value xml:lang="ja">請求 アイテム配送および取扱手数料</value>
+        <value xml:lang="ko">송장 항목 배송 및 취급 수수료(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Vracht</value>
         <value xml:lang="pt">Item de fatura de envio e manuseio</value>
         <value xml:lang="ro">Factura Linie Cheltuieli de Expediere si Ambalaje</value>
@@ -3457,6 +3667,7 @@
         <value xml:lang="hi-IN">चालान मद अधिभार</value>
         <value xml:lang="it">Fattura Riga Supplementare</value>
         <value xml:lang="ja">請求 アイテム追加手数料</value>
+        <value xml:lang="ko">송장 항목 할증(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Toeslag</value>
         <value xml:lang="pt">Item de Fatura de Sobretaxa</value>
         <value xml:lang="ro">Factura Linie  Suplimentara</value>
@@ -3474,6 +3685,7 @@
         <value xml:lang="hi-IN">चालान मद वारंटी</value>
         <value xml:lang="it">Fattura Riga Garanzia</value>
         <value xml:lang="ja">請求 アイテム保証</value>
+        <value xml:lang="ko">송장 항목 보증(매출)</value>
         <value xml:lang="nl">VerkoopFactuurregel - Garantie</value>
         <value xml:lang="pt">Item de Fatura de Garantia</value>
         <value xml:lang="ro">Factura Linie Garantie</value>
@@ -3490,6 +3702,7 @@
         <value xml:lang="hi-IN">वेतन</value>
         <value xml:lang="it">Paghe</value>
         <value xml:lang="ja">ペイロール</value>
+        <value xml:lang="ko">급여</value>
         <value xml:lang="nl">Loonverwerking</value>
         <value xml:lang="pt">Folha de pagamento</value>
         <value xml:lang="vi">Bảng lương</value>
@@ -3503,6 +3716,7 @@
         <value xml:lang="hi-IN">अग्रिम वेतन</value>
         <value xml:lang="it">Paghe avanzate</value>
         <value xml:lang="ja">前払金</value>
+        <value xml:lang="ko">선급금</value>
         <value xml:lang="nl">Loonverwerking - Vooruitbetaling</value>
         <value xml:lang="pt">Pagamento adiantado</value>
         <value xml:lang="vi">Thanh toán nâng cao</value>
@@ -3516,6 +3730,7 @@
         <value xml:lang="hi-IN">बोनस</value>
         <value xml:lang="it">Premio</value>
         <value xml:lang="ja">ボーナス</value>
+        <value xml:lang="ko">상여금</value>
         <value xml:lang="nl">Loonverwerking - Bonus</value>
         <value xml:lang="pt">Bônus</value>
         <value xml:lang="vi">Tặng thêm</value>
@@ -3529,6 +3744,7 @@
         <value xml:lang="hi-IN">दलाली</value>
         <value xml:lang="it">Provvigione</value>
         <value xml:lang="ja">委託手数料</value>
+        <value xml:lang="ko">수수료</value>
         <value xml:lang="nl">Loonverwerking - Commissie</value>
         <value xml:lang="pt">Comissão</value>
         <value xml:lang="vi">Hoa hồng</value>
@@ -3540,6 +3756,7 @@
         <value xml:lang="de">125*Compy. Contr Other Prem.</value>
         <value xml:lang="en">125*Compy. Contr Other Prem.</value>
         <value xml:lang="it">125*Compy. Contr Altri Prem.</value>
+        <value xml:lang="ko">125*회사 부담 기타 보험료</value>
         <value xml:lang="vi">125*Compy. Contr Other Prem.</value>
         <value xml:lang="zh">125医疗计划公司存入的其它奖励</value>
         <value xml:lang="zh-TW">125醫療計劃公司存入的其他獎勵</value>
@@ -3549,6 +3766,7 @@
         <value xml:lang="de">125*HSA Beitrag (vor Steuer)</value>
         <value xml:lang="en">125*HSA Contribution (pre tax)</value>
         <value xml:lang="it">125*HSA Contributo (prima delle tasse)</value>
+        <value xml:lang="ko">125*HSA 부담금(세전)</value>
         <value xml:lang="vi">125*HSA Contribution (trước thuế)</value>
         <value xml:lang="zh">125医疗计划存款账户（税前）</value>
         <value xml:lang="zh-TW">125醫療計劃存款帳戶(稅前)</value>
@@ -3558,6 +3776,7 @@
         <value xml:lang="de">125*PPO (vor Steuer)</value>
         <value xml:lang="en">125*PPO (pre tax)</value>
         <value xml:lang="it">125*PPO (prima delle tasse)</value>
+        <value xml:lang="ko">125*PPO(세전)</value>
         <value xml:lang="vi">125*PPO (trước thuế)</value>
         <value xml:lang="zh">125医疗计划首选供应商组织（税前）</value>
         <value xml:lang="zh-TW">125醫療計劃首選供應商組織(稅前)</value>
@@ -3568,6 +3787,7 @@
         <value xml:lang="en">401K Emp.</value>
         <value xml:lang="it">401K Emp.</value>
         <value xml:lang="ja">401K 被雇用者</value>
+        <value xml:lang="ko">401K 직원</value>
         <value xml:lang="vi">401K Emp.</value>
         <value xml:lang="zh">401K退休金计划</value>
         <value xml:lang="zh-TW">401K退休金計劃</value>
@@ -3579,6 +3799,7 @@
         <value xml:lang="hi-IN">धर्मार्थ दान</value>
         <value xml:lang="it">Donazione carità</value>
         <value xml:lang="ja">慈善寄付金</value>
+        <value xml:lang="ko">자선 기부금</value>
         <value xml:lang="pt">Doação de Caridade</value>
         <value xml:lang="vi">Tặng Từ thiện</value>
         <value xml:lang="zh">慈善捐款</value>
@@ -3590,6 +3811,7 @@
         <value xml:lang="hi-IN">बाल सहायता गर्निश्मेंट</value>
         <value xml:lang="it">Support figlio</value>
         <value xml:lang="ja">子供養育費積立</value>
+        <value xml:lang="ko">양육비 압류 공제</value>
         <value xml:lang="pt">Notificação de Apoio à Criança</value>
         <value xml:lang="vi">Hỗ trợ thành phần</value>
         <value xml:lang="zh">子女供养费抵扣</value>
@@ -3602,6 +3824,7 @@
         <value xml:lang="hi-IN">सकल से कटौती</value>
         <value xml:lang="it">Deduzione dal lordo</value>
         <value xml:lang="ja">総額控除</value>
+        <value xml:lang="ko">총액 공제</value>
         <value xml:lang="pt">Deduções do bruto</value>
         <value xml:lang="vi">Giảm trừ từ Thu nhập (gồm cả thuế - Gross)</value>
         <value xml:lang="zh">总额中的扣除额</value>
@@ -3614,6 +3837,7 @@
         <value xml:lang="hi-IN">विविध कटौती</value>
         <value xml:lang="it">Deduzione varie</value>
         <value xml:lang="ja">その他控除</value>
+        <value xml:lang="ko">기타 공제</value>
         <value xml:lang="pt">Deduções diversas</value>
         <value xml:lang="vi">Giảm trừ khác</value>
         <value xml:lang="zh">其它扣除额</value>
@@ -3626,6 +3850,7 @@
         <value xml:lang="hi-IN">अग्रिम चुकौती</value>
         <value xml:lang="it">Anticipo rimborso</value>
         <value xml:lang="ja">前払給与</value>
+        <value xml:lang="ko">선급금 상환</value>
         <value xml:lang="nl">Vooruitbetaling</value>
         <value xml:lang="pt">Reembolso antecipado</value>
         <value xml:lang="vi">Thanh toán (lại) nâng cao</value>
@@ -3637,6 +3862,7 @@
         <value xml:lang="en">Roth 401k Emp.</value>
         <value xml:lang="it">Roth 401k Emp.</value>
         <value xml:lang="ja">Roth 401k 被雇用者</value>
+        <value xml:lang="ko">Roth 401K 직원</value>
         <value xml:lang="vi">Roth 401k Emp.</value>
         <value xml:lang="zh">Roth 401k退休计划</value>
         <value xml:lang="zh-TW">Roth 401k退休計劃</value>
@@ -3647,6 +3873,7 @@
         <value xml:lang="hi-IN">बकाया वेतन समय से</value>
         <value xml:lang="it">Salario da pagare tempo libero.</value>
         <value xml:lang="ja">未払給与休職</value>
+        <value xml:lang="ko">무급 휴직 급여</value>
         <value xml:lang="pt">Salário a pagar referente a folga</value>
         <value xml:lang="vi">Thời gian kết thúc trả lương</value>
         <value xml:lang="zh">不付薪酬的病休假</value>
@@ -3656,6 +3883,7 @@
         <value xml:lang="de">Einfacher IRA Mitarbeiter</value>
         <value xml:lang="en">Simple IRA emp.</value>
         <value xml:lang="it">Semplice IRA emp.</value>
+        <value xml:lang="ko">Simple IRA 직원</value>
         <value xml:lang="vi">Simple IRA emp.</value>
         <value xml:lang="zh">简单个人退休账户</value>
         <value xml:lang="zh-TW">簡單個人退休帳戶</value>
@@ -3666,6 +3894,7 @@
         <value xml:lang="hi-IN">संघ देय</value>
         <value xml:lang="it">Diritti sindacali dovuti</value>
         <value xml:lang="ja">組合費</value>
+        <value xml:lang="ko">조합비</value>
         <value xml:lang="pt">Taxas sindicais devidas</value>
         <value xml:lang="vi">Hợp nợ</value>
         <value xml:lang="zh">工会会费</value>
@@ -3677,6 +3906,7 @@
         <value xml:lang="hi-IN">मजदूरी गर्निश्मेंट</value>
         <value xml:lang="it">Salario</value>
         <value xml:lang="ja">賃金差押</value>
+        <value xml:lang="ko">임금 압류</value>
         <value xml:lang="pt">Notificação de salários</value>
         <value xml:lang="vi">Khấu trừ lương</value>
         <value xml:lang="zh">扣发工资</value>
@@ -3689,6 +3919,7 @@
         <value xml:lang="hi-IN">आय और घंटे</value>
         <value xml:lang="it">Guadagni e ore</value>
         <value xml:lang="ja">収入および時間</value>
+        <value xml:lang="ko">지급액 및 시간</value>
         <value xml:lang="pt">Lucros e Horas</value>
         <value xml:lang="vi">Thu nhập và Số giờ</value>
         <value xml:lang="zh">收入和工时</value>
@@ -3701,6 +3932,7 @@
         <value xml:lang="hi-IN">घंटा दर</value>
         <value xml:lang="it">Percentuale oraria</value>
         <value xml:lang="ja">時間単価</value>
+        <value xml:lang="ko">시간당 단가</value>
         <value xml:lang="pt">Taxa Horária</value>
         <value xml:lang="vi">Tỷ lệ giờ</value>
         <value xml:lang="zh">每小时工资率</value>
@@ -3712,6 +3944,7 @@
         <value xml:lang="en">Sick Hourly Rate</value>
         <value xml:lang="it">Percentuale oraria per la malattia</value>
         <value xml:lang="ja">疾病時間単価</value>
+        <value xml:lang="ko">병가 시간당 단가</value>
         <value xml:lang="pt">Taxa por hora de doença</value>
         <value xml:lang="vi">Tỷ lệ giờ ốm</value>
         <value xml:lang="zh">病假每小时工资率</value>
@@ -3723,6 +3956,7 @@
         <value xml:lang="hi-IN">लाभ प्रतिपूर्ति</value>
         <value xml:lang="it">Rimborso chilometrico</value>
         <value xml:lang="ja">交通費補助</value>
+        <value xml:lang="ko">주행거리 보전금</value>
         <value xml:lang="pt">Reembolso por Quilometragem</value>
         <value xml:lang="vi">Trợ cấp giao thông</value>
         <value xml:lang="zh">交通补助</value>
@@ -3734,6 +3968,7 @@
         <value xml:lang="hi-IN">दफ्तर खर्च प्रतिपूर्ति</value>
         <value xml:lang="it">Rimborso spese ufficio</value>
         <value xml:lang="ja">勤務補助</value>
+        <value xml:lang="ko">사무 비용 보전금</value>
         <value xml:lang="pt">Reembolso por despesas de escritório</value>
         <value xml:lang="vi">Trợ cấp văn phòng</value>
         <value xml:lang="zh">办公补助</value>
@@ -3745,6 +3980,7 @@
         <value xml:lang="hi-IN">भुगतान अवधि समायोजन(वेतन पर)</value>
         <value xml:lang="it">Pagamento periodo avanzato</value>
         <value xml:lang="ja">支払期間調整(過支払)</value>
+        <value xml:lang="ko">급여 기간 조정(과지급)</value>
         <value xml:lang="pt">Período de pagamento adiantado(sobre remuneração)</value>
         <value xml:lang="vi">Điều chỉnh thanh toán theo ngày (ngoài giờ)</value>
         <value xml:lang="zh">工资周期调整（付清）</value>
@@ -3756,6 +3992,7 @@
         <value xml:lang="hi-IN">भुगतान अवधि समायोजन वेतन</value>
         <value xml:lang="it">Pagamento periodo avanzato pagato</value>
         <value xml:lang="ja">支払期間調整支払</value>
+        <value xml:lang="ko">급여 기간 조정 지급</value>
         <value xml:lang="pt">Perído de pagamento adiantado</value>
         <value xml:lang="vi">Điều chỉnh thanh toán theo ngày</value>
         <value xml:lang="zh">工资周期调整工资</value>
@@ -3769,6 +4006,7 @@
         <value xml:lang="hi-IN">वेतन</value>
         <value xml:lang="it">Salario</value>
         <value xml:lang="ja">給与</value>
+        <value xml:lang="ko">급여</value>
         <value xml:lang="pt">Salário</value>
         <value xml:lang="vi">Lương</value>
         <value xml:lang="zh">薪水</value>
@@ -3782,6 +4020,7 @@
         <value xml:lang="hi-IN">बीमारी वेतन</value>
         <value xml:lang="it">Salario per la malattia</value>
         <value xml:lang="ja">疾病給与</value>
+        <value xml:lang="ko">병가 급여</value>
         <value xml:lang="nl">Loonverwerking - Loon bij ziekte</value>
         <value xml:lang="pt">Salário por doença</value>
         <value xml:lang="vi">Lương khi ốm</value>
@@ -3796,6 +4035,7 @@
         <value xml:lang="hi-IN">अवकाश वेतन</value>
         <value xml:lang="it">Salario per le ferie</value>
         <value xml:lang="ja">休暇給与</value>
+        <value xml:lang="ko">휴가 급여</value>
         <value xml:lang="nl">Loonverwerking - Vakantiegeld</value>
         <value xml:lang="pt">Salário de férias</value>
         <value xml:lang="vi">Lương khi đi nghỉ</value>
@@ -3809,6 +4049,7 @@
         <value xml:lang="fr">Sécurité Social salarié</value>
         <value xml:lang="it">Previdenza sociale impiegato</value>
         <value xml:lang="ja">社会保障被雇用者</value>
+        <value xml:lang="ko">사회보장보험(직원)</value>
         <value xml:lang="nl">Loonverwerking - Sociale lasten werknemer</value>
         <value xml:lang="pt">Funcionário da Previdência Social</value>
         <value xml:lang="vi">Bảo hiểm xã hội</value>
@@ -3823,6 +4064,7 @@
         <value xml:lang="hi-IN">करों</value>
         <value xml:lang="it">Tasse sulle paghe</value>
         <value xml:lang="ja">税</value>
+        <value xml:lang="ko">세금</value>
         <value xml:lang="nl">Loonverwerking - Belastingen</value>
         <value xml:lang="pt">Impostos</value>
         <value xml:lang="vi">Thuế</value>
@@ -3836,6 +4078,7 @@
         <value xml:lang="hi-IN">संघीय टैक्स withholding</value>
         <value xml:lang="it">Tasse federali trattenute</value>
         <value xml:lang="ja">連邦源泉税</value>
+        <value xml:lang="ko">연방 원천징수세</value>
         <value xml:lang="pt">Retido na Fonte</value>
         <value xml:lang="vi">Khấu trừ Federal</value>
         <value xml:lang="zh">代扣联邦税</value>
@@ -3846,6 +4089,7 @@
         <value xml:lang="en">MD Withholding</value>
         <value xml:lang="it">Trattenute MD</value>
         <value xml:lang="ja">MD源泉税</value>
+        <value xml:lang="ko">MD 원천징수세</value>
         <value xml:lang="pt">MD Retido na Fonte</value>
         <value xml:lang="vi">Khấu trừ MD</value>
         <value xml:lang="zh">马里兰代扣税</value>
@@ -3857,6 +4101,7 @@
         <value xml:lang="hi-IN">चिकित्सा कर्मचारी</value>
         <value xml:lang="it">Trattenute per la salute impiegato</value>
         <value xml:lang="ja">老人医療制度被雇用者</value>
+        <value xml:lang="ko">메디케어(직원)</value>
         <value xml:lang="pt">Plano de saúde do funcionário</value>
         <value xml:lang="vi">Chăm sóc sức khỏe</value>
         <value xml:lang="zh">医疗保障雇员</value>
@@ -3870,6 +4115,7 @@
         <value xml:lang="hi-IN">चालान समायोजन</value>
         <value xml:lang="it">Fattura Aggiustamento</value>
         <value xml:lang="ja">請求 調整</value>
+        <value xml:lang="ko">송장 조정</value>
         <value xml:lang="nl">Inkoopfactuur - Aanpassing</value>
         <value xml:lang="pt">Ajuste de fatura</value>
         <value xml:lang="ro">Factura Actualizare</value>
@@ -3887,6 +4133,7 @@
         <value xml:lang="hi-IN">चालान मद समायोजन</value>
         <value xml:lang="it">Fattura Riga Aggiustamento</value>
         <value xml:lang="ja">請求 アイテム調整</value>
+        <value xml:lang="ko">송장 항목 조정</value>
         <value xml:lang="nl">Inkoopfactuur - Item aanpassing</value>
         <value xml:lang="pt">Ajuste de Item fatura</value>
         <value xml:lang="ro">Factura Linie Actualizare</value>
@@ -3904,6 +4151,7 @@
         <value xml:lang="hi-IN">चालान अतिरिक्त फ़ीचर</value>
         <value xml:lang="it">Fattura Caratteristica Addizionale</value>
         <value xml:lang="ja">請求 追加機能</value>
+        <value xml:lang="ko">송장 추가 특성(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - extra feature</value>
         <value xml:lang="pt">Recurso adicional de fatura</value>
         <value xml:lang="ro">Factura Caracteristica Aditionala</value>
@@ -3920,6 +4168,7 @@
         <value xml:lang="fr">Remise sur facture (achat)</value>
         <value xml:lang="hi-IN">चालान डिस्काउंट</value>
         <value xml:lang="it">Fattura Sconto</value>
+        <value xml:lang="ko">송장 할인(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - korting</value>
         <value xml:lang="ja">請求 割引</value>
         <value xml:lang="pt">Desconto sobre Fatura</value>
@@ -3938,6 +4187,7 @@
         <value xml:lang="hi-IN">चालान डिजिटल सामग्री मद</value>
         <value xml:lang="it">Fattura Riga Bene Digitale</value>
         <value xml:lang="ja">請求 デジタル商品アイテム</value>
+        <value xml:lang="ko">송장 디지털 상품 항목(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Digitaal product</value>
         <value xml:lang="pt">Fatura de item de Bem eletrônico</value>
         <value xml:lang="ro">Factura Linie Bun Digital</value>
@@ -3955,6 +4205,7 @@
         <value xml:lang="hi-IN">चालान तैयार/डिजिटल सामग्री मद</value>
         <value xml:lang="it">Fattura Riga Bene Finito/Digitale</value>
         <value xml:lang="ja">請求 完成品/デジタル商品アイテム</value>
+        <value xml:lang="ko">송장 완제품/디지털 상품 항목(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Digitaal/gereed product</value>
         <value xml:lang="pt">Item da fatura de produto final/digital</value>
         <value xml:lang="ro">Fattura Linie Bun Finit/Digital</value>
@@ -3972,6 +4223,7 @@
         <value xml:lang="hi-IN">चालान संपूर्ण सामग्री मद</value>
         <value xml:lang="it">Fattura Riga Bene Finito</value>
         <value xml:lang="ja">請求 完成品アイテム</value>
+        <value xml:lang="ko">송장 완제품 항목(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Gereed product</value>
         <value xml:lang="pt">Item de Fatura de bens acabados</value>
         <value xml:lang="ro">Factura Linie Bun Finit</value>
@@ -3989,6 +4241,7 @@
         <value xml:lang="hi-IN">चालान अचल संपत्ति उत्पाद मद</value>
         <value xml:lang="it">Fattura Riga Cespite Prodotto</value>
         <value xml:lang="ja">請求 固定資産製品アイテム</value>
+        <value xml:lang="ko">송장 고정자산 품목 항목</value>
         <value xml:lang="nl">Inkoopfactuur - Product vaste activa</value>
         <value xml:lang="pt">Item de Fatura de produtos de ativo fixo</value>
         <value xml:lang="ro">Factura Linie Mijloace Fixe Produse</value>
@@ -4006,6 +4259,7 @@
         <value xml:lang="hi-IN">चालान वस्तुसूची उत्पाद मद</value>
         <value xml:lang="it">Fattura Riga Inventario Prodotto</value>
         <value xml:lang="ja">請求 在庫製品アイテム</value>
+        <value xml:lang="ko">송장 재고 품목 항목</value>
         <value xml:lang="nl">Inkoopfactuur - Product voorraad</value>
         <value xml:lang="pt">Item de Fatura de Produto de Inventário</value>
         <value xml:lang="ro">Factura Linie Inventar Produs</value>
@@ -4023,6 +4277,7 @@
         <value xml:lang="hi-IN">चालान विविध प्रभार</value>
         <value xml:lang="it">Fattura Commissioni Varie</value>
         <value xml:lang="ja">請求 その他手数料</value>
+        <value xml:lang="ko">송장 기타 수수료(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Diverse kosten</value>
         <value xml:lang="pt">Encargos Diversos da fatura</value>
         <value xml:lang="ro">Factura Commissioane Varie</value>
@@ -4040,6 +4295,7 @@
         <value xml:lang="hi-IN">चालान उत्पाद फ़ीचर मद</value>
         <value xml:lang="it">Fattura Riga Prodotto-Caratteristica</value>
         <value xml:lang="ja">請求 製品機能アイテム</value>
+        <value xml:lang="ko">송장 품목-특성 항목(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Product feature item</value>
         <value xml:lang="pt">Item de Fatura de recursos do produto</value>
         <value xml:lang="ro">Factura Linie Produs-Caracteristici</value>
@@ -4057,6 +4313,7 @@
         <value xml:lang="hi-IN">चालान उत्पाद मद</value>
         <value xml:lang="it">Fattura Riga Prodotto</value>
         <value xml:lang="ja">請求 製品アイテム</value>
+        <value xml:lang="ko">송장 품목 항목(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Product item</value>
         <value xml:lang="pt">Item de Fatura de Produto</value>
         <value xml:lang="ro">Factura Linie Produs</value>
@@ -4074,6 +4331,7 @@
         <value xml:lang="hi-IN">चालान संवर्धन</value>
         <value xml:lang="it">Fattura Promozione</value>
         <value xml:lang="ja">請求 プロモーション</value>
+        <value xml:lang="ko">송장 프로모션(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Aanpassing promo</value>
         <value xml:lang="pt">Fatura de Promoção</value>
         <value xml:lang="ro">Factura Promovare</value>
@@ -4091,6 +4349,7 @@
         <value xml:lang="hi-IN">चालान बिक्री टैक्स</value>
         <value xml:lang="it">Fattura Tasse Vendita</value>
         <value xml:lang="ja">請求 消費税</value>
+        <value xml:lang="ko">송장 매출세(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - BTW</value>
         <value xml:lang="pt">Fatura impostos de Vendas</value>
         <value xml:lang="ro">Factura Taxe Vanzare</value>
@@ -4108,6 +4367,7 @@
         <value xml:lang="hi-IN">चालान शिपिंग और हैंडलिंग</value>
         <value xml:lang="it">Fattura Spese di Spedizione e Imballaggio</value>
         <value xml:lang="ja">請求 配送および取扱手数料</value>
+        <value xml:lang="ko">송장 배송 및 취급 수수료(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Vracht</value>
         <value xml:lang="pt">Fatura de Envio e Manuseio</value>
         <value xml:lang="ro">Factura Cheltuieli de Expediere si Ambalaj</value>
@@ -4125,6 +4385,7 @@
         <value xml:lang="hi-IN">चालान सेवा उत्पाद मद</value>
         <value xml:lang="it">Fattura Riga Prodotto Servizio</value>
         <value xml:lang="ja">請求 サービス製品アイテム</value>
+        <value xml:lang="ko">송장 서비스 품목 항목(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Service</value>
         <value xml:lang="pt">Item de Fatura de Produto de serviço</value>
         <value xml:lang="ro">Factura Linie Produs Servicii</value>
@@ -4141,6 +4402,7 @@
         <value xml:lang="hi-IN">चालान आपूर्ति (खर्च करने के लिए) उत्पाद मद</value>
         <value xml:lang="it">Fattura Riga Fornitori (di Spesa) Prodotto</value>
         <value xml:lang="ja">請求 サプライ製品アイテム</value>
+        <value xml:lang="ko">송장 소모품(비용 처리) 품목 항목</value>
         <value xml:lang="nl">Inkoopfactuur - Goed naar kosten</value>
         <value xml:lang="pt">Suprimentos da fatura (para despesas) Item do produto</value>
         <value xml:lang="ro">Factura Linie Furnizori(Cheltuieli) Produs</value>
@@ -4158,6 +4420,7 @@
         <value xml:lang="hi-IN">चालान अधिभार</value>
         <value xml:lang="it">Fattura Supplementare</value>
         <value xml:lang="ja">請求 追加手数料</value>
+        <value xml:lang="ko">송장 할증료(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Aanpassing toeslag</value>
         <value xml:lang="pt">Fatura de Sobretaxa</value>
         <value xml:lang="ro">Factura Suplimentara</value>
@@ -4175,6 +4438,7 @@
         <value xml:lang="hi-IN">चालान समय-प्रवेश मद</value>
         <value xml:lang="it">Fattura Riga Voce-Tempo</value>
         <value xml:lang="ja">請求 予約アイテム</value>
+        <value xml:lang="ko">송장 작업시간 항목(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Tijd</value>
         <value xml:lang="pt">Item de fatura de registro-data</value>
         <value xml:lang="ro">Factura Linie Data-intrare</value>
@@ -4192,6 +4456,7 @@
         <value xml:lang="hi-IN">चालान वारंटी</value>
         <value xml:lang="it">Fattura Garanzia</value>
         <value xml:lang="ja">請求 保証</value>
+        <value xml:lang="ko">송장 보증(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Garantie</value>
         <value xml:lang="pt">Fatura de Garantia</value>
         <value xml:lang="ro">Factura Garantie</value>
@@ -4209,6 +4474,7 @@
         <value xml:lang="hi-IN">चालान कार्य-प्रयास मद</value>
         <value xml:lang="it">Fattura Riga Impegno di Lavoro</value>
         <value xml:lang="ja">請求 作業成果アイテム</value>
+        <value xml:lang="ko">송장 작업 항목(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Arbeid</value>
         <value xml:lang="pt">Item de Fatura de esforço de trabalho,</value>
         <value xml:lang="ro">Factura Linie Sarcini de Lucru</value>
@@ -4226,6 +4492,7 @@
         <value xml:lang="hi-IN">चालान मद अतिरिक्त फ़ीचर</value>
         <value xml:lang="it">Fattura Riga Caratteristica Addizionale</value>
         <value xml:lang="ja">請求アイテム 追加機能</value>
+        <value xml:lang="ko">송장 항목 추가 특성(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Extra feature</value>
         <value xml:lang="pt">Característica adicional do item de fatura</value>
         <value xml:lang="ro">Factura Linie Caracteristica Adizionala</value>
@@ -4243,6 +4510,7 @@
         <value xml:lang="hi-IN">चालान मद डिस्काउंट</value>
         <value xml:lang="it">Fattura Riga Sconto</value>
         <value xml:lang="ja">請求アイテム 割引</value>
+        <value xml:lang="ko">송장 항목 할인(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Korting</value>
         <value xml:lang="pt">Desconto sobre o Item da Fatura</value>
         <value xml:lang="ro">Factura Linie Reducere pret</value>
@@ -4260,6 +4528,7 @@
         <value xml:lang="hi-IN">चालान मद शुल्क</value>
         <value xml:lang="it">Fattura Riga Onorario</value>
         <value xml:lang="ja">請求アイテム 手数料</value>
+        <value xml:lang="ko">송장 항목 수수료(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Bedrag</value>
         <value xml:lang="pt">Taxa sobre o Item da Fatura</value>
         <value xml:lang="ro">Facura Linie Onorariu</value>
@@ -4277,6 +4546,7 @@
         <value xml:lang="hi-IN">चालान मद विविध व्यय</value>
         <value xml:lang="it">Fattura Riga Commissioni Varie</value>
         <value xml:lang="ja">請求アイテム その他手数料</value>
+        <value xml:lang="ko">송장 항목 기타 수수료(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Diverse kosten</value>
         <value xml:lang="pt">Encargos Diversos sobre o item da fatura</value>
         <value xml:lang="ro">Factura Linie Comisioane Varie</value>
@@ -4294,6 +4564,7 @@
         <value xml:lang="hi-IN">चालान मद संवर्धन</value>
         <value xml:lang="it">Fattura Riga Promozione</value>
         <value xml:lang="ja">請求アイテム プロモーション</value>
+        <value xml:lang="ko">송장 항목 프로모션(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Promo aanpassing</value>
         <value xml:lang="pt">Promoção do item da fatura</value>
         <value xml:lang="ro">Factura Linie Promovare</value>
@@ -4311,6 +4582,7 @@
         <value xml:lang="hi-IN">चालान मद प्रतिस्थापन</value>
         <value xml:lang="it">Fattura Riga Sostituzione</value>
         <value xml:lang="ja">請求アイテム 交換</value>
+        <value xml:lang="ko">송장 항목 대체(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Vervanging</value>
         <value xml:lang="pt">Substituição do Item da Fatura</value>
         <value xml:lang="ro">Factura Linie Substituire</value>
@@ -4328,6 +4600,7 @@
         <value xml:lang="hi-IN">चालान मद बिक्री टैक्स</value>
         <value xml:lang="it">Fattura Riga Tasse Vendita</value>
         <value xml:lang="ja">請求アイテム 消費税</value>
+        <value xml:lang="ko">송장 항목 매출세(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - BTW</value>
         <value xml:lang="pt">Imposto de venda do item da fatura</value>
         <value xml:lang="ro">Factura Linie Taxe Vanzari</value>
@@ -4345,6 +4618,7 @@
         <value xml:lang="hi-IN">चालान मद शिपिंग और हैंडलिंग</value>
         <value xml:lang="it">Fattura Riga Spese di Spedizione e Imballaggio</value>
         <value xml:lang="ja">請求アイテム 配送および取扱手数料</value>
+        <value xml:lang="ko">송장 항목 배송 및 취급 수수료(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Vracht</value>
         <value xml:lang="pt">Envio e manuseio do Item da fatura</value>
         <value xml:lang="ro">Factura Linie Cheltuieli de Expediere si Ambalaj</value>
@@ -4362,6 +4636,7 @@
         <value xml:lang="hi-IN">चालान मद अधिभार</value>
         <value xml:lang="it">Fattura Riga Supplementare</value>
         <value xml:lang="ja">請求アイテム 追加手数料</value>
+        <value xml:lang="ko">송장 항목 할증료(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Toeslag</value>
         <value xml:lang="pt">Sobretaxa sobre o Item da fatura</value>
         <value xml:lang="ro">Factura Linie Suplimentara</value>
@@ -4379,6 +4654,7 @@
         <value xml:lang="hi-IN">चालान मद वारंटी</value>
         <value xml:lang="it">Fattura Riga Garanzia</value>
         <value xml:lang="ja">請求アイテム 保証</value>
+        <value xml:lang="ko">송장 항목 보증(매입)</value>
         <value xml:lang="nl">Inkoopfactuurregel - Garantie</value>
         <value xml:lang="pt">Garantia do Item da fatura</value>
         <value xml:lang="ro">Factura Linie Garantie</value>
@@ -4396,6 +4672,7 @@
         <value xml:lang="hi-IN">चालान शुल्क</value>
         <value xml:lang="it">Fattura Onorario</value>
         <value xml:lang="ja">請求 手数料</value>
+        <value xml:lang="ko">송장 수수료(매입)</value>
         <value xml:lang="nl">Inkoopfactuur - Bedrag</value>
         <value xml:lang="pt">Taxa da Fatura</value>
         <value xml:lang="ro">Factura Onorariu</value>
@@ -4413,6 +4690,7 @@
         <value xml:lang="hi-IN">रिटर्न अडिशनल फ़ीचर</value>
         <value xml:lang="it">Reso caratteristica aggiuntiva</value>
         <value xml:lang="ja">返品 追加機能</value>
+        <value xml:lang="ko">반품 추가 특성</value>
         <value xml:lang="nl">InkoopRetour - Extra feature</value>
         <value xml:lang="pt">Devolver recurso adicional</value>
         <value xml:lang="vi">Tính năng gia tăng</value>
@@ -4427,6 +4705,7 @@
         <value xml:lang="hi-IN">रिटर्न डिस्काउंट</value>
         <value xml:lang="it">Sconto reso</value>
         <value xml:lang="ja">返品 割引</value>
+        <value xml:lang="ko">반품 할인</value>
         <value xml:lang="nl">InkoopRetour - Korting</value>
         <value xml:lang="pt">Devolver desconto</value>
         <value xml:lang="vi">Giảm phí</value>
@@ -4441,6 +4720,7 @@
         <value xml:lang="hi-IN">रिटर्न डिजिटल सामग्री मद</value>
         <value xml:lang="it">Riga reso bene digitale</value>
         <value xml:lang="ja">返品 デジタル商品アイテム</value>
+        <value xml:lang="ko">반품 디지털 상품 항목</value>
         <value xml:lang="nl">InkoopRetour - Digitaal product</value>
         <value xml:lang="pt">Devolver item de bem digital</value>
         <value xml:lang="vi">Hàng hóa</value>
@@ -4455,6 +4735,7 @@
         <value xml:lang="hi-IN">रिटर्न तैयार/डिजिटल सामग्री मद</value>
         <value xml:lang="it">Riga reso bene finito/digitale</value>
         <value xml:lang="ja">返品 完成品/デジタル商品アイテム</value>
+        <value xml:lang="ko">반품 완제품/디지털 상품 항목</value>
         <value xml:lang="nl">InkoopRetour - Digitaal/Gereed product</value>
         <value xml:lang="pt">Devolver itens de bens Digitais/finais</value>
         <value xml:lang="vi">đã 'Kết thúc'/Hàng hóa số</value>
@@ -4464,6 +4745,7 @@
     <property key="InvoiceItemType.description.SRT_RPROD_ITEM">
         <value xml:lang="de">Retoure Rohmaterial</value>
         <value xml:lang="en">Return Raw Material Good Item</value>
+        <value xml:lang="ko">반품 원자재 항목</value>
         <value xml:lang="zh">退货的原料商品明细</value>
     </property>
     <property key="InvoiceItemType.description.SRT_FEE_ADJ">
@@ -4474,6 +4756,7 @@
         <value xml:lang="hi-IN">लौटें शुल्क</value>
         <value xml:lang="it">Commissioni reso</value>
         <value xml:lang="ja">返品 手数料</value>
+        <value xml:lang="ko">반품 수수료</value>
         <value xml:lang="nl">InkoopRetour - Bedrag</value>
         <value xml:lang="pt">Taxa de devolução</value>
         <value xml:lang="vi">Phí</value>
@@ -4488,6 +4771,7 @@
         <value xml:lang="hi-IN">रिटर्न संपूर्ण सामग्री मद</value>
         <value xml:lang="it">Riga reso bene finito</value>
         <value xml:lang="ja">返品 完成品アイテム</value>
+        <value xml:lang="ko">반품 완제품 항목</value>
         <value xml:lang="nl">InkoopRetour - Gereed product</value>
         <value xml:lang="pt">Devolver item de bem acabado</value>
         <value xml:lang="vi">Hàng hóa đã 'kết thúc'</value>
@@ -4502,6 +4786,7 @@
         <value xml:lang="hi-IN">रिटर्न मैनुअल समायोजन</value>
         <value xml:lang="it">Reso aggiustamento manuale</value>
         <value xml:lang="ja">返品 手動調整</value>
+        <value xml:lang="ko">반품 수동 조정</value>
         <value xml:lang="nl">InkoopRetour - Handm. aanpassing</value>
         <value xml:lang="pt">Devolver Ajuste manual</value>
         <value xml:lang="vi">Tự điều chỉnh</value>
@@ -4516,6 +4801,7 @@
         <value xml:lang="hi-IN">रिटर्न विविध व्यय</value>
         <value xml:lang="it">Reso ricarichi vari</value>
         <value xml:lang="ja">返品 その他手数料</value>
+        <value xml:lang="ko">반품 기타 수수료</value>
         <value xml:lang="nl">InkoopRetour - Overige kosten</value>
         <value xml:lang="pt">Devolver Encargos Diversos</value>
         <value xml:lang="vi">Phí khác</value>
@@ -4530,6 +4816,7 @@
         <value xml:lang="hi-IN">रिटर्न विपणन पैकेज समायोजन</value>
         <value xml:lang="it">Reso aggiustamento pacco di vendita</value>
         <value xml:lang="ja">返品 販売パッケージ調整</value>
+        <value xml:lang="ko">반품 마케팅 패키지 조정</value>
         <value xml:lang="nl">InkoopRetour - Aanpassing Marketing Pakket</value>
         <value xml:lang="pt">Devolvere Ajuste de pacote de marketing</value>
         <value xml:lang="vi">Điều chỉnh gói Tiếp thị</value>
@@ -4544,6 +4831,7 @@
         <value xml:lang="hi-IN">रिटर्न उत्पाद फ़ीचर मद</value>
         <value xml:lang="it">Riga reso prodotto-caratteristica</value>
         <value xml:lang="ja">返品 製品機能アイテム</value>
+        <value xml:lang="ko">반품 품목-특성 항목</value>
         <value xml:lang="nl">InkoopRetour - Feature item</value>
         <value xml:lang="pt">Devolver item de produto-recurso</value>
         <value xml:lang="vi">Sản phẩm-Tính năng</value>
@@ -4558,6 +4846,7 @@
         <value xml:lang="hi-IN">रिटर्न उत्पाद मद</value>
         <value xml:lang="it">Riga reso prodotto</value>
         <value xml:lang="ja">返品 製品アイテム</value>
+        <value xml:lang="ko">반품 품목 항목</value>
         <value xml:lang="nl">InkoopRetour - Product item</value>
         <value xml:lang="pt">Devolver Item de Produto</value>
         <value xml:lang="vi">Sản phẩm</value>
@@ -4572,6 +4861,7 @@
         <value xml:lang="hi-IN">रिटर्न संवर्धन</value>
         <value xml:lang="it">Promozione reso</value>
         <value xml:lang="ja">返品プロモーション</value>
+        <value xml:lang="ko">반품 프로모션</value>
         <value xml:lang="nl">InkoopRetour - Promo</value>
         <value xml:lang="pt">Devolver Promoção</value>
         <value xml:lang="vi">Khuyến mãi</value>
@@ -4586,6 +4876,7 @@
         <value xml:lang="hi-IN">रिटर्न प्रतिस्थापन</value>
         <value xml:lang="it">Reso per sostituzione</value>
         <value xml:lang="ja">返品 交換</value>
+        <value xml:lang="ko">반품 대체</value>
         <value xml:lang="nl">InkoopRetour - Vervanging</value>
         <value xml:lang="pt">Devolver Substituição</value>
         <value xml:lang="vi">Thay thế</value>
@@ -4600,6 +4891,7 @@
         <value xml:lang="hi-IN">रिटर्न बिक्री टैक्स</value>
         <value xml:lang="it">Reso tasse di vendita</value>
         <value xml:lang="ja">返品 消費税</value>
+        <value xml:lang="ko">반품 매출세</value>
         <value xml:lang="nl">InkoopRetour - BTW aanpassing</value>
         <value xml:lang="pt">Devolver Imposto sobre Vendas</value>
         <value xml:lang="vi">Thuế bán</value>
@@ -4614,6 +4906,7 @@
         <value xml:lang="hi-IN">रिटर्न शिपिंग और हैंडलिंग</value>
         <value xml:lang="it">Reso spese di spedizione e gestione</value>
         <value xml:lang="ja">返品 配送および取扱手数料</value>
+        <value xml:lang="ko">반품 배송 및 취급 수수료</value>
         <value xml:lang="nl">InkoopRetour - Vracht</value>
         <value xml:lang="pt">Devolver envio e manuseio</value>
         <value xml:lang="vi">Chuyển vận và Bốc xếp</value>
@@ -4628,6 +4921,7 @@
         <value xml:lang="hi-IN">रिटर्न सेवा उत्पाद मद</value>
         <value xml:lang="it">Riga reso prodotto servizio</value>
         <value xml:lang="ja">返品 サービス製品アイテム</value>
+        <value xml:lang="ko">반품 서비스 품목 항목</value>
         <value xml:lang="nl">InkoopRetour - Service</value>
         <value xml:lang="pt">Devolver Item de produto e serviço</value>
         <value xml:lang="vi">Sản phẩm dạng Dịch vụ</value>
@@ -4642,6 +4936,7 @@
         <value xml:lang="hi-IN">रिटर्न अधिभार</value>
         <value xml:lang="it">Soprattassa reso</value>
         <value xml:lang="ja">返品 追加手数料</value>
+        <value xml:lang="ko">반품 할증료</value>
         <value xml:lang="nl">InkoopRetour - Toeslag</value>
         <value xml:lang="pt">Devolver sobretaxa</value>
         <value xml:lang="vi">Thuế phụ</value>
@@ -4656,6 +4951,7 @@
         <value xml:lang="hi-IN">रिटर्न समय-प्रवेश मद</value>
         <value xml:lang="it">Riga reso timbratura</value>
         <value xml:lang="ja">返品 予約アイテム</value>
+        <value xml:lang="ko">반품 작업시간 항목</value>
         <value xml:lang="nl">InkoopRetour - Tijd</value>
         <value xml:lang="pt">Devolver item registro-tempo</value>
         <value xml:lang="vi">Điểm nhập thời gian</value>
@@ -4670,6 +4966,7 @@
         <value xml:lang="hi-IN">रिटर्न वारंटी</value>
         <value xml:lang="it">Garanzia reso</value>
         <value xml:lang="ja">返品 保証</value>
+        <value xml:lang="ko">반품 보증</value>
         <value xml:lang="nl">InkoopRetour - Garantie</value>
         <value xml:lang="pt">Devolver Garantia</value>
         <value xml:lang="vi">Bảo hành</value>
@@ -4684,6 +4981,7 @@
         <value xml:lang="hi-IN">रिटर्न कार्य-प्रयास मद</value>
         <value xml:lang="it">Riga reso impegno di lavoro</value>
         <value xml:lang="ja">返品 作業成果アイテム</value>
+        <value xml:lang="ko">반품 작업 항목</value>
         <value xml:lang="nl">InkoopRetour - Arbeid</value>
         <value xml:lang="pt">Devolver item do esforço de trabalho</value>
         <value xml:lang="vi">Hạng mục Lượng giá nguồn lực</value>
@@ -4698,6 +4996,7 @@
         <value xml:lang="hi-IN">दलाली</value>
         <value xml:lang="it">Provvigioni</value>
         <value xml:lang="ja">委託手数料</value>
+        <value xml:lang="ko">수수료</value>
         <value xml:lang="pt">Comissão</value>
         <value xml:lang="nl">Commisiefactuur</value>
         <value xml:lang="ro">Provizioane</value>
@@ -4715,6 +5014,7 @@
         <value xml:lang="hi-IN">ग्राहक रिटर्न</value>
         <value xml:lang="it">Resi Cliente</value>
         <value xml:lang="ja">顧客返品</value>
+        <value xml:lang="ko">고객 반품</value>
         <value xml:lang="nl">Credit nota retour(en)</value>
         <value xml:lang="pt">Devolução do cliente</value>
         <value xml:lang="ro">Returnari Clienti</value>
@@ -4732,6 +5032,7 @@
         <value xml:lang="hi-IN">ब्याज</value>
         <value xml:lang="it">Interessi</value>
         <value xml:lang="ja">利息</value>
+        <value xml:lang="ko">이자</value>
         <value xml:lang="nl">Factuur rente</value>
         <value xml:lang="pt">Juros</value>
         <value xml:lang="ru">Процентный доход</value>
@@ -4748,6 +5049,7 @@
         <value xml:lang="hi-IN">वेतन</value>
         <value xml:lang="it">Paghe</value>
         <value xml:lang="ja">ペイロール</value>
+        <value xml:lang="ko">급여</value>
         <value xml:lang="pt">Folha de pagamentos</value>
         <value xml:lang="vi">Bảng lương</value>
         <value xml:lang="zh">工资单</value>
@@ -4761,6 +5063,7 @@
         <value xml:lang="hi-IN">खरीद चालान</value>
         <value xml:lang="it">Fattura di Acquisto</value>
         <value xml:lang="ja">購買請求書</value>
+        <value xml:lang="ko">매입 송장</value>
         <value xml:lang="nl">Inkoopfactuur</value>
         <value xml:lang="pt">Fatura de Compra</value>
         <value xml:lang="ro">Factura Cumparare</value>
@@ -4777,6 +5080,7 @@
         <value xml:lang="fr">Avoir fournisseur</value>
         <value xml:lang="it">Reso acquisto</value>
         <value xml:lang="ja">購入返品</value>
+        <value xml:lang="ko">매입 반품</value>
         <value xml:lang="nl">Creditnote - InkoopRetour</value>
         <value xml:lang="pt">Devolução de Compra</value>
         <value xml:lang="vi">Hoàn trả</value>
@@ -4791,6 +5095,7 @@
         <value xml:lang="hi-IN">खरीद चालान खाका</value>
         <value xml:lang="it">Reso template fattura d'acquisto</value>
         <value xml:lang="ja">購買請求テンプレート</value>
+        <value xml:lang="ko">매입 송장 템플릿</value>
         <value xml:lang="nl">Template - Inkoopfactuur</value>
         <value xml:lang="pt">Modelo de fatura de compra</value>
         <value xml:lang="vi">Biểu mẫu hóa đơn mua</value>
@@ -4806,6 +5111,7 @@
         <value xml:lang="hi-IN">बिक्री चालान</value>
         <value xml:lang="it">Fattura di Vendita</value>
         <value xml:lang="ja">販売請求書</value>
+        <value xml:lang="ko">매출 송장</value>
         <value xml:lang="nl">Verkoopfactuur</value>
         <value xml:lang="pt">Fatura de venda</value>
         <value xml:lang="ro">Factura Vanzare</value>
@@ -4824,6 +5130,7 @@
         <value xml:lang="hi-IN">बिक्री चालान खाका</value>
         <value xml:lang="it">Template fattura di vendita</value>
         <value xml:lang="ja">販売請求書テンプレート</value>
+        <value xml:lang="ko">매출 송장 템플릿</value>
         <value xml:lang="nl">Template - Verkoopfactuur</value>
         <value xml:lang="pt">Modelo de fatura de Vendas</value>
         <value xml:lang="vi">Biểu mẫu hóa đơn bán</value>
@@ -4838,6 +5145,7 @@
         <value xml:lang="hi-IN">चालान खाका</value>
         <value xml:lang="it">Template fattura</value>
         <value xml:lang="ja">請求書テンプレート</value>
+        <value xml:lang="ko">송장 템플릿</value>
         <value xml:lang="nl">Template</value>
         <value xml:lang="pt">Modelo de fatura</value>
         <value xml:lang="vi">Biểu mẫu hóa đơn</value>
@@ -4853,6 +5161,7 @@
         <value xml:lang="hi-IN">नकद</value>
         <value xml:lang="it">Contanti</value>
         <value xml:lang="ja">現金</value>
+        <value xml:lang="ko">현금</value>
         <value xml:lang="nl">Contant</value>
         <value xml:lang="pt">Dinheiro</value>
         <value xml:lang="ro">In Numerar</value>
@@ -4870,6 +5179,7 @@
         <value xml:lang="hi-IN">प्रमाणित चेक</value>
         <value xml:lang="it">Assegno Certificato</value>
         <value xml:lang="ja">支払保証小切手</value>
+        <value xml:lang="ko">보증 수표</value>
         <value xml:lang="nl">Gegarandeerde cheque</value>
         <value xml:lang="pt">Cheque certificado</value>
         <value xml:lang="ro">Cec </value>
@@ -4887,6 +5197,7 @@
         <value xml:lang="hi-IN">कंपनी खाता</value>
         <value xml:lang="it">Conto Aziendale</value>
         <value xml:lang="ja">会社アカウント</value>
+        <value xml:lang="ko">회사 계정</value>
         <value xml:lang="nl">Bedrijfsrekening</value>
         <value xml:lang="pt">Conta corporativa</value>
         <value xml:lang="ro">Contul Firmei</value>
@@ -4904,6 +5215,7 @@
         <value xml:lang="hi-IN">कंपनी चेक</value>
         <value xml:lang="it">Assegno Aziendale</value>
         <value xml:lang="ja">会社振出小切手/手形</value>
+        <value xml:lang="ko">회사 수표</value>
         <value xml:lang="nl">Bedrijfcheque</value>
         <value xml:lang="pt">Cheque corporativo</value>
         <value xml:lang="ro">Cec Firma</value>
@@ -4921,6 +5233,7 @@
         <value xml:lang="hi-IN">क्रेडिट कार्ड</value>
         <value xml:lang="it">Carta Credito</value>
         <value xml:lang="ja">クレジットカード</value>
+        <value xml:lang="ko">신용카드</value>
         <value xml:lang="nl">Kredietkaart</value>
         <value xml:lang="pt">Cartão de Crédito</value>
         <value xml:lang="ro">Carte de Credit</value>
@@ -4939,6 +5252,7 @@
         <value xml:lang="hi-IN">इलेक्ट्रॉनिक निधि अंतरण(EFT)</value>
         <value xml:lang="it">Bonifico (EFT)</value>
         <value xml:lang="ja">電子取引(EFT)</value>
+        <value xml:lang="ko">전자자금이체</value>
         <value xml:lang="nl">Rekening Electr. Overboeking</value>
         <value xml:lang="pt">Transferência Eletrônica de Fundos</value>
         <value xml:lang="ro">Transfer Electronic de Fonduri(EFT)</value>
@@ -4956,6 +5270,7 @@
         <value xml:lang="hi-IN">देयकांकन(बिलिंग) खाता</value>
         <value xml:lang="it">Conto Fatturazione</value>
         <value xml:lang="ja">請求先アカウント</value>
+        <value xml:lang="ko">청구 계정</value>
         <value xml:lang="nl">Factuur rekening</value>
         <value xml:lang="pt">Conta de Cobrança</value>
         <value xml:lang="ro">Cont Facturari </value>
@@ -4973,6 +5288,7 @@
         <value xml:lang="hi-IN">सुपुर्दगी पर नकद</value>
         <value xml:lang="it">Contrassegno</value>
         <value xml:lang="ja">代金引換配送</value>
+        <value xml:lang="ko">착불</value>
         <value xml:lang="nl">Rembours betaling</value>
         <value xml:lang="pt">Pagamento na entrega</value>
         <value xml:lang="ro">Livrare Numerar</value>
@@ -4990,6 +5306,7 @@
         <value xml:lang="hi-IN">ऑफ़लाइन भुगतान</value>
         <value xml:lang="it">Pagamento Offline</value>
         <value xml:lang="ja">オフライン支払</value>
+        <value xml:lang="ko">오프라인 결제</value>
         <value xml:lang="nl">Op rekening</value>
         <value xml:lang="pt">Pagamento Offline</value>
         <value xml:lang="ro">Plata Offline</value>
@@ -5007,6 +5324,7 @@
         <value xml:lang="hi-IN">वित्तीय खाता</value>
         <value xml:lang="it">Conto finanziario</value>
         <value xml:lang="ja">金融アカウント</value>
+        <value xml:lang="ko">금융 계정</value>
         <value xml:lang="nl">Financiële rekening</value>
         <value xml:lang="pt">Conta Financeira</value>
         <value xml:lang="vi">Tài khoản tài chính</value>
@@ -5021,6 +5339,7 @@
         <value xml:lang="hi-IN">उपहार(gift) कार्ड</value>
         <value xml:lang="it">Carta Omaggio</value>
         <value xml:lang="ja">ギフトカード</value>
+        <value xml:lang="ko">기프트카드</value>
         <value xml:lang="nl">Cadeaubon</value>
         <value xml:lang="pt">Vale de presente</value>
         <value xml:lang="ro">Carte Omagiu</value>
@@ -5038,6 +5357,7 @@
         <value xml:lang="hi-IN">उपहार प्रमाण पत्र(GiftCertificate)</value>
         <value xml:lang="it">Certificato Omaggio</value>
         <value xml:lang="ja">商品券</value>
+        <value xml:lang="ko">상품권</value>
         <value xml:lang="nl">Cadeaubon</value>
         <value xml:lang="pt">Vale presente</value>
         <value xml:lang="ro">Certificat Omagiu</value>
@@ -5055,6 +5375,7 @@
         <value xml:lang="hi-IN">मनी ऑर्डर</value>
         <value xml:lang="it">Ordine Soldi</value>
         <value xml:lang="ja">振込</value>
+        <value xml:lang="ko">송금환</value>
         <value xml:lang="nl">Betaalopdracht</value>
         <value xml:lang="pt">Pedido de dinheiro</value>
         <value xml:lang="ro">Mandat postal</value>
@@ -5072,6 +5393,7 @@
         <value xml:lang="hi-IN">व्यक्तिगत चेक</value>
         <value xml:lang="it">Assegno Personale</value>
         <value xml:lang="ja">個人小切手</value>
+        <value xml:lang="ko">개인 수표</value>
         <value xml:lang="nl">Persoonlijke cheque</value>
         <value xml:lang="pt">Cheque pessoal</value>
         <value xml:lang="ro">Cec Personal</value>
@@ -5085,6 +5407,7 @@
         <value xml:lang="de">PIN Zahlung</value>
         <value xml:lang="en">PIN Payment</value>
         <value xml:lang="fr">Paiement par code confidentiel</value>
+        <value xml:lang="ko">PIN 결제</value>
         <value xml:lang="nl">PIN betaling</value>
         <value xml:lang="zh">PIN支付</value>
     </property>
@@ -5096,6 +5419,7 @@
         <value xml:lang="hi-IN">दलाली भुगतान</value>
         <value xml:lang="it">Pagamento Provvigioni</value>
         <value xml:lang="ja">委託支払</value>
+        <value xml:lang="ko">수수료 지급</value>
         <value xml:lang="nl">Commissie betaling</value>
         <value xml:lang="pt">Pagamento da Comissão</value>
         <value xml:lang="ru">Комиссионный платеж</value>
@@ -5112,6 +5436,7 @@
         <value xml:lang="hi-IN">ग्राहक जमा</value>
         <value xml:lang="it">Deposito Cliente</value>
         <value xml:lang="ja">顧客保証金</value>
+        <value xml:lang="ko">고객 예치금</value>
         <value xml:lang="nl">Storting klant</value>
         <value xml:lang="pt">Depósito do Cliente</value>
         <value xml:lang="ro">Depozit Client</value>
@@ -5129,6 +5454,7 @@
         <value xml:lang="hi-IN">ग्राहक भुगतान</value>
         <value xml:lang="it">Pagamento Cliente</value>
         <value xml:lang="ja">顧客支払</value>
+        <value xml:lang="ko">고객 결제</value>
         <value xml:lang="nl">Betaling klant</value>
         <value xml:lang="pt">Pagamento do cliente</value>
         <value xml:lang="ro">Plata Client</value>
@@ -5146,6 +5472,7 @@
         <value xml:lang="hi-IN">ग्राहक को लौटाया</value>
         <value xml:lang="it">Rimborso Cliente</value>
         <value xml:lang="ja">顧客返金</value>
+        <value xml:lang="ko">고객 환불</value>
         <value xml:lang="nl">Klant terugbetaling</value>
         <value xml:lang="pt">Reembolso ao Cliente</value>
         <value xml:lang="ro">Rambursari Clienti</value>
@@ -5163,6 +5490,7 @@
         <value xml:lang="hi-IN">अदायगी</value>
         <value xml:lang="it">Rimborsati</value>
         <value xml:lang="ja">支払</value>
+        <value xml:lang="ko">지급</value>
         <value xml:lang="nl">Uitbetaling</value>
         <value xml:lang="pt">Desembolso</value>
         <value xml:lang="ro">Rambursari</value>
@@ -5180,6 +5508,7 @@
         <value xml:lang="hi-IN">उपहार प्रमाणपत्र(GiftCertificate) जमा</value>
         <value xml:lang="it">Deposito Certificato Omaggio</value>
         <value xml:lang="ja">商品券保証金</value>
+        <value xml:lang="ko">상품권 예치금</value>
         <value xml:lang="nl">Tegoedbon</value>
         <value xml:lang="pt">Depósito para vale de presente</value>
         <value xml:lang="ro">Depozit Certificat Omagiu</value>
@@ -5197,6 +5526,7 @@
         <value xml:lang="hi-IN">उपहार प्रमाणपत्र(GiftCertificate) निकाला</value>
         <value xml:lang="it">Prelievo Certificato Omaggio</value>
         <value xml:lang="ja">商品券回収</value>
+        <value xml:lang="ko">상품권 인출</value>
         <value xml:lang="pt">Saque de vale presente</value>
         <value xml:lang="ro">Preluare Certificat Omagiu</value>
         <value xml:lang="ru">Отзыв подарочного сертификата</value>
@@ -5213,6 +5543,7 @@
         <value xml:lang="hi-IN">आयकर भुगतान</value>
         <value xml:lang="it">Pagamento Tassa sul Redditi</value>
         <value xml:lang="ja">所得税支払</value>
+        <value xml:lang="ko">소득세 지급</value>
         <value xml:lang="nl">Betaling - Inkomstenbelasting</value>
         <value xml:lang="pt">Pagamento de Imposto de Renda</value>
         <value xml:lang="ro">Taxa pe Venituri</value>
@@ -5230,6 +5561,7 @@
         <value xml:lang="hi-IN">ब्याज रसीद</value>
         <value xml:lang="it">Ricevuta Interessi</value>
         <value xml:lang="ja">利息受取</value>
+        <value xml:lang="ko">이자 수취</value>
         <value xml:lang="nl">Ontvangst rente</value>
         <value xml:lang="pt">Recibo de juros</value>
         <value xml:lang="ru">Процентный доход</value>
@@ -5246,6 +5578,7 @@
         <value xml:lang="hi-IN">वेतन भुगतान कर</value>
         <value xml:lang="it">Tassa sulle Paghe</value>
         <value xml:lang="ja">給与税支払</value>
+        <value xml:lang="ko">급여세 지급</value>
         <value xml:lang="pt">Pagamento de impostos sobre folha de pagamento</value>
         <value xml:lang="ro">Taxa Plati</value>
         <value xml:lang="ru">Payroll Tax Payment</value>
@@ -5261,6 +5594,7 @@
         <value xml:lang="hi-IN">वेतन भुगतान</value>
         <value xml:lang="it">Pagamento paghe</value>
         <value xml:lang="ja">給与支払</value>
+        <value xml:lang="ko">급여 지급</value>
         <value xml:lang="nl">Loonverwerking - Betaling loon</value>
         <value xml:lang="pt">Pagamento da folha de pagamento</value>
         <value xml:lang="vi">Thanh toán lương</value>
@@ -5275,6 +5609,7 @@
         <value xml:lang="hi-IN">चेक भुगतान</value>
         <value xml:lang="it">Assegni Pagati</value>
         <value xml:lang="ja">支払小切手</value>
+        <value xml:lang="ko">지급 수표</value>
         <value xml:lang="nl">Betaald per check</value>
         <value xml:lang="pt">Pagar cheque</value>
         <value xml:lang="ro">Cecuri Platite</value>
@@ -5292,6 +5627,7 @@
         <value xml:lang="hi-IN">रसीद</value>
         <value xml:lang="it">Ricevute</value>
         <value xml:lang="ja">受取</value>
+        <value xml:lang="ko">입금</value>
         <value xml:lang="nl">Met ontvangstbewijs</value>
         <value xml:lang="pt">Recibo</value>
         <value xml:lang="ro">Chitante</value>
@@ -5309,6 +5645,7 @@
         <value xml:lang="hi-IN">बिक्री-कर भुगतान</value>
         <value xml:lang="it">Tassa di Vendita</value>
         <value xml:lang="ja">消費税支払</value>
+        <value xml:lang="ko">매출세 지급</value>
         <value xml:lang="nl">BTW afdracht</value>
         <value xml:lang="pt">Pagamento de impostos de venda</value>
         <value xml:lang="ro">Taxa de Vanzare</value>
@@ -5326,6 +5663,7 @@
         <value xml:lang="hi-IN">टैक्स भुगतान</value>
         <value xml:lang="it">Tassa</value>
         <value xml:lang="ja">税支払</value>
+        <value xml:lang="ko">세금 지급</value>
         <value xml:lang="nl">Belasting afdracht</value>
         <value xml:lang="pt">Pagamento de Impostos</value>
         <value xml:lang="ro">Taxa</value>
@@ -5343,6 +5681,7 @@
         <value xml:lang="hi-IN">विक्रेता भुगतान</value>
         <value xml:lang="it">Fornitore</value>
         <value xml:lang="ja">ベンダ支払</value>
+        <value xml:lang="ko">공급업체 결제</value>
         <value xml:lang="nl">Betaling - Leverancier</value>
         <value xml:lang="pt">Pagamento de fornecedor</value>
         <value xml:lang="ro">Plata Furnizori</value>
@@ -5360,6 +5699,7 @@
         <value xml:lang="hi-IN">विक्रेता को पूर्वभुगतान</value>
         <value xml:lang="it">Prepagati Fornitore</value>
         <value xml:lang="ja">ベンダ前払</value>
+        <value xml:lang="ko">공급업체 선급금</value>
         <value xml:lang="nl">Vooruitbetaling Leverancier</value>
         <value xml:lang="pt">Pagamento de fornecedor</value>
         <value xml:lang="ro">Plata anticipata Furnizori</value>
@@ -5375,6 +5715,7 @@
         <value xml:lang="en">Average Pay Rate</value>
         <value xml:lang="fr">Prix moyen</value>
         <value xml:lang="ja">平均支払レート</value>
+        <value xml:lang="ko">평균 지급률</value>
         <value xml:lang="nl">Tarief - gemiddeld</value>
         <value xml:lang="vi">Tỷ lệ thanh toán trung bình</value>
         <value xml:lang="zh">平均支付费率</value>
@@ -5386,6 +5727,7 @@
         <value xml:lang="en">Discounted Rate</value>
         <value xml:lang="fr">Réduit</value>
         <value xml:lang="ja">割引レート</value>
+        <value xml:lang="ko">할인율</value>
         <value xml:lang="nl">Tarief - met korting</value>
         <value xml:lang="vi">Tỷ lệ giảm giá</value>
         <value xml:lang="zh">贴现率</value>
@@ -5397,6 +5739,7 @@
         <value xml:lang="en">Highest Pay Rate</value>
         <value xml:lang="fr">Prix haut</value>
         <value xml:lang="ja">最高支払レート</value>
+        <value xml:lang="ko">최고 지급률</value>
         <value xml:lang="nl">Tarief - hoogste</value>
         <value xml:lang="vi">Tỷ lệ thanh toán cao nhất</value>
         <value xml:lang="zh">最高支付费率</value>
@@ -5408,6 +5751,7 @@
         <value xml:lang="en">Lowest Pay Rate</value>
         <value xml:lang="fr">Prix bas</value>
         <value xml:lang="ja">最低支払レート</value>
+        <value xml:lang="ko">최저 지급률</value>
         <value xml:lang="nl">Tarief - laagste</value>
         <value xml:lang="vi">Tỷ lệ thanh toán thấp nhất</value>
         <value xml:lang="zh">最低支付费率</value>
@@ -5418,6 +5762,7 @@
         <value xml:lang="en">Overtime Rate</value>
         <value xml:lang="fr">Majoré</value>
         <value xml:lang="ja">残業レート</value>
+        <value xml:lang="ko">초과근무율</value>
         <value xml:lang="nl">Tarief - Overtijd</value>
         <value xml:lang="vi">Tỷ lệ làm ngoài giờ</value>
         <value xml:lang="zh">加班费率</value>
@@ -5428,6 +5773,7 @@
         <value xml:lang="de">Standard-Satz</value>
         <value xml:lang="en">Standard Rate</value>
         <value xml:lang="fr">Standard</value>
+        <value xml:lang="ko">표준율</value>
         <value xml:lang="nl">Tarief - Standaard</value>
         <value xml:lang="ja">標準レート</value>
         <value xml:lang="vi">Tỷ lệ chuẩn</value>
@@ -5442,6 +5788,7 @@
         <value xml:lang="hi-IN">वसूली एजेंट</value>
         <value xml:lang="it">Collezione Agente</value>
         <value xml:lang="ja">回収代行業者</value>
+        <value xml:lang="ko">징수 대행업체</value>
         <value xml:lang="nl">Incasso Agent</value>
         <value xml:lang="pt">Agente de Coleta</value>
         <value xml:lang="ro">Colectie Agent</value>
@@ -5457,6 +5804,7 @@
         <value xml:lang="fr">Exemption transférée</value>
         <value xml:lang="it">Esenzione Ereditaria</value>
         <value xml:lang="ja">免税相続税</value>
+        <value xml:lang="ko">상속세 면제</value>
         <value xml:lang="pt">Herança de Isenção</value>
         <value xml:lang="ro">Scutire Ereditara</value>
         <value xml:lang="ru">Exemption Inheritance</value>
@@ -5474,6 +5822,7 @@
         <value xml:lang="hi-IN">निर्यात कर</value>
         <value xml:lang="it">Tasse Esportazione</value>
         <value xml:lang="ja">輸出税</value>
+        <value xml:lang="ko">수출세</value>
         <value xml:lang="nl">Belasting - Uitvoerrechtne</value>
         <value xml:lang="pt">Imposto de Exportação</value>
         <value xml:lang="ro">Taxe Export</value>
@@ -5492,6 +5841,7 @@
         <value xml:lang="hi-IN">आयात कर</value>
         <value xml:lang="it">Tasse Importazione</value>
         <value xml:lang="ja">輸入税</value>
+        <value xml:lang="ko">수입세</value>
         <value xml:lang="nl">Belasting - Invoerrechten</value>
         <value xml:lang="pt">Imposto de Importação</value>
         <value xml:lang="ro">Taxe Import</value>
@@ -5510,6 +5860,7 @@
         <value xml:lang="hi-IN">आयकर</value>
         <value xml:lang="it">Tassa sul Reddito</value>
         <value xml:lang="ja">所得税</value>
+        <value xml:lang="ko">소득세</value>
         <value xml:lang="nl">Belasting - Loonbelasting</value>
         <value xml:lang="pt">Imposto de Renda</value>
         <value xml:lang="ro">Taxe Intrari</value>
@@ -5529,6 +5880,7 @@
         <value xml:lang="hi-IN">बिक्री कर</value>
         <value xml:lang="it">Tasse vendita</value>
         <value xml:lang="ja">消費税</value>
+        <value xml:lang="ko">매출세</value>
         <value xml:lang="nl">Belasting - BTW</value>
         <value xml:lang="pt">Imposto sobre Vendas</value>
         <value xml:lang="ro">Taxe Vanzare</value>
@@ -5548,6 +5900,7 @@
         <value xml:lang="hi-IN">उपभोग कर</value>
         <value xml:lang="it">Tassa sull'utilizzo</value>
         <value xml:lang="ja">使用税</value>
+        <value xml:lang="ko">사용세</value>
         <value xml:lang="nl">Belasting - Verbruiksbelasting</value>
         <value xml:lang="pt">Imposto sobre o uso</value>
         <value xml:lang="ro">Foloseste Taxe</value>
@@ -5560,6 +5913,7 @@
     <property key="TaxAuthorityRateType.description.EXCISE_TAX">
         <value xml:lang="de">Verbrauchssteuer</value>
         <value xml:lang="en">Excise Tax</value>
+        <value xml:lang="ko">소비세</value>
         <value xml:lang="nl">Belasting - Accijns</value>
         <value xml:lang="zh">特种税</value>
     </property>
