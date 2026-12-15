@@ -27,6 +27,7 @@
         <value xml:lang="fr">Coût réel du travail</value>
         <value xml:lang="it">Costo attuale manodopera</value>
         <value xml:lang="ja">実績労働原価</value>
+        <value xml:lang="ko">실제 노무원가</value>
         <value xml:lang="nl">Werk. kosten - Arbeid</value>
         <value xml:lang="ro">Cost Actual Manopera</value>
         <value xml:lang="ru">Действительные трудозатраты</value>
@@ -43,6 +44,7 @@
         <value xml:lang="fr">Coût réel du matériel</value>
         <value xml:lang="it">Costo attuale materiali</value>
         <value xml:lang="ja">実績材料原価</value>
+        <value xml:lang="ko">실제 재료원가</value>
         <value xml:lang="nl">Werk. kosten - Materiaal</value>
         <value xml:lang="ro">Cost Actual Materiale</value>
         <value xml:lang="ru">Действительная стоимость материалов</value>
@@ -59,6 +61,7 @@
         <value xml:lang="fr">Autre coût réel</value>
         <value xml:lang="it">Altro costo attuale</value>
         <value xml:lang="ja">実績その他原価</value>
+        <value xml:lang="ko">실제 기타원가</value>
         <value xml:lang="nl">Werk. kosten - Overige</value>
         <value xml:lang="ro">Alt Cost Actual</value>
         <value xml:lang="ru">Другие действительные затраты</value>
@@ -75,6 +78,7 @@
         <value xml:lang="fr">Coût réel d'itinéraire (utilisation d'immobilisation)</value>
         <value xml:lang="it">Costo effettivo ciclo (utilizzo cespiti)</value>
         <value xml:lang="ja">実績経路(固定資産使用)原価</value>
+        <value xml:lang="ko">실제 공정경로 원가(고정자산 사용)</value>
         <value xml:lang="nl">Werk. kosten - Materieel</value>
         <value xml:lang="ro">Cost Actual Itinerariu (folosire mijloace fixe)</value>
         <value xml:lang="ru">Действительная стоимость передачи (использование ОФ)</value>
@@ -91,6 +95,7 @@
         <value xml:lang="fr">Estimation de coût du travail</value>
         <value xml:lang="it">Costo stimato di lavoro</value>
         <value xml:lang="ja">見積労働原価</value>
+        <value xml:lang="ko">예상 노무원가</value>
         <value xml:lang="nl">Geschatte kosten - Arbeid</value>
         <value xml:lang="th">ต้นทุนแรงงานโดยประมาณ</value>
         <value xml:lang="vi">Dự tính chi phí nhân công</value>
@@ -104,6 +109,7 @@
         <value xml:lang="fr">Estimation des matériaux</value>
         <value xml:lang="it">Materiali stimati</value>
         <value xml:lang="ja">見積材料</value>
+        <value xml:lang="ko">예상 재료</value>
         <value xml:lang="nl">Geschatte kosten - Materiaal</value>
         <value xml:lang="th">วัตถุโดยประมาณ</value>
         <value xml:lang="vi">Dự tính nguyên vật liệu</value>
@@ -118,6 +124,7 @@
         <value xml:lang="fr">Autre estimation</value>
         <value xml:lang="it">Altro costo stimato</value>
         <value xml:lang="ja">見積その他原価</value>
+        <value xml:lang="ko">예상 기타원가</value>
         <value xml:lang="nl">Geschatte kosten - Overige</value>
         <value xml:lang="th">ต้นทุนอื่น ๆ โดยประมาณ</value>
         <value xml:lang="vi">Dự tính chi phí khác</value>
@@ -132,6 +139,7 @@
         <value xml:lang="fr">Estimation standard de coût du travail</value>
         <value xml:lang="it">Costo standard manodopera stimata</value>
         <value xml:lang="ja">見積標準労働原価</value>
+        <value xml:lang="ko">예상 표준 노무원가</value>
         <value xml:lang="nl">Geschatte kosten - Std. Arbeidskosten</value>
         <value xml:lang="ro">Cost Standard Manopera Stimata</value>
         <value xml:lang="ru">Оценочные стандартные трудозатраты</value>
@@ -148,6 +156,7 @@
         <value xml:lang="fr">Estimation standard du coût du matériel</value>
         <value xml:lang="it">Costo standard materiali stimati</value>
         <value xml:lang="ja">見積標準材料原価</value>
+        <value xml:lang="ko">예상 표준 재료원가</value>
         <value xml:lang="nl">Geschatte kosten - Std. Materiaalkosten</value>
         <value xml:lang="ro">Cost Standard Materiale Stimate</value>
         <value xml:lang="ru">Оценочная стандартная стоимость материалов</value>
@@ -164,6 +173,7 @@
         <value xml:lang="fr">Autre estimation standard</value>
         <value xml:lang="it">Altro costo standard stimato</value>
         <value xml:lang="ja">見積標準その他原価</value>
+        <value xml:lang="ko">예상 표준 기타원가</value>
         <value xml:lang="nl">Geschatte kosten - Std. overige kosten</value>
         <value xml:lang="ro">Alt Cost Standard Stimat</value>
         <value xml:lang="ru">Оценочные стандартные другие затраты</value>
@@ -180,6 +190,7 @@
         <value xml:lang="fr">Estimation standard de coût d'itinéraire (utilisation d'immobilisation)</value>
         <value xml:lang="it">Costo standard ciclo stimato (utilizzo cespiti)</value>
         <value xml:lang="ja">見積標準経路(固定資産使用)原価</value>
+        <value xml:lang="ko">예상 표준 공정경로 원가(고정자산 사용)</value>
         <value xml:lang="nl">Geschatte kosten - Std. materieelkosten</value>
         <value xml:lang="ro">Cost Standard Itinerariu Stimat (folosire mijloace fixe)</value>
         <value xml:lang="ru">Оценочная стандартная стоимость передачи (использование ОФ)</value>
@@ -196,6 +207,7 @@
         <value xml:lang="fr">Coût du travail</value>
         <value xml:lang="it">Costo manodopera</value>
         <value xml:lang="ja">労働原価</value>
+        <value xml:lang="ko">노무원가</value>
         <value xml:lang="nl">Kosten - Arbeid</value>
         <value xml:lang="ro">Cost Manopera</value>
         <value xml:lang="ru">Трудозатраты</value>
@@ -212,6 +224,7 @@
         <value xml:lang="fr">Coût de matériel</value>
         <value xml:lang="it">Costo materiali</value>
         <value xml:lang="ja">材料原価</value>
+        <value xml:lang="ko">재료원가</value>
         <value xml:lang="nl">Kosten - Grond en hulpstoffen</value>
         <value xml:lang="ro">Cost Materiale</value>
         <value xml:lang="ru">Стоимость материалов</value>
@@ -228,6 +241,7 @@
         <value xml:lang="fr">Autre coût</value>
         <value xml:lang="it">Altro costo</value>
         <value xml:lang="ja">その他原価</value>
+        <value xml:lang="ko">기타원가</value>
         <value xml:lang="nl">Kosten - Overige</value>
         <value xml:lang="ro">Alte Costuri</value>
         <value xml:lang="ru">Другие затраты</value>
@@ -243,6 +257,7 @@
         <value xml:lang="fr">Coût d'itinéraire (utilisation d'immobilisation)</value>
         <value xml:lang="it">Costo ciclo (utilizzo cespiti)</value>
         <value xml:lang="ja">経路(固定資産使用)原価</value>
+        <value xml:lang="ko">공정경로 원가(고정자산 사용)</value>
         <value xml:lang="nl">Kosten - Materieel</value>
         <value xml:lang="ro">Cost Itinerariu (folosire mijloace fixe)</value>
         <value xml:lang="ru">Стоимость передачи (использование ОФ)</value>
@@ -258,6 +273,7 @@
         <value xml:lang="fr">Structure de gestion</value>
         <value xml:lang="it">Gestione struttura</value>
         <value xml:lang="ja">管理構造</value>
+        <value xml:lang="ko">관리 구조</value>
         <value xml:lang="nl">Structuur Mgt</value>
         <value xml:lang="ro">Gestiune Structura</value>
         <value xml:lang="ru">Управляющая структура</value>
@@ -273,6 +289,7 @@
         <value xml:lang="fr">Groupe de prix</value>
         <value xml:lang="it">Gruppo prezzo</value>
         <value xml:lang="ja">価格グループ</value>
+        <value xml:lang="ko">가격 그룹</value>
         <value xml:lang="nl">Prijsgroep</value>
         <value xml:lang="ro">Grup Pret</value>
         <value xml:lang="ru">Ценовая группа</value>
@@ -288,6 +305,7 @@
         <value xml:lang="fr">Immeuble</value>
         <value xml:lang="it">Palazzo</value>
         <value xml:lang="ja">建物</value>
+        <value xml:lang="ko">건물</value>
         <value xml:lang="nl">Gebouw</value>
         <value xml:lang="ro">Bloc</value>
         <value xml:lang="ru">Здание</value>
@@ -303,6 +321,7 @@
         <value xml:lang="fr">Centre d'appel</value>
         <value xml:lang="it">Call center</value>
         <value xml:lang="ja">コールセンタ</value>
+        <value xml:lang="ko">콜센터</value>
         <value xml:lang="nl">Callcenter</value>
         <value xml:lang="ro">Call Center</value>
         <value xml:lang="ru">Центр телефонного обслуживания</value>
@@ -318,6 +337,7 @@
         <value xml:lang="fr">Étage</value>
         <value xml:lang="it">Piano</value>
         <value xml:lang="ja">フロア</value>
+        <value xml:lang="ko">층</value>
         <value xml:lang="nl">Verdieping</value>
         <value xml:lang="ro">Etaj</value>
         <value xml:lang="ru">Этаж</value>
@@ -333,6 +353,7 @@
         <value xml:lang="fr">Bureau</value>
         <value xml:lang="it">Ufficio</value>
         <value xml:lang="ja">オフィス</value>
+        <value xml:lang="ko">사무실</value>
         <value xml:lang="nl">Kantoor</value>
         <value xml:lang="ro">Uficiu</value>
         <value xml:lang="ru">Офис</value>
@@ -348,6 +369,7 @@
         <value xml:lang="fr">Usine</value>
         <value xml:lang="it">Fabbrica</value>
         <value xml:lang="ja">工場</value>
+        <value xml:lang="ko">공장</value>
         <value xml:lang="nl">Fabriek</value>
         <value xml:lang="ro">Fabrica</value>
         <value xml:lang="ru">Завод</value>
@@ -363,6 +385,7 @@
         <value xml:lang="fr">Magasin de vente</value>
         <value xml:lang="it">Negozio al dettaglio</value>
         <value xml:lang="ja">小売店舗</value>
+        <value xml:lang="ko">소매점</value>
         <value xml:lang="nl">Winkel</value>
         <value xml:lang="ro">Magazin la Detaliu</value>
         <value xml:lang="ru">Розничный магазин</value>
@@ -378,6 +401,7 @@
         <value xml:lang="fr">Salle</value>
         <value xml:lang="it">Stanza</value>
         <value xml:lang="ja">部屋</value>
+        <value xml:lang="ko">실</value>
         <value xml:lang="nl">Kamer</value>
         <value xml:lang="ro">Camera</value>
         <value xml:lang="ru">Комната</value>
@@ -393,6 +417,7 @@
         <value xml:lang="fr">Entrepôt</value>
         <value xml:lang="it">Magazzino</value>
         <value xml:lang="ja">倉庫</value>
+        <value xml:lang="ko">창고</value>
         <value xml:lang="nl">Magazijn</value>
         <value xml:lang="ro">Magazin</value>
         <value xml:lang="ru">Склад</value>
@@ -408,6 +433,7 @@
         <value xml:lang="fr">Identifiant Google</value>
         <value xml:lang="it">Codice Google</value>
         <value xml:lang="ja">Google ID</value>
+        <value xml:lang="ko">Google ID</value>
         <value xml:lang="vi">Mã Google</value>
         <value xml:lang="zh">谷歌用户名</value>
         <value xml:lang="zh-TW">谷歌用戶名</value>
@@ -419,6 +445,7 @@
         <value xml:lang="fr">ISBN</value>
         <value xml:lang="it">ISBN</value>
         <value xml:lang="ja">ISBN</value>
+        <value xml:lang="ko">ISBN</value>
         <value xml:lang="nl">ISBN nr.</value>
         <value xml:lang="ro">ISBN</value>
         <value xml:lang="ru">ISBN</value>
@@ -434,6 +461,7 @@
         <value xml:lang="fr">N° du fabricant</value>
         <value xml:lang="it">Numero (modello) produttore</value>
         <value xml:lang="ja">製造者(型式)番号</value>
+        <value xml:lang="ko">제조업체(모델) 번호</value>
         <value xml:lang="nl">Model - Nr. fabrikant</value>
         <value xml:lang="ro">Numar (Model) Productor</value>
         <value xml:lang="ru">Артикул (Модель)</value>
@@ -449,6 +477,7 @@
         <value xml:lang="fr">Année modèle</value>
         <value xml:lang="it">Anno modello</value>
         <value xml:lang="ja">年式</value>
+        <value xml:lang="ko">연식</value>
         <value xml:lang="nl">Model - Jaar</value>
         <value xml:lang="ro">An Model</value>
         <value xml:lang="ru">Год выпуска модели</value>
@@ -464,6 +493,7 @@
         <value xml:lang="fr">Autre</value>
         <value xml:lang="it">Altro</value>
         <value xml:lang="ja">その他</value>
+        <value xml:lang="ko">기타</value>
         <value xml:lang="nl">Andere ID</value>
         <value xml:lang="ro">Alte</value>
         <value xml:lang="ru">Другой</value>
@@ -479,6 +509,7 @@
         <value xml:lang="fr">SKU</value>
         <value xml:lang="it">Codice univoco prodotto</value>
         <value xml:lang="ja">最小管理単位(SKU)</value>
+        <value xml:lang="ko">SKU</value>
         <value xml:lang="nl">Artikelnummer (SKU)</value>
         <value xml:lang="ro">Cod Univoc Produs</value>
         <value xml:lang="ru">SKU</value>
@@ -493,6 +524,7 @@
         <value xml:lang="es">Código de barra UPCA</value>
         <value xml:lang="fr">Code barre UPCA</value>
         <value xml:lang="it">Codice a barre UPCA</value>
+        <value xml:lang="ko">UPCA</value>
         <value xml:lang="nl">Barcode - UPCA</value>
         <value xml:lang="ro">Cod Bare UPCA</value>
         <value xml:lang="zh">UPCA条码</value>
@@ -504,6 +536,7 @@
         <value xml:lang="es">Código de barra UPCE</value>
         <value xml:lang="fr">Code barre UPCE</value>
         <value xml:lang="it">Codice a barre UPCE</value>
+        <value xml:lang="ko">UPCE</value>
         <value xml:lang="nl">Barcode - UPCE</value>
         <value xml:lang="ro">Cod Bare UPCE</value>
         <value xml:lang="zh">UPCE条码</value>
@@ -516,6 +549,7 @@
         <value xml:lang="fr">Non en série</value>
         <value xml:lang="it">Non-serializzato</value>
         <value xml:lang="ja">複数個口でない</value>
+        <value xml:lang="ko">비일련번호 관리</value>
         <value xml:lang="nl">Ongenummerd goed</value>
         <value xml:lang="ro">Ne-Serializat</value>
         <value xml:lang="ru">Не серийный</value>
@@ -531,6 +565,7 @@
         <value xml:lang="fr">En série</value>
         <value xml:lang="it">Serializzato</value>
         <value xml:lang="ja">複数個口</value>
+        <value xml:lang="ko">일련번호 관리</value>
         <value xml:lang="nl">Genummerd goed</value>
         <value xml:lang="ro">Serializat</value>
         <value xml:lang="ru">Серийный</value>
@@ -546,6 +581,7 @@
         <value xml:lang="fr">Administration autorisation (un)</value>
         <value xml:lang="it">Amministrazione permessa (Uno)</value>
         <value xml:lang="ja">管理許可(1個)</value>
+        <value xml:lang="ko">관리 허용(1개)</value>
         <value xml:lang="nl">Admin alle(s) (Een)</value>
         <value xml:lang="ro">Administratie Permisa(Unu)</value>
         <value xml:lang="ru">Администрирование разрешено (Одна)</value>
@@ -561,6 +597,7 @@
         <value xml:lang="fr">Navigation (un)</value>
         <value xml:lang="it">Mostra radice (Uno)</value>
         <value xml:lang="ja">ルート表示(1個)</value>
+        <value xml:lang="ko">탐색 루트(1개)</value>
         <value xml:lang="nl">Browse Root (Een)</value>
         <value xml:lang="ro">Afiseaza Radacina (Unu)</value>
         <value xml:lang="ru">Для просмотра (Одна)</value>
@@ -576,6 +613,7 @@
         <value xml:lang="fr">Le plus populaire (un)</value>
         <value xml:lang="it">Più popolari (Uno)</value>
         <value xml:lang="ja">最人気(1個)</value>
+        <value xml:lang="ko">인기 품목(1개)</value>
         <value xml:lang="nl">Meest populaire (Een)</value>
         <value xml:lang="ro">Mai Populari (Unu)</value>
         <value xml:lang="ru">Наиболее популярные (Одна)</value>
@@ -591,6 +629,7 @@
         <value xml:lang="fr">Autres recherches (plusieurs)</value>
         <value xml:lang="it">Altre ricerche (Molti)</value>
         <value xml:lang="ja">その他検索(複数)</value>
+        <value xml:lang="ko">기타 검색(복수)</value>
         <value xml:lang="nl">Zoeken - Overige (Meerdere)</value>
         <value xml:lang="ro">Alte Cautari (Multi)</value>
         <value xml:lang="ru">Другие для поиска (Много)</value>
@@ -606,6 +645,7 @@
         <value xml:lang="fr">Promotions (un)</value>
         <value xml:lang="it">Promozioni (Uno)</value>
         <value xml:lang="ja">プロモーション(1個)</value>
+        <value xml:lang="ko">프로모션(1개)</value>
         <value xml:lang="nl">Promos</value>
         <value xml:lang="ro">Promotii (Unu)</value>
         <value xml:lang="ru">Специальные предложения (Одна)</value>
@@ -621,6 +661,7 @@
         <value xml:lang="fr">Permission d'achat (une)</value>
         <value xml:lang="it">Acquisto permesso (Uno)</value>
         <value xml:lang="ja">購入許可(1個)</value>
+        <value xml:lang="ko">구매 허용(1개)</value>
         <value xml:lang="ro">Cumparare Permisa(Unu)</value>
         <value xml:lang="ru">Приобретение возможно (Одна)</value>
         <value xml:lang="th">การอนุญาตการสั่งซื้อ (หนึ่ง)</value>
@@ -635,6 +676,7 @@
         <value xml:lang="fr">Ajout rapide (plusieurs)</value>
         <value xml:lang="it">Aggiunta veloce (Molti)</value>
         <value xml:lang="ja">クイック追加(複数)</value>
+        <value xml:lang="ko">빠른 추가(복수)</value>
         <value xml:lang="ro">Adaugare Rapida (Molti)</value>
         <value xml:lang="ru">Быстрое добавление (Много)</value>
         <value xml:lang="th">เพิ่มอย่างรวดเร็ว (มาก)</value>
@@ -649,6 +691,7 @@
         <value xml:lang="fr">Recherche par défaut (un)</value>
         <value xml:lang="it">Ricerca di default (Uno)</value>
         <value xml:lang="ja">デフォルト検索(1個)</value>
+        <value xml:lang="ko">기본 검색(1개)</value>
         <value xml:lang="nl">Zoeken - Standaard (Een)</value>
         <value xml:lang="ro">Cautare de Default (Unu)</value>
         <value xml:lang="ru">Поиск по умолчанию (Одна)</value>
@@ -664,6 +707,7 @@
         <value xml:lang="fr">Visualisation (un)</value>
         <value xml:lang="it">Visione permessa (Uno)</value>
         <value xml:lang="ja">表示許可(1個)</value>
+        <value xml:lang="ko">조회 허용(1개)</value>
         <value xml:lang="nl">Zien - Alle(s) (Een per catalogus)</value>
         <value xml:lang="ro">Viziune Permisa(Unu)</value>
         <value xml:lang="ru">Просмотр разрешен (Одна)</value>
@@ -679,6 +723,7 @@
         <value xml:lang="fr">Nouveauté (une)</value>
         <value xml:lang="it">Quali novità (Uno)</value>
         <value xml:lang="ja">お知らせ(1個)</value>
+        <value xml:lang="ko">신규 소식(카탈로그당 1개)</value>
         <value xml:lang="nl">Nieuwe producten (Een per catalogus)</value>
         <value xml:lang="ro">Care Noutati(Unu)</value>
         <value xml:lang="ru">Новые продукты (Одна)</value>
@@ -694,6 +739,7 @@
         <value xml:lang="fr">Description</value>
         <value xml:lang="it">Descrizione</value>
         <value xml:lang="ja">詳細</value>
+        <value xml:lang="ko">설명</value>
         <value xml:lang="nl">Omschrijving</value>
         <value xml:lang="ro">Descriere</value>
         <value xml:lang="ru">Описание</value>
@@ -709,6 +755,7 @@
         <value xml:lang="fr">Image</value>
         <value xml:lang="it">Immagine</value>
         <value xml:lang="ja">画像</value>
+        <value xml:lang="ko">이미지</value>
         <value xml:lang="nl">URL afbeelding</value>
         <value xml:lang="ro">Imagine</value>
         <value xml:lang="ru">Изображение</value>
@@ -724,6 +771,7 @@
         <value xml:lang="fr">Instructions</value>
         <value xml:lang="it">Istruzioni</value>
         <value xml:lang="ja">説明</value>
+        <value xml:lang="ko">안내</value>
         <value xml:lang="nl">Instructies</value>
         <value xml:lang="ro">Instructiuni</value>
         <value xml:lang="ru">Инструкции</value>
@@ -739,6 +787,7 @@
         <value xml:lang="fr">Description - Longue</value>
         <value xml:lang="it">Descrizione - lunga</value>
         <value xml:lang="ja">詳細 - 長い</value>
+        <value xml:lang="ko">상세 설명</value>
         <value xml:lang="nl">Uitgebreide omschrijving</value>
         <value xml:lang="ro">Descriere - Lunga</value>
         <value xml:lang="ru">Полное описание</value>
@@ -754,6 +803,7 @@
         <value xml:lang="fr">Egalement acheté</value>
         <value xml:lang="it">Anche comprato</value>
         <value xml:lang="ja">同時購入</value>
+        <value xml:lang="ko">동시 구매</value>
         <value xml:lang="nl">Ook gekocht</value>
         <value xml:lang="ro">Si Cumparate</value>
         <value xml:lang="ru">Сопутствующая</value>
@@ -768,6 +818,7 @@
         <value xml:lang="es">Embalaje alternativo</value>
         <value xml:lang="fr">Conditionnement alternatif</value>
         <value xml:lang="ja">代わりのパッケージ</value>
+        <value xml:lang="ko">대체 패키지</value>
         <value xml:lang="nl">Alternatieve verpakking</value>
         <value xml:lang="vi">Đóng gói thay thế</value>
         <value xml:lang="zh">替代性包装</value>
@@ -780,6 +831,7 @@
         <value xml:lang="fr">Nomenclatures d'étude</value>
         <value xml:lang="it">Distinta base ingegneria</value>
         <value xml:lang="ja">設計部品表(EBOM)</value>
+        <value xml:lang="ko">설계 자재명세서(BOM)</value>
         <value xml:lang="nl">Lijst bestanddelen - Engineering</value>
         <value xml:lang="ro">Lista repere Inginerizata</value>
         <value xml:lang="ru">Конструкторская спецификация материалов</value>
@@ -795,6 +847,7 @@
         <value xml:lang="fr">Nomenclatures de fabrication</value>
         <value xml:lang="it">Distinta base produzione</value>
         <value xml:lang="ja">製造部品表(MBOM)</value>
+        <value xml:lang="ko">제조 자재명세서(BOM)</value>
         <value xml:lang="nl">Lijst bestanddelen - Fabricage</value>
         <value xml:lang="ro">Lista repere Productie</value>
         <value xml:lang="ru">Производственная спецификация материалов</value>
@@ -810,6 +863,7 @@
         <value xml:lang="fr">Produit commercialisé avec</value>
         <value xml:lang="it">Pacco di vendita</value>
         <value xml:lang="ja">販売パッケージ</value>
+        <value xml:lang="ko">마케팅 패키지</value>
         <value xml:lang="nl">Marketing product</value>
         <value xml:lang="ro">Component Pachet Vanzare</value>
         <value xml:lang="ru">Компонент маркетингового пакета</value>
@@ -825,6 +879,7 @@
         <value xml:lang="fr">Offre marketing construite automatiquement en fabrication</value>
         <value xml:lang="it">Pacco di vendita automatico</value>
         <value xml:lang="ja">販売パッケージ自動</value>
+        <value xml:lang="ko">마케팅 패키지 자동</value>
         <value xml:lang="nl">Marketing product - Autom.</value>
         <value xml:lang="ro">Componente Pachet Vanzare Exploadat in mod Automat</value>
         <value xml:lang="ru">Компонент автоматически расширяющий маркетинговый пакет</value>
@@ -840,6 +895,7 @@
         <value xml:lang="fr">Accessoire</value>
         <value xml:lang="it">Accessori</value>
         <value xml:lang="ja">アクセサリ</value>
+        <value xml:lang="ko">액세서리</value>
         <value xml:lang="nl">Accessoire</value>
         <value xml:lang="ru">Аксессуар</value>
         <value xml:lang="th">ส่วนประกอบ</value>
@@ -854,6 +910,7 @@
         <value xml:lang="fr">Réapprovisionnement automatique(nécessite recurrenceInfoId)</value>
         <value xml:lang="it">Riordino automatico</value>
         <value xml:lang="ja">自動再注文(要繰り返し情報ID)</value>
+        <value xml:lang="ko">자동 재주문( recurrenceInfoId 필요)</value>
         <value xml:lang="nl">Autom. herordering (recurrenceInfoId nodig)</value>
         <value xml:lang="th">การสั่งซื้ออัตโนมัติ (ต้องการรหัสข้อมูลการเกิดขึ้นอีกครั้ง)</value>
         <value xml:lang="vi">Tự động đặt hàng lại (cần mã recurrenceInfoId)</value>
@@ -867,6 +924,7 @@
         <value xml:lang="fr">Éléments complémentaires ou croisés</value>
         <value xml:lang="it">Complementario o vendita-trasversale</value>
         <value xml:lang="ja">補充または組み合わせ販売</value>
+        <value xml:lang="ko">보완품목 또는 교차판매</value>
         <value xml:lang="nl">Complementair of Cross-sell</value>
         <value xml:lang="ro">Complementar sau Vanzare -Transversala </value>
         <value xml:lang="ru">Дополнительная и кросс-продажа</value>
@@ -882,6 +940,7 @@
         <value xml:lang="fr">Composant d'un regroupement de produits</value>
         <value xml:lang="it">Componente prodotto attuale</value>
         <value xml:lang="ja">実績製品コンポーネント</value>
+        <value xml:lang="ko">실제 품목 구성요소</value>
         <value xml:lang="nl">Bestanddeel - werkelijk</value>
         <value xml:lang="ro">Componente Produs Actual</value>
         <value xml:lang="ru">Реальный компонент продукта</value>
@@ -897,6 +956,7 @@
         <value xml:lang="fr">Instance de produit configurable</value>
         <value xml:lang="it">Prodotto configurabile</value>
         <value xml:lang="ja">カスタマイズ可能製品インスタンス</value>
+        <value xml:lang="ko">구성 가능 품목 인스턴스</value>
         <value xml:lang="vi">Cấu hình sản phẩm ví dụ</value>
         <value xml:lang="zh">可配置产品实例</value>
         <value xml:lang="zh-TW">可配置產品實例</value>
@@ -908,6 +968,7 @@
         <value xml:lang="fr">Incompatible</value>
         <value xml:lang="it">Incompatibile</value>
         <value xml:lang="ja">非互換</value>
+        <value xml:lang="ko">비호환</value>
         <value xml:lang="nl">Incompatibel product</value>
         <value xml:lang="ro">Incompatibil</value>
         <value xml:lang="ru">Несовместимость</value>
@@ -923,6 +984,7 @@
         <value xml:lang="fr">Produit fini</value>
         <value xml:lang="it">Prodotto costruito come</value>
         <value xml:lang="ja">製品生産目的</value>
+        <value xml:lang="ko">생산용 품목</value>
         <value xml:lang="nl">Product gefabriceerd als</value>
         <value xml:lang="ro">Produs Construit Ca</value>
         <value xml:lang="ru">Продукт произведенный как</value>
@@ -938,6 +1000,7 @@
         <value xml:lang="fr">Nouvelle version de remplacement</value>
         <value xml:lang="it">Nuova versione, sostituzione</value>
         <value xml:lang="ja">新バージョン、置換</value>
+        <value xml:lang="ko">신버전/대체품</value>
         <value xml:lang="nl">Nieuwe versie, vervanging</value>
         <value xml:lang="ro">Noua Versiune, Substitutie</value>
         <value xml:lang="ru">Новая версия, замещение</value>
@@ -953,6 +1016,7 @@
         <value xml:lang="fr">Echange standard</value>
         <value xml:lang="it">Equivalente rinnovato</value>
         <value xml:lang="ja">改良同等品</value>
+        <value xml:lang="ko">리퍼브 동등품</value>
         <value xml:lang="nl">Gereviseerd product</value>
         <value xml:lang="ru">Замененный эквивалент</value>
         <value xml:lang="th">เท่ากับทำใหม่</value>
@@ -967,6 +1031,7 @@
         <value xml:lang="fr">Service de réparation</value>
         <value xml:lang="it">Servizio riparazioni</value>
         <value xml:lang="ja">修理サービス</value>
+        <value xml:lang="ko">수리 서비스</value>
         <value xml:lang="nl">Reparatie service</value>
         <value xml:lang="ru">Услуги ремонта</value>
         <value xml:lang="th">บริการซ่อมแซม</value>
@@ -981,6 +1046,7 @@
         <value xml:lang="fr">Révision</value>
         <value xml:lang="it">Revisione</value>
         <value xml:lang="ja">リビジョン</value>
+        <value xml:lang="ko">리비전</value>
         <value xml:lang="ro">Revizie</value>
         <value xml:lang="nl">Revisie</value>
         <value xml:lang="ru">Исправление</value>
@@ -996,6 +1062,7 @@
         <value xml:lang="fr">Équivalent ou remplaçant</value>
         <value xml:lang="it">Equivalente o sostituto</value>
         <value xml:lang="ja">同等品または代替品</value>
+        <value xml:lang="ko">동등품 또는 대체품</value>
         <value xml:lang="nl">Vervanging of equivalent product</value>
         <value xml:lang="ro">Echivalent sau Substituit </value>
         <value xml:lang="ru">Эквивалент или заменитель</value>
@@ -1011,6 +1078,7 @@
         <value xml:lang="fr">Version supérieure ou plus récente</value>
         <value xml:lang="it">Aggiornato o aumentato</value>
         <value xml:lang="ja">アップグレードまたは上位商品販売</value>
+        <value xml:lang="ko">업그레이드 또는 상위판매</value>
         <value xml:lang="nl">Product - Upgrade</value>
         <value xml:lang="ro">Actualizat sau Marit </value>
         <value xml:lang="ru">Модернизация или дооснащение</value>
@@ -1026,6 +1094,7 @@
         <value xml:lang="fr">Article décliné</value>
         <value xml:lang="it">Variante prodotto</value>
         <value xml:lang="ja">別の型</value>
+        <value xml:lang="ko">품목 변형</value>
         <value xml:lang="nl">Product - Variant</value>
         <value xml:lang="ro">Variante Produs</value>
         <value xml:lang="ru">Вариант продукта</value>
@@ -1041,6 +1110,7 @@
         <value xml:lang="fr">Référence unique</value>
         <value xml:lang="it">Riga univoca</value>
         <value xml:lang="ja">固有アイテム</value>
+        <value xml:lang="ko">고유 항목</value>
         <value xml:lang="nl">Product - Uniek item</value>
         <value xml:lang="ro">Linie Univoca</value>
         <value xml:lang="ru">Уникальная позиция</value>
@@ -1056,6 +1126,7 @@
         <value xml:lang="fr">Image catégorie - Texte alternatif</value>
         <value xml:lang="it">Testo alternativo immagine categoria</value>
         <value xml:lang="ja">カテゴリ画像代替(Alt)テキスト</value>
+        <value xml:lang="ko">품목 분류 이미지 Alt 텍스트</value>
         <value xml:lang="nl">Afbeelding - Alternatieve text</value>
         <value xml:lang="vi">Hình ảnh minh họa</value>
         <value xml:lang="zh">分类图片替代文字</value>
@@ -1068,6 +1139,7 @@
         <value xml:lang="fr">URL de catégorie d'image</value>
         <value xml:lang="it">URL immagine categoria</value>
         <value xml:lang="ja">カテゴリ画像URL</value>
+        <value xml:lang="ko">품목 분류 이미지 URL</value>
         <value xml:lang="nl">Afbeelding - URL</value>
         <value xml:lang="ro">URL Imagine Categorie</value>
         <value xml:lang="ru">URL изображения категории</value>
@@ -1083,6 +1155,7 @@
         <value xml:lang="fr">Nom de catégorie</value>
         <value xml:lang="it">Nome categoria</value>
         <value xml:lang="ja">カテゴリ名称</value>
+        <value xml:lang="ko">품목 분류명</value>
         <value xml:lang="nl">Categorie - Naam</value>
         <value xml:lang="ro">Nume Categorie</value>
         <value xml:lang="ru">Имя категории</value>
@@ -1098,6 +1171,7 @@
         <value xml:lang="fr">Description</value>
         <value xml:lang="it">Descrizione</value>
         <value xml:lang="ja">詳細</value>
+        <value xml:lang="ko">설명</value>
         <value xml:lang="nl">Omschrijving</value>
         <value xml:lang="ro">Descriere</value>
         <value xml:lang="ru">Описание</value>
@@ -1113,6 +1187,7 @@
         <value xml:lang="fr">Note de bas de page</value>
         <value xml:lang="it">Intestazione fine pagina</value>
         <value xml:lang="ja">フッタ</value>
+        <value xml:lang="ko">바닥글</value>
         <value xml:lang="nl">Footer</value>
         <value xml:lang="ro">Intestare Sfarsit Pagina</value>
         <value xml:lang="ru">Нижняя часть страницы</value>
@@ -1126,6 +1201,7 @@
         <value xml:lang="en">Gift Card</value>
         <value xml:lang="fr">Carte-cadeau</value>
         <value xml:lang="ja">ギフトカード</value>
+        <value xml:lang="ko">기프트카드</value>
         <value xml:lang="nl">Cadeaubon</value>
         <value xml:lang="vi">Thẻ quà tặng</value>
         <value xml:lang="zh">礼品卡</value>
@@ -1138,6 +1214,7 @@
         <value xml:lang="fr">Lien 1 - Texte alternatif</value>
         <value xml:lang="it">Testo alternativo link 1</value>
         <value xml:lang="ja">リンク1代替(Alt)テキスト</value>
+        <value xml:lang="ko">링크 1 Alt 텍스트</value>
         <value xml:lang="nl">Alt. text link1</value>
         <value xml:lang="vi">Liên kết 1 thay thế bởi chữ</value>
         <value xml:lang="zh">链接1替代文字</value>
@@ -1150,6 +1227,7 @@
         <value xml:lang="fr">Lien 2 - Texte alternatif</value>
         <value xml:lang="it">Testo alternativo link 2</value>
         <value xml:lang="ja">リンク2代替(Alt)テキスト</value>
+        <value xml:lang="ko">링크 2 Alt 텍스트</value>
         <value xml:lang="nl">Alt. text link2</value>
         <value xml:lang="vi">Liên kết 2 thay thế bởi chữ</value>
         <value xml:lang="zh">链接2替代文字</value>
@@ -1162,6 +1240,7 @@
         <value xml:lang="fr">Description - Longue</value>
         <value xml:lang="it">Descrizione - lunga</value>
         <value xml:lang="ja">詳細 - 長い</value>
+        <value xml:lang="ko">설명 - 상세</value>
         <value xml:lang="nl">Omschrijving - uitgebreid</value>
         <value xml:lang="ro">Descriere - Lunga</value>
         <value xml:lang="ru">Полное описание</value>
@@ -1177,6 +1256,7 @@
         <value xml:lang="fr">Catalogue</value>
         <value xml:lang="it">Catalogo</value>
         <value xml:lang="ja">カタログ</value>
+        <value xml:lang="ko">카탈로그</value>
         <value xml:lang="nl">Categorie - Catalogus</value>
         <value xml:lang="ro">Catalog</value>
         <value xml:lang="ru">Каталог</value>
@@ -1192,6 +1272,7 @@
         <value xml:lang="fr">Croisé</value>
         <value xml:lang="it">Vendite trasversali</value>
         <value xml:lang="ja">組み合わせ販売</value>
+        <value xml:lang="ko">교차판매</value>
         <value xml:lang="nl">Categorie - Cross Sell</value>
         <value xml:lang="ro">Vanzari Transversale</value>
         <value xml:lang="ru">Перекрестные продажи</value>
@@ -1205,6 +1286,7 @@
         <value xml:lang="en">Gift Cards</value>
         <value xml:lang="fr">Carte-cadeau</value>
         <value xml:lang="ja">ギフトカード</value>
+        <value xml:lang="ko">기프트카드</value>
         <value xml:lang="nl">Categorie - Cadeabon</value>
         <value xml:lang="vi">Thẻ tặng quà</value>
         <value xml:lang="zh">礼品卡</value>
@@ -1217,6 +1299,7 @@
         <value xml:lang="fr">Industrie</value>
         <value xml:lang="it">Industria</value>
         <value xml:lang="ja">業種</value>
+        <value xml:lang="ko">업종</value>
         <value xml:lang="nl">Categorie - Industrie/sector</value>
         <value xml:lang="ro">Industria</value>
         <value xml:lang="ru">Отраслевая</value>
@@ -1232,6 +1315,7 @@
         <value xml:lang="fr">Interne</value>
         <value xml:lang="it">Interna</value>
         <value xml:lang="ja">内部</value>
+        <value xml:lang="ko">내부</value>
         <value xml:lang="nl">Categorie - Intern</value>
         <value xml:lang="ro">Interna</value>
         <value xml:lang="ru">Внутренняя</value>
@@ -1247,6 +1331,7 @@
         <value xml:lang="fr">Matériel</value>
         <value xml:lang="it">Materiali</value>
         <value xml:lang="ja">材料</value>
+        <value xml:lang="ko">자재</value>
         <value xml:lang="nl">Categorie - Materialen</value>
         <value xml:lang="ro">Materiale</value>
         <value xml:lang="ru">Материалы</value>
@@ -1262,6 +1347,7 @@
         <value xml:lang="fr">Interchangeable</value>
         <value xml:lang="it">Intercambiabili</value>
         <value xml:lang="ja">混合および一致</value>
+        <value xml:lang="ko">혼합구성</value>
         <value xml:lang="nl">Categorie - Mix-n-Match</value>
         <value xml:lang="ro">Amesteca si Confrunta</value>
         <value xml:lang="ru">Смешанная</value>
@@ -1277,6 +1363,7 @@
         <value xml:lang="fr">Ajout rapide</value>
         <value xml:lang="it">Aggiunta veloce</value>
         <value xml:lang="ja">クイック追加</value>
+        <value xml:lang="ko">빠른 추가</value>
         <value xml:lang="ro">Adaugare rapida</value>
         <value xml:lang="ru">Быстрое добавление</value>
         <value xml:lang="th">เพิ่มอย่างรวดเร็ว</value>
@@ -1291,6 +1378,7 @@
         <value xml:lang="fr">Recherche</value>
         <value xml:lang="it">Ricerca</value>
         <value xml:lang="ja">検索</value>
+        <value xml:lang="ko">검색</value>
         <value xml:lang="nl">Categorie - Zoeken en vinden</value>
         <value xml:lang="ro">Cauta</value>
         <value xml:lang="ru">Поиск</value>
@@ -1306,6 +1394,7 @@
         <value xml:lang="fr">Taxe</value>
         <value xml:lang="it">Tasse</value>
         <value xml:lang="ja">税</value>
+        <value xml:lang="ko">세금</value>
         <value xml:lang="nl">Categorie - Belastingen</value>
         <value xml:lang="ro">Taxe</value>
         <value xml:lang="ru">Налогообложение</value>
@@ -1321,6 +1410,7 @@
         <value xml:lang="fr">Usage</value>
         <value xml:lang="it">Uso</value>
         <value xml:lang="ja">用途</value>
+        <value xml:lang="ko">용도</value>
         <value xml:lang="nl">Categorie - Verbruik</value>
         <value xml:lang="ro">Uz</value>
         <value xml:lang="ru">Использование</value>
@@ -1333,11 +1423,13 @@
         <value xml:lang="en">Defaut Image</value>
         <value xml:lang="es">Imágen por defecto</value>
         <value xml:lang="fr">Image par défaut</value>
+        <value xml:lang="ko">기본 이미지</value>
     </property>
     <property key="ProductContentType.description.ALTERNATIVE_URL">
         <value xml:lang="en">Alternative URL</value>
         <value xml:lang="es">URL alternativa</value>
         <value xml:lang="fr">URL de remplacement</value>
+        <value xml:lang="ko">대체 URL</value>
     </property>
     <property key="ProductContentType.description.ADDITIONAL_IMAGE_1">
         <value xml:lang="de">Zusatzbild 1</value>
@@ -1346,6 +1438,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 1</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 1</value>
         <value xml:lang="ja">画像 - 追加表示1</value>
+        <value xml:lang="ko">이미지 - 추가 보기 1</value>
         <value xml:lang="nl">Extra afbeelding 1</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 1</value>
         <value xml:lang="zh">图片 - 附图1</value>
@@ -1358,6 +1451,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 1 Petite</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 1 piccola</value>
         <value xml:lang="ja">画像 - 追加表示1 小</value>
+        <value xml:lang="ko">이미지 - 추가 보기 1 소</value>
         <value xml:lang="nl">Extra afbeelding 1 - Klein</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 1 (nhỏ)</value>
         <value xml:lang="zh">图片 — 小尺寸附图1</value>
@@ -1370,6 +1464,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 1 Moyenne</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 1 media</value>
         <value xml:lang="ja">画像 - 追加表示1 中</value>
+        <value xml:lang="ko">이미지 - 추가 보기 1 중</value>
         <value xml:lang="nl">Extra afbeelding 1 -  Middel</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 1 (vừa)</value>
         <value xml:lang="zh">图片 — 中尺寸附图1</value>
@@ -1382,6 +1477,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 1 Grande</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 1 grande</value>
         <value xml:lang="ja">画像 - 追加表示1 大</value>
+        <value xml:lang="ko">이미지 - 추가 보기 1 대</value>
         <value xml:lang="nl">Extra afbeelding 1 - Groot</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 1 (lớn)</value>
         <value xml:lang="zh">图片 — 大尺寸附图1</value>
@@ -1394,6 +1490,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 1 Détaillée</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 1 dettaglio</value>
         <value xml:lang="ja">画像 - 追加表示1 詳細</value>
+        <value xml:lang="ko">이미지 - 추가 보기 1 상세</value>
         <value xml:lang="nl">Extra afbeelding 1 - Detail</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 1 (chi tiết)</value>
         <value xml:lang="zh">图片 — 详细附图1</value>
@@ -1406,6 +1503,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 2</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 2</value>
         <value xml:lang="ja">画像 - 追加表示2</value>
+        <value xml:lang="ko">이미지 - 추가 보기 2</value>
         <value xml:lang="nl">Extra afbeelding 2</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 2</value>
         <value xml:lang="zh">图片 - 附图2</value>
@@ -1418,6 +1516,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 2 Petite</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 2 piccola</value>
         <value xml:lang="ja">画像 - 追加表示2 小</value>
+        <value xml:lang="ko">이미지 - 추가 보기 2 소</value>
         <value xml:lang="nl">Extra afbeelding 2 - Klein</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 2 (nhỏ)</value>
         <value xml:lang="zh">图片 — 小尺寸附图2</value>
@@ -1430,6 +1529,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 2 Moyenne</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 2 media</value>
         <value xml:lang="ja">画像 - 追加表示2 中</value>
+        <value xml:lang="ko">이미지 - 추가 보기 2 중</value>
         <value xml:lang="nl">Extra afbeelding 2 - Middel</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 2 (vừa)</value>
         <value xml:lang="zh">图片 — 中尺寸附图2</value>
@@ -1442,6 +1542,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 2 Grande</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 2 grande</value>
         <value xml:lang="ja">画像 - 追加表示2 大</value>
+        <value xml:lang="ko">이미지 - 추가 보기 2 대</value>
         <value xml:lang="nl">Extra afbeelding 2 - Groot</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 2 (lớn)</value>
         <value xml:lang="zh">图片 — 大尺寸附图2</value>
@@ -1454,6 +1555,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 2 Détaillée</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 2 dettaglio</value>
         <value xml:lang="ja">画像 - 追加表示2 詳細</value>
+        <value xml:lang="ko">이미지 - 추가 보기 2 상세</value>
         <value xml:lang="nl">Extra afbeelding 2 - Detail</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 2 (chi tiết)</value>
         <value xml:lang="zh">图片 — 详细附图2</value>
@@ -1466,6 +1568,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 3</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 3</value>
         <value xml:lang="ja">画像 - 追加表示3</value>
+        <value xml:lang="ko">이미지 - 추가 보기 3</value>
         <value xml:lang="nl">Extra afbeelding 3</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 3</value>
         <value xml:lang="zh">图片 - 附图3</value>
@@ -1478,6 +1581,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 3 Petite</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 3 piccola</value>
         <value xml:lang="ja">画像 - 追加表示3 小</value>
+        <value xml:lang="ko">이미지 - 추가 보기 3 소</value>
         <value xml:lang="nl">Extra afbeelding 3 - Klein</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 3 (nhỏ)</value>
         <value xml:lang="zh">图片 — 小尺寸附图3</value>
@@ -1490,6 +1594,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 3 Moyenne</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 3 media</value>
         <value xml:lang="ja">画像 - 追加表示3 中</value>
+        <value xml:lang="ko">이미지 - 추가 보기 3 중</value>
         <value xml:lang="nl">Extra afbeelding 3 - Middel</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 3 (vừa)</value>
         <value xml:lang="zh">图片 — 中尺寸附图3</value>
@@ -1502,6 +1607,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 3 Grande</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 3 grande</value>
         <value xml:lang="ja">画像 - 追加表示3 大</value>
+        <value xml:lang="ko">이미지 - 추가 보기 3 대</value>
         <value xml:lang="nl">Extra afbeelding 3 - Groot</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 3 (lớn)</value>
         <value xml:lang="zh">图片 — 大尺寸附图3</value>
@@ -1514,6 +1620,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 3 Détaillée</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 3 dettaglio</value>
         <value xml:lang="ja">画像 - 追加表示3 詳細</value>
+        <value xml:lang="ko">이미지 - 추가 보기 3 상세</value>
         <value xml:lang="nl">Extra afbeelding 3 - Detail</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 3 (chi tiết)</value>
         <value xml:lang="zh">图片 — 详细附图3</value>
@@ -1526,6 +1633,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 4</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 4</value>
         <value xml:lang="ja">画像 - 追加表示4</value>
+        <value xml:lang="ko">이미지 - 추가 보기 4</value>
         <value xml:lang="nl">Extra afbeelding 4</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 4</value>
         <value xml:lang="zh">图片 - 附图4</value>
@@ -1538,6 +1646,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 4 Petite</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 4 piccola</value>
         <value xml:lang="ja">画像 - 追加表示4 小</value>
+        <value xml:lang="ko">이미지 - 추가 보기 4 소</value>
         <value xml:lang="nl">Extra afbeelding 4 - Klein</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 4 (nhỏ)</value>
         <value xml:lang="zh">图片 — 小尺寸附图4</value>
@@ -1550,6 +1659,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 4 Moyenne</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 4 media</value>
         <value xml:lang="ja">画像 - 追加表示4 中</value>
+        <value xml:lang="ko">이미지 - 추가 보기 4 중</value>
         <value xml:lang="nl">Extra afbeelding 4 - Middel</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 4 (vừa)</value>
         <value xml:lang="zh">图片 — 中尺寸附图4</value>
@@ -1562,6 +1672,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 4 Grande</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 4 grande</value>
         <value xml:lang="ja">画像 - 追加表示4 大</value>
+        <value xml:lang="ko">이미지 - 추가 보기 4 대</value>
         <value xml:lang="nl">Extra afbeelding 4 - Groot</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 4 (lớn)</value>
         <value xml:lang="zh">图片 — 大尺寸附图4</value>
@@ -1574,6 +1685,7 @@
         <value xml:lang="fr">Image - Vue supplémentaire 4 Détaillée</value>
         <value xml:lang="it">Immagine - Vista adggiuntiva 4 dettaglio</value>
         <value xml:lang="ja">画像 - 追加表示4 詳細</value>
+        <value xml:lang="ko">이미지 - 추가 보기 4 상세</value>
         <value xml:lang="nl">Extra afbeelding 4 - Detail</value>
         <value xml:lang="vi">Hình ảnh - Bổ sung cách xem 4 (chi tiết)</value>
         <value xml:lang="zh">图片 — 详细附图4</value>
@@ -1586,6 +1698,7 @@
         <value xml:lang="fr">Image pour "Ajouter au panier"</value>
         <value xml:lang="it">Aggiungi immagine al carrello</value>
         <value xml:lang="ja">買い物かご画像に追加</value>
+        <value xml:lang="ko">장바구니 추가 이미지</value>
         <value xml:lang="nl">'Add to Cart' - Afbeelding</value>
         <value xml:lang="vi">Thêm hỉnh ảnh giỏ hàng</value>
         <value xml:lang="zh">添加到购物车图像</value>
@@ -1595,21 +1708,25 @@
         <value xml:lang="en">Image - Additional View Detail</value>
         <value xml:lang="es">Imagen - Detalle Vista Adicional</value>
         <value xml:lang="fr">Image - Vue supplémentaire(Détaillée)</value>
+        <value xml:lang="ko">이미지 - 추가 보기 상세</value>
     </property>
     <property key="ProductContentType.description.XTRA_IMG_L_LARGE">
         <value xml:lang="en">Image - Additional View Large</value>
         <value xml:lang="es">Imagen - Vista adicional grande</value>
         <value xml:lang="fr">Image - Vue supplémentaire(grande)</value>
+        <value xml:lang="ko">이미지 - 추가 보기 대</value>
     </property>
     <property key="ProductContentType.description.XTRA_IMG_L_MEDIUM">
         <value xml:lang="en">Image - Additional View Medium</value>
         <value xml:lang="es">Imagen - Vista adicional mediana</value>
         <value xml:lang="fr">Image - Vue supplémentaire(moyenne)</value>
+        <value xml:lang="ko">이미지 - 추가 보기 중</value>
     </property>
     <property key="ProductContentType.description.XTRA_IMG_L_SMALL">
         <value xml:lang="en">Image - Additional View Small</value>
         <value xml:lang="es">Imagen - Vista adicional pequeña</value>
         <value xml:lang="fr">Image - Vue supplémentaire(petite)</value>
+        <value xml:lang="ko">이미지 - 추가 보기 소</value>
     </property>
     <property key="ProductContentType.description.ADDTOCART_LABEL">
         <value xml:lang="de">Zum Warenkorb hinzufügen Label</value>
@@ -1618,6 +1735,7 @@
         <value xml:lang="fr">Label pour "Ajouter au panier"</value>
         <value xml:lang="it">Aggiungi label al carrello</value>
         <value xml:lang="ja">買い物かごラベルに追加</value>
+        <value xml:lang="ko">장바구니 추가 라벨</value>
         <value xml:lang="nl">'Add to Cart' - Label</value>
         <value xml:lang="vi">Thêm nhãn giỏ hàng</value>
         <value xml:lang="zh">添加到购物车标签</value>
@@ -1630,6 +1748,7 @@
         <value xml:lang="fr">Conditions de livraison</value>
         <value xml:lang="it">Informazioni sulla consegna</value>
         <value xml:lang="ja">配送情報</value>
+        <value xml:lang="ko">배송 정보</value>
         <value xml:lang="nl">Leveringsinfo</value>
         <value xml:lang="vi">Thông tin giao nhận</value>
         <value xml:lang="zh">投递信息</value>
@@ -1642,6 +1761,7 @@
         <value xml:lang="fr">Description</value>
         <value xml:lang="it">Descrizione</value>
         <value xml:lang="ja">詳細</value>
+        <value xml:lang="ko">설명</value>
         <value xml:lang="nl">Omschrijving</value>
         <value xml:lang="ro">Descriere</value>
         <value xml:lang="ru">Описание</value>
@@ -1657,6 +1777,7 @@
         <value xml:lang="fr">Texte alternatif de l'image - Détail</value>
         <value xml:lang="it">Immagine testo alternativo - dettaglio</value>
         <value xml:lang="ja">画像代替(Alt)テキスト - 詳細</value>
+        <value xml:lang="ko">이미지 대체 텍스트 - 상세</value>
         <value xml:lang="nl">Afbeelding detail - Alt. tekst</value>
         <value xml:lang="ru">Альтер. текст изображения - детальное</value>
         <value xml:lang="th">ข้อความตัวเลือกรูปภาพ - รายละเอียด </value>
@@ -1671,6 +1792,7 @@
         <value xml:lang="fr">Image détaillée</value>
         <value xml:lang="it">Immagine - dettaglio</value>
         <value xml:lang="ja">画像 - 詳細</value>
+        <value xml:lang="ko">이미지 - 상세</value>
         <value xml:lang="nl">Afbeelding detail - URL</value>
         <value xml:lang="ro">Imagine - Detaliu</value>
         <value xml:lang="ru">Изображение - детальное</value>
@@ -1686,6 +1808,7 @@
         <value xml:lang="fr">Téléchargement numérique</value>
         <value xml:lang="it">Download digitale</value>
         <value xml:lang="ja">デジタルダウンロード</value>
+        <value xml:lang="ko">디지털 다운로드</value>
         <value xml:lang="nl">Download digitaal product</value>
         <value xml:lang="ro">Download Digital</value>
         <value xml:lang="ru">Загрузка цифрового конт.</value>
@@ -1701,6 +1824,7 @@
         <value xml:lang="fr">Directions</value>
         <value xml:lang="it">Direzioni</value>
         <value xml:lang="ja">ディレクトリ</value>
+        <value xml:lang="ko">사용 방법</value>
         <value xml:lang="nl">Aanwijzingen</value>
         <value xml:lang="ro">Directii</value>
         <value xml:lang="ru">Направления</value>
@@ -1716,6 +1840,7 @@
         <value xml:lang="fr">Courriel de réalisation</value>
         <value xml:lang="it">Adempimento email</value>
         <value xml:lang="ja">Eメール実行</value>
+        <value xml:lang="ko">이행 이메일</value>
         <value xml:lang="ro">Transmitere Email</value>
         <value xml:lang="ru">Выполнение по эл.почте</value>
         <value xml:lang="th">การทำอีเมลให้สำเร็จ</value>
@@ -1730,6 +1855,7 @@
         <value xml:lang="fr">Réalisation externe (Async)</value>
         <value xml:lang="it">Adempimento esterno (Async)</value>
         <value xml:lang="ja">外部実行(非同期)</value>
+        <value xml:lang="ko">외부 이행(비동기)</value>
         <value xml:lang="ro">Executare Externa (Async)</value>
         <value xml:lang="ru">Выполнение внешнее (Асинхр.)</value>
         <value xml:lang="th">การทำให้สำเร็จภายใน (Async)</value>
@@ -1744,6 +1870,7 @@
         <value xml:lang="fr">Réalisation externe (Sync)</value>
         <value xml:lang="it">Adempimento esterno (Sync)</value>
         <value xml:lang="ja">外部実行(同期)</value>
+        <value xml:lang="ko">외부 이행(동기)</value>
         <value xml:lang="ro">Executare Externa (Sync)</value>
         <value xml:lang="ru">Выполнение внешнее (Синхр.)</value>
         <value xml:lang="th">การทำให้สำเร็จภายใน (Async)</value>
@@ -1758,6 +1885,7 @@
         <value xml:lang="fr">Éléments</value>
         <value xml:lang="it">Ingredienti</value>
         <value xml:lang="ja">原料</value>
+        <value xml:lang="ko">성분</value>
         <value xml:lang="nl">Bestanddelen</value>
         <value xml:lang="ro">Ingrediente</value>
         <value xml:lang="ru">Ингредиенты</value>
@@ -1773,6 +1901,7 @@
         <value xml:lang="fr">Texte alternatif de l'image - Long</value>
         <value xml:lang="it">Immagine testo alternativo - grande</value>
         <value xml:lang="ja">画像代替(Alt)テキスト - 大</value>
+        <value xml:lang="ko">이미지 대체 텍스트 - 대</value>
         <value xml:lang="ru">Альтер. текст изображения - большое</value>
         <value xml:lang="th">ทางเลือกข้อความรูปภาพ - ขนาดใหญ่</value>
         <value xml:lang="vi">Hình ảnh thay thế bởi chữ - Cỡ lớn</value>
@@ -1786,6 +1915,7 @@
         <value xml:lang="fr">Image grande</value>
         <value xml:lang="it">Immagine - grande</value>
         <value xml:lang="ja">画像 - 大</value>
+        <value xml:lang="ko">이미지 - 대</value>
         <value xml:lang="ro">Imagine - Mare</value>
         <value xml:lang="ru">Изображение - большое</value>
         <value xml:lang="th">รูปภาพ - ใหญ่</value>
@@ -1800,6 +1930,7 @@
         <value xml:lang="fr">Description longue</value>
         <value xml:lang="it">Descrizione - lunga</value>
         <value xml:lang="ja">詳細 - 大</value>
+        <value xml:lang="ko">상세 설명</value>
         <value xml:lang="ro">Descriere - Lunga</value>
         <value xml:lang="ru">Полное описание</value>
         <value xml:lang="th">คำอธิบาย - ยาว</value>
@@ -1814,6 +1945,7 @@
         <value xml:lang="fr">Texte alternatif de l'image - Moyen</value>
         <value xml:lang="it">Immagine testo alternativo - media</value>
         <value xml:lang="ja">画像代替(Alt)テキスト - 中</value>
+        <value xml:lang="ko">이미지 대체 텍스트 - 중</value>
         <value xml:lang="ru">Альтер. текст изображения - среднее</value>
         <value xml:lang="th">ทางเลือกข้อความรูปภาพ - ขนาดกลาง</value>
         <value xml:lang="vi">Hình ảnh thay thế bởi chữ - Cỡ vừa</value>
@@ -1827,6 +1959,7 @@
         <value xml:lang="fr">Image moyenne</value>
         <value xml:lang="it">Immagine - media</value>
         <value xml:lang="ja">画像 - 中</value>
+        <value xml:lang="ko">이미지 - 중</value>
         <value xml:lang="ro">Imagine - Medie</value>
         <value xml:lang="ru">Изображение - среднее</value>
         <value xml:lang="th">รูปภาพ - กลาง</value>
@@ -1841,6 +1974,7 @@
         <value xml:lang="fr">Accès en ligne</value>
         <value xml:lang="it">Accesso online</value>
         <value xml:lang="ja">オンラインアクセス</value>
+        <value xml:lang="ko">온라인 액세스</value>
         <value xml:lang="ro">Acces Online</value>
         <value xml:lang="ru">Онлайновый доступ</value>
         <value xml:lang="th">สิทธ์ในการออนไลน์</value>
@@ -1855,6 +1989,7 @@
         <value xml:lang="fr">Image - Originale</value>
         <value xml:lang="it">Immagine - originale</value>
         <value xml:lang="ja">画像 - 元</value>
+        <value xml:lang="ko">이미지 - 원본</value>
         <value xml:lang="vi">Hình ảnh - Nguyên gốc</value>
         <value xml:lang="zh">图像 - 原图</value>
         <value xml:lang="zh-TW">圖像 - 原圖</value>
@@ -1866,6 +2001,7 @@
         <value xml:lang="fr">Texte du détail de prix</value>
         <value xml:lang="it">Testo dettaglio prezzo</value>
         <value xml:lang="ja">価格詳細説明</value>
+        <value xml:lang="ko">가격 상세 설명</value>
         <value xml:lang="ro">Test Detaliu Pret</value>
         <value xml:lang="ru">Детали цены</value>
         <value xml:lang="th">ข้อมูลราคา</value>
@@ -1880,6 +2016,7 @@
         <value xml:lang="fr">Nom de l'article</value>
         <value xml:lang="it">Nome prodotto</value>
         <value xml:lang="ja">製品名称</value>
+        <value xml:lang="ko">품목명</value>
         <value xml:lang="nl">Product - Naam</value>
         <value xml:lang="ro">Nume Produs</value>
         <value xml:lang="ru">Название продукта</value>
@@ -1894,6 +2031,7 @@
         <value xml:lang="fr">Discours de vente</value>
         <value xml:lang="it">Piccolo discorso di vendita</value>
         <value xml:lang="ja">簡単な販売説明</value>
+        <value xml:lang="ko">핵심 판매 문구</value>
         <value xml:lang="nl">Elevator pitch</value>
         <value xml:lang="vi">Sắp xếp theo mức độ bán hàng</value>
         <value xml:lang="zh">简短的销售话述</value>
@@ -1906,6 +2044,7 @@
         <value xml:lang="fr">Texte de l'image en alternance - Petit</value>
         <value xml:lang="it">Immagine testo alternativo - piccola</value>
         <value xml:lang="ja">画像代替(Alt)テキスト - 小</value>
+        <value xml:lang="ko">이미지 대체 텍스트 - 소</value>
         <value xml:lang="ru">Альтер. текст изображения - маленькое</value>
         <value xml:lang="th">ทางเลือกข้อความรูปภาพ - เล็ก</value>
         <value xml:lang="vi">Hình ảnh thay thế bởi chữ - Cỡ nhỏ</value>
@@ -1919,6 +2058,7 @@
         <value xml:lang="fr">Image petite</value>
         <value xml:lang="it">Immagine - piccola</value>
         <value xml:lang="ja">画像 - 小</value>
+        <value xml:lang="ko">이미지 - 소</value>
         <value xml:lang="ro">Imagine - Mica</value>
         <value xml:lang="ru">Изображение - маленькое</value>
         <value xml:lang="th">รูปภาพ - เล็ก</value>
@@ -1933,6 +2073,7 @@
         <value xml:lang="fr">Instructions spéciales</value>
         <value xml:lang="it">Instruzioni speciali</value>
         <value xml:lang="ja">特別な説明</value>
+        <value xml:lang="ko">특이사항</value>
         <value xml:lang="nl">Speciale instructies</value>
         <value xml:lang="ro">Instructiuni Speciale</value>
         <value xml:lang="ru">Специальные инструкции</value>
@@ -1948,6 +2089,7 @@
         <value xml:lang="fr">Modalités et conditions</value>
         <value xml:lang="it">Termini e condizioni</value>
         <value xml:lang="ja">条項および条件</value>
+        <value xml:lang="ko">약관</value>
         <value xml:lang="nl">Voorwaarden en condities</value>
         <value xml:lang="vi">Quy định và Điều kiện</value>
         <value xml:lang="zh">条件</value>
@@ -1960,6 +2102,7 @@
         <value xml:lang="fr">Élément unique</value>
         <value xml:lang="it">Ingredienti unici</value>
         <value xml:lang="ja">固有原料</value>
+        <value xml:lang="ko">주요 성분</value>
         <value xml:lang="nl">Unique bestanddelen</value>
         <value xml:lang="ro">Ingredienti Unici</value>
         <value xml:lang="ru">Уникальные ингредиенты</value>
@@ -1975,6 +2118,7 @@
         <value xml:lang="fr">Avertissements</value>
         <value xml:lang="it">Avvertimenti</value>
         <value xml:lang="ja">警告</value>
+        <value xml:lang="ko">경고</value>
         <value xml:lang="nl">Waarschuwingen</value>
         <value xml:lang="ro">Avertimente</value>
         <value xml:lang="ru">Предупреждения</value>
@@ -1987,20 +2131,24 @@
         <value xml:lang="en">Meta Description</value>
         <value xml:lang="es">Metadescripción</value>
         <value xml:lang="fr">Description méta</value>
+        <value xml:lang="ko">메타 설명</value>
     </property>
     <property key="ProductContentType.description.META_KEYWORD">
         <value xml:lang="en">Meta Keywords</value>
         <value xml:lang="fr">Mots-clés méta</value>
+        <value xml:lang="ko">메타 키워드</value>
     </property>
     <property key="ProductContentType.description.PAGE_TITLE">
         <value xml:lang="en">Page Title</value>
         <value xml:lang="es">Título de la página</value>
         <value xml:lang="fr">Page de titre</value>
+        <value xml:lang="ko">페이지 제목</value>
     </property>
     <property key="ProductContentType.description.SPECIFICATION">
         <value xml:lang="en">Specification</value>
         <value xml:lang="es">Especifícaciones</value>
         <value xml:lang="fr">Spécification</value>
+        <value xml:lang="ko">사양</value>
     </property>
     <property key="ProductContentType.description.WARRANTY">
         <value xml:lang="de">Gewährleistung</value>
@@ -2009,6 +2157,7 @@
         <value xml:lang="fr">Garantie</value>
         <value xml:lang="it">Garanzia</value>
         <value xml:lang="ja">保証</value>
+        <value xml:lang="ko">보증</value>
         <value xml:lang="nl">Garantie</value>
         <value xml:lang="ro">Garantie</value>
         <value xml:lang="ru">Гарантия</value>
@@ -2024,6 +2173,7 @@
         <value xml:lang="fr">Produits dangereux</value>
         <value xml:lang="it">Prodotto danneggiato</value>
         <value xml:lang="ja">危険物</value>
+        <value xml:lang="ko">위험물</value>
         <value xml:lang="nl">Gevaarlijk goed</value>
         <value xml:lang="th">HAZMAT</value>
         <value xml:lang="vi">Hazmat</value>
@@ -2036,6 +2186,7 @@
         <value xml:lang="es">Negro</value>
         <value xml:lang="fr">Noir</value>
         <value xml:lang="ja">黒</value>
+        <value xml:lang="ko">검정</value>
         <value xml:lang="nl">Tekst - zwart</value>
         <value xml:lang="zh">黑</value>
         <value xml:lang="zh-TW">黑</value>
@@ -2046,6 +2197,7 @@
         <value xml:lang="es">Azul</value>
         <value xml:lang="fr">Bleu</value>
         <value xml:lang="ja">青</value>
+        <value xml:lang="ko">파랑</value>
         <value xml:lang="nl">Tekst - blauw</value>
         <value xml:lang="zh">蓝</value>
         <value xml:lang="zh-TW">藍</value>
@@ -2055,6 +2207,7 @@
         <value xml:lang="en">Gray</value>
         <value xml:lang="fr">Gris</value>
         <value xml:lang="ja">灰</value>
+        <value xml:lang="ko">회색</value>
         <value xml:lang="nl">Tekst - grijs</value>
         <value xml:lang="zh">灰</value>
         <value xml:lang="zh-TW">灰</value>
@@ -2065,6 +2218,7 @@
         <value xml:lang="es">Verde</value>
         <value xml:lang="fr">Vert</value>
         <value xml:lang="ja">緑</value>
+        <value xml:lang="ko">녹색</value>
         <value xml:lang="nl">Tekst - groen</value>
         <value xml:lang="zh">绿</value>
         <value xml:lang="zh-TW">綠</value>
@@ -2075,6 +2229,7 @@
         <value xml:lang="es">Rojo</value>
         <value xml:lang="fr">Rouge</value>
         <value xml:lang="ja">赤</value>
+        <value xml:lang="ko">빨강</value>
         <value xml:lang="nl">Tekst - rood</value>
         <value xml:lang="zh">红</value>
         <value xml:lang="zh-TW">紅</value>
@@ -2085,6 +2240,7 @@
         <value xml:lang="es">Amarillo</value>
         <value xml:lang="fr">Jaune</value>
         <value xml:lang="ja">黄</value>
+        <value xml:lang="ko">노랑</value>
         <value xml:lang="nl">Tekst - geel</value>
         <value xml:lang="zh">黄</value>
         <value xml:lang="zh-TW">黃</value>
@@ -2095,6 +2251,7 @@
         <value xml:lang="es">Blanco</value>
         <value xml:lang="fr">Blanc</value>
         <value xml:lang="ja">白</value>
+        <value xml:lang="ko">흰색</value>
         <value xml:lang="nl">Tekst - wit</value>
         <value xml:lang="zh">白</value>
         <value xml:lang="zh-TW">白</value>
@@ -2106,6 +2263,7 @@
         <value xml:lang="fr">Distinct</value>
         <value xml:lang="it">Distinte</value>
         <value xml:lang="ja">特徴</value>
+        <value xml:lang="ko">구분 특성</value>
         <value xml:lang="nl">Feature - Onderscheidend</value>
         <value xml:lang="ro">Distincte</value>
         <value xml:lang="ru">Отличительная</value>
@@ -2121,6 +2279,7 @@
         <value xml:lang="fr">Optionnel</value>
         <value xml:lang="it">Opzionale</value>
         <value xml:lang="ja">オプション</value>
+        <value xml:lang="ko">선택 특성</value>
         <value xml:lang="nl">Feature - Optioneel</value>
         <value xml:lang="ro">Optional</value>
         <value xml:lang="ru">Дополнительная</value>
@@ -2136,6 +2295,7 @@
         <value xml:lang="fr">Requis</value>
         <value xml:lang="it">Richiesta</value>
         <value xml:lang="ja">必須</value>
+        <value xml:lang="ko">필수 특성</value>
         <value xml:lang="nl">Feature - Vereist</value>
         <value xml:lang="ro">Cerere</value>
         <value xml:lang="ru">Требуемая</value>
@@ -2151,6 +2311,7 @@
         <value xml:lang="fr">Sélectionnable</value>
         <value xml:lang="it">Selezionabile</value>
         <value xml:lang="ja">選択可能</value>
+        <value xml:lang="ko">선택 가능 특성</value>
         <value xml:lang="nl">Feature - Selecteerbaar</value>
         <value xml:lang="ro">Selectionabile</value>
         <value xml:lang="ru">Выбираемая</value>
@@ -2166,6 +2327,7 @@
         <value xml:lang="fr">Standard</value>
         <value xml:lang="it">Standard</value>
         <value xml:lang="ja">標準</value>
+        <value xml:lang="ko">표준 특성</value>
         <value xml:lang="nl">Feature - Standaard</value>
         <value xml:lang="ro">Standard</value>
         <value xml:lang="ru">Стандартная</value>
@@ -2181,6 +2343,7 @@
         <value xml:lang="fr">Dépendants</value>
         <value xml:lang="it">Dipendenza</value>
         <value xml:lang="ja">依存機能</value>
+        <value xml:lang="ko">종속 특성</value>
         <value xml:lang="nl">Feature - Afhankelijk</value>
         <value xml:lang="th">FEATURE_IACTN_DEPEND</value>
         <value xml:lang="vi">Tính năng phụ thuộc</value>
@@ -2194,6 +2357,7 @@
         <value xml:lang="fr">Incompatibles</value>
         <value xml:lang="it">Incompatibile</value>
         <value xml:lang="ja">非互換機能</value>
+        <value xml:lang="ko">비호환 특성</value>
         <value xml:lang="nl">Feature - Incompatibel</value>
         <value xml:lang="th">FEATURE_IACTN_INCOMP</value>
         <value xml:lang="vi">Tính năng độc lập</value>
@@ -2207,6 +2371,7 @@
         <value xml:lang="fr">Accessoire</value>
         <value xml:lang="it">Accessorio</value>
         <value xml:lang="ja">アクセサリ</value>
+        <value xml:lang="ko">액세서리</value>
         <value xml:lang="ro">Accesoriu</value>
         <value xml:lang="nl">Accessoire</value>
         <value xml:lang="ru">Принадлежности</value>
@@ -2222,6 +2387,7 @@
         <value xml:lang="fr">Quantité</value>
         <value xml:lang="it">Importo</value>
         <value xml:lang="ja">金額</value>
+        <value xml:lang="ko">금액</value>
         <value xml:lang="nl">Bedrag</value>
         <value xml:lang="ro">Valoare</value>
         <value xml:lang="ru">Количество</value>
@@ -2237,6 +2403,7 @@
         <value xml:lang="fr">Artiste</value>
         <value xml:lang="it">Artista</value>
         <value xml:lang="ja">達人</value>
+        <value xml:lang="ko">아티스트</value>
         <value xml:lang="nl">Artiest</value>
         <value xml:lang="ro">Artist</value>
         <value xml:lang="ru">Оформление</value>
@@ -2252,6 +2419,7 @@
         <value xml:lang="fr">Caractéristiques</value>
         <value xml:lang="it">Caratteristica fatturazione</value>
         <value xml:lang="ja">請求特性</value>
+        <value xml:lang="ko">청구 특성</value>
         <value xml:lang="nl">Feature - Verrekening</value>
         <value xml:lang="ro">Caracteristica Facturare</value>
         <value xml:lang="ru">Оплата</value>
@@ -2267,6 +2435,7 @@
         <value xml:lang="fr">Marque</value>
         <value xml:lang="it">Marca</value>
         <value xml:lang="ja">ブランド</value>
+        <value xml:lang="ko">브랜드</value>
         <value xml:lang="nl">Merk</value>
         <value xml:lang="ro">Marca</value>
         <value xml:lang="ru">Брэнд</value>
@@ -2282,6 +2451,7 @@
         <value xml:lang="fr">Soin</value>
         <value xml:lang="it">Cura</value>
         <value xml:lang="ja">ケア</value>
+        <value xml:lang="ko">관리</value>
         <value xml:lang="nl">Behandeling</value>
         <value xml:lang="ro">Cura</value>
         <value xml:lang="ru">Обслуживание</value>
@@ -2297,6 +2467,7 @@
         <value xml:lang="fr">Couleur</value>
         <value xml:lang="it">Colore</value>
         <value xml:lang="ja">色</value>
+        <value xml:lang="ko">색상</value>
         <value xml:lang="nl">Kleur</value>
         <value xml:lang="ro">Culoare</value>
         <value xml:lang="ru">Цвет</value>
@@ -2312,6 +2483,7 @@
         <value xml:lang="fr">Dimension</value>
         <value xml:lang="it">Dimensione</value>
         <value xml:lang="ja">寸法</value>
+        <value xml:lang="ko">치수</value>
         <value xml:lang="nl">Dimensie</value>
         <value xml:lang="ro">Dimensiune</value>
         <value xml:lang="ru">Размеры</value>
@@ -2327,6 +2499,7 @@
         <value xml:lang="fr">Classe d'équipement</value>
         <value xml:lang="it">Classe apparecchiatura</value>
         <value xml:lang="ja">機器分類</value>
+        <value xml:lang="ko">장비 분류</value>
         <value xml:lang="nl">Materieel klasse</value>
         <value xml:lang="ro">Clasa Aparatura</value>
         <value xml:lang="ru">Класс оборудования</value>
@@ -2342,6 +2515,7 @@
         <value xml:lang="fr">Fabrication</value>
         <value xml:lang="it">Tessuto</value>
         <value xml:lang="ja">構造</value>
+        <value xml:lang="ko">원단</value>
         <value xml:lang="nl">Stof</value>
         <value xml:lang="ro">Tesut</value>
         <value xml:lang="ru">Материал</value>
@@ -2357,6 +2531,7 @@
         <value xml:lang="fr">Genre</value>
         <value xml:lang="it">Genere</value>
         <value xml:lang="ja">ジャンル</value>
+        <value xml:lang="ko">장르</value>
         <value xml:lang="nl">Genre</value>
         <value xml:lang="ro">Fel</value>
         <value xml:lang="ru">Жанр</value>
@@ -2372,6 +2547,7 @@
         <value xml:lang="fr">Emballage de cadeau</value>
         <value xml:lang="it">Involucro regalo</value>
         <value xml:lang="ja">ギフト包装</value>
+        <value xml:lang="ko">선물 포장</value>
         <value xml:lang="nl">Cadeauverpakking</value>
         <value xml:lang="ro">Invelis Cadou</value>
         <value xml:lang="ru">Подарочная упаковка</value>
@@ -2386,6 +2562,7 @@
         <value xml:lang="fr">Matériaux utilisés</value>
         <value xml:lang="it">Caratteristica hardware</value>
         <value xml:lang="ja">ハードウェア機能</value>
+        <value xml:lang="ko">하드웨어 특성</value>
         <value xml:lang="nl">Feature - Hardware</value>
         <value xml:lang="ro">Caracteristica Hardware</value>
         <value xml:lang="ru">Техническая особенность</value>
@@ -2401,6 +2578,7 @@
         <value xml:lang="fr">Caractère dangereux</value>
         <value xml:lang="it">Danneggiato</value>
         <value xml:lang="ja">危険物</value>
+        <value xml:lang="ko">위험물</value>
         <value xml:lang="nl">Gevaarlijk goed</value>
         <value xml:lang="ro">Hazmat</value>
         <value xml:lang="ru">Hazmat</value>
@@ -2416,6 +2594,7 @@
         <value xml:lang="fr">License</value>
         <value xml:lang="it">Licenza</value>
         <value xml:lang="ja">ライセンス</value>
+        <value xml:lang="ko">라이선스</value>
         <value xml:lang="nl">Licentie</value>
         <value xml:lang="ro">Licenta</value>
         <value xml:lang="ru">Лицензия</value>
@@ -2431,6 +2610,7 @@
         <value xml:lang="fr">Année modèle</value>
         <value xml:lang="it">Anno modello</value>
         <value xml:lang="ja">年式</value>
+        <value xml:lang="ko">모델 연도</value>
         <value xml:lang="nl">Modeljaar</value>
         <value xml:lang="ro">Anno Model</value>
         <value xml:lang="ru">Год выпуска модели</value>
@@ -2446,6 +2626,7 @@
         <value xml:lang="fr">Poids net</value>
         <value xml:lang="it">Peso netto</value>
         <value xml:lang="ja">正味重量</value>
+        <value xml:lang="ko">순중량</value>
         <value xml:lang="nl">Netto gewicht</value>
         <value xml:lang="ro">Greutate Neta</value>
         <value xml:lang="ru">Вес нетто</value>
@@ -2461,6 +2642,7 @@
         <value xml:lang="fr">Origine</value>
         <value xml:lang="it">Origine</value>
         <value xml:lang="ja">由来</value>
+        <value xml:lang="ko">원산지</value>
         <value xml:lang="nl">Origine</value>
         <value xml:lang="ro">Origine</value>
         <value xml:lang="ru">Происхождение</value>
@@ -2476,6 +2658,7 @@
         <value xml:lang="fr">Autre caractéristique</value>
         <value xml:lang="it">Altra caratteristica</value>
         <value xml:lang="ja">その他機能</value>
+        <value xml:lang="ko">기타 특성</value>
         <value xml:lang="nl">Feature - Overige</value>
         <value xml:lang="ro">Alta Caracteristica</value>
         <value xml:lang="ru">Другие особенности</value>
@@ -2491,6 +2674,7 @@
         <value xml:lang="fr">Qualité</value>
         <value xml:lang="it">Qualità prodotto</value>
         <value xml:lang="ja">製品品質</value>
+        <value xml:lang="ko">품질</value>
         <value xml:lang="nl">Productkwaliteit</value>
         <value xml:lang="ro">Calitate Produs</value>
         <value xml:lang="ru">Качество продукта</value>
@@ -2507,6 +2691,7 @@
         <value xml:lang="fr">Taille</value>
         <value xml:lang="it">Larghezza</value>
         <value xml:lang="ja">サイズ</value>
+        <value xml:lang="ko">규격</value>
         <value xml:lang="nl">Maat</value>
         <value xml:lang="ro">Latime </value>
         <value xml:lang="ru">Размер</value>
@@ -2522,6 +2707,7 @@
         <value xml:lang="fr">Caractéristique du logiciel</value>
         <value xml:lang="it">Caratteristica software</value>
         <value xml:lang="ja">ソフトウェア機能</value>
+        <value xml:lang="ko">소프트웨어 특성</value>
         <value xml:lang="nl">Feature - Software</value>
         <value xml:lang="ro">Caracteristica Software</value>
         <value xml:lang="ru">Программная особенность</value>
@@ -2537,6 +2723,7 @@
         <value xml:lang="fr">Modèle</value>
         <value xml:lang="it">Stile</value>
         <value xml:lang="ja">スタイル</value>
+        <value xml:lang="ko">스타일</value>
         <value xml:lang="nl">Stijl</value>
         <value xml:lang="ro">Stil</value>
         <value xml:lang="ru">Стиль</value>
@@ -2552,6 +2739,7 @@
         <value xml:lang="fr">Symptôme</value>
         <value xml:lang="it">Sintomo</value>
         <value xml:lang="ja">症状</value>
+        <value xml:lang="ko">증상</value>
         <value xml:lang="nl">Symptoom</value>
         <value xml:lang="ro">Sintom</value>
         <value xml:lang="ru">Признак</value>
@@ -2567,6 +2755,7 @@
         <value xml:lang="fr">Matière</value>
         <value xml:lang="it">Argomento</value>
         <value xml:lang="ja">トピック</value>
+        <value xml:lang="ko">주제</value>
         <value xml:lang="nl">Thema</value>
         <value xml:lang="ro">Argument</value>
         <value xml:lang="ru">Тема</value>
@@ -2582,6 +2771,7 @@
         <value xml:lang="fr">Type</value>
         <value xml:lang="it">Tipo</value>
         <value xml:lang="ja">種類</value>
+        <value xml:lang="ko">유형</value>
         <value xml:lang="nl">Type</value>
         <value xml:lang="ro">Tip</value>
         <value xml:lang="ru">Тип</value>
@@ -2597,6 +2787,7 @@
         <value xml:lang="fr">Garantie</value>
         <value xml:lang="it">Garanzia</value>
         <value xml:lang="ja">保証</value>
+        <value xml:lang="ko">보증</value>
         <value xml:lang="nl">Garantie</value>
         <value xml:lang="ro">Garantie</value>
         <value xml:lang="ru">Гарантия</value>
@@ -2612,6 +2803,7 @@
         <value xml:lang="fr">Année de construction</value>
         <value xml:lang="it">Anno di fabbricazione</value>
         <value xml:lang="ja">製造年</value>
+        <value xml:lang="ko">제조연도</value>
         <value xml:lang="nl">Jaar - Fabricage</value>
         <value xml:lang="ro">An Fabricatie</value>
         <value xml:lang="ru">Год изготовления</value>
@@ -2626,6 +2818,7 @@
         <value xml:lang="es">Costo de bienes vendidos</value>
         <value xml:lang="fr">Coût des biens vendus</value>
         <value xml:lang="it">Costo del venduto</value>
+        <value xml:lang="ko">COGS</value>
         <value xml:lang="nl">Kostprijs verkopen</value>
         <value xml:lang="ja">売上原価(COGS)</value>
         <value xml:lang="th">COGS</value>
@@ -2640,6 +2833,7 @@
         <value xml:lang="fr">Stock</value>
         <value xml:lang="it">Inventario</value>
         <value xml:lang="ja">在庫</value>
+        <value xml:lang="ko">재고</value>
         <value xml:lang="nl">Voorraad</value>
         <value xml:lang="th">สินค้าคงเหลือ</value>
         <value xml:lang="vi">Kho chứa</value>
@@ -2653,6 +2847,7 @@
         <value xml:lang="fr">Ventes</value>
         <value xml:lang="it">vendite</value>
         <value xml:lang="ja">販売</value>
+        <value xml:lang="ko">매출</value>
         <value xml:lang="nl">Verkopen</value>
         <value xml:lang="th">ขาย</value>
         <value xml:lang="vi">sales</value>
@@ -2666,6 +2861,7 @@
         <value xml:lang="fr">Lubrification des châssis automobile</value>
         <value xml:lang="it">Lubrificazione telaio</value>
         <value xml:lang="ja">シャシー潤滑</value>
+        <value xml:lang="ko">차대 윤활</value>
         <value xml:lang="nl">Smering</value>
         <value xml:lang="vi">Bôi trơn khung gầm</value>
         <value xml:lang="zh">底盘润滑</value>
@@ -2678,6 +2874,7 @@
         <value xml:lang="fr">Vérification des batteries</value>
         <value xml:lang="it">Controllo batteria</value>
         <value xml:lang="ja">バッテリー検査</value>
+        <value xml:lang="ko">배터리 점검</value>
         <value xml:lang="nl">Controle batterij</value>
         <value xml:lang="vi">Kiểm tra pin</value>
         <value xml:lang="zh">检查电池</value>
@@ -2690,6 +2887,7 @@
         <value xml:lang="fr">Vérification/rechargement du liquide réfrigérant</value>
         <value xml:lang="it">Controllo/Ricarica refrigerante</value>
         <value xml:lang="ja">冷却水検査/補充</value>
+        <value xml:lang="ko">냉매 점검/충전</value>
         <value xml:lang="nl">Controle koelvloeistof</value>
         <value xml:lang="vi">Kiểm tra/Nạp thêm gas làm lạnh</value>
         <value xml:lang="zh">检查/补充制冷剂</value>
@@ -2702,6 +2900,7 @@
         <value xml:lang="fr">Maintenance de HVAC</value>
         <value xml:lang="it">Manutenzione HVAC</value>
         <value xml:lang="ja">空調メンテナンス</value>
+        <value xml:lang="ko">공조장치 유지보수</value>
         <value xml:lang="nl">Onderhoud airco/koeling</value>
         <value xml:lang="vi">Bảo dưỡng HVAC</value>
         <value xml:lang="zh">中央空调维修保养</value>
@@ -2714,6 +2913,7 @@
         <value xml:lang="fr">Filtre à air - remplacement</value>
         <value xml:lang="it">Sostituzione filtro aria</value>
         <value xml:lang="ja">エアフィルター交換</value>
+        <value xml:lang="ko">에어필터 교체</value>
         <value xml:lang="nl">Filter vervangen</value>
         <value xml:lang="vi">Thay thế lọc gió</value>
         <value xml:lang="zh">换空滤</value>
@@ -2726,6 +2926,7 @@
         <value xml:lang="fr">Changer l'huile</value>
         <value xml:lang="it">Cambio olio</value>
         <value xml:lang="ja">オイル交換</value>
+        <value xml:lang="ko">오일 교환</value>
         <value xml:lang="nl">Olie vervangen</value>
         <value xml:lang="ro">Schimb Ulei</value>
         <value xml:lang="ru">Замена масла</value>
@@ -2741,6 +2942,7 @@
         <value xml:lang="fr">Refaire le plein</value>
         <value xml:lang="it">Rifornimento</value>
         <value xml:lang="ja">給油</value>
+        <value xml:lang="ko">주유</value>
         <value xml:lang="nl">Voltanken</value>
         <value xml:lang="ro">Reforniment</value>
         <value xml:lang="ru">Заправка</value>
@@ -2756,6 +2958,7 @@
         <value xml:lang="fr">Remplacer Batteries</value>
         <value xml:lang="it">Sostituzione batteria</value>
         <value xml:lang="ja">バッテリー交換</value>
+        <value xml:lang="ko">배터리 교체</value>
         <value xml:lang="nl">Batterij vervangen</value>
         <value xml:lang="ro">Substitutie Baterie</value>
         <value xml:lang="ru">Замена батарей</value>
@@ -2771,6 +2974,7 @@
         <value xml:lang="fr">Permuter les pneus</value>
         <value xml:lang="it">Invertire le gomme</value>
         <value xml:lang="ja">タイヤローテーション</value>
+        <value xml:lang="ko">타이어 위치교환</value>
         <value xml:lang="nl">Banden draaien</value>
         <value xml:lang="vi">Rotate Tires</value>
         <value xml:lang="zh">轮胎轮换</value>
@@ -2783,6 +2987,7 @@
         <value xml:lang="fr">Remplacement de courroie serpentine</value>
         <value xml:lang="it">Sostituzione cinghia di distribuzione</value>
         <value xml:lang="ja">Vベルト交換</value>
+        <value xml:lang="ko">서펜타인 벨트 교체</value>
         <value xml:lang="nl">V-riem vervangen</value>
         <value xml:lang="ro">Substitutie Curea de Distributie</value>
         <value xml:lang="ru">Замена приводных ремней</value>
@@ -2798,6 +3003,7 @@
         <value xml:lang="fr">Mise au point</value>
         <value xml:lang="it">Mettere a punto</value>
         <value xml:lang="ja">調整(チューンアップ)</value>
+        <value xml:lang="ko">튜닝</value>
         <value xml:lang="nl">Afstellen</value>
         <value xml:lang="vi">Lên dây</value>
         <value xml:lang="zh">调音</value>
@@ -2810,6 +3016,7 @@
         <value xml:lang="fr">Révision du véhicule</value>
         <value xml:lang="it">Manutenzione veicolo</value>
         <value xml:lang="ja">車両メンテナンス</value>
+        <value xml:lang="ko">차량 유지보수</value>
         <value xml:lang="nl">Onderhoud vervoermiddel</value>
         <value xml:lang="ro">Intretinere Vehicol</value>
         <value xml:lang="ru">Обслуживание транспортных средств</value>
@@ -2825,6 +3032,7 @@
         <value xml:lang="fr">Laver</value>
         <value xml:lang="it">Lavaggio</value>
         <value xml:lang="ja">洗浄</value>
+        <value xml:lang="ko">세척</value>
         <value xml:lang="nl">Wassen</value>
         <value xml:lang="ro">Curatire</value>
         <value xml:lang="ru">Мойка</value>
@@ -2840,6 +3048,7 @@
         <value xml:lang="fr">Compteur de copie</value>
         <value xml:lang="it">Copia conta metri</value>
         <value xml:lang="ja">コピーカウント計</value>
+        <value xml:lang="ko">복사 카운트 미터</value>
         <value xml:lang="nl">Kopie-teller</value>
         <value xml:lang="ro">Copiaza Conta Metri</value>
         <value xml:lang="ru">Количество копий</value>
@@ -2855,6 +3064,7 @@
         <value xml:lang="fr">Compteur de distance</value>
         <value xml:lang="it">Contatore distanza</value>
         <value xml:lang="ja">距離計</value>
+        <value xml:lang="ko">거리계</value>
         <value xml:lang="nl">Afstand</value>
         <value xml:lang="ro">Contor Distanta</value>
         <value xml:lang="ru">Счетчик расстояния</value>
@@ -2870,6 +3080,7 @@
         <value xml:lang="fr">Compteur de temps moteur</value>
         <value xml:lang="it">Contatore vita motore</value>
         <value xml:lang="ja">モータ運転時間計</value>
+        <value xml:lang="ko">모터 운전시간계</value>
         <value xml:lang="nl">Draaiuren</value>
         <value xml:lang="ro">Contator Timp Motor</value>
         <value xml:lang="ru">Счетчик времени наработки двигателя</value>
@@ -2885,6 +3096,7 @@
         <value xml:lang="fr">Odomètre</value>
         <value xml:lang="it">Odometro</value>
         <value xml:lang="ja">走行距離計</value>
+        <value xml:lang="ko">주행거리계</value>
         <value xml:lang="nl">Kilometerteller</value>
         <value xml:lang="vi">Đồng hồ công tơ mét quãng đường đi</value>
         <value xml:lang="zh">里程表</value>
@@ -2897,6 +3109,7 @@
         <value xml:lang="fr">Indicateur de vitesse</value>
         <value xml:lang="it">Misuratore della velocità</value>
         <value xml:lang="ja">速度計</value>
+        <value xml:lang="ko">속도계</value>
         <value xml:lang="nl">Snelheidsmeter</value>
         <value xml:lang="ro">Masurator de Viteza</value>
         <value xml:lang="ru">Спидометр</value>
@@ -2912,6 +3125,7 @@
         <value xml:lang="fr">Compte-tours</value>
         <value xml:lang="it">Tachimetro</value>
         <value xml:lang="ja">タコメータ(回転速度計)</value>
+        <value xml:lang="ko">회전속도계</value>
         <value xml:lang="nl">Toerenteller</value>
         <value xml:lang="ro">Tachimetru</value>
         <value xml:lang="ru">Тахометр</value>
@@ -2927,6 +3141,7 @@
         <value xml:lang="fr">Utiliser le compteur</value>
         <value xml:lang="it">Usa conta metri</value>
         <value xml:lang="ja">使用カウント計</value>
+        <value xml:lang="ko">사용 횟수계</value>
         <value xml:lang="nl">Verbruikmeter</value>
         <value xml:lang="ro">Foloseste Conta Metri</value>
         <value xml:lang="ru">Количество использования</value>
@@ -2941,6 +3156,7 @@
         <value xml:lang="es">Usar medidor de viaje</value>
         <value xml:lang="fr">Utiliser le compteur de distance par trajet</value>
         <value xml:lang="ja">距離計を使用</value>
+        <value xml:lang="ko">트립 미터</value>
         <value xml:lang="nl">Afstandmeter</value>
         <value xml:lang="vi">Sử dụng đồng hồ đo quãng đường chuyến đi</value>
         <value xml:lang="zh">使用里程表</value>
@@ -2952,6 +3168,7 @@
         <value xml:lang="es">Utilizar tacógrafo</value>
         <value xml:lang="fr">Utiliser le tacographe</value>
         <value xml:lang="ja">タコグラフを使用</value>
+        <value xml:lang="ko">타코그래프</value>
         <value xml:lang="nl">Tachograaf gebruiken</value>
         <value xml:lang="vi">Sử dụng đồng hồ đo tốc độ gốc</value>
         <value xml:lang="zh">使用转速表</value>
@@ -2963,6 +3180,7 @@
         <value xml:lang="es">Utilizar taximetro</value>
         <value xml:lang="fr">Utiliser le taximètre</value>
         <value xml:lang="ja">タクシーメータを使用</value>
+        <value xml:lang="ko">택시미터</value>
         <value xml:lang="nl">Taximeter gebruiken</value>
         <value xml:lang="vi">Sử dụng đồng hồ tính tiền taxi</value>
         <value xml:lang="zh">使用出租车计价器</value>
@@ -2973,6 +3191,7 @@
         <value xml:lang="en">Use Event Data Recorder</value>
         <value xml:lang="fr">Utiliser l'enregistreur d'évènements</value>
         <value xml:lang="ja">イベントデータレコーダを使用</value>
+        <value xml:lang="ko">이벤트 데이터 레코더</value>
         <value xml:lang="nl">Datarecorder gebeurtenis gebruiken</value>
         <value xml:lang="vi">Sử dụng bộ ghi dữ liệu sự kiện</value>
         <value xml:lang="zh">使用事件数据记录器</value>
@@ -2984,6 +3203,7 @@
         <value xml:lang="es">Utilizar Podómetro</value>
         <value xml:lang="fr">Utiliser le podomètre</value>
         <value xml:lang="ja">歩数計を使用</value>
+        <value xml:lang="ko">보수계</value>
         <value xml:lang="nl">Pedometer gebruiken</value>
         <value xml:lang="vi">Sử dụng đồng hồ đo bước</value>
         <value xml:lang="zh">使用计步器</value>
@@ -2996,6 +3216,7 @@
         <value xml:lang="fr">Remplacement du prix</value>
         <value xml:lang="it">Sostituzione importo fisso</value>
         <value xml:lang="ja">固定金額上書</value>
+        <value xml:lang="ko">정액 금액 덮어쓰기</value>
         <value xml:lang="nl">All-in prijs overschrijven</value>
         <value xml:lang="ro">Substitutie Valoare Fixa</value>
         <value xml:lang="ru">Замещение фиксированного количества</value>
@@ -3011,6 +3232,7 @@
         <value xml:lang="fr">Ajout au prix public</value>
         <value xml:lang="it">Modifica importo fisso</value>
         <value xml:lang="ja">固定金額更新</value>
+        <value xml:lang="ko">정액 금액 조정</value>
         <value xml:lang="nl">All-in prijs veranderen</value>
         <value xml:lang="ro">Modifica Valoarea Fixa</value>
         <value xml:lang="ru">Изменение фиксированного количества</value>
@@ -3026,6 +3248,7 @@
         <value xml:lang="fr">Usage du prix promotionnel + valeur</value>
         <value xml:lang="it">Sostituzione importo promozione</value>
         <value xml:lang="ja">プロモーション金額上書</value>
+        <value xml:lang="ko">프로모션 금액 덮어쓰기</value>
         <value xml:lang="nl">Promo prijs overschrijven</value>
         <value xml:lang="ro">Substitutie Valoare Promotie</value>
         <value xml:lang="ru">Замещение акционного количества</value>
@@ -3041,6 +3264,7 @@
         <value xml:lang="fr">Pourcentage du coût moyen</value>
         <value xml:lang="it">Percentuale del costo medio</value>
         <value xml:lang="ja">平均原価割合(%)</value>
+        <value xml:lang="ko">평균원가 대비 비율</value>
         <value xml:lang="nl">Percentage gemiddelde kosten</value>
         <value xml:lang="ro">Procent din Costul Mediu</value>
         <value xml:lang="ru">Процент от средней стоимости</value>
@@ -3056,6 +3280,7 @@
         <value xml:lang="fr">Pourcentage du prix par défaut</value>
         <value xml:lang="it">Percentuale del prezzo di default</value>
         <value xml:lang="ja">デフォルト価格割合(%)</value>
+        <value xml:lang="ko">기본가격 대비 비율</value>
         <value xml:lang="nl">Percentage standaard prijs</value>
         <value xml:lang="ro">Procent din Pretul din Default</value>
         <value xml:lang="ru">Процент от обычной цены</value>
@@ -3071,6 +3296,7 @@
         <value xml:lang="fr">Pourcentage du prix public</value>
         <value xml:lang="it">Percentuale del prezzo di listino</value>
         <value xml:lang="ja">定価割合(%)</value>
+        <value xml:lang="ko">정가 대비 비율</value>
         <value xml:lang="nl">Percentage lijstprijs</value>
         <value xml:lang="ro">Procent din Pretul din Lista</value>
         <value xml:lang="ru">Процент от прейскурантной цены</value>
@@ -3086,6 +3312,7 @@
         <value xml:lang="fr">Pourcentage de la marge</value>
         <value xml:lang="it">Percentuale del margine</value>
         <value xml:lang="ja">利益割合(%)</value>
+        <value xml:lang="ko">마진 대비 비율</value>
         <value xml:lang="nl">Percentage marge</value>
         <value xml:lang="ro">Procent Din Margine</value>
         <value xml:lang="ru">Процент от маржи</value>
@@ -3100,6 +3327,7 @@
         <value xml:lang="es">Porcentaje de venta al por mayor</value>
         <value xml:lang="fr">Pourcentage du prix de gros</value>
         <value xml:lang="ja">卸売割合(%)</value>
+        <value xml:lang="ko">도매가 대비 비율</value>
         <value xml:lang="nl">Percentage groothandelsprijs</value>
         <value xml:lang="vi">Tỷ lệ phần trăm của bán buôn</value>
         <value xml:lang="zh">批发百分比</value>
@@ -3112,6 +3340,7 @@
         <value xml:lang="fr">Usage du prix de gros + valeur</value>
         <value xml:lang="it">Sostituzione importo all'ingrosso</value>
         <value xml:lang="ja">卸売金額上書</value>
+        <value xml:lang="ko">도매 금액 덮어쓰기</value>
         <value xml:lang="nl">Groothandelsprijs overschrijven</value>
         <value xml:lang="ro">Substitutie Valoare la Intrare</value>
         <value xml:lang="ru">Замещение оптового количества</value>
@@ -3127,6 +3356,7 @@
         <value xml:lang="fr">Prix du composant</value>
         <value xml:lang="it">Prezzo componente</value>
         <value xml:lang="ja">コンポーネント価格</value>
+        <value xml:lang="ko">구성품 가격</value>
         <value xml:lang="nl">Prijs component</value>
         <value xml:lang="ro">Pret Componente</value>
         <value xml:lang="ru">Цена комплектующих</value>
@@ -3142,6 +3372,7 @@
         <value xml:lang="fr">Achat/Initial</value>
         <value xml:lang="it">Acquisto/Iniziale</value>
         <value xml:lang="ja">購入/初期</value>
+        <value xml:lang="ko">구매/초기</value>
         <value xml:lang="nl">Initiele verkoop</value>
         <value xml:lang="ro">Cumparare/Initiala</value>
         <value xml:lang="ru">Закупка/Начальный</value>
@@ -3157,6 +3388,7 @@
         <value xml:lang="fr">Charge/coût récurrent</value>
         <value xml:lang="it">Ricarico periodico</value>
         <value xml:lang="ja">繰り返し手数料</value>
+        <value xml:lang="ko">정기 청구</value>
         <value xml:lang="nl">Terugkerende kosten</value>
         <value xml:lang="ro">Incarcare Periodica</value>
         <value xml:lang="ru">Периодические платежи</value>
@@ -3172,6 +3404,7 @@
         <value xml:lang="fr">Charge/coût d'usage</value>
         <value xml:lang="it">Usa ricarico</value>
         <value xml:lang="ja">使用手数料</value>
+        <value xml:lang="ko">사용 요금</value>
         <value xml:lang="nl">Gebruikskosten</value>
         <value xml:lang="ro">Foloseste Incarcare</value>
         <value xml:lang="ru">Оплата использования</value>
@@ -3188,6 +3421,7 @@
         <value xml:lang="fr">Coût moyen</value>
         <value xml:lang="it">Costo medio</value>
         <value xml:lang="ja">平均原価</value>
+        <value xml:lang="ko">평균원가</value>
         <value xml:lang="nl">Gemiddelde kosten</value>
         <value xml:lang="ro">Cost Mediu</value>
         <value xml:lang="ru">Средняя стоимость</value>
@@ -3203,6 +3437,7 @@
         <value xml:lang="fr">Prix compétitif</value>
         <value xml:lang="it">Prezzo competitivo</value>
         <value xml:lang="ja">競合価格</value>
+        <value xml:lang="ko">경쟁가격</value>
         <value xml:lang="nl">Concurrentieprijs</value>
         <value xml:lang="ro">Pret Competitiv</value>
         <value xml:lang="ru">Конкурентная цена</value>
@@ -3217,6 +3452,7 @@
         <value xml:lang="es">Precio de componente</value>
         <value xml:lang="fr">Prix du composant</value>
         <value xml:lang="it">Prezzo componente</value>
+        <value xml:lang="ko">구성품 가격</value>
         <value xml:lang="nl">Prijs component</value>
         <value xml:lang="ja">コンポーネント価格</value>
         <value xml:lang="th">ส่วนประกอบราคา</value>
@@ -3231,6 +3467,7 @@
         <value xml:lang="fr">Prix par défaut</value>
         <value xml:lang="it">Prezzo di default</value>
         <value xml:lang="ja">デフォルト価格</value>
+        <value xml:lang="ko">기본가격</value>
         <value xml:lang="nl">Standaard prijs</value>
         <value xml:lang="ro">Pret de Default</value>
         <value xml:lang="ru">Обычная цена</value>
@@ -3246,6 +3483,7 @@
         <value xml:lang="fr">Prix public</value>
         <value xml:lang="it">Prezzo di listino</value>
         <value xml:lang="ja">定価</value>
+        <value xml:lang="ko">정가</value>
         <value xml:lang="nl">Lijstprijs</value>
         <value xml:lang="ro">Pret de Listare</value>
         <value xml:lang="ru">Прейскурантная цена</value>
@@ -3261,6 +3499,7 @@
         <value xml:lang="fr">Prix maximum</value>
         <value xml:lang="it">Prezzo massimo</value>
         <value xml:lang="ja">最高価格</value>
+        <value xml:lang="ko">최고가격</value>
         <value xml:lang="nl">Maximum prijs</value>
         <value xml:lang="ro">Pret Maxim</value>
         <value xml:lang="ru">Максимальная цена</value>
@@ -3275,6 +3514,7 @@
         <value xml:lang="es">Precio mínimo de pedido</value>
         <value xml:lang="fr">Prix minimum de commande</value>
         <value xml:lang="ja">最低注文価格</value>
+        <value xml:lang="ko">최소 주문가격</value>
         <value xml:lang="nl">Prijs minimum order</value>
         <value xml:lang="vi">Giá sàn đặt hàng</value>
         <value xml:lang="zh">最低订单价格</value>
@@ -3287,6 +3527,7 @@
         <value xml:lang="fr">Prix minimum</value>
         <value xml:lang="it">Prezzo minimo</value>
         <value xml:lang="ja">最低価格</value>
+        <value xml:lang="ko">최저가</value>
         <value xml:lang="nl">Minimum prijs</value>
         <value xml:lang="ro">Pret Minim</value>
         <value xml:lang="ru">Минимальная цена</value>
@@ -3302,6 +3543,7 @@
         <value xml:lang="fr">Prix promotionnel</value>
         <value xml:lang="it">Prezzo promozionale</value>
         <value xml:lang="ja">プロモーション価格</value>
+        <value xml:lang="ko">프로모션 가격</value>
         <value xml:lang="nl">Prijs promotie</value>
         <value xml:lang="ro">Pret Promotional </value>
         <value xml:lang="ru">Акционная цена</value>
@@ -3317,6 +3559,7 @@
         <value xml:lang="fr">Charge périodique</value>
         <value xml:lang="it">Ricarico ricorrente</value>
         <value xml:lang="ja">繰り返し手数料</value>
+        <value xml:lang="ko">정기 청구</value>
         <value xml:lang="nl">Terugkerende prijs</value>
         <value xml:lang="th">RECURRING_CHARGE</value>
         <value xml:lang="vi">Phí thường niên</value>
@@ -3330,6 +3573,7 @@
         <value xml:lang="fr">Prix spécial promo</value>
         <value xml:lang="it">Prezzo promozionale speciale</value>
         <value xml:lang="ja">特別プロモーション価格</value>
+        <value xml:lang="ko">특별 프로모션 가격</value>
         <value xml:lang="nl">Speciale promo prijs</value>
         <value xml:lang="ro">Pret Promotional Special</value>
         <value xml:lang="ru">Специальная цена</value>
@@ -3345,6 +3589,7 @@
         <value xml:lang="fr">Charge d'utilisation</value>
         <value xml:lang="it">Uso Ricarico</value>
         <value xml:lang="ja">使用手数料</value>
+        <value xml:lang="ko">사용료</value>
         <value xml:lang="nl">Prijs verbruik</value>
         <value xml:lang="th">ค่าธรรมเนียมการใช้</value>
         <value xml:lang="vi">Phí sử dụng</value>
@@ -3358,6 +3603,7 @@
         <value xml:lang="fr">Prix de gros</value>
         <value xml:lang="it">Prezzo all'ingrosso</value>
         <value xml:lang="ja">卸売価格</value>
+        <value xml:lang="ko">도매가</value>
         <value xml:lang="ro">Pret la Ingros</value>
         <value xml:lang="nl">Groothandelsprijs</value>
         <value xml:lang="ru">Оптовая цена</value>
@@ -3373,6 +3619,7 @@
         <value xml:lang="fr">Non applicable</value>
         <value xml:lang="it">Non applicabile</value>
         <value xml:lang="ja">適用外</value>
+        <value xml:lang="ko">해당 없음</value>
         <value xml:lang="nl">Niet beschikbaar/niet van toepassing</value>
         <value xml:lang="ro">Ne Aplicabil</value>
         <value xml:lang="ru">Не применимо</value>
@@ -3388,6 +3635,7 @@
         <value xml:lang="fr">Non applicable</value>
         <value xml:lang="it">Non applicabile</value>
         <value xml:lang="ja">適用外</value>
+        <value xml:lang="ko">해당 없음</value>
         <value xml:lang="nl">Niet beschikbaar/niet van toepassing</value>
         <value xml:lang="ro">Ne Aplicabil</value>
         <value xml:lang="ru">Не применимо</value>
@@ -3403,6 +3651,7 @@
         <value xml:lang="fr">Produit configurable</value>
         <value xml:lang="it">Bene configurabile</value>
         <value xml:lang="ja">カスタマイズ可能商品</value>
+        <value xml:lang="ko">구성 가능 품목</value>
         <value xml:lang="nl">Configureerbaar product</value>
         <value xml:lang="ro">Bun Configurabil</value>
         <value xml:lang="ru">Товар требующий конфигурации</value>
@@ -3419,6 +3668,7 @@
         <value xml:lang="fr">Produit d'agrégat</value>
         <value xml:lang="it">Configurazione beni configurabili</value>
         <value xml:lang="ja">カスタマイズ可能商品設定</value>
+        <value xml:lang="ko">구성 가능 품목 설정</value>
         <value xml:lang="vi">Cấu hình cấu hình sản phẩm</value>
         <value xml:lang="zh">可配置商品配置</value>
         <value xml:lang="zh-TW">可配置商品配置</value>
@@ -3430,6 +3680,7 @@
         <value xml:lang="fr">Usage d'immobilisation</value>
         <value xml:lang="it">Uso cespite</value>
         <value xml:lang="ja">固定資産使用</value>
+        <value xml:lang="ko">(고정)자산 사용</value>
         <value xml:lang="nl">Gebruik productiemiddel</value>
         <value xml:lang="ro">Folosire Mijloc Fix</value>
         <value xml:lang="ru">Использование ОС</value>
@@ -3442,6 +3693,7 @@
         <value xml:lang="en">Asset Rental</value>
         <value xml:lang="es">Alquiler de activos</value>
         <value xml:lang="fr">Actif location</value>
+        <value xml:lang="ko">자산 임대</value>
         <value xml:lang="nl">Verhuur productiemiddel</value>
         <value xml:lang="zh">资产出租</value>
     </property>
@@ -3452,6 +3704,7 @@
         <value xml:lang="fr">Produit immatériel</value>
         <value xml:lang="it">Bene digitale</value>
         <value xml:lang="ja">デジタル商品</value>
+        <value xml:lang="ko">디지털 상품</value>
         <value xml:lang="nl">Digitaal product</value>
         <value xml:lang="ro">Bun Digital</value>
         <value xml:lang="ru">Цифровой товар</value>
@@ -3467,6 +3720,7 @@
         <value xml:lang="fr">Produit fini immatériel</value>
         <value xml:lang="it">Bene finito/digitale</value>
         <value xml:lang="ja">完成品/デジタル商品</value>
+        <value xml:lang="ko">완제품/디지털 상품</value>
         <value xml:lang="nl">Digitaal/Gereed product</value>
         <value xml:lang="ro">Bun Finit/Digital</value>
         <value xml:lang="ru">Готовый/цифровой товар</value>
@@ -3482,6 +3736,7 @@
         <value xml:lang="fr">Produit fini</value>
         <value xml:lang="it">Bene finito</value>
         <value xml:lang="ja">完成品</value>
+        <value xml:lang="ko">완제품</value>
         <value xml:lang="nl">Gereed product</value>
         <value xml:lang="ro">Bun Finit</value>
         <value xml:lang="ru">Готовый товар</value>
@@ -3497,6 +3752,7 @@
         <value xml:lang="fr">Bien</value>
         <value xml:lang="it">Bene</value>
         <value xml:lang="ja">商品</value>
+        <value xml:lang="ko">상품</value>
         <value xml:lang="nl">Product</value>
         <value xml:lang="ro">Bun</value>
         <value xml:lang="ru">Товар</value>
@@ -3512,6 +3768,7 @@
         <value xml:lang="fr">Offre marketing</value>
         <value xml:lang="it">Pacco di vendita</value>
         <value xml:lang="ja">販売パッケージ</value>
+        <value xml:lang="ko">마케팅 패키지</value>
         <value xml:lang="nl">Marketing product</value>
         <value xml:lang="vi">Gói marketing</value>
         <value xml:lang="zh">促销包</value>
@@ -3525,6 +3782,7 @@
         <value xml:lang="fr">Conditionnement marketing</value>
         <value xml:lang="it">Pacco di vendita</value>
         <value xml:lang="ja">販売パッケージ: 自動生産</value>
+        <value xml:lang="ko">마케팅 패키지: 자동 생산</value>
         <value xml:lang="nl">Marketing product - autom. gefabriceerd</value>
         <value xml:lang="ru">Маркетинговый пакет</value>
         <value xml:lang="th">แพคเกจการตลาด</value>
@@ -3539,6 +3797,7 @@
         <value xml:lang="fr">Conditionnement marketing: assemblage durant le prélèvement</value>
         <value xml:lang="it">Pacco di vendita: assemblato durante il prelievo</value>
         <value xml:lang="ja">販売パッケージ: 選択組立</value>
+        <value xml:lang="ko">마케팅 패키지: 피킹 조립</value>
         <value xml:lang="nl">Marketing product - samenstelling kiezen</value>
         <value xml:lang="th">แพคเกจการตลาด: การเลือกการรวมกลุ่ม</value>
         <value xml:lang="vi">Gói marketing: chọn lựa lắp ráp</value>
@@ -3552,6 +3811,7 @@
         <value xml:lang="fr">Matières Premières</value>
         <value xml:lang="it">Materia prima</value>
         <value xml:lang="ja">原材料</value>
+        <value xml:lang="ko">원자재</value>
         <value xml:lang="nl">Grondstof</value>
         <value xml:lang="ro">Materie Prima</value>
         <value xml:lang="ru">Необработанный материал</value>
@@ -3567,6 +3827,7 @@
         <value xml:lang="fr">Service</value>
         <value xml:lang="it">Servizio</value>
         <value xml:lang="ja">サービス</value>
+        <value xml:lang="ko">서비스</value>
         <value xml:lang="nl">Service/dienst</value>
         <value xml:lang="ro">Serviciu</value>
         <value xml:lang="ru">Услуга</value>
@@ -3582,6 +3843,7 @@
         <value xml:lang="fr">Semi-fini</value>
         <value xml:lang="it">Subassemblato</value>
         <value xml:lang="ja">部分組立</value>
+        <value xml:lang="ko">반제품</value>
         <value xml:lang="nl">Tussenproduct</value>
         <value xml:lang="ro">Subasamblat</value>
         <value xml:lang="ru">Комплектующие</value>
@@ -3597,6 +3859,7 @@
         <value xml:lang="fr">Travaux</value>
         <value xml:lang="it">Semilavorato</value>
         <value xml:lang="ja">仕掛品</value>
+        <value xml:lang="ko">재공품</value>
         <value xml:lang="nl">Werk in uitvoering</value>
         <value xml:lang="ro">Semifabricat</value>
         <value xml:lang="ru">Незавершенная работа</value>
@@ -3612,6 +3875,7 @@
         <value xml:lang="fr">Rupture par valeur à la commande des prix de composant</value>
         <value xml:lang="it">Intervallo prezzo componente valore ordine</value>
         <value xml:lang="ja">価格コンポーネント注文値見直</value>
+        <value xml:lang="ko">가격 구성요소 주문금액 구간</value>
         <value xml:lang="ru">Порого ценового компонента от объема заказа</value>
         <value xml:lang="th">หยุดค่ารายการส่วนประกอบราคา</value>
         <value xml:lang="vi">Thay đổi giá trị đặt hàng thành phần giá</value>
@@ -3625,6 +3889,7 @@
         <value xml:lang="fr">Rupture par quantité des prix de composant</value>
         <value xml:lang="it">Intervallo Prezzo Componente Quantità</value>
         <value xml:lang="ja">価格コンポーネント数量見直</value>
+        <value xml:lang="ko">가격 구성요소 수량 구간</value>
         <value xml:lang="ru">Количественный порог ценового компонента</value>
         <value xml:lang="th">หยุดค่าจำนวนส่วนประกอบราคา</value>
         <value xml:lang="vi">Thay đổi số lượng thành phần giá</value>
@@ -3638,6 +3903,7 @@
         <value xml:lang="fr">Rupture par prix d'expédition</value>
         <value xml:lang="it">Intervallo prezzo spedizione</value>
         <value xml:lang="ja">発送価格見直</value>
+        <value xml:lang="ko">배송비 금액 구간</value>
         <value xml:lang="ru">Ценовый порог поставки</value>
         <value xml:lang="th">หยุดราคาการขนส่ง</value>
         <value xml:lang="vi">Thay đổi giá vận chuyển</value>
@@ -3651,6 +3917,7 @@
         <value xml:lang="fr">Rupture par quantité d'expédition</value>
         <value xml:lang="it">Intervallo quantità spedizione</value>
         <value xml:lang="ja">発送数量見直</value>
+        <value xml:lang="ko">배송 수량 구간</value>
         <value xml:lang="ru">Количественный порог поставки</value>
         <value xml:lang="th">หยุดจำนวนการขนส่ง</value>
         <value xml:lang="vi">Thay đổi số lượng vận chuyển</value>
@@ -3664,6 +3931,7 @@
         <value xml:lang="fr">Rupture par poids à l'expédition</value>
         <value xml:lang="it">Intervallo peso spedizione</value>
         <value xml:lang="ja">発送重量見直</value>
+        <value xml:lang="ko">배송 중량 구간</value>
         <value xml:lang="ru">Весовой порог поставки</value>
         <value xml:lang="th">หยุดน้ำหนักการขนส่ง</value>
         <value xml:lang="vi">Thay đổi trọng lượng vận chuyển</value>
@@ -3677,6 +3945,7 @@
         <value xml:lang="fr">Endommagé</value>
         <value xml:lang="it">Danneggiato</value>
         <value xml:lang="ja">損傷</value>
+        <value xml:lang="ko">파손</value>
         <value xml:lang="nl">Beschadigd</value>
         <value xml:lang="ro">Stricat</value>
         <value xml:lang="ru">Повреждено</value>
@@ -3692,6 +3961,7 @@
         <value xml:lang="fr">Non commandé</value>
         <value xml:lang="it">Non ordinato</value>
         <value xml:lang="ja">未注文</value>
+        <value xml:lang="ko">미주문</value>
         <value xml:lang="nl">Niet georderd</value>
         <value xml:lang="ro">Ne Ordonat</value>
         <value xml:lang="ru">Не заказывалось</value>
@@ -3707,6 +3977,7 @@
         <value xml:lang="fr">Expédié en excédent</value>
         <value xml:lang="it">Sovra spedito</value>
         <value xml:lang="ja">過発送</value>
+        <value xml:lang="ko">초과 출하</value>
         <value xml:lang="nl">Teveel geleverd</value>
         <value xml:lang="ro">Sopra Expediat</value>
         <value xml:lang="ru">Поставка лишнего</value>
@@ -3722,6 +3993,7 @@
         <value xml:lang="fr">Adresse d'origine de l'expédition</value>
         <value xml:lang="it">Spedisci dall'indirizzo</value>
         <value xml:lang="ja">発送元住所</value>
+        <value xml:lang="ko">출하지 주소</value>
         <value xml:lang="nl">Adres - leverancier</value>
         <value xml:lang="th">การขนส่งจากที่อยู่</value>
         <value xml:lang="vi">Gửi hàng từ địa chỉ</value>
@@ -3735,6 +4007,7 @@
         <value xml:lang="fr">N° de téléphone de l'origine de l'expédition</value>
         <value xml:lang="it">Spedisci dal numero di telefono</value>
         <value xml:lang="ja">発送元電話</value>
+        <value xml:lang="ko">출하지 연락처</value>
         <value xml:lang="nl">Telefoon - leverancier</value>
         <value xml:lang="th">การขนส่งจากโทรคมนาคม</value>
         <value xml:lang="vi">Giao hàng qua mạng viễn thông</value>
@@ -3748,6 +4021,7 @@
         <value xml:lang="fr">Adresse d'expédition</value>
         <value xml:lang="it">Spedisci all'indirizzo</value>
         <value xml:lang="ja">発送先住所</value>
+        <value xml:lang="ko">배송지 주소</value>
         <value xml:lang="nl">Adres - ontvanger</value>
         <value xml:lang="th">การขนส่งถึงที่อยู่</value>
         <value xml:lang="vi">Giao hàng tới địa chỉ</value>
@@ -3761,6 +4035,7 @@
         <value xml:lang="fr">Courriel de l'expédition</value>
         <value xml:lang="it">Spedisci all'email</value>
         <value xml:lang="ja">発送先Eメール</value>
+        <value xml:lang="ko">배송지 이메일</value>
         <value xml:lang="nl">Emailadres - ontvanger</value>
         <value xml:lang="th">การขนส่งถึงอีเมล</value>
         <value xml:lang="vi">Giao hàng tới email</value>
@@ -3774,6 +4049,7 @@
         <value xml:lang="fr">N° de téléphone de l'expédition</value>
         <value xml:lang="it">Spedisci al numero di telefono</value>
         <value xml:lang="ja">発送先電話</value>
+        <value xml:lang="ko">배송지 연락처</value>
         <value xml:lang="nl">Telefoon - ontvanger</value>
         <value xml:lang="th">การขนส่งถึงโทรคมนาคม</value>
         <value xml:lang="vi">Giao hàng tới mạng viễn thông</value>
@@ -3787,6 +4063,7 @@
         <value xml:lang="fr">Expédition par un tiers</value>
         <value xml:lang="it">Spedizione Esterna</value>
         <value xml:lang="ja">直送</value>
+        <value xml:lang="ko">직송</value>
         <value xml:lang="nl">Drop-zending</value>
         <value xml:lang="ro">Drop Shipment</value>
         <value xml:lang="ru">Прямая поставка</value>
@@ -3802,6 +4079,7 @@
         <value xml:lang="fr">A recevoir</value>
         <value xml:lang="it">Ingresso</value>
         <value xml:lang="ja">入庫</value>
+        <value xml:lang="ko">입하</value>
         <value xml:lang="nl">Inkomende zending</value>
         <value xml:lang="ro">Intrare</value>
         <value xml:lang="ru">Входящая</value>
@@ -3817,6 +4095,7 @@
         <value xml:lang="fr">Expédition de fabrication</value>
         <value xml:lang="it">Spedizione di produzione</value>
         <value xml:lang="ja">生産発送</value>
+        <value xml:lang="ko">생산 출하</value>
         <value xml:lang="nl">Zending - fabricage</value>
         <value xml:lang="th">การผลิตการขนส่ง</value>
         <value xml:lang="vi">Nhà sản xuất gửi hàng</value>
@@ -3830,6 +4109,7 @@
         <value xml:lang="fr">Sortant</value>
         <value xml:lang="it">Uscita</value>
         <value xml:lang="ja">出庫</value>
+        <value xml:lang="ko">출하</value>
         <value xml:lang="nl">Uitgaande zending</value>
         <value xml:lang="ro">Iesire</value>
         <value xml:lang="ru">Исходящая</value>
@@ -3842,6 +4122,7 @@
         <value xml:lang="de">Andere Sendung</value>
         <value xml:lang="en">Other shipment</value>
         <value xml:lang="fr">Expédition(autre)</value>
+        <value xml:lang="ko">기타 출하</value>
         <value xml:lang="nl">Andere zending</value>
         <value xml:lang="zh">其它运输</value>
     </property>
@@ -3852,6 +4133,7 @@
         <value xml:lang="fr">Retour d'achat</value>
         <value xml:lang="it">Reso di acquisto</value>
         <value xml:lang="ja">購買返品</value>
+        <value xml:lang="ko">출하 - 발주 반품</value>
         <value xml:lang="nl">Uitgaand - inkoopretour</value>
         <value xml:lang="ro">Returnare Cumparari</value>
         <value xml:lang="ru">Возврат закупленного</value>
@@ -3867,6 +4149,7 @@
         <value xml:lang="fr">Expédition d'achat</value>
         <value xml:lang="it">Spedizione di acquisto</value>
         <value xml:lang="ja">購買発送</value>
+        <value xml:lang="ko">입하 - 발주 출하</value>
         <value xml:lang="nl">Inkomend - Orderlevering</value>
         <value xml:lang="ro">Expediere Cumparaturi</value>
         <value xml:lang="ru">Поставка закупленного</value>
@@ -3882,6 +4165,7 @@
         <value xml:lang="fr">Retour de vente</value>
         <value xml:lang="it">Reso di vendita</value>
         <value xml:lang="ja">販売返品</value>
+        <value xml:lang="ko">입하 - 수주 반품</value>
         <value xml:lang="nl">Inkomend - Verkoopretour</value>
         <value xml:lang="ro">Returnare din Vanzari</value>
         <value xml:lang="ru">Возврат проданного</value>
@@ -3897,6 +4181,7 @@
         <value xml:lang="fr">Expédition de vente</value>
         <value xml:lang="it">Spedizione di vendita</value>
         <value xml:lang="ja">販売発送</value>
+        <value xml:lang="ko">출하 - 수주 출하</value>
         <value xml:lang="nl">Uitgaand - Verkooplevering</value>
         <value xml:lang="ro">Expediere Vanzari</value>
         <value xml:lang="ru">Поставка проданного</value>
@@ -3912,6 +4197,7 @@
         <value xml:lang="fr">Transfert</value>
         <value xml:lang="it">Trasferimento</value>
         <value xml:lang="ja">転送</value>
+        <value xml:lang="ko">이동</value>
         <value xml:lang="ro">Transferiment</value>
         <value xml:lang="ru">Передача</value>
         <value xml:lang="th">การขนส่ง</value>
@@ -3926,6 +4212,7 @@
         <value xml:lang="fr">Transfert</value>
         <value xml:lang="it">Trasferimento</value>
         <value xml:lang="ja">転送</value>
+        <value xml:lang="ko">입고 - 내부 이동</value>
         <value xml:lang="nl">Inkomend - Interne transfer</value>
         <value xml:lang="ro">Transferiment</value>
         <value xml:lang="ru">Передача</value>
@@ -3941,6 +4228,7 @@
         <value xml:lang="fr">Transfert</value>
         <value xml:lang="it">Trasferimento</value>
         <value xml:lang="ja">転送</value>
+        <value xml:lang="ko">출고 - 내부 이동</value>
         <value xml:lang="nl">Uitgaand - Interne transfer</value>
         <value xml:lang="ro">Transferiment</value>
         <value xml:lang="ru">Передача</value>
@@ -3956,6 +4244,7 @@
         <value xml:lang="fr">Groupe de nouvelles</value>
         <value xml:lang="it">Notiziario</value>
         <value xml:lang="ja">ニュースグループ</value>
+        <value xml:lang="ko">뉴스그룹</value>
         <value xml:lang="nl">Abonnement - nieuwsgroep</value>
         <value xml:lang="ro">Notitiar</value>
         <value xml:lang="ru">Новости</value>
@@ -3971,6 +4260,7 @@
         <value xml:lang="fr">Autre</value>
         <value xml:lang="it">Altro</value>
         <value xml:lang="ja">その他</value>
+        <value xml:lang="ko">기타</value>
         <value xml:lang="nl">Abonnement - overige</value>
         <value xml:lang="ro">Alte</value>
         <value xml:lang="ru">Друго</value>
@@ -3986,6 +4276,7 @@
         <value xml:lang="fr">Information sur le produit</value>
         <value xml:lang="it">Informazioni prodotto</value>
         <value xml:lang="ja">製品情報</value>
+        <value xml:lang="ko">품목 정보</value>
         <value xml:lang="nl">Abonnement - productinfo</value>
         <value xml:lang="ro">Informatii Produs</value>
         <value xml:lang="ru">Информация о продукте</value>
@@ -4001,6 +4292,7 @@
         <value xml:lang="fr">Article</value>
         <value xml:lang="it">Prodotto</value>
         <value xml:lang="ja">製品</value>
+        <value xml:lang="ko">품목</value>
         <value xml:lang="nl">Abonnement - product</value>
         <value xml:lang="ru">Продукт</value>
         <value xml:lang="th">สินค้า</value>
@@ -4015,6 +4307,7 @@
         <value xml:lang="fr">Endommagé</value>
         <value xml:lang="it">Danneggiato</value>
         <value xml:lang="ja">損傷</value>
+        <value xml:lang="ko">파손</value>
         <value xml:lang="nl">Afw. - beschadigd</value>
         <value xml:lang="ro">Stricat</value>
         <value xml:lang="ru">Повреждено</value>
@@ -4030,6 +4323,7 @@
         <value xml:lang="fr">Trouvé</value>
         <value xml:lang="it">Trovato</value>
         <value xml:lang="ja">発見</value>
+        <value xml:lang="ko">발견</value>
         <value xml:lang="nl">Afw. - gevonden</value>
         <value xml:lang="ro">Gasit</value>
         <value xml:lang="ru">Найдено</value>
@@ -4045,6 +4339,7 @@
         <value xml:lang="fr">Intégré</value>
         <value xml:lang="it">Integrazione</value>
         <value xml:lang="ja">統合</value>
+        <value xml:lang="ko">연계</value>
         <value xml:lang="nl">Afw. - integratie</value>
         <value xml:lang="ro">Integrare</value>
         <value xml:lang="ru">Интеграция</value>
@@ -4060,6 +4355,7 @@
         <value xml:lang="fr">Perdu</value>
         <value xml:lang="it">Perso</value>
         <value xml:lang="ja">紛失</value>
+        <value xml:lang="ko">분실</value>
         <value xml:lang="nl">Afw. - verloren</value>
         <value xml:lang="ro">Pierdut</value>
         <value xml:lang="ru">Утеряно</value>
@@ -4075,6 +4371,7 @@
         <value xml:lang="fr">Expédié par erreur - Article commandé (+)</value>
         <value xml:lang="it">Riga non-spedita ordinata (+)</value>
         <value xml:lang="ja">誤発送アイテム注文済 (+)</value>
+        <value xml:lang="ko">오출하 품목 주문(+)</value>
         <value xml:lang="nl">Afw. - meer dan besteld</value>
         <value xml:lang="vi">Sản phẩm đặt hàng bị thất lạc khi vận chuyển (+)</value>
         <value xml:lang="zh">已订购的误装明细 (+)</value>
@@ -4087,6 +4384,7 @@
         <value xml:lang="fr">Expédié par erreur - Article expédié (-)</value>
         <value xml:lang="it">Riga non-spedita spedita (-)</value>
         <value xml:lang="ja">誤発送アイテム発送済 (-)</value>
+        <value xml:lang="ko">오출하 품목 출하(-)</value>
         <value xml:lang="nl">Afw. - minder dan besteld</value>
         <value xml:lang="vi">Sản phẩm giao hàng thất lạc khi vận chuyển (-)</value>
         <value xml:lang="zh">已装运的误装明细 (-)</value>
@@ -4099,6 +4397,7 @@
         <value xml:lang="fr">Échantillon</value>
         <value xml:lang="it">Campione (Dato via)</value>
         <value xml:lang="ja">サンプル (景品)</value>
+        <value xml:lang="ko">샘플(증정품)</value>
         <value xml:lang="nl">Afw. - monster</value>
         <value xml:lang="ro">Esantion (Introdu Strada)</value>
         <value xml:lang="ru">Проба (испорчен)</value>
@@ -4114,6 +4413,7 @@
         <value xml:lang="fr">Volé</value>
         <value xml:lang="it">Rubato</value>
         <value xml:lang="ja">盗難</value>
+        <value xml:lang="ko">도난</value>
         <value xml:lang="nl">Afw. - gestolen</value>
         <value xml:lang="ro">Furat</value>
         <value xml:lang="ru">Украдено</value>
@@ -4128,6 +4428,7 @@
         <value xml:lang="es">Parámetros de búsqueda</value>
         <value xml:lang="fr">Paramètres de recherche</value>
         <value xml:lang="ja">検索パラメータ</value>
+        <value xml:lang="ko">검색 매개변수</value>
         <value xml:lang="nl">Zoekparameters</value>
         <value xml:lang="vi">Tham số tìm kiếm</value>
         <value xml:lang="zh">搜索参数</value>
@@ -4139,6 +4440,7 @@
         <value xml:lang="es">URL Absoluta</value>
         <value xml:lang="fr">URL absolue</value>
         <value xml:lang="ja">絶対URL</value>
+        <value xml:lang="ko">절대 URL</value>
         <value xml:lang="vi">Đường dẫn tuyệt đối</value>
         <value xml:lang="zh">绝对网址</value>
         <value xml:lang="zh-TW">絕對網址</value>
@@ -4149,6 +4451,7 @@
         <value xml:lang="es">ID Categoría</value>
         <value xml:lang="fr">Ref. de catégorie</value>
         <value xml:lang="ja">カテゴリID</value>
+        <value xml:lang="ko">품목 분류 ID</value>
         <value xml:lang="vi">Mã Danh mục</value>
         <value xml:lang="zh">分类标识</value>
         <value xml:lang="zh-TW">分類標識</value>
@@ -4161,6 +4464,7 @@
         <value xml:lang="es">Esto no se puede cambiar sin volver a crear el Catálogo de productos.</value>
         <value xml:lang="fr">Cela ne peut pas être modifié. Une nouvelle entrée doit être créé</value>
         <value xml:lang="ja">変更できません、製品カタログを再作成してください。</value>
+        <value xml:lang="ko">품목 카탈로그를 다시 생성하지 않으면 이 값은 변경할 수 없습니다.</value>
         <value xml:lang="vi">Phần này không thể thay đổi khi không tạo lại Danh mục sản phẩm.</value>
         <value xml:lang="zh">重新建产品目录才能修改它。</value>
         <value xml:lang="zh-TW">重新建產品型錄才能修改它.</value>
@@ -4171,6 +4475,7 @@
         <value xml:lang="es">Esto se mostrará a sus clientes, así que piense en la imagen cuando le dé un nombre a su catálogo.</value>
         <value xml:lang="fr">Ce sera visible par vos clients.</value>
         <value xml:lang="ja">これは顧客に表示されます、カタログに名前をつける時にイメージを考えてください。</value>
+        <value xml:lang="ko">이 값은 고객에게 표시되므로 카탈로그 이름을 정할 때 이미지를 고려해야 합니다.</value>
         <value xml:lang="vi">Phần này sẽ hiển thị tới khách hàng của bạn, hãy nghĩ về hình ảnh hi bạn đưa đến một cái tên danh mục.</value>
         <value xml:lang="zh">这会显示给的客户，所以在命名你的目前前想像一下这个情况。</value>
         <value xml:lang="zh-TW">這會顯示給的客戶,所以在命名你的目前前想像一下這個情況.</value>
@@ -4181,6 +4486,7 @@
         <value xml:lang="es">Establezca esto en Y si desea dar a los usuarios la opción de agregar productos rápidamente.</value>
         <value xml:lang="fr">Si Oui, donner aux utilisateurs la possibilité d'ajouter rapidement des produits.</value>
         <value xml:lang="ja">ユーザに製品のクイック追加オプションを付加する場合は Y をセットしてください。</value>
+        <value xml:lang="ko">사용자에게 품목 빠른 추가 옵션을 제공하려면 Y로 설정하십시오.</value>
         <value xml:lang="vi">Đặt là 'Y' nếu bạn muốn cho phép người dùng lựa chọn lệnh thêm nhanh sản phẩm.</value>
         <value xml:lang="zh">如果想让你的用户能快速添加产品，请设置这个选项为Y。</value>
         <value xml:lang="zh-TW">如果想讓你的使用者能快速增加產品,請設置這個選項為Y.</value>
@@ -4191,6 +4497,7 @@
         <value xml:lang="es">El camino a su hoja de estilo distintivo que regirá la apariencia de su catálogo va aquí.</value>
         <value xml:lang="fr">Chemin vers votre feuille de style, qui contrôle l'apparence de votre catalogue.</value>
         <value xml:lang="ja">カタログの表示を管理するスタイルシートのパスを入力してください。</value>
+        <value xml:lang="ko">카탈로그의 표시 형식을 제어하는 고유한 스타일시트 경로를 입력합니다.</value>
         <value xml:lang="vi">Con đường dẫn đến phong cách trang đặc biệt của bạn mà sẽ chi phối sự xuất hiện của danh mục của bạn tại đây.</value>
         <value xml:lang="zh">你特有的、控制你的目录外观的风格页的目录。</value>
         <value xml:lang="zh-TW">你特有的、控制你的型錄外觀的風格頁的型錄.</value>
@@ -4201,6 +4508,7 @@
         <value xml:lang="es">Esto será visto por sus clientes. Mantenga su imagen y mensaje con el logo presentado.</value>
         <value xml:lang="fr">Ce sera visible par vos clients.</value>
         <value xml:lang="ja">これは顧客に表示されます、ロゴと一緒に表示される画像とメッセージをメンテナンスしてください。</value>
+        <value xml:lang="ko">이 값은 고객에게 표시됩니다. 표시되는 로고로 이미지와 메시지를 관리하십시오.</value>
         <value xml:lang="vi">Phần này sẽ được khách hàng nhìn thấy. Duy trì hình ảnh và thông điệp của bạn với logo</value>
         <value xml:lang="zh">这会显示给你的客户。维护显示你的标志时的图片和信息。</value>
         <value xml:lang="zh-TW">這會顯示給你的客戶.維護顯示你的標誌時的圖片和資訊.</value>
@@ -4211,6 +4519,7 @@
         <value xml:lang="es">Si se especifica, se agregará a la imagen y otras rutas de contenido. Debería comenzar con una barra oblicua pero no terminar con una.</value>
         <value xml:lang="fr">Si spécifié, le préfixe sera ajouté au début des chemins d'images et autres contenus. Le préfixe doit commencer par un slash, mais ne doit pas se terminer par un slash.</value>
         <value xml:lang="ja">指定した場合は、画像その他コンテンツのパスの前に付加されます。スラッシュ(/)で始まり、スラッシュなしで終わるようにします。</value>
+        <value xml:lang="ko">지정하면 이미지 및 기타 콘텐츠 경로 앞에 추가됩니다. 슬래시(/)로 시작하고 끝에는 슬래시를 사용하지 않아야 합니다.</value>
         <value xml:lang="vi">Nếu quy định sẽ được cụm vào trước hình ảnh và đường dẫn nội dung khác. Nên bắt đầu bằng một dấu gạch chéo, nhưng không sử dụng gạch chéo để kết thúc</value>
         <value xml:lang="zh">如果设置了，它会被加在图片和其它内容路径前。它应该以斜线开始，并且不以斜线结尾。</value>
         <value xml:lang="zh-TW">如果設置了,它會被加在圖片和其它內容路徑前.它應該以斜線開始,並且不以斜線結尾.</value>
@@ -4221,6 +4530,7 @@
         <value xml:lang="es">Si se especifica se añadirá a las rutas de la plantilla. Debería comenzar con una barra oblicua pero no terminar con una.</value>
         <value xml:lang="fr">Si spécifié, le préfixe sera ajouté au début du chemin modèle. Le préfixe doit commencer par un slash, mais ne doit pas se terminer par un slash.</value>
         <value xml:lang="ja">指定した場合は、テンプレートのパスの前に付加されます。スラッシュ(/)で始まり、スラッシュなしで終わるようにします。</value>
+        <value xml:lang="ko">지정하면 템플릿 경로 앞에 추가됩니다. 슬래시(/)로 시작하고 끝에는 슬래시를 사용하지 않아야 합니다.</value>
         <value xml:lang="vi">Nếu được chỉ định sẽ được cụm vào trước đường dẫn mẫu. Nên bắt đầu bằng một dấu gạch chéo, nhưng không sử dụng gạch chéo để kết thúc</value>
         <value xml:lang="zh">如果设置了，它会被加在模板路径前。它应该以斜线开始，并且不以斜线结尾。</value>
         <value xml:lang="zh-TW">如果設置了,它會被加在模板路徑前.它應該以斜線開始,並且不以斜線結尾.</value>
@@ -4231,6 +4541,7 @@
         <value xml:lang="es">Si es Y, los administradores solo pueden agregar productos a las categorías 'Ver permiso' si tienen el permiso CATALOG_VIEW_ALLOW</value>
         <value xml:lang="fr">Si Oui, les administrateurs ne peuvent ajouter des produits aux catégories «Visualisation» que s'ils ont la permission CATALOG_VIEW_ALLOW</value>
         <value xml:lang="ja">Y の場合、CATALOG_VIEW_ALLOW 権限をもつ管理者のみが'表示許可'カテゴリに製品を追加することができます。</value>
+        <value xml:lang="ko">Y인 경우 CATALOG_VIEW_ALLOW 권한이 있는 관리자만 '조회 허용' 품목 분류에 품목을 추가할 수 있습니다.</value>
         <value xml:lang="vi">Nếu Y , các quản trị viên chỉ có thể thêm danh mục sản phẩm 'Cho phép xem' nếu họ có quyền CATALOG_VIEW_ALLOW</value>
         <value xml:lang="zh">如果设为Y，管理员只能把产品添加到有 CATALOG_VIEW_ALLOW 权限的、'允许浏览'的分类</value>
         <value xml:lang="zh-TW">如果設為Y,管理者只能把產品增加到有 CATALOG_VIEW_ALLOW 許可權的、'允許流覽'的分類</value>
@@ -4241,6 +4552,7 @@
         <value xml:lang="es">Si es Y, los administradores solo pueden agregar productos a las categorías de "Permiso de compra" si tienen el permiso CATALOG_VIEW_ALLOW</value>
         <value xml:lang="fr">Si Oui, les administrateurs ne peuvent ajouter des produits aux catégories «Permission d'achat» que s'ils ont la permission CATALOG_VIEW_ALLOW</value>
         <value xml:lang="ja">Y の場合、CATALOG_VIEW_ALLOW 権限をもつ管理者のみが'購入許可'カテゴリに製品を追加することができます。</value>
+        <value xml:lang="ko">Y인 경우 CATALOG_VIEW_ALLOW 권한이 있는 관리자만 '구매 허용' 품목 분류에 품목을 추가할 수 있습니다.</value>
         <value xml:lang="vi">Nếu Y, các quản trị viên chỉ có thể thêm danh mục sản phẩm 'Cho phép mua' nếu họ có quyền CATALOG_VIEW_ALLOW</value>
         <value xml:lang="zh">如果设为Y，管理员只能把产品添加到有 CATALOG_PURCHASE_ALLOW 权限的、'允许采购'的分类</value>
         <value xml:lang="zh-TW">如果設為Y,管理者只能把產品增加到有 CATALOG_PURCHASE_ALLOW 許可權的、'允許採購'的分類</value>
@@ -4252,6 +4564,7 @@
         <value xml:lang="es">El id para la tienda de productos.</value>
         <value xml:lang="fr">L'identifiant du magasin.</value>
         <value xml:lang="ja">製品店舗に対するID.</value>
+        <value xml:lang="ko">상점의 ID입니다.</value>
         <value xml:lang="vi">Mã này dành cho cửa hàng sản phẩm.</value>
         <value xml:lang="zh">产品店铺标识.</value>
         <value xml:lang="zh-TW">產品商店標識.</value>
@@ -4261,6 +4574,7 @@
         <value xml:lang="de">Zu welcher Gruppe gehört dieser Laden. Läden können gruppiert werden mit einem Preis je Ladengruppe. Kann leer bleiben, wenn keine Ladengruppen eingerichtet sind.</value>
         <value xml:lang="en">What group this store belongs to. Stores can be grouped together with a price for each store group. It can be left blank if there are no store groups set up.</value>
         <value xml:lang="fr">Le groupe d'appartenance du magasin. Les magasins peuvent être regroupés, avec un prix pour chaque groupe. Il peut être laissé vide si il n'y a aucun groupes de magasins mis en place.</value>
+        <value xml:lang="ko">이 상점이 속한 그룹입니다. 상점은 상점 그룹별 가격으로 함께 그룹화할 수 있습니다. 상점 그룹이 설정되어 있지 않으면 비워 둘 수 있습니다.</value>
         <value xml:lang="zh">这个店铺属于哪个组。多个店铺能够编成组，每个店铺组使用同一个价格。如果没有设置店铺组，则不填。</value>
         <value xml:lang="zh-TW">這個店鋪屬於哪個群組.多個店鋪能夠編成群組,每個店鋪群組使用同一個價格.如果沒有設置店鋪群組,則不填.</value>
     </property>
@@ -4269,6 +4583,7 @@
         <value xml:lang="en">This is the name of the store that this catalog represents.</value>
         <value xml:lang="fr">Nom du boutique de produits.</value>
         <value xml:lang="ja">このカタログが示す店舗の名称。</value>
+        <value xml:lang="ko">이 카탈로그가 나타내는 상점명입니다.</value>
         <value xml:lang="vi">Tên của cửa hàng mà danh mục đại diện cho</value>
         <value xml:lang="zh">这是这个目录所代表的店铺的名称。</value>
         <value xml:lang="zh-TW">這是這個型錄所代表的店鋪的名稱.</value>
@@ -4278,6 +4593,7 @@
         <value xml:lang="en">This is the name of the company that this catalog represents.</value>
         <value xml:lang="fr">Nom de l'Entreprise.</value>
         <value xml:lang="ja">このカタログが示す会社の名称。</value>
+        <value xml:lang="ko">이 카탈로그가 나타내는 회사명입니다.</value>
         <value xml:lang="vi">Tên của công ty mà dnah mục đại diện cho</value>
         <value xml:lang="zh">这个这个目录所代表的公司的名称。</value>
         <value xml:lang="zh-TW">這個這個型錄所代表的公司的名稱.</value>
@@ -4287,6 +4603,7 @@
         <value xml:lang="en">This value gets displayed in the header section of the ecommerce store.</value>
         <value xml:lang="fr">Cette valeur s'affiche dans la section d'en-tête du magasin de commerce électronique(ecommerce).</value>
         <value xml:lang="ja">この値はEコマース店舗のヘッダセクションに表示されます。</value>
+        <value xml:lang="ko">이 값은 전자상거래 상점의 헤더 영역에 표시됩니다.</value>
         <value xml:lang="vi">Giá trị này sẽ hiển thị tại phần đầu của gian hàng trên mạng</value>
         <value xml:lang="zh">这个值会显示在电子商务店铺的页眉部分。</value>
         <value xml:lang="zh-TW">這個值會顯示在電子商務店鋪的頁眉部分.</value>
@@ -4296,6 +4613,7 @@
         <value xml:lang="en">This value gets displayed in the header section of the ecommerce store.</value>
         <value xml:lang="fr">Cette valeur s'affiche dans la section d'en-tête du magasin de commerce électronique(ecommerce).</value>
         <value xml:lang="ja">この値はEコマース店舗のヘッダセクションに表示されます。</value>
+        <value xml:lang="ko">이 값은 전자상거래 상점의 헤더 영역에 표시됩니다.</value>
         <value xml:lang="vi">Giá trị này sẽ hiển thị tại phần đầu của gian hàng trên mạng</value>
         <value xml:lang="zh">这个值会显示在电子商务店铺的页眉部分。</value>
         <value xml:lang="zh-TW">這個值會顯示在電子商務店鋪的頁眉部分.</value>
@@ -4305,6 +4623,7 @@
         <value xml:lang="en">Note that this corresponds with the organizationPartyId that GL transactions will be posted to.</value>
         <value xml:lang="fr">Prendre note: Cette entrée correspond à organizationPartyId dans laquelle la transaction de GL sera postée.</value>
         <value xml:lang="ja">これはGLトランザクションが転記される先の組織取引先IDと対応することに注意してください。</value>
+        <value xml:lang="ko">이는 GL 전표가 전기될 organizationPartyId에 해당합니다.</value>
         <value xml:lang="vi">Lưu ý này tương ứng với organizationPartyId giao dịch GL sẽ được đưa lên</value>
         <value xml:lang="zh">注意：这与把总账交易过账到的那个组织会员标识（organizationPartyId）有关。</value>
         <value xml:lang="zh-TW">注意:這與把總帳交易過帳到的那個組織團體標識(organizationPartyId)有關.</value>
@@ -4314,6 +4633,7 @@
         <value xml:lang="de">Steuert die Stornierung von Bestellungen bei Nichtzahlung nach Ablauf der hier angegebenen Tage.</value>
         <value xml:lang="en">Triggers cancellation of orders for non-payment after the number of days entered here.</value>
         <value xml:lang="fr">Déclenche l'annulation des commandes pour non-paiement après la période spécifiée(jours).</value>
+        <value xml:lang="ko">여기에 입력한 일수가 지나면 미결제로 인한 주문 취소가 실행됩니다.</value>
         <value xml:lang="zh">取消达到这里输入的天数后仍未付款的订单的触发器。</value>
         <value xml:lang="zh-TW">取消達到這裡輸入的天數後仍未付款的訂單的觸發器.</value>
     </property>
@@ -4322,6 +4642,7 @@
         <value xml:lang="en">Drop-down Y/N box on the question of whether a Manual Authorization is captured.</value>
         <value xml:lang="fr">Si oui, autorisation Manuelle est enregistrée.</value>
         <value xml:lang="ja">手動承認がキャプチャされるかを選択します。</value>
+        <value xml:lang="ko">수동 승인 금액을 캡처로 처리할지 여부를 Y/N로 선택합니다.</value>
         <value xml:lang="vi">Bảng sổ xuống Y/N có câu hỏi cho dù một Ủy quyền Hướng dẫn sử dụng được ghi nhận</value>
         <value xml:lang="zh">是否捕获手工授权问题的是/否（Y/N）选项的下拉框。</value>
         <value xml:lang="zh-TW">是否擷取手工授權問題的是/否(Y/N)選項的下拉清單.</value>
@@ -4331,6 +4652,7 @@
         <value xml:lang="en">When some share of the cost of shipping is covered under an account other than the bill-to.</value>
         <value xml:lang="fr">Quand une partie du coût de l'expédition est payée à partir d'un compte autre que «Compte de Facturation».</value>
         <value xml:lang="ja">請求先以外のアカウントでいつ共有の発送原価が含まれますか。</value>
+        <value xml:lang="ko">청구처 이외의 계정이 배송비 일부를 부담하는 경우에 사용합니다.</value>
         <value xml:lang="vi">Khi một số chia sẻ chi phí vận chuyển được chi trả dưới một tài khoản khác hơn so với hóa đơn.</value>
         <value xml:lang="zh">当送货成本的一部分由一个账户而不是记账账户支付时。</value>
         <value xml:lang="zh-TW">當送貨成本的一部分由一個帳戶而不是記帳帳戶支付時.</value>
@@ -4342,6 +4664,7 @@
         <value xml:lang="fr">Taxes au prorata</value>
         <value xml:lang="it">Dividi Proporzionalmente le Tasse</value>
         <value xml:lang="ja">税を按分</value>
+        <value xml:lang="ko">세금 안분</value>
         <value xml:lang="ru">Пропорциональные налоги</value>
         <value xml:lang="th">แบ่งตามส่วนภาษี</value>
         <value xml:lang="vi">Thuế theo tỉ lệ</value>
@@ -4353,6 +4676,7 @@
         <value xml:lang="en">Controls whether the user is taken to the shopping cart immediately after adding a product to his cart.</value>
         <value xml:lang="fr">L'utilisateur est dirigé vers le caddie après avoir ajouté un produit.</value>
         <value xml:lang="ja">ユーザが製品を買い物かごに追加した後で、買い物かごにすぐ移動しますか。</value>
+        <value xml:lang="ko">사용자가 품목을 장바구니에 추가한 직후 장바구니 화면으로 이동할지 여부를 제어합니다.</value>
         <value xml:lang="vi">Kiểm soát xem người dùng được đưa vào giỏ mua hàng ngay lập tức sau khi thêm một sản phẩm vào giỏ hàng của mình</value>
         <value xml:lang="zh">控制当向购物车添加了商品后，是否把用户立即转到购物车。</value>
         <value xml:lang="zh-TW">控制當向購物車增加了商品後,是否把使用者立即轉到購物車.</value>
@@ -4362,6 +4686,7 @@
         <value xml:lang="en">Drop-down Y/N box on the question of automatically saving the contents of the shopping cart.</value>
         <value xml:lang="fr">Sauvegarde automatiquement le contenu du panier.</value>
         <value xml:lang="ja">買い物かごのコンテンツを自動保存しますか。</value>
+        <value xml:lang="ko">장바구니 내용을 자동으로 저장할지 여부를 Y/N로 선택합니다.</value>
         <value xml:lang="vi">Bảng sổ xuống Y/N có câu hỏi về việc tự động lưu lại nội dung của giỏ hàng mua sắm.</value>
         <value xml:lang="zh">自动保存购物车内容问题的是/否（Y/N）选项的下拉框。</value>
         <value xml:lang="zh-TW">自動儲存購物車內容問題的是/否(Y/N)選項的下拉清單.</value>
@@ -4371,6 +4696,7 @@
         <value xml:lang="en">If the site allows users to enter product reviews, this controls whether the reviews must be approved, or whether they are automatically shown on the site.</value>
         <value xml:lang="fr">Si le site Internet permet aux utilisateurs de saisir des avis sur produits, ceci défini si ces avis nécessitent une approbation ou pas avant publication.</value>
         <value xml:lang="ja">サイトでユーザに製品レビューの入力が許可されている場合、レビューが承認される必要があるか、自動的にサイトに表示されるかの制御。</value>
+        <value xml:lang="ko">사이트에서 사용자가 품목 리뷰를 입력할 수 있는 경우, 리뷰 승인이 필요한지 또는 사이트에 자동 표시할지를 제어합니다.</value>
         <value xml:lang="vi">Nếu trang mạng cho phép người dụng nhập vào đánh giá sản phẩm, phần này sẽ kiểm soát xem đánh giá đó có phải được phê duyệt trước, hay nó có thể hiển thị ngay lên trang web.</value>
         <value xml:lang="zh">如果网站允许用户输入产品评论，那么这会控制是否评论必须被审批，或者评论可以自动显示在网站上。</value>
         <value xml:lang="zh-TW">如果網站允許使用者輸入產品評論,那麼這會控制是否評論必須被審批,或者評論可以自動顯示在網站上.</value>
@@ -4379,6 +4705,7 @@
         <value xml:lang="de">Wenn eingeschaltet, werden Bestellungen nicht vearbeitet, Kreditkartenzahlungen nicht ausgeführt etc.</value>
         <value xml:lang="en">If Yes, any orders created will not be sent, credit card charges will not be made, etc.</value>
         <value xml:lang="fr">Si oui, toutes les commandes de produits sont pour démonstration. Aucun frais de carte de crédit seront prélevés, rien ne sera expédié.</value>
+        <value xml:lang="ko">Yes인 경우 생성된 주문은 전송되지 않으며, 신용카드 청구도 수행되지 않습니다.</value>
         <value xml:lang="zh">如果是，则不会发送任何新建的订单，也不会对信用卡收费等。</value>
         <value xml:lang="zh-TW">如果是,則不會發送任何新建的訂單,也不會對信用卡收費等.</value>
     </property>
@@ -4387,6 +4714,7 @@
         <value xml:lang="en">If Yes, the order will be immediately fulfilled through system-generated processes in ofbiz.  If no, it will be held for manual review.</value>
         <value xml:lang="fr">Si Oui, toutes les commandes seront automatiquement remplies par le système. Si Non, les commandes seront retenues à des fins de traitement manuel.</value>
         <value xml:lang="ja">はいの場合、ofbizではシステムに生成されるプロセスで注文がすぐ実行されます。いいえの場合は、手動で確認されるまで保留されます。</value>
+        <value xml:lang="ko">Yes인 경우 주문은 OFBiz의 시스템 생성 프로세스를 통해 즉시 이행됩니다. No인 경우 수동 검토를 위해 보류됩니다.</value>
         <value xml:lang="vi">Nếu có, đặt hàng sẽ được tự động điền đầy đủ ngay lập tức thông qua hệ thống xử lý của Ofbiz. Nếu không, nó sẽ dẫn đến phần xem xét thủ công</value>
         <value xml:lang="zh">如果是，则会在OFBiz中通过系统生成过程立即执行（如POS销售）。如果否，则会等待人工检查。</value>
         <value xml:lang="zh-TW">如果是,則會在OFBiz中通過系統產生過程立即責任履行(如POS銷售).如果否,則會等待人工檢查.</value>
@@ -4396,6 +4724,7 @@
         <value xml:lang="de">Hier werden die Lagerbestände verwaltet.</value>
         <value xml:lang="en">This is where the stock levels are drawn from.</value>
         <value xml:lang="fr">Les stocks sont prélevés à partir d'ici.</value>
+        <value xml:lang="ko">재고 수량을 참조하는 창고입니다.</value>
         <value xml:lang="zh">这是库存水平数据的来源。</value>
         <value xml:lang="zh-TW">這是庫存水準資料的來源.</value>
     </property>
@@ -4404,6 +4733,7 @@
         <value xml:lang="en">If this is a 'Single Inventory' facility. With newer or less complex businesses, you will find the Single Inventory concept much easier to work with.</value>
         <value xml:lang="fr">La boutique utilise une installation d'inventaire unique.</value>
         <value xml:lang="ja">ここが'単一在庫'拠点の場合、新規または比較的単純な業務になります。単一在庫コンセプトは比較的容易な作業になります。</value>
+        <value xml:lang="ko">이 창고가 '단일 재고' 창고인 경우에 해당합니다. 신규 또는 비교적 단순한 사업에서는 단일 재고 개념이 훨씬 더 쉽게 적용됩니다.</value>
         <value xml:lang="vi">Nếu đây là cơ sở kho chứa đơn. Với hoạt động kinh doanh mới hoặc ít hơn, bạn sẽ thấy kiểu thiết kết kho chứa đơn dễ sử dụng hơn</value>
         <value xml:lang="zh">如果这是一个'单一的库存'场所。对较新的或复杂度较低的业务，你会发现单一的库存概念更容易使用。</value>
         <value xml:lang="zh-TW">如果這是一個'單一的庫存'場所.對較新的或複雜度較低的業務,你會發現單一的庫存概念更容易使用.</value>
@@ -4413,6 +4743,7 @@
         <value xml:lang="de">Legt fest, ob das System beim Ausführen einer Bestellung den Lagerbestand prüfen soll.</value>
         <value xml:lang="en">This determines whether the system checks inventory levels when processing an order.</value>
         <value xml:lang="fr">Si Oui, le système vérifie les niveaux de stocks lors du traitement d'une commande.</value>
+        <value xml:lang="ko">주문 처리 시 시스템이 재고 수준을 확인할지 여부를 결정합니다.</value>
         <value xml:lang="zh">这会决定在处理订单时，系统是否检查库存水平。</value>
         <value xml:lang="zh-TW">這會決定在處理訂單時,系統是否檢查庫存水準.</value>
     </property>
@@ -4421,6 +4752,7 @@
         <value xml:lang="en">Causes inventory to be reserved for items ordered in the store. The inventory may still be on hand but will no longer be available for other orders.</value>
         <value xml:lang="fr">Les commandes placent une réservation dans l'inventaire.</value>
         <value xml:lang="ja">店舗で注文されたアイテムを予約済の在庫として取り扱います。在庫はまだ手元にありますが、他の注文で取り扱うことはできません。</value>
+        <value xml:lang="ko">상점에서 주문된 품목에 대해 재고를 예약합니다. 재고는 여전히 보유 중일 수 있지만 다른 주문에는 더 이상 사용할 수 없습니다.</value>
         <value xml:lang="vi">Vì lý do kho chứa cần dự trự hàng cho các đặt hàng tại cửa hàng. Kho chứa có thể còn hàng nhưng không có sẵn cho các đặt hàng khác</value>
         <value xml:lang="zh">导致为店铺订单明细保留库存。可能手头还有库存，但是不再能用于其它订单了。</value>
         <value xml:lang="zh-TW">導致為店鋪訂單細項保留庫存.可能手頭還有庫存,但是不再能用於其它訂單了.</value>
@@ -4430,6 +4762,7 @@
         <value xml:lang="en">Choose how inventory should be reserved.</value>
         <value xml:lang="fr">Choisir comment l'inventaire devrait être réservé.</value>
         <value xml:lang="ja">どのように在庫を予約するか選択してください。</value>
+        <value xml:lang="ko">재고 예약 방법을 선택하십시오.</value>
         <value xml:lang="vi">Lựa chọn cách kho chứa sẽ dự trữ hàng hóa</value>
         <value xml:lang="zh">选择怎样预留库存。</value>
         <value xml:lang="zh-TW">選擇怎樣預留庫存.</value>
@@ -4439,6 +4772,7 @@
         <value xml:lang="en">If sufficient inventory not on hand, order will not be processed when this flag is set to Yes.</value>
         <value xml:lang="fr">Si Oui, la commande ne sera pas traitée lorsque l'inventaire n'a pas la quantité à portée de main.</value>
         <value xml:lang="ja">このフラグを Y にセットすると、手元に十分な在庫がない場合、注文は処理されません。</value>
+        <value xml:lang="ko">이 플래그를 Yes로 설정하면 가용 재고가 충분하지 않을 경우 주문이 처리되지 않습니다.</value>
         <value xml:lang="vi">Nếu đủ hàng trong kho, đặt hàng sẽ không được thực hiện khi cài đặt này được đánh dấu là YES</value>
         <value xml:lang="zh">如果手头库存不足，当这个标志设置为是时，将不再处理订单。</value>
         <value xml:lang="zh-TW">如果手頭庫存不足,當這個標誌設置為是時,將不再處理訂單.</value>
@@ -4448,6 +4782,7 @@
         <value xml:lang="en">If set to Y, when a new sales order is created with backordered items, then reservations on the facility/product are reassigned according to the priority given by the shipBeforeDate field.</value>
         <value xml:lang="fr">Si Oui, la priorité de réservation d'un nouvel ordre de vente avec articles en attente sera déterminée selon le champ shipBeforeDate.</value>
         <value xml:lang="ja">Y にセットした場合、発送待ちのアイテムで新規販売注文が作成されると、発送期限日で与えられた優先順位にしたがって拠点/製品の予約が再割当されます。</value>
+        <value xml:lang="ko">Y로 설정하면 잔량 주문 품목이 포함된 신규 수주 생성 시 shipBeforeDate 필드의 우선순위에 따라 창고/품목 예약이 재배정됩니다.</value>
         <value xml:lang="vi">Nếu cài đặt là Y, khi một đặt hàng mới được tạo ra với sản phẩm được đặt gia công, sau đó sự hạn chế đối với cơ sở/sản phẩm sẽ được tái chuyển giao tới đơn vị ủy quyền và cài đặt trường giao hàng trước ngày (shipBeforeDate).</value>
         <value xml:lang="zh">如果设置为是（Y），当为缺货商品新建一个销售订单时，那么会按照最晚送货日期（shipBeforeDate）指定的优先级来重新分配预留的场所/商品。</value>
         <value xml:lang="zh-TW">如果設置為是(Y),當為缺貨商品新建一個銷售訂單時,那麼會按照最晚送貨日期(shipBeforeDate)指定的優先順序來重新分配預留的場所/商品.</value>
@@ -4457,6 +4792,7 @@
         <value xml:lang="en">Refers to warehouse stocking level triggers.</value>
         <value xml:lang="fr">Déclencheur de niveau de stock de l'entrepôt.</value>
         <value xml:lang="ja">倉庫の在庫レベルトリガーを参照します。</value>
+        <value xml:lang="ko">창고 재고 수준 트리거를 참조합니다.</value>
         <value xml:lang="vi">Chuyển tới ấn định cấp độ bán hàng tại kho hàng</value>
         <value xml:lang="zh">指向仓库存货水平触发程序。</value>
         <value xml:lang="zh-TW">指向倉庫存貨水準觸發程式.</value>
@@ -4466,6 +4802,7 @@
         <value xml:lang="en">All orders will be prefixed by this. For example, if you wished accounting to be able to quickly differentiate orders between stores.</value>
         <value xml:lang="fr">Préfixe de code pour le magasin. Toutes les commandes seront préfixées avec ce code. Par exemple si l'on souhaite différencier rapidement en comptabilité les commandes de magasins différents</value>
         <value xml:lang="ja">すべての注文番号の前に付加されます。たとえば簡単に店舗ごとに注文を区別して会計処理を行う場合などに使用します。</value>
+        <value xml:lang="ko">모든 주문번호 앞에 이 값이 접두어로 추가됩니다. 예를 들어 회계에서 상점별 주문을 빠르게 구분하려는 경우 사용할 수 있습니다.</value>
         <value xml:lang="vi">Tất cả các đặt hàng sẽ được đặt trước bởi cái này. Ví dụ, nếu bạn muốn kế toán thực hiện nhanh so với các đặt hàng khác của cửa hàng.</value>
         <value xml:lang="zh">所有订单都会使用这个前缀。比如，如果你希望能够快速区分不同店铺中的订单。</value>
         <value xml:lang="zh-TW">所有訂單都會使用這個首碼.比如,如果你希望能夠快速區分不同店鋪中的訂單.</value>
@@ -4475,6 +4812,7 @@
         <value xml:lang="en">Default locale, for language, number, and currency formats.</value>
         <value xml:lang="fr">Utilise cette régionalisation (langue, formats des nombre et monétaire).</value>
         <value xml:lang="ja">デフォルトの地域。言語、数値、および通貨の書式を指定します。</value>
+        <value xml:lang="ko">언어, 숫자 및 통화 형식에 대한 기본 로케일입니다.</value>
         <value xml:lang="vi">Khu vực mặc định, cho ngôn ngữ, con số và loại tiền tệ.</value>
         <value xml:lang="zh">缺省语言，用于文字、数字和币种格式。</value>
         <value xml:lang="zh-TW">預設語言,用於文字、數位和幣種格式.</value>
@@ -4484,6 +4822,7 @@
         <value xml:lang="en">Which national currency will be used if none is specified. Use webtools to find codes for non-US locations.</value>
         <value xml:lang="fr">Utilise cette monnaie quand aucune n'est spécifiée.</value>
         <value xml:lang="ja">指定されない場合に、どの国際通貨を使用するか指定します。コードを探すにはWebツールを使用してください。</value>
+        <value xml:lang="ko">별도 지정이 없을 때 사용할 통화입니다. 미국 외 지역의 코드는 웹 도구에서 확인하십시오.</value>
         <value xml:lang="vi">Loại tiền tệ quốc gia sẽ được sử dụng nếu không có cài đặt khác. Sử dụng webtools để tìm mã cho các khu vực ngoài nước Mỹ</value>
         <value xml:lang="zh">如果没有指定，使用哪个国家的币种。使用Web工具查找非美国的地区代码。</value>
         <value xml:lang="zh-TW">如果沒有指定,使用哪個國家的幣種.使用Web工具尋找非美國的地區代碼.</value>
@@ -4491,12 +4830,14 @@
     <property key="FieldDescription.ProductStore.defaultTimeZoneString">
         <value xml:lang="en">Which time zone will be used. If none is specified the machine time zone will be used.</value>
         <value xml:lang="fr">Utilise ce fuseau horaire. Si aucun n'est spécifié le fuseau horaire de la machine sera utilisé.</value>
+        <value xml:lang="ko">사용할 시간대입니다. 지정하지 않으면 시스템 시간대가 사용됩니다.</value>
     </property>
     <property key="FieldDescription.ProductStore.defaultSalesChannelEnumId">
         <value xml:lang="de">Sofern der Verkaufskanal in der Transaktion nicht spezifiziert ist, wird angenommen, dass der Verkauf über den hier ausgewählten Kanal kommt.</value>
         <value xml:lang="en">Unless the sales channel has been specified in the transaction, it will be assumed that the sale came in through the selected path.</value>
         <value xml:lang="fr">Utilise celui-ci, quand un canal de vente n'est pas spécifié lors de la transaction.</value>
         <value xml:lang="ja">トランザクションで販売チャネルが指定されない場合に、選択した経路で販売されたものとみなします。</value>
+        <value xml:lang="ko">거래에서 판매 채널이 지정되지 않은 경우 선택한 경로를 통해 판매된 것으로 간주합니다.</value>
         <value xml:lang="vi">Trừ khi các kênh bán hàng đã được quy định trong giao dịch, nó sẽ được giả định rằng việc bán thông qua các con đường được lựa chọn.</value>
         <value xml:lang="zh">除非指定了交易中的销售渠道，否则会假设销售来自所选的渠道。</value>
         <value xml:lang="zh-TW">除非指定了交易中的銷售管道,否則會假設銷售來自所選的管道.</value>
@@ -4506,6 +4847,7 @@
         <value xml:lang="en">If No, when a customer creates an account they will not be asked for a password and they have to wait for their account to be enabled and a password to be sent to them.</value>
         <value xml:lang="fr">Si Non, Quand un client crée un compte, aucun mot de passe ne sera demandé, celui-ci sera fourni par email.</value>
         <value xml:lang="ja">いいえの場合、顧客がアカウントを作成する時に、パスワードは聞かれずに、アカウントが有効になるまで待ってから、パスワードはメールで送信されます。</value>
+        <value xml:lang="ko">No인 경우 고객이 계정을 생성할 때 비밀번호를 입력하지 않으며, 계정이 활성화되고 비밀번호가 발송될 때까지 기다려야 합니다.</value>
         <value xml:lang="vi">Nếu không, khi một khách hàng tạo ra một tài khoản, họ sẽ không được yêu cầu nhập mật khẩu và họ phải chờ cho tài khoản của họ được kích hoạt và mật khẩu được gửi cho họ.</value>
         <value xml:lang="zh">如果否，当客户新建账户时，不会问他密码，他必须等待他的账户被启用、并给他发送密码。</value>
         <value xml:lang="zh-TW">如果否,當客戶新建帳戶時,不會問他密碼,他必須等待他的帳戶被啟用、並給他發送密碼.</value>
@@ -4515,6 +4857,7 @@
         <value xml:lang="en">If you allow others access with a password, what is the default password that anyone could use if they knew it?</value>
         <value xml:lang="fr">Si vous permettez à d'autres d'accéder à votre compte, sélectionnez le mot de passe à utiliser</value>
         <value xml:lang="ja">パスワードを使用して他の人にアクセスを許可する場合、他の人が使用するデフォルトパスワードは何にしますか。</value>
+        <value xml:lang="ko">비밀번호로 다른 사용자의 접근을 허용하는 경우, 알고 있으면 누구나 사용할 수 있는 기본 비밀번호는 무엇입니까?</value>
         <value xml:lang="vi">Nếu bạn cho phép người khác truy cập bằng mật khẩu, mật khẩu mặc định là những gì mà bất cứ ai cũng có thể sử dụng nếu họ biết điều đó?</value>
         <value xml:lang="zh">如果你允许其他人通过密码访问，任何人都可以用的缺省密码是什么？</value>
         <value xml:lang="zh-TW">如果你允許其他人通過密碼訪問,任何人都可以用的預設密碼是什麼？</value>
@@ -4524,6 +4867,7 @@
         <value xml:lang="en">If set to Y then any shopping cart item with a quantity greater than one will be split into separate order items with a quantity of 1 each.</value>
         <value xml:lang="fr">Si Oui, dans le panier, tout article avec des quantités multiples sera divisé en lignes de commande de quantité de 1 chacune.</value>
         <value xml:lang="ja">Y をセットした場合、複数のアイテムが入った買い物かごは、1つずつの注文に分割されます。</value>
+        <value xml:lang="ko">Y로 설정하면 수량이 1보다 큰 모든 장바구니 품목은 각각 수량 1의 별도 주문 항목으로 분할됩니다.</value>
         <value xml:lang="vi">Nếu thiết lập Y thì mục bất kỳ giỏ mua hàng với số lượng lớn hơn sẽ được chia thành các mục đặt hàng riêng biệt với số lượng của mỗi 1 sản phẩm</value>
         <value xml:lang="zh">如果设为是（Y），那么购物车里任何数量大于1的明细都会被拆分为每个数量是1的单独的订单明细。</value>
         <value xml:lang="zh-TW">如果設為是(Y),那麼購物車裡任何數量大於1的細項都會被拆分為每個數量是1的單獨的訂單細項.</value>
@@ -4535,6 +4879,7 @@
         <value xml:lang="fr">Contrôle du crédit de carte cadeau</value>
         <value xml:lang="it">Controlla Bilancio Gc</value>
         <value xml:lang="ja">ギフトカード残高を確認</value>
+        <value xml:lang="ko">기프트카드 잔액 확인</value>
         <value xml:lang="ro">Control Bilant Gc GcFormFieldTitle_retryFailedAuths=Mai Incearca, Autorizari Falite</value>
         <value xml:lang="ru">Проверить Gc баланс</value>
         <value xml:lang="th">Check Gc Balance</value>
@@ -4547,6 +4892,7 @@
         <value xml:lang="en">How many times can an unsuccessful attempt to authorize an order be allowed?</value>
         <value xml:lang="fr">Nombre d'essais maximal à autoriser sur une commande.</value>
         <value xml:lang="ja">1回の注文で何回まで承認失敗を許可しますか。</value>
+        <value xml:lang="ko">주문 승인 실패를 몇 회까지 허용할 수 있습니까?</value>
         <value xml:lang="vi">Số lần thực hiện không thành công được phép cho việc đặt hàng?</value>
         <value xml:lang="zh">允许多少次认证尝试失败？</value>
         <value xml:lang="zh-TW">允許多少次認證嘗試失敗？</value>
@@ -4556,6 +4902,7 @@
         <value xml:lang="en">This is the message you want your customers to see when their order is approved.</value>
         <value xml:lang="fr">Message d'état à afficher au client lorsque la commande est approuvée</value>
         <value xml:lang="ja">注文が承認された時に顧客に見せたいメッセージを指定します。</value>
+        <value xml:lang="ko">주문이 승인되었을 때 고객에게 표시할 메시지입니다.</value>
         <value xml:lang="vi">Tin nhắn mà bạn muốn khách hàng nhận được khi đặt hàng của họ được phê duyệt.</value>
         <value xml:lang="zh">当客户的订单得到批准时，这是你想要他们看到的信息。</value>
         <value xml:lang="zh-TW">當客戶的訂單得到核准時,這是你想要他們看到的資訊.</value>
@@ -4565,6 +4912,7 @@
         <value xml:lang="en">What to set order items status to when orders are approved, declined, or canceled. Based on the standard defined status codes in Apache OFBiz.</value>
         <value xml:lang="fr">À quel statut doit on positionner la ligne de commande lorsque un article est approuvé, refusé ou annulé. Basé sur les codes statut standards définis dans Apache OFBiz</value>
         <value xml:lang="ja">注文が承認、否認、または取消された時に、注文アイテムステータスに何を設定しますか。OFBizで標準定義されたステータスコードに基づきます。</value>
+        <value xml:lang="ko">주문이 승인, 거절 또는 취소되었을 때 주문 항목 상태에 설정할 값입니다. Apache OFBiz의 표준 정의 상태 코드 기준입니다.</value>
         <value xml:lang="vi">Để thiết lập trật tự các mục tình trạng khi đơn đặt hàng được phê duyệt , từ chối hoặc hủy bỏ. Dựa trên mã trạng thái quy định tiêu chuẩn mở cho doanh nghiệp.</value>
         <value xml:lang="zh">当订单被批准、被拒绝或被取消时，把订单明细设置成什么状态。基于OFBiz中定义的标准状态代码。</value>
         <value xml:lang="zh-TW">當訂單被核准、被拒絕或被取消時,把訂單細項設置成什麼狀態.基於OFBiz中定義的標準狀態碼.</value>
@@ -4574,6 +4922,7 @@
         <value xml:lang="en">What to set order items status to when Digital Item orders are approved, declined, or canceled. Based on the standard defined status codes in Apache OFBiz.</value>
         <value xml:lang="fr">À quel statut doit on positionner la ligne de commande lorsque un article numérique est approuvé, refusé ou annulé. Basé sur les codes statut standards définis dans Apache OFBiz</value>
         <value xml:lang="ja">デジタル商品の注文が承認、否認、または取消された時に、注文アイテムステータスに何を設定しますか。OFBizで標準定義されたステータスコードに基づきます。</value>
+        <value xml:lang="ko">디지털 품목 주문이 승인, 거절 또는 취소되었을 때 주문 항목 상태에 설정할 값입니다. Apache OFBiz의 표준 정의 상태 코드 기준입니다.</value>
         <value xml:lang="vi">Để thiết lập trật tự các mục tình trạng khi các đơn đặt hàng mục kỹ thuật số được phê duyệt , từ chối hoặc hủy bỏ. Dựa trên các mã trạng thái quy định tiêu chuẩn mở cho doanh nghiệp.</value>
         <value xml:lang="zh">当数字产品明细订单被批准、被拒绝或被取消时，把订单明细设置成什么状态。基于OFBiz中定义的标准状态代码。</value>
         <value xml:lang="zh-TW">當數位產品細項訂單被核准、被拒絕或被取消時,把訂單細項設置成什麼狀態.基於OFBiz中定義的標準狀態碼.</value>
@@ -4583,6 +4932,7 @@
         <value xml:lang="en">This is the message you want your customers to see when their order is declined. Based on the standard defined status codes in Apache OFBiz.</value>
         <value xml:lang="fr">Message d'état à afficher au client lorsque la commande est refusée. Basé sur les codes statut standards définis dans Apache OFBiz</value>
         <value xml:lang="ja">注文が否認された時に顧客に見せたいメッセージを指定します。OFBizで標準定義されたステータスコードに基づきます。</value>
+        <value xml:lang="ko">주문이 거절되었을 때 고객에게 표시할 메시지입니다. Apache OFBiz의 표준 정의 상태 코드 기준입니다.</value>
         <value xml:lang="vi">Tin nhắn mà bạn muốn khách hàng của bạn nhìn thấy khi đặt hàng của họ bị từ chối. Dựa trên các mã trạng thái quy định tiêu chuẩn mở cho doanh nghiệp.</value>
         <value xml:lang="zh">当客户的订单被拒绝时，这是你想要他们看到的信息。基于OFBiz中定义的标准状态代码。</value>
         <value xml:lang="zh-TW">當客戶的訂單被拒絕時,這是你想要他們看到的資訊.基於OFBiz中定義的標準狀態碼.</value>
@@ -4592,6 +4942,7 @@
         <value xml:lang="en">This is the message you want the customer to see when one of their items is declined for some reason.</value>
         <value xml:lang="fr">Message d'état à afficher au client lorsque qu'un des articles est refusé pour une raison quelconque.</value>
         <value xml:lang="ja">何らかの理由で注文の一部が否認された時に顧客に見せたいメッセージを指定します。</value>
+        <value xml:lang="ko">주문 품목 중 하나가 어떤 사유로 거절되었을 때 고객에게 표시할 메시지입니다.</value>
         <value xml:lang="vi">Tin nhắn mà bạn muốn khách hàng của bạn nhìn thấy khi đặt hàng của họ bị từ chối vì một số lý do nào đó</value>
         <value xml:lang="zh">当客户的明细中的一个因某种原因被拒绝时，这是你想要他看到的信息。</value>
         <value xml:lang="zh-TW">當客戶的細項中的一個因某種原因被拒絕時,這是你想要他看到的資訊.</value>
@@ -4601,6 +4952,7 @@
         <value xml:lang="en">This is the message that you want the client to see when their order is cancelled.</value>
         <value xml:lang="fr">Message d'état à afficher au client lorsque la commande est annulée.</value>
         <value xml:lang="ja">注文が取消された時に顧客に見せたいメッセージを指定します。</value>
+        <value xml:lang="ko">주문이 취소되었을 때 고객에게 표시할 메시지입니다.</value>
         <value xml:lang="vi">Tin nhắn mà bạn muốn khách hàng của bạn nhìn thấy khi đặt hàng của họ bị hủy bỏ</value>
         <value xml:lang="zh">当客户的订单被取消时，这是你想要他看到的信息。</value>
         <value xml:lang="zh-TW">當客戶的訂單被取消時,這是你想要他看到的資訊.</value>
@@ -4610,6 +4962,7 @@
         <value xml:lang="en">The message shown when an item they ordered is cancelled.</value>
         <value xml:lang="fr">Message d'état à afficher au client lorsqu'un Article commandé est annulé.</value>
         <value xml:lang="ja">注文アイテムが取消された時に表示されるメッセージ。</value>
+        <value xml:lang="ko">주문한 품목이 취소되었을 때 표시되는 메시지입니다.</value>
         <value xml:lang="vi">Tin nhắn hiển thị khi một sản phẩm họ đặt hàng bị hủy bỏ</value>
         <value xml:lang="zh">当订单中的一个明细被取消时，显示的信息。</value>
         <value xml:lang="zh-TW">當訂單中的一個細項被取消時,顯示的資訊.</value>
@@ -4619,6 +4972,7 @@
         <value xml:lang="en">Message shown when payment authorization is declined.</value>
         <value xml:lang="fr">Message d'état à afficher au client lorsque que l'autorisation est refusée.</value>
         <value xml:lang="ja">支払承認が否認された時に表示されるメッセージ。</value>
+        <value xml:lang="ko">결제 승인 거절 시 표시되는 메시지입니다.</value>
         <value xml:lang="vi">Tin nhắn hiển thị sự cho phép thanh toán bị từ chối</value>
         <value xml:lang="zh">当支付授权被拒绝时，显示的信息。</value>
         <value xml:lang="zh-TW">當支付授權被拒絕時,顯示的資訊.</value>
@@ -4628,6 +4982,7 @@
         <value xml:lang="en">Message sent when fraud is suspected.</value>
         <value xml:lang="fr">Message d'état à afficher au client lorsque qu'une fraude est suspectée.</value>
         <value xml:lang="ja">不正行為が疑われる時に送信されるメッセージ。</value>
+        <value xml:lang="ko">사기가 의심될 때 발송되는 메시지입니다.</value>
         <value xml:lang="vi">Tin nhắn gửi khi nghi ngờ giả mạo</value>
         <value xml:lang="zh">当怀疑是欺诈时，发送的信息。</value>
         <value xml:lang="zh-TW">當懷疑是欺詐時,發送的資訊.</value>
@@ -4637,6 +4992,7 @@
         <value xml:lang="en">Message sent when a processing error is encountered.</value>
         <value xml:lang="fr">Message d'état à afficher au client lors d'une erreur d'autorisation</value>
         <value xml:lang="ja">処理エラーが発生した時に送信されるメッセージ。</value>
+        <value xml:lang="ko">처리 오류가 발생했을 때 발송되는 메시지입니다.</value>
         <value xml:lang="vi">Tin nhắn gửi khi gặp vấn đề một xử lý bị lỗi</value>
         <value xml:lang="zh">当遇到一个处理错误时，发送的信息。</value>
         <value xml:lang="zh-TW">當遇到一個處理錯誤時,發送的資訊.</value>
@@ -4646,6 +5002,7 @@
         <value xml:lang="en">For controlling the look and feel of the web-based store.</value>
         <value xml:lang="fr">Thème visuel pour la boutique en ligne.</value>
         <value xml:lang="ja">ルック＆フィールおよびWebベース店舗の設定。</value>
+        <value xml:lang="ko">웹 기반 상점의 화면 스타일을 제어합니다.</value>
         <value xml:lang="vi">Để kiểm soát cách nhìn và cảm quan và cửa hàng trực tuyến</value>
         <value xml:lang="zh">用于控制一个网店的外观感受。</value>
         <value xml:lang="zh-TW">用於控制一個網店的外觀感受.</value>
@@ -4655,6 +5012,7 @@
         <value xml:lang="de">Spezifiziert den Typ (Rechnungs- oder Finanzkonto) des Laden Kreditkontos für Rückzahlungen.</value>
         <value xml:lang="en">Specify the type (Billing Account or Financial Account) of Store Credit Account used for refund return.</value>
         <value xml:lang="fr">Défini le type de Compte de crédit du magasin, utilisé pour le remboursement de retour (Compte de facturation ou compte financier).</value>
+        <value xml:lang="ko">반품 환불에 사용할 상점 크레딧 계정의 유형(청구 계정 또는 Financial Account)을 지정합니다.</value>
         <value xml:lang="zh">为店铺的信用账户退款指定类型（账单账户或财务账户）。</value>
         <value xml:lang="zh-TW">為店鋪的信用帳戶退款指定類型(帳單帳戶或財務帳戶).</value>
     </property>
@@ -4663,6 +5021,7 @@
         <value xml:lang="de">Wenn eingeschaltet, wird kein Eingabefeld für den Benutzernamen angezeigt, sondern die primäre Emailadresse für den Benutzernamen verwendet.</value>
         <value xml:lang="en">If set to Y then in the create customer form no entry box will be presented for a username - the primary email address will be used for username.</value>
         <value xml:lang="fr">Si Oui, utiliser l'adresse e-mail principale comme nom d'utilisateur lors de la création d'un nouveau compte client.</value>
+        <value xml:lang="ko">Y로 설정하면 고객 생성 양식에서 사용자명 입력란이 표시되지 않으며 기본 이메일 주소가 사용자명으로 사용됩니다.</value>
         <value xml:lang="zh">如果设为是（Y），那么在创建用户的表单中将没有用户名 —— 会使用首选电子邮件地址作为用户名。</value>
         <value xml:lang="zh-TW">如果設為是(Y),那麼在新建使用者的表單中將沒有使用者名 —— 會使用首選電子郵件地址作為使用者名.</value>
     </property>
@@ -4671,6 +5030,7 @@
         <value xml:lang="de">Wenn eingeschaltet, muss der Kunde mit dem Laden über die Kundenrolle verbunden sein, um sich einzuloggen (z.B. B2B)</value>
         <value xml:lang="en">If set to Y then the customer must be associated with the store in the Customer role in order to be able to login (e.g. B2B)</value>
         <value xml:lang="fr">Si Oui, le client doit être associé à la boutique dans le 'rôle du client' afin d'être capable de se connecter (ex: B2B)</value>
+        <value xml:lang="ko">Y로 설정하면 고객은 로그인할 수 있도록 Customer 역할로 상점과 연결되어 있어야 합니다(예: B2B).</value>
         <value xml:lang="zh">如果设为是（Y），那么客户必须在订单的客户角色中与店铺关联，才能登录（如B2B）</value>
         <value xml:lang="zh-TW">如果設為是(Y),那麼客戶必須在訂單的客戶角色中與店鋪結合,才能登入(如B2B)</value>
     </property>
@@ -4679,6 +5039,7 @@
         <value xml:lang="de">Wenn eingeschaltet, werden digitale Produkte direkt in Rechnung gestellt, wenn die Bestellung platziert wird.</value>
         <value xml:lang="en">If Y, digital items will be immediately invoiced when the order is placed.</value>
         <value xml:lang="fr">Si Oui, les articles numériques seront immédiatement facturés lorsque la commande est passée.</value>
+        <value xml:lang="ko">Y인 경우 주문 접수 시 디지털 품목이 즉시 송장 처리됩니다.</value>
         <value xml:lang="zh">如果是（Y），下单时会立刻为数字产品明细生成发票。</value>
         <value xml:lang="zh-TW">如果是(Y),下單時會立刻為數字產品細項產生發票.</value>
     </property>
@@ -4687,6 +5048,7 @@
         <value xml:lang="en">Require Shipping Address for Digital Items? Note this only has an effect if there are ONLY digital goods in the cart.</value>
         <value xml:lang="fr">Exige l'adresse d'expédition pour les articles numériques. Cela est valable uniquement quand le panier ne contient que des articles numériques.</value>
         <value xml:lang="ja">デジタル商品に対して発送先住所を必要としますか? これは買い物かごにあるデジタル商品に対してのみ意味をもちます。</value>
+        <value xml:lang="ko">디지털 품목에 배송지를 필수로 설정하시겠습니까? 이 설정은 장바구니에 디지털 상품만 있는 경우에만 적용됩니다.</value>
         <value xml:lang="vi">Yêu cầu địa chỉ giao hàng cho sản phẩm kỹ thuật số? Lưu ý rằng phần này chỉ áp dụng nếu chỉ có sản phẩm kỹ thuật số trong giỏ hàng.</value>
         <value xml:lang="zh">数字产品明细必须有送货地址？注意：这仅在购物车中只有数字商品时有效。</value>
         <value xml:lang="zh-TW">數位產品細項必須有送貨位址？注意:這僅在購物車中只有數位商品時有效.</value>
@@ -4696,6 +5058,7 @@
         <value xml:lang="de">Wenn ausgeschaltet werden die Geschenkoptionen ('ist ein Geschenk' und 'Geschenknachricht') im Bestellprozes nicht angezeigt.</value>
         <value xml:lang="en">If set to N the options related to gifts (the 'is gift' and 'gift message' options) will not be shown during checkout.</value>
         <value xml:lang="fr">Si Non, les options appliquées aux dons («C'est un cadeau» and «Message cadeau») ne seront pas affichées lors de votre commande.</value>
+        <value xml:lang="ko">N으로 설정하면 체크아웃 중 선물 관련 옵션('is gift' 및 'gift message' 옵션)이 표시되지 않습니다.</value>
         <value xml:lang="zh">如果设为否（N），在结账时不显示与礼品（'是礼品'和'礼品信息'选项）相关的选项。</value>
         <value xml:lang="zh-TW">如果設為否(N),在結帳時不顯示與禮物('是禮物'和'禮物資訊'選項)相關的選項.</value>
     </property>
@@ -4704,6 +5067,7 @@
         <value xml:lang="en">If Yes, allows customer to pay for some order items with one payment type, others with another type.</value>
         <value xml:lang="fr">Si Oui, permet plusieurs types de paiement différents dans le même ordre de vente.</value>
         <value xml:lang="ja">はいの場合、顧客はいくつかの注文アイテムに対して1つの支払種類が選択でき、それ以外は別の種類を選択できます。</value>
+        <value xml:lang="ko">Yes인 경우 고객은 일부 주문 품목은 한 결제 수단으로, 나머지 품목은 다른 결제 수단으로 결제할 수 있습니다.</value>
         <value xml:lang="vi">Nếu có, cho phép khách hàng trả tiền cho các sản phẩm đặt hàng với một kiểu thanh toán, loại khác với kiểu khác.</value>
         <value xml:lang="zh">如果是，允许客户为一些订单明细使用一种支付类型，为其它的明细使用另一种支付类型。</value>
         <value xml:lang="zh-TW">如果是,允許客戶為一些訂單細項使用一種支付類型,為其它的細項使用另一種支付類型.</value>
@@ -4713,6 +5077,7 @@
         <value xml:lang="en">Should the displayed prices include (Y) or not include (N) the VAT Tax amount?</value>
         <value xml:lang="fr">Le prix affiché doit-il inclure (ou non) le montant de la TVA?</value>
         <value xml:lang="ja">消費税を含んで (Y) または 含まないで (N) 金額を表示します。</value>
+        <value xml:lang="ko">표시 가격에 VAT 세금 금액을 포함(Y)할지, 포함하지 않을지(N) 설정합니다.</value>
         <value xml:lang="vi">Sẽ hiển thị giá bao gồm (Y) hoặc không bao gồm (N) giá trị tính thuế TVA?</value>
         <value xml:lang="zh">价格中含（Y）还是不含（N）增值税金额？</value>
         <value xml:lang="zh-TW">價格中含(Y)還是不含(N)加值稅金額？</value>
@@ -4722,6 +5087,7 @@
         <value xml:lang="en">Will it be appropriate to indicate when an item is exempt from tax?</value>
         <value xml:lang="fr">Montrer si l'article est exonéré d'impôt.</value>
         <value xml:lang="ja">商品が非課税/免税の時、それに関して表示しますか?</value>
+        <value xml:lang="ko">품목이 면세 대상인 경우 이를 표시하시겠습니까?</value>
         <value xml:lang="vi">Liệu nó có thích hợp để chỉ ra khi một mục được miễn thuế?</value>
         <value xml:lang="zh">当一个明细是免税的，需要指出来吗？</value>
         <value xml:lang="zh-TW">當一個細項是免稅的,需要指出來嗎？</value>
@@ -4731,6 +5097,7 @@
         <value xml:lang="en">What is the Geographical ID for the VAT taxing authority?</value>
         <value xml:lang="fr">Quelle est l'identifiant géographique pour l'autorité fiscale de TVA ?</value>
         <value xml:lang="ja">消費税税務機関に対する位置IDは?</value>
+        <value xml:lang="ko">VAT 과세 당국의 지리 ID는 무엇입니까?</value>
         <value xml:lang="vi">Mã địa lý với đối tượng đánh thuế VAT</value>
         <value xml:lang="zh">增值税征税机构的地理标识是什么？</value>
         <value xml:lang="zh-TW">加值稅徵稅機構的地理標識是什麼？</value>
@@ -4740,6 +5107,7 @@
         <value xml:lang="en">What is the Party ID of the Vat Taxing Authority?</value>
         <value xml:lang="fr">Identifiant de l'autorité fiscale de TVA.</value>
         <value xml:lang="ja">消費税税務機関の取引先IDは?</value>
+        <value xml:lang="ko">VAT 과세 당국의 관계자 ID는 무엇입니까?</value>
         <value xml:lang="vi">Mã đối tượng với cơ quan đánh thuế VAT</value>
         <value xml:lang="zh">增值税征税机构的会员标识是什么？</value>
         <value xml:lang="zh-TW">加值稅徵稅機構的團體標識是什麼？</value>
@@ -4749,6 +5117,7 @@
         <value xml:lang="en">The auto-suggestion list is a special ShoppingList that the addSuggestionsToShoppingList service will maintain for cross-sells of ordered items.</value>
         <value xml:lang="fr">La liste auto-suggérée est une 'liste de courses' qui est utilisée pour maintenir la vente croisée des articles commandés. Cette liste est traitée par la service addSuggestionsToShoppingList().</value>
         <value xml:lang="ja">自動提案リストは、買い物リストに提案を追加するサービスが管理する、注文された商品の組み合わせ販売のための特別な買い物リストです。</value>
+        <value xml:lang="ko">자동 제안 목록은 주문 품목의 교차판매를 위해 addSuggestionsToShoppingList 서비스가 유지관리하는 특수 장바구니 목록입니다.</value>
         <value xml:lang="vi">Danh sách tự động gợi ý là danh sách mua hàng đặt biệt mà dịch vụ addSuggestionsToShoppingList sẽ duy trì cho việc bán chéo các sản phẩm được đặt hàng</value>
         <value xml:lang="zh">自动建议列表是一个特殊的购物列表（ShoppingList），添加建议到购物列表（addSuggestionsToShoppingList）服务会维护订单明细的交叉销售。</value>
         <value xml:lang="zh-TW">自動建議清單是一個特殊的購物清單(ShoppingList),增加建議到購物清單(addSuggestionsToShoppingList)服務會維護訂單細項的交叉銷售.</value>
@@ -4758,6 +5127,7 @@
         <value xml:lang="en">Unless this is set to Yes, the sale of Digital Products from your Store will not be permitted.</value>
         <value xml:lang="fr">Sauf si défini à oui, la vente de produits numériques depuis votre magasin ne sera pas autorisée.</value>
         <value xml:lang="ja">はいにセットしないと、店舗でのデジタル製品の販売は許可されません。</value>
+        <value xml:lang="ko">이 값을 Yes로 설정하지 않으면 상점에서 디지털 상품 판매가 허용되지 않습니다.</value>
         <value xml:lang="vi">Trừ khi đặt là Yes, việc bán sản phẩm kỹ thuật số từ cửa hàng của bạn sẽ không được cho phép</value>
         <value xml:lang="zh">除非设置为是，否则不允许你的店铺销售数字商品。</value>
         <value xml:lang="zh-TW">除非設置為是,否則不允許你的店鋪銷售數位商品.</value>
@@ -4767,6 +5137,7 @@
         <value xml:lang="en">If set to Y an additional constraint will of isVariant!=Y will be added to all product searches for the store.</value>
         <value xml:lang="fr">Si oui, les variantes de produits sont exclues de la recherche de produits pour le magasin.</value>
         <value xml:lang="ja">Y をセットした場合は、店舗のすべての製品検索に対して、条件 別型!=Y が追加されます。</value>
+        <value xml:lang="ko">Y로 설정하면 상점의 모든 품목 검색에 isVariant!=Y 추가 조건이 적용됩니다.</value>
         <value xml:lang="vi">Nếu thiết lập là Y thêm một ràng buộc của isVariant = Y sẽ được thêm vào tất cả tìm kiếm sản phẩm cho cửa hàng.</value>
         <value xml:lang="zh">如果设置为是（Y），对店铺所有的商品搜索都会附加一个 isVariant!=Y（不是变型）的限制。</value>
         <value xml:lang="zh-TW">如果設置為是(Y),對店鋪所有的商品搜尋都會附加一個 isVariant!=Y(不是變型)的限制.</value>
@@ -4776,6 +5147,7 @@
         <value xml:lang="en">Which Category of Digital Products may be uploaded?</value>
         <value xml:lang="fr">Déterminer la catégorie de produits numériques autorisée à être transférée.</value>
         <value xml:lang="ja">アップロードするデジタル製品のカテゴリは?</value>
+        <value xml:lang="ko">업로드할 수 있는 디지털 상품의 분류는 무엇입니까?</value>
         <value xml:lang="vi">Danh mục sản phẩm kỹ thuật số nào sẽ được đăng tải?</value>
         <value xml:lang="zh">要上传哪个数字产品分类？</value>
         <value xml:lang="zh-TW">要上傳哪個數位產品分類？</value>
@@ -4785,6 +5157,7 @@
         <value xml:lang="en">For auto-orders try other Credit Card expiration dates (if date is wrong or general failure where type not known).</value>
         <value xml:lang="fr">Pour les commandes automatiques, essayez les autres dates d'expiration différentes de la carte de crédit (si la date est mauvaise ou echec général quand le type est inconnu).</value>
         <value xml:lang="ja">自動注文に対して、別のクレジットカード有効期限日を試行します (日付誤りまたは種類不明の一般例外の場合)。</value>
+        <value xml:lang="ko">자동 주문의 경우 다른 신용카드 만료일도 시도합니다(일자가 잘못되었거나 유형을 알 수 없는 일반 실패의 경우).</value>
         <value xml:lang="vi">Dành cho việc đặt hàng tự động thử sử dụng Thẻ tín dụng đã hết hạn (nếu sai ngày hoặc các lỗi thực tế từ kiểu ngày).</value>
         <value xml:lang="zh">对于自动生成的订单，尝试其它信用卡失效日期（如果发生日期错误或类型未知的通用错误）。</value>
         <value xml:lang="zh-TW">對於自動產生的訂單,嘗試其它信用卡失效日期(如果發生日期錯誤或類型未知的通用錯誤).</value>
@@ -4794,6 +5167,7 @@
         <value xml:lang="en">For auto-orders try other Credit Cards for the customer.</value>
         <value xml:lang="fr">Pour les commandes automatiques, essayez d'autres cartes de crédit pour le client.</value>
         <value xml:lang="ja">自動注文に対して、顧客に別のクレジットカードを試行します。</value>
+        <value xml:lang="ko">자동 주문의 경우 해당 고객의 다른 신용카드도 시도합니다.</value>
         <value xml:lang="vi">Dành cho việc đặt hàng tự động thử sử dụng Thẻ tín dụng khác</value>
         <value xml:lang="zh">对于自动生成的订单，尝试客户的其它信用卡。</value>
         <value xml:lang="zh-TW">對於自動產生的訂單,嘗試客戶的其它信用卡.</value>
@@ -4803,6 +5177,7 @@
         <value xml:lang="en">For auto-orders if Credit Cards fails for NSF (Not Sufficient Funds) try again later.</value>
         <value xml:lang="fr">Pour les commandes automatiques, si la carte de crédit ne contient pas suffisamment de fonds, essaye plus tard.</value>
         <value xml:lang="ja">自動注文に対して、クレジットカードの限度額不足(NSF)の場合、後で再試行します。</value>
+        <value xml:lang="ko">자동 주문의 경우 신용카드가 NSF(Not Sufficient Funds)로 실패하면 나중에 다시 시도합니다.</value>
         <value xml:lang="vi">Dành cho việc tự động đặt hàng nếu Thẻ tín dụng bị lỗi cho phép NSF thực hiện lại sau.</value>
         <value xml:lang="zh">对于自动生成的订单，如果信用卡发生余额不足的错误，稍后再试。</value>
         <value xml:lang="zh-TW">對於自動產生的訂單,如果信用卡發生餘額不足的錯誤,稍後再試.</value>
@@ -4812,6 +5187,7 @@
         <value xml:lang="en">For auto-orders if Credit Cards fails for NSF try again how many times.</value>
         <value xml:lang="fr">Pour les commandes automatiques. Nombre d'essais maximal pour débiter la carte de crédit.</value>
         <value xml:lang="ja">自動注文に対して、クレジットカードの限度額不足(NSF)の場合、再試行回数。</value>
+        <value xml:lang="ko">자동 주문의 경우 신용카드가 NSF로 실패하면 몇 회 재시도할지 설정합니다.</value>
         <value xml:lang="vi">Dành cho việc tự động đặt hàng nếu Thẻ tín dụng bị lỗi cho phép NSF thực hiện lại bao nhiêu lần.</value>
         <value xml:lang="zh">对于自动生成的订单，如果信用卡余额不足，再尝试多少次。</value>
         <value xml:lang="zh-TW">對於自動產生的訂單,如果信用卡餘額不足,再嘗試多少次.</value>
@@ -4821,6 +5197,7 @@
         <value xml:lang="en">How many days that store credit is valid for. Null value implies no expiration.</value>
         <value xml:lang="fr">Période (jours) de validité de crédit de magasin. Laisser vide implique aucune date d'expiration.</value>
         <value xml:lang="ja">店舗信用の有効日数。ブランクの場合は期限はありません。</value>
+        <value xml:lang="ko">상점 크레딧의 유효 일수입니다. Null 값은 만료일이 없음을 의미합니다.</value>
         <value xml:lang="vi">Số ngày mà cửa hàng cho phép tín dụng có hiệu lực. Bỏ trống được hiểu là không có thời hạn</value>
         <value xml:lang="zh">店铺信用多少天有效。Null（空）意味着永不过期。</value>
         <value xml:lang="zh-TW">店鋪信用多少天有效.Null(空)意味著永不過期.</value>
@@ -4830,6 +5207,7 @@
         <value xml:lang="en">If Y or empty, sales invoices created from orders will be marked ready.</value>
         <value xml:lang="fr">Si Oui ou vide, les factures de vente créées à partir de la commande seront marquées prêtes.</value>
         <value xml:lang="ja">Y またはブランクの場合、注文が準備完了になると販売請求書が作成されます。</value>
+        <value xml:lang="ko">Y이거나 비어 있으면 주문에서 생성된 매출 송장은 준비 완료로 표시됩니다.</value>
         <value xml:lang="vi">Nếu chọn Y hoặc bỏ trống, hóa đơn bán hàng sẽ được tạo từ phần đặt hàng sẽ đucợ đánh dấu sẵn sàng.</value>
         <value xml:lang="zh">如果事（Y）或空，从订单新建销售发票会标记为就绪。</value>
         <value xml:lang="zh-TW">如果事(Y)或空,從訂單新建銷售發票會標記為就緒.</value>
@@ -4839,6 +5217,7 @@
         <value xml:lang="en">If N, orders will not be automatically approved when payment is authorized.</value>
         <value xml:lang="fr">Si non, les commandes ne seront pas automatiquement approuvées lors de l'autorisation du paiement.</value>
         <value xml:lang="ja">N の場合、支払が認証された時に注文は自動で承認されません。</value>
+        <value xml:lang="ko">N인 경우 결제가 승인되어도 주문은 자동 승인되지 않습니다.</value>
         <value xml:lang="vi">Nếu chọn N, đặt hàng sẽ không được tự động chấp nhận khi thanh toán đã được ủy quyền.</value>
         <value xml:lang="zh">如果否（N），当授权支付时，会自动批准订单。</value>
         <value xml:lang="zh-TW">如果否(N),當授權支付時,會自動核准訂單.</value>
@@ -4848,6 +5227,7 @@
         <value xml:lang="en">If N, the captureOrderPayments will cause a service error if credit card capture fails.</value>
         <value xml:lang="fr">Si non, Si la capture de la carte de crédit échoue, le service captureOrderPayments générera une erreur.</value>
         <value xml:lang="ja">N の場合、クレジットカードのキャプチャに失敗した場合は注文支払キャプチャサービスはエラーになります。</value>
+        <value xml:lang="ko">N인 경우 신용카드 매입에 실패하면 captureOrderPayments에서 서비스 오류가 발생합니다.</value>
         <value xml:lang="vi">Nếu chọn N, phần ghi nhận thanh toán đặt hàng daptureOrderPayments sẽ ghi lại lỗi dịch vụ nếu như phát hiện việc thanh toán thẻ tín dụng bị lỗi</value>
         <value xml:lang="zh">如果否（N），如果信用卡捕获失败，捕获订单支付（captureOrderPayments）会导致一个服务错误。</value>
         <value xml:lang="zh-TW">如果否(N),如果信用卡擷取失敗,擷取訂單支付(captureOrderPayments)會導致一個服務錯誤.</value>
@@ -4857,6 +5237,7 @@
         <value xml:lang="en">If Y or empty, set the inventory item owner upon issuance.</value>
         <value xml:lang="fr">Si oui ou vide, défini le propriétaire de l'élément d'inventaire dès l'émission.</value>
         <value xml:lang="ja">Y またはブランクの場合、在庫アイテムの所有者を発行者にセットします。</value>
+        <value xml:lang="ko">Y이거나 비어 있으면 출고 시 재고 항목 소유자를 설정합니다.</value>
         <value xml:lang="vi">Nếu chọn Y hoặc bỏ trống, cài đặt hàng tồn kho của chủ sở hữu lên trên để xuất ra</value>
         <value xml:lang="zh">如果是（Y）或空，一旦生效，立刻设置库存明细拥有者。</value>
         <value xml:lang="zh-TW">如果是(Y)或空,一旦生效,立刻設置庫存細項擁有者.</value>
@@ -4866,6 +5247,7 @@
         <value xml:lang="en">If set to Y return will automatically go to the Received status when Accepted instead of waiting for actual receipt of the return.</value>
         <value xml:lang="fr">Si Oui, le retour d'article passera automatiquement au statut Reçu lors de son acceptation, au lieu d'attendre la réception effective de celui-ci.</value>
         <value xml:lang="ja">Y をセットした場合、返品は実際の受取を待たず受付時に自動的に受取済ステータスにします。</value>
+        <value xml:lang="ko">Y로 설정하면 반품은 실제 입고를 기다리지 않고 접수 시 자동으로 입고 상태로 변경됩니다.</value>
         <value xml:lang="vi">Nếu chọn Y, phần hàng trả lại sẽ tự động đặt tình trạng Mới nhận khi chấp nhận thay cho việc chờ đợi việc nhận lại hàng trả lại thực tế</value>
         <value xml:lang="zh">如果设为是（Y），当处于已接受（Accepted）状态时，不等待实际收到退货，退货就会自动变为已接收（Received）状态。</value>
         <value xml:lang="zh-TW">如果設為是(Y),當處於已接受(Accepted)狀態時,不等待實際收到退貨,退貨就會自動變為已接收(Received)狀態.</value>
@@ -4874,6 +5256,7 @@
         <value xml:lang="de">Wenn eingeschaltet, entferne alle Produkte aus dem Warenkorb, welche untereinander inkompatibel sind (PRODUCT_INCOMPATABLE).</value>
         <value xml:lang="en">If Y then on add to cart remove all products in cart with a ProductAssoc record related to or from the product and with the PRODUCT_INCOMPATABLE type.</value>
         <value xml:lang="ja">Y の場合、買い物かごに追加した時、買い物かごの製品関連付けレコードに関連した製品非互換種類の製品をすべて削除します。</value>
+        <value xml:lang="ko">Y인 경우 장바구니에 추가할 때 해당 품목과 연관되거나 해당 품목에서 연관된 ProductAssoc 레코드가 있고 PRODUCT_INCOMPATABLE 유형인 장바구니 내 모든 품목을 제거합니다.</value>
         <value xml:lang="vi">Nếu chọn Y, thêm vào giỏ hàng sẽ loại bỏ toàn bộ sản phẩm với bản ghi ProductAssoc liên hệ với hoặc từ sản phẩm và loại PRODUCT_INCOMPATABLE.</value>
         <value xml:lang="zh">如果设为是（Y），那么在添加到购物车时，会删除购物车中产品关联（ProductAssoc）记录关联到的或关联自的、并且具有产品不兼容（PRODUCT_INCOMPATABLE）类型的全部产品。</value>
         <value xml:lang="zh-TW">如果設為是(Y),那麼在增加到購物車時,會刪除購物車中產品結合(ProductAssoc)記錄結合到的或結合自的、並且具有產品不相容(PRODUCT_INCOMPATABLE)類型的全部產品.</value>
@@ -4883,6 +5266,7 @@
         <value xml:lang="en">If Y then on add to cart remove all products in cart with a ProductAssoc record related from the product and with the PRODUCT_UPGRADE type.</value>
         <value xml:lang="fr">Si Oui, Lors de l'ajout de l'élément au panier, seront supprimés du panier tous les produits en relation de mise à niveau (ProductAssoc PRODUCT_UPGRADE).</value>
         <value xml:lang="ja">Y の場合、買い物かごに追加した時、買い物かごの製品関連付けレコードに関連した製品アップグレード種類の製品をすべて削除します。</value>
+        <value xml:lang="ko">Y인 경우 장바구니에 추가할 때 해당 품목에서 연관된 ProductAssoc 레코드가 있고 PRODUCT_UPGRADE 유형인 장바구니 내 모든 품목을 제거합니다.</value>
         <value xml:lang="vi">Nếu chọn Y, thêm vào giỏ hàng sẽ loại bỏ toàn bộ sản phẩm với bản ghi ProductAssoc liên hệ với sản phẩm từ và kiểu PRODUCT_UPGRADE.</value>
         <value xml:lang="zh">如果是（Y），那么在添加到购物车时，会删除购物车中产品关联（ProductAssoc）记录关联自的、并且具有产品升级（PRODUCT_UPGRADE）类型的全部产品。</value>
         <value xml:lang="zh-TW">如果是(Y),那麼在增加到購物車時,會刪除購物車中產品結合(ProductAssoc)記錄結合自的、並且具有產品升級(PRODUCT_UPGRADE)類型的全部產品.</value>
@@ -4892,6 +5276,7 @@
         <value xml:lang="en">If Y then before the order is stored the OrderPaymentPreference record will be split, one for each OrderItemShipGroup.</value>
         <value xml:lang="fr">Si Oui, Avant que l'ordre soit enregistré, la fiche de préférence de paiement(OrderPaymentPreference) sera divisé en un enregistrement distinct pour chaque groupe de livraison (OrderItemShipGroup).</value>
         <value xml:lang="ja">Y の場合、注文が格納される前に注文支払設定レコードは、注文アイテム発送グループごとに1つずつ分割されます。</value>
+        <value xml:lang="ko">Y인 경우 주문이 저장되기 전에 OrderPaymentPreference 레코드가 OrderItemShipGroup별로 하나씩 분할됩니다.</value>
         <value xml:lang="vi">Nếu chọn Y, trước khi đặt hàng thì bản ghi OrderPaymentPreference sẽ được phân chia, mỗi một cho OrderItemshipGroup.</value>
         <value xml:lang="zh">如果是（Y），那么在存储订单之前，订单支付设置（OrderPaymentPreference）记录会被拆分，每个订单明细送货组（OrderItemShipGroup）一条记录。</value>
         <value xml:lang="zh-TW">如果是(Y),那麼在儲存訂單之前,訂單支付偏好(OrderPaymentPreference)記錄會被拆分,每個訂單細項送貨群組(OrderItemShipGroup)一條記錄.</value>
@@ -4901,6 +5286,7 @@
         <value xml:lang="en">If N then out of stock products will not be displayed on site</value>
         <value xml:lang="fr">Si Non, alors les produits en rupture de stock ne seront pas affichés sur le site.</value>
         <value xml:lang="ja">N の場合、在庫切れ製品はサイトに表示されません。</value>
+        <value xml:lang="ko">N인 경우 품절 상품은 사이트에 표시되지 않습니다.</value>
         <value xml:lang="vi">Nếu chọn N, sản phẩm hết hàng sẽ không được hiển thị trên website</value>
         <value xml:lang="zh">如果否（N），则不在站点上显示缺货商品</value>
         <value xml:lang="zh-TW">如果否(N),則不在網站上顯示缺貨商品</value>
