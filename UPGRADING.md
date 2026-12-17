@@ -131,6 +131,11 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
 
   The `ControlServlet` of that webapp must be mapped to `/*`
   ([OFBIZ-13819](https://issues.apache.org/jira/browse/OFBIZ-13819)).
+* The parts of content and commonext that only the old help screens of the framework used are removed with them: the
+  `lookupMenu` menu of `ContentMenus.xml`, `DisplayContentNav.ftl`, `ResolveRenderedDataResource.groovy`, the
+  `helpTopic` and `pageAvail` fields of the commonext `CommonScreens.xml` and the `HELP_OFBizDocumentationSystem` data
+  files. Help content stored in the database is not changed
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)).
 
 ### Data
 

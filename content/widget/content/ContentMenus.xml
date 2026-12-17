@@ -279,14 +279,6 @@ under the License.
             <link target="navigateContent"/>
         </menu-item>
     </menu>
-    <menu name="lookupMenu" menu-container-style="button-bar tab-bar" default-selected-style="selected" type="simple" selected-menuitem-context-field-name="tabButtonItem">
-        <menu-item name="close" title="${uiLabelMap.CommonClose}">
-            <link target="javascript:window.close();" url-mode="plain"/>
-        </menu-item>
-        <menu-item name="index" title="${uiLabelMap.CommonExtIndex}">
-            <link target="showHelp?helpTopic=navigateHelp"/>
-        </menu-item>
-    </menu>
     <menu name="contentMenu" menu-container-style="button-bar button-style-2" default-selected-style="selected">
         <menu-item name="EditContent" title="${uiLabelMap.CommonCreate}" widget-style="buttontext create">
             <link target="EditContent"/>
