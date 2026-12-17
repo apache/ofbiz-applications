@@ -136,6 +136,14 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
   `helpTopic` and `pageAvail` fields of the commonext `CommonScreens.xml` and the `HELP_OFBizDocumentationSystem` data
   files. Help content stored in the database is not changed
   ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)).
+* The `content` and `sub-content` screen elements now belong to the content component
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)), with the `widget-content.xsd` schema. Your
+  screens keep rendering, but add `xmlns:content="http://ofbiz.apache.org/Widget-Content"` and its schema location to
+  the `screens` element and write `<content:content>` and `<content:sub-content>`, or a validation error is logged.
+  The unused `width`, `height` and `border` attributes are gone. The `...Ext` methods of `ContentWorker` and
+  `DataResourceWorker` are removed: use the static methods `renderContentAsText`, `renderSubContentAsText`,
+  `getCurrentContent` and `getMimeTypeId` of `ContentWorker`, `renderDataResourceAsText` of `DataResourceWorker` and
+  `getWebSitePublishPoint` of `ContentManagementWorker`.
 
 ### Data
 

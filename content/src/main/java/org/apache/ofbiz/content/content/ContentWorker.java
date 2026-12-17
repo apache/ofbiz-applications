@@ -42,7 +42,6 @@ import org.apache.ofbiz.base.util.UtilGenerics;
 import org.apache.ofbiz.base.util.UtilMisc;
 import org.apache.ofbiz.base.util.UtilProperties;
 import org.apache.ofbiz.base.util.UtilValidate;
-import org.apache.ofbiz.content.ContentManagementWorker;
 import org.apache.ofbiz.content.data.DataResourceWorker;
 import org.apache.ofbiz.entity.Delegator;
 import org.apache.ofbiz.entity.GenericEntityException;
@@ -70,53 +69,12 @@ import freemarker.ext.dom.NodeModel;
 /**
  * ContentWorker Class
  */
-public class ContentWorker implements org.apache.ofbiz.widget.content.ContentWorkerInterface {
+public class ContentWorker {
 
     private static final String MODULE = ContentWorker.class.getName();
     static final UtilCodec.SimpleEncoder ENCODER = UtilCodec.getEncoder("html");
 
     public ContentWorker() { }
-
-    @Override
-    public GenericValue getWebSitePublishPointExt(Delegator delegator, String contentId, boolean ignoreCache) throws GenericEntityException {
-        return ContentManagementWorker.getWebSitePublishPoint(delegator, contentId, ignoreCache);
-    }
-
-    @Override
-    public GenericValue getCurrentContentExt(Delegator delegator, List<Map<String, ? extends Object>> trail, GenericValue userLogin,
-            Map<String, Object> ctx, Boolean nullThruDatesOnly, String contentAssocPredicateId) throws GeneralException {
-        return getCurrentContent(delegator, trail, userLogin, ctx, nullThruDatesOnly, contentAssocPredicateId);
-    }
-
-    @Override
-    public String getMimeTypeIdExt(Delegator delegator, GenericValue view, Map<String, Object> ctx) {
-        return getMimeTypeId(delegator, view, ctx);
-    }
-
-    // new rendering methods
-    @Override
-    public void renderContentAsTextExt(LocalDispatcher dispatcher, String contentId, Appendable out, Map<String, Object> templateContext,
-                                       Locale locale, String mimeTypeId, boolean cache) throws GeneralException, IOException {
-        renderContentAsText(dispatcher, contentId, out, templateContext, locale, mimeTypeId, null, null, cache);
-    }
-
-    @Override
-    public void renderSubContentAsTextExt(LocalDispatcher dispatcher, String contentId, Appendable out, String mapKey, Map<String, Object>
-            templateContext, Locale locale, String mimeTypeId, boolean cache) throws GeneralException, IOException {
-        renderSubContentAsText(dispatcher, contentId, out, mapKey, templateContext, locale, mimeTypeId, cache);
-    }
-
-    @Override
-    public String renderSubContentAsTextExt(LocalDispatcher dispatcher, String contentId, String mapKey, Map<String, Object> templateContext, Locale
-            locale, String mimeTypeId, boolean cache) throws GeneralException, IOException {
-        return renderSubContentAsText(dispatcher, contentId, mapKey, templateContext, locale, mimeTypeId, cache);
-    }
-
-    @Override
-    public String renderContentAsTextExt(LocalDispatcher dispatcher, String contentId, Map<String, Object> templateContext, Locale locale,
-                                         String mimeTypeId, boolean cache) throws GeneralException, IOException {
-        return renderContentAsText(dispatcher, contentId, templateContext, locale, mimeTypeId, cache);
-    }
 
     // -------------------------------------
     // Content rendering methods
