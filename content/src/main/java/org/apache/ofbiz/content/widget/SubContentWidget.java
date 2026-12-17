@@ -19,6 +19,8 @@
 package org.apache.ofbiz.content.widget;
 
 import java.io.IOException;
+import java.net.URLEncoder;
+import java.nio.charset.StandardCharsets;
 import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
@@ -28,6 +30,7 @@ import jakarta.servlet.http.HttpServletResponse;
 
 import org.apache.ofbiz.base.util.Debug;
 import org.apache.ofbiz.base.util.GeneralException;
+import org.apache.ofbiz.base.util.UtilCodec;
 import org.apache.ofbiz.base.util.UtilFormatOut;
 import org.apache.ofbiz.base.util.UtilMisc;
 import org.apache.ofbiz.base.util.UtilValidate;
@@ -122,8 +125,9 @@ public final class SubContentWidget extends ModelScreenWidget {
         String enableEditName = getEnableEditName(context);
         String enableEditValue = (String) context.get(enableEditName);
 
-        if ("html".equals(screenStringRenderer.getRendererName()) && "true".equals(enableEditValue)) {
-            writer.append("<div class=\"" + getEditContainerStyle(context) + "\">");
+        if ("html".equals(screenStringRenderer.getRendererName()) && UtilValidate.isNotEmpty(getEditRequest(context))
+                && "true".equals(enableEditValue)) {
+            writer.append("<div class=\"" + UtilCodec.getEncoder("html").encode(getEditContainerStyle(context)) + "\">");
         }
     }
 
@@ -170,7 +174,7 @@ public final class SubContentWidget extends ModelScreenWidget {
         String expandedContentId = getContentId(context);
         String expandedMapKey = getMapKey(context);
         String urlString = "";
-        if (editRequest != null && !(editRequest.toUpperCase(Locale.getDefault()).indexOf("IMAGE") < 1)) {
+        if (editRequest.toUpperCase(Locale.ROOT).contains("IMAGE")) {
             editMode += " Image";
         }
         if (UtilValidate.isNotEmpty(editRequest) && "true".equals(enableEditValue)) {
@@ -180,19 +184,22 @@ public final class SubContentWidget extends ModelScreenWidget {
                 if (editRequest.indexOf('?') < 0) {
                     editRequest += "?";
                 } else {
-                    editRequest += "&amp;";
+                    editRequest += "&";
                 }
-                editRequest += "contentId=" + expandedContentId;
+                editRequest += "contentId=" + URLEncoder.encode(expandedContentId, StandardCharsets.UTF_8);
                 if (UtilValidate.isNotEmpty(expandedMapKey)) {
-                    editRequest += "&amp;mapKey=" + expandedMapKey;
+                    editRequest += "&mapKey=" + URLEncoder.encode(expandedMapKey, StandardCharsets.UTF_8);
                 }
                 RequestHandler rh = RequestHandler.from(request);
                 urlString = rh.makeLink(request, response, editRequest, false, false, false);
             }
-        }
 
-        if ("html".equals(screenStringRenderer.getRendererName()) && "true".equals(enableEditValue)) {
-            writer.append("<a href=\"" + (urlString == null ? "" : urlString) + "\">" + editMode + "</a></div>");
+            if ("html".equals(screenStringRenderer.getRendererName())) {
+                if (UtilValidate.isNotEmpty(urlString)) {
+                    writer.append("<a href=\"" + UtilCodec.getEncoder("html").encode(urlString) + "\">" + editMode + "</a>");
+                }
+                writer.append("</div>");
+            }
         }
     }
 }
