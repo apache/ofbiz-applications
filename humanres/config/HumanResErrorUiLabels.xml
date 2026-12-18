@@ -23,44 +23,58 @@
     <property key="HumanResRequiredFieldMissingTrainingClassTypeId">
         <value xml:lang="de">benötigter Eintrag fehlt: Weiterbildungsklasse Typ ID.</value>
         <value xml:lang="en">Required Field Missing : Training Class Type Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 교육 과정 유형 ID.</value>
     </property>
     <property key="HRRequiredFieldMissingDescription">
         <value xml:lang="en">Required Field Missing : Description.</value>
+        <value xml:lang="ko">필수 항목 누락 : 설명.</value>
     </property>
     <property key="HRRequiredFieldMissingEmployeePartyId">
         <value xml:lang="en">Required Field Missing : Employee Party Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 직원 관계자 ID.</value>
     </property>
     <property key="HRRequiredFieldMissingEmployeeRoleTypeId">
         <value xml:lang="en">Required Field Missing : Employee Role Type Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 직원 역할 유형 ID.</value>
     </property>
     <property key="HRRequiredFieldMissingPartyId">
         <value xml:lang="en">Required Field Missing : Party Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 관계자 ID.</value>
     </property>
     <property key="HRRequiredFieldMissingPartyQualTypeId">
         <value xml:lang="en">Required Field Missing : Party Qual Type Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 관계자 자격 유형 ID.</value>
     </property>
     <property key="HRRequiredFieldMissingPeriodTypeId">
         <value xml:lang="en">Required Field Missing : Period Type Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 기간 유형 ID.</value>
     </property>
     <property key="HRRequiredFieldMissingPostalAddContactMechPurpTypeId">
         <value xml:lang="en">Required Field Missing : Postal Address Contact Mech Purpose.</value>
+        <value xml:lang="ko">필수 항목 누락 : 우편 주소 연락 수단 용도.</value>
     </property>
     <property key="HRRequiredFieldMissingPrefReviewID">
         <value xml:lang="en">Required Field Missing : Pref Review Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 선호 평가 ID.</value>
     </property>
     <property key="HRRequiredFieldMissingTrainingClassTypeId">
         <value xml:lang="en">Required Field Missing : Training Class Type Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 교육 과정 유형 ID.</value>
     </property>
     <property key="HumanResHolidayNameMissing">
         <value xml:lang="en">The Holiday Name is missing.</value>
+        <value xml:lang="ko">휴일명이 누락되었습니다.</value>
     </property>
     <property key="HumanResFromDateMissing">
         <value xml:lang="en">The FromDate is missing</value>
+        <value xml:lang="ko">시작일이 누락되었습니다.</value>
     </property>
     <property key="HumanResFromDateAlreadyExist">
         <value xml:lang="en">This FromDate : ${parameters.estimatedStartDate} already exist.</value>
+        <value xml:lang="ko">해당 시작일 : ${parameters.estimatedStartDate} 이(가) 이미 존재합니다.</value>
     </property>
     <property key="HumanResViewPermissionError">
         <value xml:lang="en">You do not have permission to view Human Resources organization data.</value>
+        <value xml:lang="ko">인사 조직 데이터를 조회할 권한이 없습니다.</value>
     </property>
 </resource>
