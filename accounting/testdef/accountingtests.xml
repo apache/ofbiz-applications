@@ -66,4 +66,7 @@
     <test-case case-name="auto-accounting-ledger-tests">
         <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.AutoAcctgLedgerTests"/>
     </test-case>
+    <test-case case-name="accounting-sales-shipment-costing-tests">
+        <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.SalesShipmentCostingTests"/>
+    </test-case>
 </test-suite>

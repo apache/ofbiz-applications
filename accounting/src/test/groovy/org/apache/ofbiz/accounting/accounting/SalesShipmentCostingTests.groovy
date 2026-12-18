@@ -138,7 +138,7 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
             assert quantity(fixture.inventoryId) + quantity(newer) == 4.0G
             assert deduction(fixture.inventoryId) == oldRemaining - 5.0G
             assert deduction(newer) == newRemaining - 5.0G
-            List<GenericValues> entries = from('AcctgTransEntry').where('acctgTransId', result.acctgTransId).queryList()
+            List<GenericValue> entries = from('AcctgTransEntry').where('acctgTransId', result.acctgTransId).queryList()
             assert entries.size() == 3
             assert entries.find { it.debitCreditFlag == 'D' && it.glAccountTypeId == 'COGS_ACCOUNT' && it.origAmount == amount }
             assert entries.find {
