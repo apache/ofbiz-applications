@@ -29,34 +29,35 @@ import org.junit.jupiter.api.Test
 
 @JunitJupiterTest
 class SalesShipmentCostingTests implements JupiterTestHelper {
+
     @Test
     void testInventoryCost() {
-        checkSingleItemCost('COGS_INV_COST', 18.00G)
+        verifySingleItemCost('COGS_INV_COST', 18.00G)
     }
 
     @Test
     void testAverageCost() {
-        checkSingleItemCost('COGS_AVG_COST', 26.00G)
+        verifySingleItemCost('COGS_AVG_COST', 26.00G)
     }
 
     @Test
     void testFifo() {
-        checkLayers('COGS_FIFO', 0.0G, 4.0G, 58.00G)
+        verifyLayers('COGS_FIFO', 0.0G, 4.0G, 58.00G)
     }
 
     @Test
     void testLifo() {
-        checkLayers('COGS_LIFO', 4.0G, 0.0G, 74.00G)
+        verifyLayers('COGS_LIFO', 4.0G, 0.0G, 74.00G)
     }
 
     @Test
     void testInsufficientStockRollsBack() {
-        checkFailure('COGS_FIFO', 6.0G)
+        verifyFailure('COGS_FIFO', 6.0G)
     }
 
     @Test
     void testUnsupportedMethod() {
-        checkFailure('COGS_UNSUPPORTED', 2.0G)
+        verifyFailure('COGS_UNSUPPORTED', 2.0G)
     }
 
     @Test
@@ -65,7 +66,7 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
         assert began
         try {
             Map<String, String> fixture = createFixture('COGS_FIFO', 2.0G)
-            def preference = from('PartyAcctgPreference').where('partyId', fixture.id).queryOne()
+            GenericValue preference = from('PartyAcctgPreference').where('partyId', fixture.id).queryOne()
             preference.enableAccounting = 'N'
             preference.store()
             Map result = issue(fixture.issuanceId)
@@ -79,7 +80,7 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
         }
     }
 
-    private void checkFailure(String method, BigDecimal requested) {
+    private void verifyFailure(String method, BigDecimal requested) {
         boolean began = TransactionUtil.begin()
         assert began
         Map<String, String> fixture
@@ -89,9 +90,9 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
             }
             fixture = createFixture(method, requested)
             TransactionUtil.commit(began)
-        } catch (Throwable t) {
-            TransactionUtil.rollback(began, 'Fixture setup failed', t)
-            throw t
+        } catch (java.lang.Exception ex) {
+            TransactionUtil.rollback(began, 'Fixture setup failed', ex)
+            throw ex
         }
         try {
             Map result = issue(fixture.issuanceId as String)
@@ -103,25 +104,27 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
             assert details[0].accountingQuantityDiff == 5.0G
             assert from('AcctgTrans').where('inventoryItemId', fixture.inventoryId).queryList().isEmpty()
         } finally {
-            delegator.removeByAnd('ItemIssuance', [itemIssuanceId: fixture.issuanceId])
-            delegator.removeByAnd('InventoryItemDetail', [inventoryItemId: fixture.inventoryId])
-            delegator.removeByAnd('InventoryItem', [inventoryItemId: fixture.inventoryId])
-            delegator.removeByAnd('Facility', [facilityId: fixture.id])
-            delegator.removeByAnd('ProductKeyword', [productId: fixture.id])
-            delegator.removeByAnd('Product', [productId: fixture.id])
-            delegator.removeByAnd('GlAccountTypeDefault', [organizationPartyId: fixture.id])
-            delegator.removeByAnd('GlAccountOrganization', [organizationPartyId: fixture.id])
-            delegator.removeByAnd('CustomTimePeriod', [organizationPartyId: fixture.id])
-            delegator.removeByAnd('PartyAcctgPreference', [partyId: fixture.id])
-            delegator.removeByAnd('PartyRole', [partyId: fixture.id, roleTypeId: 'INTERNAL_ORGANIZATIO'])
-            delegator.removeByAnd('Party', [partyId: fixture.id])
-            if (method == 'COGS_UNSUPPORTED') {
-                delegator.removeByAnd('Enumeration', [enumId: method])
+            delegator.with {
+                removeByAnd('ItemIssuance', [itemIssuanceId: fixture.issuanceId])
+                removeByAnd('InventoryItemDetail', [inventoryItemId: fixture.inventoryId])
+                removeByAnd('InventoryItem', [inventoryItemId: fixture.inventoryId])
+                removeByAnd('Facility', [facilityId: fixture.id])
+                removeByAnd('ProductKeyword', [productId: fixture.id])
+                removeByAnd('Product', [productId: fixture.id])
+                removeByAnd('GlAccountTypeDefault', [organizationPartyId: fixture.id])
+                removeByAnd('GlAccountOrganization', [organizationPartyId: fixture.id])
+                removeByAnd('CustomTimePeriod', [organizationPartyId: fixture.id])
+                removeByAnd('PartyAcctgPreference', [partyId: fixture.id])
+                removeByAnd('PartyRole', [partyId: fixture.id, roleTypeId: 'INTERNAL_ORGANIZATIO'])
+                removeByAnd('Party', [partyId: fixture.id])
+                if (method == 'COGS_UNSUPPORTED') {
+                    removeByAnd('Enumeration', [enumId: method])
+                }
             }
         }
     }
 
-    private void checkLayers(String method, BigDecimal oldRemaining, BigDecimal newRemaining, BigDecimal amount) {
+    private void verifyLayers(String method, BigDecimal oldRemaining, BigDecimal newRemaining, BigDecimal amount) {
         boolean began = TransactionUtil.begin()
         assert began
         try {
@@ -135,12 +138,14 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
             assert quantity(fixture.inventoryId) + quantity(newer) == 4.0G
             assert deduction(fixture.inventoryId) == oldRemaining - 5.0G
             assert deduction(newer) == newRemaining - 5.0G
-            def entries = from('AcctgTransEntry').where('acctgTransId', result.acctgTransId).queryList()
+            List<GenericValues> entries = from('AcctgTransEntry').where('acctgTransId', result.acctgTransId).queryList()
             assert entries.size() == 3
             assert entries.find { it.debitCreditFlag == 'D' && it.glAccountTypeId == 'COGS_ACCOUNT' && it.origAmount == amount }
-            assert entries.find { it.debitCreditFlag == 'C' && it.glAccountTypeId == 'INVENTORY_ACCOUNT' &&
+            assert entries.find {
+                    it.debitCreditFlag == 'C' && it.glAccountTypeId == 'INVENTORY_ACCOUNT' &&
                     it.inventoryItemId == fixture.inventoryId && it.origAmount == (5.0G - oldRemaining) * 9.00G }
-            assert entries.find { it.debitCreditFlag == 'C' && it.glAccountTypeId == 'INVENTORY_ACCOUNT' &&
+            assert entries.find {
+                    it.debitCreditFlag == 'C' && it.glAccountTypeId == 'INVENTORY_ACCOUNT' &&
                     it.inventoryItemId == newer && it.origAmount == (5.0G - newRemaining) * 13.00G }
         } finally {
             TransactionUtil.rollback(began, 'Discard sales shipment costing fixture', null)
@@ -152,9 +157,9 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
     }
 
     private BigDecimal deduction(String inventoryId) {
-        def details = from('InventoryItemDetail').where('inventoryItemId', inventoryId).queryList()
+        List<GenericValue> details = from('InventoryItemDetail').where('inventoryItemId', inventoryId).queryList()
         assert details.size() == 2
-        def negative = details.findAll { it.accountingQuantityDiff < 0.0G }
+        List<GenericValue> negative = details.findAll { it.accountingQuantityDiff < 0.0G }
         assert negative.size() == 1
         negative[0].accountingQuantityDiff as BigDecimal
     }
@@ -194,10 +199,10 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
         String inventoryId = addInventory(id, 5.0G, 9.00G, '2001-01-01 00:00:00')
         delegator.create('ItemIssuance', [itemIssuanceId: issuanceId, inventoryItemId: inventoryId,
                                           issuedDateTime: UtilDateTime.nowTimestamp(), quantity: qty])
-        [id: id, inventoryId: inventoryId, issuanceId: issuanceId] as Map<String, String>
+        [id: id, inventoryId: inventoryId, issuanceId: issuanceId]
     }
 
-    private void checkSingleItemCost(String method, BigDecimal expectedAmount) {
+    private void verifySingleItemCost(String method, BigDecimal expectedAmount) {
         boolean began = TransactionUtil.begin()
         assert began
         try {
@@ -224,7 +229,8 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
                                                                            accountingQuantityDiff: 10.0G, userLogin: userLogin])
             assert ServiceUtil.isSuccess(initial): initial
             delegator.create('ProductAverageCost', [productAverageCostTypeId: 'SIMPLE_AVG_COST', organizationPartyId: id,
-                                                    productId: id, facilityId: id, fromDate: Timestamp.valueOf('2001-01-01 00:00:00'), averageCost: 13.00G])
+                                                    productId: id, facilityId: id,
+                                                    fromDate: Timestamp.valueOf('2001-01-01 00:00:00'), averageCost: 13.00G])
             delegator.create('ItemIssuance', [itemIssuanceId: issuanceId, inventoryItemId: inventoryId,
                                               issuedDateTime: UtilDateTime.nowTimestamp(), quantity: 2.0G])
 
@@ -232,16 +238,18 @@ class SalesShipmentCostingTests implements JupiterTestHelper {
             assert ServiceUtil.isSuccess(result): result
             assert result.acctgTransId
             assert from('InventoryItem').where('inventoryItemId', inventoryId).queryOne().accountingQuantityTotal == 8.0G
-            def details = from('InventoryItemDetail').where('inventoryItemId', inventoryId).queryList()
+            List<GenericValue> details = from('InventoryItemDetail').where('inventoryItemId', inventoryId).queryList()
             assert details.size() == 2
             assert details.findAll { it.accountingQuantityDiff == -2.0G }.size() == 1
-            def entries = from('AcctgTransEntry').where('acctgTransId', result.acctgTransId).queryList()
+            List<GenericValue> entries = from('AcctgTransEntry').where('acctgTransId', result.acctgTransId).queryList()
             assert entries.size() == 2
-            assert entries.find { it.debitCreditFlag == 'C' && it.glAccountTypeId == 'INVENTORY_ACCOUNT' &&
+            assert entries.find {
+                    it.debitCreditFlag == 'C' && it.glAccountTypeId == 'INVENTORY_ACCOUNT' &&
                     it.inventoryItemId == inventoryId && it.origAmount == expectedAmount }
             assert entries.find { it.debitCreditFlag == 'D' && it.glAccountTypeId == 'COGS_ACCOUNT' && it.origAmount == expectedAmount }
         } finally {
             TransactionUtil.rollback(began, 'Discard sales shipment costing fixture', null)
         }
     }
+
 }
