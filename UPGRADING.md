@@ -60,7 +60,8 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
   ([OFBIZ-13816](https://issues.apache.org/jira/browse/OFBIZ-13816)).
 * Email address verification works end to end ([OFBIZ-13858](https://issues.apache.org/jira/browse/OFBIZ-13858)).
   `createEmailAddressVerification` takes `partyId` and `contactMechId` and returns the `token`; only its SHA-256 is
-  stored, and `EmailAddressVerification` gains `partyId` and `contactMechId`. `sendVerifyEmailAddressNotification`
+  stored, and `EmailAddressVerification` is keyed by `partyId` and `contactMechId` instead of `emailAddress` (see Data
+  below). `sendVerifyEmailAddressNotification`
   and the ECA that called it are replaced by `sendEmailAddressVerification` (`partyId`, `contactMechId`,
   `productStoreId`), which sends the store's `PRDS_EMAIL_VERIFY` email with a link to
   `/control/verifyEmailAddress?token=` in the webapp of the store's web site. `verifyEmailAddress` takes `token`,
@@ -73,7 +74,7 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
   change were never proven (they could be set freely), so projects that rely on the flag should clear them.
   `createEmailAddressVerification` and `sendEmailAddressVerification` need a logged-in owner of the address or the
   party contact mech permission (`partyContactMechPermissionCheck`), and the latter takes an optional `webSiteId`
-  of the product store. It sends nothing when a verification for the same address was issued less than
+  of the product store. It sends nothing when a verification for the same party and address was issued less than
   `email_verification.resend.minutes` ago (security.properties, default 5, 0 to disable), and it gives the body screen
   `storeName` and `partyName` besides `token`. The labels `PartyEmailAddressVerificationExpired` and
   `PartyRequiredFieldMissingVerifyHash` are removed.
@@ -130,12 +131,37 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
 
   The `ControlServlet` of that webapp must be mapped to `/*`
   ([OFBIZ-13819](https://issues.apache.org/jira/browse/OFBIZ-13819)).
+* The parts of content and commonext that only the old help screens of the framework used are removed with them: the
+  `lookupMenu` menu of `ContentMenus.xml`, `DisplayContentNav.ftl`, `ResolveRenderedDataResource.groovy`, the
+  `helpTopic` and `pageAvail` fields of the commonext `CommonScreens.xml` and the `HELP_OFBizDocumentationSystem` data
+  files. Help content stored in the database is not changed
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)).
+* The `content` and `sub-content` screen elements now belong to the content component
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)), with the `widget-content.xsd` schema. Your
+  screens keep rendering, but add `xmlns:content="http://ofbiz.apache.org/Widget-Content"` and its schema location to
+  the `screens` element and write `<content:content>` and `<content:sub-content>`, or a validation error is logged.
+  The unused `width`, `height` and `border` attributes are gone. The `...Ext` methods of `ContentWorker` and
+  `DataResourceWorker` are removed: use the static methods `renderContentAsText`, `renderSubContentAsText`,
+  `getCurrentContent` and `getMimeTypeId` of `ContentWorker`, `renderDataResourceAsText` of `DataResourceWorker` and
+  `getWebSitePublishPoint` of `ContentManagementWorker`.
+* The `forgotPassword` request moves from the framework's `common-controller.xml` to the commonext controller
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). The webapps that include
+  `component://commonext/webapp/WEB-INF/controller.xml` keep the forgotten password page. To keep it, a custom webapp
+  that includes only `common-controller.xml` has to include the commonext controller too, or define its own request.
 
 ### Data
 
 * Run `migratePersonMaritalStatusType` to move `Person.maritalStatusEnumId`, now `oldMaritalStatusEnumId`, to the
   new `MaritalStatusType` ([OFBIZ-13329](https://issues.apache.org/jira/browse/OFBIZ-13329)). The `MARITAL_STATUS`
   enumerations are removed.
+* `EmailAddressVerification` is keyed by `partyId` and `contactMechId` instead of `emailAddress`, so that parties
+  sharing an address each get their own verification
+  ([OFBIZ-13948](https://issues.apache.org/jira/browse/OFBIZ-13948)). The entity engine does not change the primary key
+  of an existing table: once the server has started with the new data model, run `migrateEmailAddressVerification`
+  (needs `ENTITY_MAINT`) to rebuild the table. It keeps the pending verifications issued for a party contact mech that
+  have not expired and drops the others, which 24.09 issued without a party and could not be used anyway; users whose
+  pending verification is dropped have to request a new one. Until it runs, a verification for an address that another party already has a
+  pending verification for fails with a primary key error.
 * `FinAccount.finAccountCode` is no longer encrypted. Run `decryptFinAccountCodes` to turn the existing values back
   into plain text ([#2055](https://github.com/apache/ofbiz-framework/pull/2055)).
 * The `BLOG_TPL_TOPLEFT` and `BLOG_TPL_TOPCENTER` data resources render

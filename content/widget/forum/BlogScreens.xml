@@ -19,7 +19,9 @@ under the License.
 -->
 
 <screens xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
- xmlns="http://ofbiz.apache.org/Widget-Screen" xsi:schemaLocation="http://ofbiz.apache.org/Widget-Screen http://ofbiz.apache.org/dtds/widget-screen.xsd">
+ xmlns="http://ofbiz.apache.org/Widget-Screen" xsi:schemaLocation="http://ofbiz.apache.org/Widget-Screen http://ofbiz.apache.org/dtds/widget-screen.xsd
+        http://ofbiz.apache.org/Widget-Content http://ofbiz.apache.org/dtds/widget-content.xsd"
+        xmlns:content="http://ofbiz.apache.org/Widget-Content">
 
     <screen name="commonBlogDecorator">
         <section>
@@ -201,7 +203,7 @@ under the License.
                     <widgets>
                         <decorator-screen name="blogArtDecorator">
                             <decorator-section name="body">
-                                <sub-content content-id="${contentId}" map-key="IMAGE"/>
+                                <content:sub-content content-id="${contentId}" map-key="IMAGE"/>
                                 <include-form name="EditArticle" location="component://content/widget/forum/BlogForms.xml"/>
                             </decorator-section>
                         </decorator-screen>
@@ -229,20 +231,20 @@ under the License.
                         <container style="lefthalf">
                             <label style="h3" text="${uiLabelMap.ContentImage}"/>
                             <container>
-                                <sub-content content-id="${contentId}" map-key="IMAGE"/>
+                                <content:sub-content content-id="${contentId}" map-key="IMAGE"/>
                             </container>
                         </container>
                         <container style="righthalf">
                             <label style="h3" text="${uiLabelMap.ContentBlogSummary}"/>
                             <container>
-                                <sub-content content-id="${contentId}" map-key="SUMMARY"/>
+                                <content:sub-content content-id="${contentId}" map-key="SUMMARY"/>
                             </container>
                         </container>
                         <container style="clear"/>
                         <horizontal-separator/>
                         <label style="h3" text="${uiLabelMap.ContentBlogArticle}"/>
                         <container>
-                            <sub-content content-id="${contentId}" map-key="ARTICLE"/>
+                            <content:sub-content content-id="${contentId}" map-key="ARTICLE"/>
                         </container>
                         <horizontal-separator/>
                     </decorator-section>

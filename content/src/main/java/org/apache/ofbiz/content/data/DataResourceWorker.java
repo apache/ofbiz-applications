@@ -111,7 +111,7 @@ import freemarker.template.TemplateException;
 /**
  * DataResourceWorker Class
  */
-public class DataResourceWorker implements org.apache.ofbiz.widget.content.DataResourceWorkerInterface {
+public class DataResourceWorker {
 
     private static final String MODULE = DataResourceWorker.class.getName();
     private static final String ERR_RESOURCE = "ContentErrorUiLabels";
@@ -649,6 +649,16 @@ public class DataResourceWorker implements org.apache.ofbiz.widget.content.DataR
         }
     }
 
+    /**
+     * The allow-list of subdirectories (relative to ofbiz.home) for OFBIZ_FILE data resources served or
+     * created through the content component, a subset of the framework
+     * {@code content.data.ofbiz.file.allowed.paths} list.
+     */
+    static String getOfbizFileAllowedPaths() {
+        return UtilProperties.getPropertyValue("content",
+                "data.resource.ofbiz.file.allowed.paths", "applications/,themes/,plugins/");
+    }
+
     public static File getContentFile(String dataResourceTypeId, String objectInfo, String contextRoot)
             throws GeneralException, FileNotFoundException {
         File file = null;
@@ -669,7 +679,7 @@ public class DataResourceWorker implements org.apache.ofbiz.widget.content.DataR
             if (objectInfo.indexOf('/') != 0 && prefix.lastIndexOf('/') != (prefix.length() - 1)) {
                 sep = "/";
             }
-            file = SecurityUtil.checkOfbizFileAllowList(FileUtil.getFile(prefix + sep + objectInfo));
+            file = SecurityUtil.checkOfbizFileAllowList(FileUtil.getFile(prefix + sep + objectInfo), getOfbizFileAllowedPaths());
             if (!file.exists()) {
                 throw new FileNotFoundException("No file found: " + (prefix + sep + objectInfo));
             }
@@ -1261,7 +1271,7 @@ public class DataResourceWorker implements org.apache.ofbiz.widget.content.DataR
             if (objectInfo.indexOf('/') != 0 && prefix.lastIndexOf('/') != (prefix.length() - 1)) {
                 sep = "/";
             }
-            File file = SecurityUtil.checkOfbizFileAllowList(FileUtil.getFile(prefix + sep + objectInfo));
+            File file = SecurityUtil.checkOfbizFileAllowList(FileUtil.getFile(prefix + sep + objectInfo), getOfbizFileAllowedPaths());
             if (!file.exists()) {
                 throw new FileNotFoundException("No file found: " + file.getAbsolutePath());
             }
@@ -1452,11 +1462,5 @@ public class DataResourceWorker implements org.apache.ofbiz.widget.content.DataR
         InputStream stream = (InputStream) resourceData.get("stream");
         ByteBuffer byteBuffer = ByteBuffer.wrap(IOUtils.toByteArray(stream));
         return byteBuffer;
-    }
-
-    @Override
-    public String renderDataResourceAsTextExt(Delegator delegator, String dataResourceId, Map<String, Object> templateContext,
-            Locale locale, String targetMimeTypeId, boolean cache) throws GeneralException, IOException {
-        return renderDataResourceAsText(null, delegator, dataResourceId, templateContext, locale, targetMimeTypeId, cache);
     }
 }

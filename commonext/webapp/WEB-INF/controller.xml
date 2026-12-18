@@ -41,6 +41,15 @@ under the License.
         <event type="service" invoke="createSystemInfoNote"/>
         <response name="success" type="view-last"/>
     </request-map>
+
+    <!-- The login page links to this request when the webapp has it: the password hint, or an email with a link to change the password -->
+    <request-map uri="forgotPassword">
+        <security https="true" auth="false"/>
+        <event type="java" path="org.apache.ofbiz.securityext.login.LoginEvents" invoke="forgotPassword"/>
+        <response name="success" type="view" value="forgotPassword"/>
+        <response name="error" type="view" value="forgotPassword"/>
+        <response name="auth" type="request-redirect" value="main"/>
+    </request-map>
     
 <request-map uri="stream">
     <security https="true" auth="true"/>

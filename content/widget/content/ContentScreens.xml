@@ -19,7 +19,9 @@ under the License.
 -->
 
 <screens xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xmlns="http://ofbiz.apache.org/Widget-Screen" xsi:schemaLocation="http://ofbiz.apache.org/Widget-Screen http://ofbiz.apache.org/dtds/widget-screen.xsd">
+        xmlns="http://ofbiz.apache.org/Widget-Screen" xsi:schemaLocation="http://ofbiz.apache.org/Widget-Screen http://ofbiz.apache.org/dtds/widget-screen.xsd
+        http://ofbiz.apache.org/Widget-Content http://ofbiz.apache.org/dtds/widget-content.xsd"
+        xmlns:content="http://ofbiz.apache.org/Widget-Content">
 
     <screen name="FindContent">
         <section>
@@ -185,14 +187,14 @@ under the License.
                 <script location="component://common/src/main/groovy/org/apache/ofbiz/common/InitTheme.groovy"/>
             </actions>
             <widgets>
-                <content content-id="${contentId}"/>
+                <content:content content-id="${contentId}"/>
             </widgets>
         </section>
     </screen>
     <screen name="ShowContentPortlet">
         <section>
             <widgets>
-                <content content-id="${contentId}"/>
+                <content:content content-id="${contentId}"/>
             </widgets>
         </section>
     </screen>

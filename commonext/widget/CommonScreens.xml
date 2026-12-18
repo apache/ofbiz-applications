@@ -34,11 +34,6 @@ under the License.
                 <script location="component://commonext/src/main/groovy/org/apache/ofbiz/commonext/ofbizsetup/ChangeOrgPartyId.groovy"/><!-- to see ofbizsetup needs to be displayed -->
                 <!-- system info notes -->
                 <script location="component://commonext/src/main/groovy/org/apache/ofbiz/commonext/ofbizsetup/SystemInfoNote.groovy"/>
-                <!-- Help link actions -->
-                <set field="helpTopic" value="${groovy: webappName.toUpperCase() + '_' + requestAttributes._CURRENT_VIEW_}"/>
-                <entity-and entity-name="ContentAssoc" list="pageAvail">
-                    <field-map field-name="mapKey" from-field="helpTopic"/>
-                </entity-and>
                 <entity-and entity-name="WebAnalyticsConfig" list="layoutSettings.WEB_ANALYTICS">
                     <field-map field-name="webAnalyticsTypeId" value="BACKEND_ANALYTICS"/>
                 </entity-and>
