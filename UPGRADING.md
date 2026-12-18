@@ -144,6 +144,10 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
   `DataResourceWorker` are removed: use the static methods `renderContentAsText`, `renderSubContentAsText`,
   `getCurrentContent` and `getMimeTypeId` of `ContentWorker`, `renderDataResourceAsText` of `DataResourceWorker` and
   `getWebSitePublishPoint` of `ContentManagementWorker`.
+* The `forgotPassword` request moves from the framework's `common-controller.xml` to the commonext controller
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). The webapps that include
+  `component://commonext/webapp/WEB-INF/controller.xml` keep the forgotten password page. To keep it, a custom webapp
+  that includes only `common-controller.xml` has to include the commonext controller too, or define its own request.
 
 ### Data
 
