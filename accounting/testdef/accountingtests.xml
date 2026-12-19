@@ -69,4 +69,7 @@
     <test-case case-name="accounting-sales-shipment-costing-tests">
         <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.SalesShipmentCostingTests"/>
     </test-case>
+    <test-case case-name="physical-inventory-variance-accounting-test">
+        <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.PhysicalInventoryVarianceTests"/>
+    </test-case>
 </test-suite>

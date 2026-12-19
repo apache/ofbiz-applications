@@ -331,14 +331,6 @@ under the License.
     <!-- Miscellaneous services for product and inventory -->
 
     <simple-method method-name="getGlAccountFromAccountType" short-description="Look up a GlAccountId from GlAccountTypeId">
-        <!-- if this is an inventory variance then the glAccountTypeId contains the varianceReasonId; the value is used to lookup the account id in the VarianceReasonGlAccount entity -->
-        <if-compare field="parameters.acctgTransTypeId" operator="equals" value="ITEM_VARIANCE">
-            <call-simple-method method-name="getVarianceReasonGlAccountInline"/>
-            <if-not-empty field="varianceReasonGlAccount.glAccountId">
-                <field-to-result field="varianceReasonGlAccount.glAccountId" result-name="glAccountId"/>
-                <return/>
-            </if-not-empty>
-        </if-compare>
         <!-- fixed asset depreciation -->
         <if-compare field="parameters.acctgTransTypeId" operator="equals" value="DEPRECIATION">
             <if-not-empty field="parameters.fixedAssetId">
@@ -1365,6 +1357,7 @@ under the License.
                 <set field="creditEntry.glAccountTypeId" value="INVENTORY_ACCOUNT"/>
                 <set field="creditEntry.organizationPartyId" from-field="inventoryItem.ownerPartyId"/>
                 <set field="creditEntry.productId" from-field="inventoryItem.productId"/>
+                <set field="creditEntry.inventoryItemId" from-field="parameters.inventoryItemId"/>
                 <set field="creditEntry.origAmount" from-field="origAmount"/>
                 <set field="creditEntry.origCurrencyUomId" from-field="inventoryItem.currencyUomId"/>
                 <!-- Debit -->
@@ -1373,6 +1366,7 @@ under the License.
                 <set field="debitEntry.glAccountTypeId" value="INV_ADJ_VAL"/>
                 <set field="debitEntry.organizationPartyId" from-field="inventoryItem.ownerPartyId"/>
                 <set field="debitEntry.productId" from-field="inventoryItem.productId"/>
+                <set field="debitEntry.inventoryItemId" from-field="parameters.inventoryItemId"/>
                 <set field="debitEntry.origAmount" from-field="origAmount"/>
                 <set field="debitEntry.origCurrencyUomId" from-field="inventoryItem.currencyUomId"/>
     
@@ -1406,11 +1400,15 @@ under the License.
                     <calcop operator="get" field="inventoryItem.unitCost"/>
                 </calcop>
             </calculate>
+            <clear-field field="varianceReasonGlAccount"/>
+            <call-simple-method method-name="getVarianceReasonGlAccountInline"/>
             <!-- Credit Entries -->
             <make-value entity-name="AcctgTransEntry" value-field="creditEntry"/>
             <set field="creditEntry.debitCreditFlag" value="C"/>
-            <set field="creditEntry.glAccountTypeId" from-field="inventoryItemDetail.reasonEnumId"/>
+            <set field="creditEntry.glAccountTypeId" value="INV_ADJ_VAL"/>
+            <set field="creditEntry.glAccountId" from-field="varianceReasonGlAccount.glAccountId"/>
             <set field="creditEntry.productId" from-field="inventoryItem.productId"/>
+            <set field="creditEntry.inventoryItemId" from-field="inventoryItem.inventoryItemId"/>
             <set field="creditEntry.origAmount" from-field="origAmount"/>
             <set field="creditEntry.origCurrencyUomId" from-field="inventoryItem.currencyUomId"/>
             <set field="creditEntry.organizationPartyId" from-field="inventoryItem.ownerPartyId"/>
@@ -1419,6 +1417,7 @@ under the License.
             <set field="debitEntry.debitCreditFlag" value="D"/>
             <set field="debitEntry.glAccountTypeId" value="INVENTORY_ACCOUNT"/>
             <set field="debitEntry.productId" from-field="inventoryItem.productId"/>
+            <set field="debitEntry.inventoryItemId" from-field="inventoryItem.inventoryItemId"/>
             <set field="debitEntry.origAmount" from-field="origAmount"/>
             <set field="debitEntry.origCurrencyUomId" from-field="inventoryItem.currencyUomId"/>
             <set field="debitEntry.organizationPartyId" from-field="inventoryItem.ownerPartyId"/>
@@ -1427,6 +1426,7 @@ under the License.
         </iterate>
         <set field="createAcctgTransAndEntriesInMap.glFiscalTypeId" value="ACTUAL"/>
         <set field="createAcctgTransAndEntriesInMap.acctgTransEntries" from-field="acctgTransEntries"/>
+        <set field="createAcctgTransAndEntriesInMap.inventoryItemId" from-field="inventoryItem.inventoryItemId"/>
         <set field="createAcctgTransAndEntriesInMap.physicalInventoryId" from-field="parameters.physicalInventoryId"/>
         <set field="createAcctgTransAndEntriesInMap.acctgTransTypeId" value="ITEM_VARIANCE"/>
         <call-service service-name="createAcctgTransAndEntries" in-map-name="createAcctgTransAndEntriesInMap">
@@ -2691,8 +2691,8 @@ under the License.
     <!-- Entity Specific Inline Methods -->
     <simple-method method-name="getVarianceReasonGlAccountInline" short-description="Gets VarianceReasonGlAccount on the basis of primary key">
         <entity-one entity-name="VarianceReasonGlAccount" value-field="varianceReasonGlAccount">
-            <field-map field-name="organizationPartyId" from-field="parameters.organizationPartyId"/>
-            <field-map field-name="varianceReasonId" from-field="parameters.glAccountTypeId"/>
+            <field-map field-name="organizationPartyId" from-field="inventoryItem.ownerPartyId"/>
+            <field-map field-name="varianceReasonId" from-field="inventoryItemDetail.reasonEnumId"/>
         </entity-one>
     </simple-method>
 
