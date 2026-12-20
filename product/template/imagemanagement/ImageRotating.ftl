@@ -31,7 +31,8 @@ under the License.
 <script type="text/javascript">
 jQuery(document).ready(function(){
     var angleHold = 0;
-    if((jQuery.browser.mozilla) || (jQuery.browser.msie)) {
+    // same test as the former jQuery.browser plugin: Firefox and IE use the wrapped rotate object
+    if (/firefox|msie|trident/i.test(navigator.userAgent)) {
         var rot = jQuery('td.cropbox img').rotate(angleHold);
         jQuery('#rotate-left').click(function(){
             angleHold = angleHold - 45;
