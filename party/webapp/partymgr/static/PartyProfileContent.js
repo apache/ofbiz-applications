@@ -70,60 +70,45 @@ function uploadCompleted() {
 }
 
 function checkIframeStatus() {
-    var iframePartyContentList = null;
-    // if the new partyContentList isn't created wait a few ms and call the
-    // method again
-    jQuery.fjTimer({
-        interval: 500,
-        repeat: true,
-        tick: function(counter, timerId) {
-            iframePartyContentList = jQuery("#target_upload").contents().find("#partyContentList");
-            if (iframePartyContentList != null && iframePartyContentList.length > 0) {
-                timerId.stop();
-                uploadCompleted();
-            }
+    // if the new partyContentList isn't created wait a few ms and check again
+    var timerId = window.setInterval(function() {
+        var iframePartyContentList = jQuery("#target_upload").contents().find("#partyContentList");
+        if (iframePartyContentList != null && iframePartyContentList.length > 0) {
+            window.clearInterval(timerId);
+            uploadCompleted();
         }
-    });
-    return;
+    }, 500);
 }
 
 function getUploadProgressStatus(event){
-    importLibrary(["/common/js/jquery/plugins/fjTimer/jquerytimer-min.js"], function(){
-        jQuery('#uploadPartyContent').append("<span id='progressBarSavingMsg' class='label'>" + uiLabelJsonObjects.CommonUpload + "...</span>");
-        var i=0;
-        jQuery.fjTimer({
-            interval: 1000,
-            repeat: true,
-            tick: function(counter, timerId) {
-                var timerId = timerId;
-                jQuery.ajax({
-                    url: '/common-js/control/getFileUploadProgressStatus',
-                    dataType: 'json',
-                    success: function(data) {
-                        if (data._ERROR_MESSAGE_LIST_ != undefined) {
-                            jQuery('#content-messages').html(data._ERROR_MESSAGE_LIST_);
-                            timerId.stop();
-                         } else if (data._ERROR_MESSAGE_ != undefined) {
-                             jQuery('#content-messages').html(data._ERROR_MESSAGE_);
-                            timerId.stop();
-                         } else {
-                            var readPercent = data.readPercent;
-                            jQuery("#progress_bar").progressbar("option", "value", readPercent);
-                            jQuery('#progressBarSavingMsg').html(uiLabelJsonObjects.CommonUpload + "... (" + readPercent + "%)");
-                            if(readPercent > 99){
-                                jQuery('#progressBarSavingMsg').html(uiLabelJsonObjects.CommonSave + "...");
-                                // stop the fjTimer
-                                timerId.stop();
-                                // call the upload complete method to do final stuff
-                                checkIframeStatus();
-                            }
-                         }
-                    },
-                    error: function() {
-                         timerId.stop();
+    jQuery('#uploadPartyContent').append("<span id='progressBarSavingMsg' class='label'>" + uiLabelJsonObjects.CommonUpload + "...</span>");
+    var timerId = window.setInterval(function() {
+        jQuery.ajax({
+            url: '/common-js/control/getFileUploadProgressStatus',
+            dataType: 'json',
+            success: function(data) {
+                if (data._ERROR_MESSAGE_LIST_ != undefined) {
+                    jQuery('#content-messages').html(data._ERROR_MESSAGE_LIST_);
+                    window.clearInterval(timerId);
+                } else if (data._ERROR_MESSAGE_ != undefined) {
+                    jQuery('#content-messages').html(data._ERROR_MESSAGE_);
+                    window.clearInterval(timerId);
+                } else {
+                    var readPercent = data.readPercent;
+                    jQuery("#progress_bar").progressbar("option", "value", readPercent);
+                    jQuery('#progressBarSavingMsg').html(uiLabelJsonObjects.CommonUpload + "... (" + readPercent + "%)");
+                    if(readPercent > 99){
+                        jQuery('#progressBarSavingMsg').html(uiLabelJsonObjects.CommonSave + "...");
+                        // stop polling
+                        window.clearInterval(timerId);
+                        // call the upload complete method to do final stuff
+                        checkIframeStatus();
                     }
-                });
+                }
+            },
+            error: function() {
+                window.clearInterval(timerId);
             }
         });
-    });
+    }, 1000);
 }
