@@ -179,12 +179,10 @@
     }
 
     function loadTrees() {
-        importLibrary(["/common/js/node_modules/jstree/dist/jstree.min.js",
-            "/common/js/node_modules/jstree/dist/themes/default/style.min.css"], function() {
-            createSubsitesTree();
-            createMenusTree();
-            createErrorTree();
-        });
+        // jstree is loaded by the screen
+        createSubsitesTree();
+        createMenusTree();
+        createErrorTree();
     }
 
     function createMenusTree() {
@@ -358,34 +356,31 @@
 <#-------------------------------------------------------------------------------------createEditor function-->
 function createEditor() {
     if($('#cmseditor').length) {
-        var libraryFiles = ["/common/js/node_modules/trumbowyg/dist/trumbowyg.min.js",
-            "/common/js/node_modules/trumbowyg/dist/plugins/indent/trumbowyg.indent.min.js"];
-        importLibrary(libraryFiles, function() {
-            var element = jQuery(self);
-            var language = element.data('language');
-            var buttons = [['viewHTML'],
-                ['undo', 'redo'],
-                ['formatting'],
-                ['strong', 'em', 'del'],
-                ['superscript', 'subscript'],
-                ['link'],
-                ['insertImage'],
-                ['justifyLeft', 'justifyCenter', 'justifyRight', 'justifyFull'],
-                ['unorderedList', 'orderedList'],
-                ['horizontalRule'],
-                ['removeformat'],
-                ['indent', 'outdent'],
-                ['fullscreen']
-            ]
-            var opts = {
-                lang     : language,
-                btns    : buttons,
-                semantic: false,
-                tagsToRemove: ['script', 'link'],
-                svgPath : '/common/js/node_modules/trumbowyg/dist/ui/icons.svg'
-            }
-            jQuery('#cmseditor').trumbowyg(opts);
-        });
+        // trumbowyg is loaded with the scripts of the theme
+        var element = jQuery(self);
+        var language = element.data('language');
+        var buttons = [['viewHTML'],
+            ['undo', 'redo'],
+            ['formatting'],
+            ['strong', 'em', 'del'],
+            ['superscript', 'subscript'],
+            ['link'],
+            ['insertImage'],
+            ['justifyLeft', 'justifyCenter', 'justifyRight', 'justifyFull'],
+            ['unorderedList', 'orderedList'],
+            ['horizontalRule'],
+            ['removeformat'],
+            ['indent', 'outdent'],
+            ['fullscreen']
+        ]
+        var opts = {
+            lang     : language,
+            btns    : buttons,
+            semantic: false,
+            tagsToRemove: ['script', 'link'],
+            svgPath : '/common/js/node_modules/trumbowyg/dist/ui/icons.svg'
+        }
+        jQuery('#cmseditor').trumbowyg(opts);
     }
 }
 <#-------------------------------------------------------------------------------------callMetaInfo function-->

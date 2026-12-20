@@ -36,6 +36,8 @@ under the License.
                 <!--<set field="layoutSettings.headerImageUrl" value="/images/ofbiz_logo.png" global="true"/>-->
                 <set field="activeApp" value="humanres" global="true"/>
                 <set field="layoutSettings.javaScripts[]" value="/partymgr/static/partymgr.js" global="true"/>
+                <!-- the organization tree of the main screen (OrgTree) -->
+                <set field="layoutSettings.javaScripts[]" value="/common/js/node_modules/jstree/dist/jstree.min.js" global="true"/>
                 <set field="layoutSettings.styleSheets[]" value="/partymgr/static/partymgr.css" global="true"/>
                 <set field="layoutSettings.styleSheets[]" value="/images/humanres/humanres.css" global="true"/>
                 <set field="applicationMenuName" value="HumanResAppBar" global="true"/>
