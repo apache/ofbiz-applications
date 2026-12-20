@@ -92,6 +92,12 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
 
 ### Custom code
 
+* The trees (`jstree`) are loaded by the decorators of the catalog, human resources and content applications, and the
+  category, product store group, content navigation and web site CMS templates call it directly instead of loading it
+  with `importLibrary`. A custom screen that includes one of these templates has to load
+  `/common/js/node_modules/jstree/dist/jstree.min.js` in a decorator or a page screen (`layoutSettings.javaScripts`).
+* `PartyProfileContent.js` no longer uses the `fjTimer` plugin, which did not exist (the upload progress did not
+  refresh), and `ImageRotating.ftl` no longer uses `jQuery.browser`.
 * `EntityPermissionChecker` moves from `org.apache.ofbiz.entityext.permission` to
   `org.apache.ofbiz.content.permission` ([#1235](https://github.com/apache/ofbiz-framework/pull/1235)).
 * `ShoppingCart`:
