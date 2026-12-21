@@ -662,8 +662,8 @@ Map isInvoiceInForeignCurrency() {
  * @return Success response with the noteId created
  */
 Map addInvoiceNote() {
-    Map serviceResult = run service: 'createNote', with: [*: parameters,
-                                                          note: parameters.noteInfo]
+    Map serviceResult = run service: 'createNoteByParty', with: [*: parameters,
+                                                                 note: parameters.noteInfo]
     run service: 'createInvoiceNote', with: [*: parameters,
                                              noteId: serviceResult.noteId]
     return success(label('AccountingUiLabels', 'AccountingInvoiceNoteAdded'),

@@ -1321,6 +1321,19 @@ under the License.
         <implements service="permissionInterface"/>
     </service>
 
+    <service name="createCatalogKeywordThesaurus" engine="groovy"
+            location="component://product/src/main/groovy/org/apache/ofbiz/product/product/catalog/CatalogServices.groovy" invoke="createCatalogKeywordThesaurus" auth="true">
+        <description>Create a Keyword Thesaurus entry for the catalog keyword search</description>
+        <permission-service service-name="catalogPermissionCheck" main-action="CREATE"/>
+        <implements service="createKeywordThesaurus"/>
+    </service>
+    <service name="deleteCatalogKeywordThesaurus" engine="groovy"
+            location="component://product/src/main/groovy/org/apache/ofbiz/product/product/catalog/CatalogServices.groovy" invoke="deleteCatalogKeywordThesaurus" auth="true">
+        <description>Delete a Keyword Thesaurus entry of the catalog keyword search</description>
+        <permission-service service-name="catalogPermissionCheck" main-action="DELETE"/>
+        <implements service="deleteKeywordThesaurus"/>
+    </service>
+
     <service name="productImportFromSpreadsheet" engine="java"
             location="org.apache.ofbiz.product.spreadsheetimport.ImportProductServices" invoke="productImportFromSpreadsheet" auth="true">
         <description>Create product and inventory item</description>

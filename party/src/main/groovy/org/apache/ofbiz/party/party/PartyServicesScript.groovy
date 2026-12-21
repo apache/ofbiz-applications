@@ -305,6 +305,36 @@ Map getPartyEmail () {
 }
 
 /**
+ * Create a note written by a party, the party of the user when partyId is not given
+ */
+Map createNoteByParty() {
+    String partyId = parameters.partyId ?: parameters.userLogin?.partyId
+    Map serviceResult = run service: 'createNote', with: [*: parameters]
+    if (partyId) {
+        GenericValue note = from('NoteData').where(noteId: serviceResult.noteId).queryOne()
+        note.noteParty = partyId
+        note.store()
+    }
+    return success([noteId: serviceResult.noteId, partyId: partyId])
+}
+
+/**
+ * Send Mail from Email Template Setting to a party, at its main email address when sendTo is not given
+ */
+Map sendMailFromTemplateSettingToParty() {
+    Map emailParams = [*: parameters, partyId: parameters.partyId ?: parameters.partyIdTo]
+    if (!parameters.sendTo) {
+        Map serviceResult = run service: 'getPartyEmail', with: [partyId: parameters.partyIdTo]
+        if (!serviceResult.emailAddress) {
+            logInfo("PartyId: ${parameters.partyIdTo} has no valid email address, not sending email")
+            return success()
+        }
+        emailParams.sendTo = serviceResult.emailAddress
+    }
+    return run(service: 'sendMailFromTemplateSetting', with: emailParams)
+}
+
+/**
  * Get the telephone number of the party
  */
 Map getPartyTelephone () {

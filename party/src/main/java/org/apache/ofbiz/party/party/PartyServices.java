@@ -690,7 +690,7 @@ public class PartyServices {
         if (noteId == null) {
             Map<String, Object> noteRes = null;
             try {
-                noteRes = dispatcher.runSync("createNote", UtilMisc.toMap("partyId", userLogin.getString("partyId"),
+                noteRes = dispatcher.runSync("createNoteByParty", UtilMisc.toMap("partyId", userLogin.getString("partyId"),
                          "note", noteString, "userLogin", userLogin, "locale", locale, "noteName", noteName));
                 if (ServiceUtil.isError(noteRes)) {
                     return ServiceUtil.returnError(ServiceUtil.getErrorMessage(noteRes));

@@ -240,6 +240,13 @@ under the License.
         <attribute name="siteVisitors" type="String" mode="IN" optional="true"/>
     </service>
 
+    <service name="createNoteByParty" engine="groovy"
+            location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyServicesScript.groovy" invoke="createNoteByParty">
+        <description>Create a note written by a party, the party of the user when partyId is not given</description>
+        <implements service="createNote"/>
+        <attribute name="partyId" type="String" mode="INOUT" optional="true"/>
+    </service>
+
     <service name="createPartyNote" engine="java"
             location="org.apache.ofbiz.party.party.PartyServices" invoke="createPartyNote" auth="true">
         <description>Create a note item and associate with a party. If a noteId is passed, creates an assoication to that note instead.</description>
@@ -1114,6 +1121,14 @@ under the License.
          </attribute>
         <attribute name="emailAddress" type="String" mode="OUT" optional="true"/>
         <attribute name="contactMechId" type="String" mode="OUT" optional="true"/>
+    </service>
+
+    <service name="sendMailFromTemplateSettingToParty" engine="groovy"
+        location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyServicesScript.groovy" invoke="sendMailFromTemplateSettingToParty">
+        <description>Send Email From Email Template Setting to a party, at its main email address when sendTo is not given</description>
+        <implements service="sendMailFromTemplateSetting"/>
+        <attribute name="partyIdTo" type="String" mode="IN" optional="false"/>
+        <override name="sendTo" optional="true"/>
     </service>
 
     <service name="getPartyTelephone" engine="groovy"

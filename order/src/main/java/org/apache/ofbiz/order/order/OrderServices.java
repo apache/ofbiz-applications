@@ -3156,7 +3156,7 @@ public class OrderServices {
 
         try {
             // Store the note.
-            Map<String, Object> noteRes = dispatcher.runSync("createNote", noteCtx);
+            Map<String, Object> noteRes = dispatcher.runSync("createNoteByParty", noteCtx);
             if (ServiceUtil.isError(noteRes)) {
                 return ServiceUtil.returnError(ServiceUtil.getErrorMessage(noteRes));
             }

@@ -408,7 +408,7 @@ under the License.
         <set field-name="bodyParameters.custRequestName" env-name="custRequestName"/>
         <set field-name="partyIdTo" env-name="fromPartyId"/>
         <set field-name="emailTemplateSettingId" value="CUST_REQ_ACCEPTED"/>
-        <action service="sendMailFromTemplateSetting" mode="sync" />
+        <action service="sendMailFromTemplateSettingToParty" mode="sync"/>
     </eca>
     <!-- notification of a customer request completed -->
     <eca service="setCustRequestStatus" event="commit">
@@ -418,7 +418,7 @@ under the License.
         <set field-name="bodyParameters.custRequestId" env-name="custRequestId"/>
         <set field-name="partyIdTo" env-name="fromPartyId"/>
         <set field-name="emailTemplateSettingId" value="CUST_REQ_COMPLETED"/>
-        <action service="sendMailFromTemplateSetting" mode="sync"/>
+        <action service="sendMailFromTemplateSettingToParty" mode="sync"/>
     </eca>
     <!-- notification a item note was added to the customer request by other people than the originator -->
     <eca service="createCustRequestItemNote" event="commit">
@@ -428,7 +428,7 @@ under the License.
         <set field-name="bodyParameters.noteId" env-name="noteId"/>
         <set field-name="partyIdTo" env-name="fromPartyId"/>
         <set field-name="emailTemplateSettingId" value="CUST_REQ_NOTE_ADDED"/>
-        <action service="sendMailFromTemplateSetting" mode="sync"/>
+        <action service="sendMailFromTemplateSettingToParty" mode="sync"/>
     </eca>
     <eca service="createSalesOpportunity" event="commit">
         <condition field-name="accountPartyId" operator="is-not-empty"/>

@@ -89,6 +89,18 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
 * The customer request emails link to `/control/ViewRequest?custRequestId=...` in the webapp of the web site the
   email is sent for, or else of the first web site of the request's product store, and leave the link out when there
   is none; map a `ViewRequest` request there ([OFBIZ-13825](https://issues.apache.org/jira/browse/OFBIZ-13825)).
+* The keyword thesaurus services of the framework now check the common permission
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). The catalog requests call the new
+  `createCatalogKeywordThesaurus` and `deleteCatalogKeywordThesaurus` services of product, which check the catalog
+  permission: call these instead of `createKeywordThesaurus` and `deleteKeywordThesaurus` where a catalog user adds
+  or removes entries.
+* `sendMailFromTemplateSetting` no longer takes `partyIdTo` and needs `sendTo`
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). To send to a party, call the new
+  `sendMailFromTemplateSettingToParty` service of party, which takes `partyIdTo` and looks up its email address when
+  `sendTo` is not given, as the customer request ECAs of order now do.
+* `createNote` of the framework no longer takes `partyId` or sets the `noteParty` of the note
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). Call the new `createNoteByParty` service of
+  party instead, which sets it to the `partyId` given, or else to the party of the user, and returns it.
 
 ### Custom code
 

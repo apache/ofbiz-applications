@@ -274,6 +274,29 @@ Map prodCatalogToPartyPermissionCheck() {
 }
 
 /**
+ * Create a KeywordThesaurus entry once the catalog permission is checked
+ */
+Map createCatalogKeywordThesaurus() {
+    run service: 'createKeywordThesaurus', with: [*: parameters, userLogin: getSystemUserLogin()]
+    return success()
+}
+
+/**
+ * Delete a KeywordThesaurus entry once the catalog permission is checked
+ */
+Map deleteCatalogKeywordThesaurus() {
+    run service: 'deleteKeywordThesaurus', with: [*: parameters, userLogin: getSystemUserLogin()]
+    return success()
+}
+
+/**
+ * The system user, which the framework thesaurus services are called as since they check the common permission
+ */
+GenericValue getSystemUserLogin() {
+    return from('UserLogin').where(userLoginId: 'system').cache().queryOne()
+}
+
+/**
  * create missing category and product alternative urls
  */
 Map createMissingCategoryAndProductAltUrls() {
