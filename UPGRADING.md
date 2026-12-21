@@ -131,6 +131,11 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
 
   The `ControlServlet` of that webapp must be mapped to `/*`
   ([OFBIZ-13819](https://issues.apache.org/jira/browse/OFBIZ-13819)).
+* `checkPathAlias` moves from the framework's `UrlServletHelper` to
+  `org.apache.ofbiz.content.webapp.WebSitePathAliasWorker`, and `SeoConfigUtil` from the framework's webapp component
+  to `org.apache.ofbiz.product.category` ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)).
+  `SeoContextFilter` now checks the whole URI for FreeMarker markers itself, so the URIs listed in the
+  `allowedURIsForFreemarkerInterpolation` security property are no longer exempted on SEO URIs.
 * The parts of content and commonext that only the old help screens of the framework used are removed with them: the
   `lookupMenu` menu of `ContentMenus.xml`, `DisplayContentNav.ftl`, `ResolveRenderedDataResource.groovy`, the
   `helpTopic` and `pageAvail` fields of the commonext `CommonScreens.xml` and the `HELP_OFBizDocumentationSystem` data
