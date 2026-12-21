@@ -148,6 +148,11 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
   ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). The webapps that include
   `component://commonext/webapp/WEB-INF/controller.xml` keep the forgotten password page. To keep it, a custom webapp
   that includes only `common-controller.xml` has to include the commonext controller too, or define its own request.
+* The `common-js` webapp of commonext, the `importIssuerProvision` service of securityext, with its
+  `org.apache.ofbiz.securityext.cert.CertificateServices` class, and the `hostedPathAlias`, `isDefault` and
+  `displayMaintenancePage` fields of the product extension of `WebSite` move to the framework
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). Update the framework together with the
+  applications. The class is now `org.apache.ofbiz.security.cert.CertificateServices`; nothing else changes for users.
 
 ### Data
 
