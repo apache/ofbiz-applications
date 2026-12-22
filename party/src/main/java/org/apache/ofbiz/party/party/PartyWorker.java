@@ -223,14 +223,20 @@ public final class PartyWorker {
     }
 
     /**
-     * Returns when a party last logged in, from its {@code UserLoginHistory}.
+     * Returns when a party last logged in, from the {@code UserLoginHistory} of its user logins.
      * @param partyId the party
-     * @param delegator the delegator used to read {@code UserLoginHistory}
+     * @param delegator the delegator used to read {@code UserLogin} and {@code UserLoginHistory}
      * @return the start of the latest login, or {@code null} when there is none or it cannot be read
      */
     public static Timestamp findPartyLastLoginTime(String partyId, Delegator delegator) {
         try {
-            GenericValue v = EntityQuery.use(delegator).from("UserLoginHistory").where("partyId", partyId).orderBy("-fromDate").queryFirst();
+            List<GenericValue> userLogins = EntityQuery.use(delegator).select("userLoginId").from("UserLogin").where("partyId", partyId).queryList();
+            if (userLogins.isEmpty()) {
+                return null;
+            }
+            List<String> userLoginIds = EntityUtil.getFieldListFromEntityList(userLogins, "userLoginId", false);
+            GenericValue v = EntityQuery.use(delegator).from("UserLoginHistory")
+                    .where(EntityCondition.makeCondition("userLoginId", EntityOperator.IN, userLoginIds)).orderBy("-fromDate").queryFirst();
             if (v != null) {
                 return v.getTimestamp("fromDate");
             } else {

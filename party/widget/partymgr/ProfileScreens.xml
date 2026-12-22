@@ -280,7 +280,7 @@
             <actions>
                 <property-map resource="PartyUiLabels" map-name="uiLabelMap" global="true"/>
                 <set field="partyId" from-field="parameters.partyId" default-value="${userLogin.partyId}"/>
-                <entity-and entity-name="Visit" list="visits">
+                <entity-and entity-name="VisitAndUserLogin" list="visits">
                     <field-map field-name="partyId" from-field="partyId"/>
                     <order-by field-name="-fromDate"/>
                     <limit-range start="0" size="5"/>
