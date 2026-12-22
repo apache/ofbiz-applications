@@ -174,6 +174,10 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
   `displayMaintenancePage` fields of the product extension of `WebSite` move to the framework
   ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). Update the framework together with the
   applications. The class is now `org.apache.ofbiz.security.cert.CertificateServices`; nothing else changes for users.
+* Removed: the `viewShipmentLabel` request of the facility webapp
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)), an HTTP copy of
+  `viewShipmentPackageRouteSegLabelImage` kept for the shipping label template removed in
+  [#1335](https://github.com/apache/ofbiz-framework/pull/1335). Use `viewShipmentPackageRouteSegLabelImage`.
 
 ### Data
 
