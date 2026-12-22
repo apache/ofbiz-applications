@@ -34,10 +34,6 @@ under the License.
     systemPropertyValue="genericContentPermission"
      description="service for checking permissions regarding content"/>
 
-    <SystemProperty systemResourceId="content" systemPropertyId="stream.buffersize" 
-    systemPropertyValue="8192"
-     description="buffer size of streams"/>
-
    <SystemProperty systemResourceId="content" systemPropertyId="baseUrl" 
     systemPropertyValue="https://localhost:8443"
     description="base uri for content"/>

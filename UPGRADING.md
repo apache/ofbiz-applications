@@ -178,6 +178,10 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
   ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)), an HTTP copy of
   `viewShipmentPackageRouteSegLabelImage` kept for the shipping label template removed in
   [#1335](https://github.com/apache/ofbiz-framework/pull/1335). Use `viewShipmentPackageRouteSegLabelImage`.
+* Removed: the `stream.buffersize` property of `content.properties` and its `SystemProperty` record
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). The framework never read the record, and now
+  reads its own `http.stream.buffersize` from `general.properties`. If you changed the value, set the new property
+  instead; you can delete the record from an existing database.
 
 ### Data
 
