@@ -193,6 +193,10 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
 
 ### Data
 
+* `UserLoginHistory`, `Visit`, `Visitor` and `ServerHit` no longer have a `partyId` field
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)): the party of a login is the `partyId` of its
+  `UserLogin`. Query the new `VisitAndUserLogin` view for the party of a visit, and go through `UserLogin` for the
+  others. The entity engine does not drop columns, so existing databases keep the old values.
 * Run `migratePersonMaritalStatusType` to move `Person.maritalStatusEnumId`, now `oldMaritalStatusEnumId`, to the
   new `MaritalStatusType` ([OFBIZ-13329](https://issues.apache.org/jira/browse/OFBIZ-13329)). The `MARITAL_STATUS`
   enumerations are removed.
