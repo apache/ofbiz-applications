@@ -101,6 +101,10 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
 * `createNote` of the framework no longer takes `partyId` or sets the `noteParty` of the note
   ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). Call the new `createNoteByParty` service of
   party instead, which sets it to the `partyId` given, or else to the party of the user, and returns it.
+* `sendMfaSecurityNotification` now runs from an entity ECA of securityext on the creation of a
+  `UserAuthenticationEvent` instead of being called by the framework
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)), and checks
+  `security.login.authFactor.notify.email.onLogin` itself. It takes the reason of the event as `reason`, as before.
 
 ### Custom code
 
