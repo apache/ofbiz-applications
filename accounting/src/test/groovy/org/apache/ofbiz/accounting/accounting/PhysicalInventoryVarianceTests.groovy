@@ -27,6 +27,7 @@ import org.junit.jupiter.api.Test
 
 @JunitJupiterTest
 class PhysicalInventoryVarianceTests implements JupiterTestHelper {
+
     @Test
     void testCreateAcctgTransForPhysicalInventoryVariance() {
         boolean began = TransactionUtil.begin()
@@ -83,4 +84,5 @@ class PhysicalInventoryVarianceTests implements JupiterTestHelper {
             TransactionUtil.rollback(began, 'Discard physical inventory variance fixture', null)
         }
     }
+
 }
