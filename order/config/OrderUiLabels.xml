@@ -9333,7 +9333,19 @@
         <value xml:lang="zh-TW">已訂購的</value>
     </property>
     <property key="OrderOrigOrdered">
-    <value xml:lang="en">Orig. Ordered</value>
+        <value xml:lang="de">Ursprünglich bestellt</value>
+        <value xml:lang="en">Orig. Ordered</value>
+        <value xml:lang="es">Solicitado originalmente</value>
+        <value xml:lang="fr">Initialement commandé</value>
+        <value xml:lang="it">Qtà inizialmente ord.ta</value>
+        <value xml:lang="ja">当初注文数</value>
+        <value xml:lang="ko">최초 주문 수량</value><!-- choecho jumun sulyang -->
+        <value xml:lang="pl">Pierwotnie zamówiono</value>
+        <value xml:lang="pt-BR">Pedido originalmente</value>
+        <value xml:lang="ru">Изначально заказано</value>
+        <value xml:lang="zh">原订购数量</value><!-- Yuán dìnggòu shùliàng -->
+        <value xml:lang="zh-CN">原订购数量</value>
+        <value xml:lang="zh-TW">原訂購數量</value>
     </property>
     <property key="OrderOrderedUnits">
         <value xml:lang="en">Ordered Units</value>
