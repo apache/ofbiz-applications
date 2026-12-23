@@ -66,42 +66,41 @@ jQuery(document).ready(createTree());
  <#-------------------------------------------------------------------------------------create Tree-->
   function createTree() {
     jQuery(function () {
-        importLibrary(["/common/js/node_modules/jstree/dist/jstree.min.js"], function(){
-            jQuery("#tree").jstree({
-                "core": {
-                    "themes": {
-                        "url": "/common/js/node_modules/jstree/dist/themes/default/style.min.css"
-                    },
-                    "data": rawdata,
-                    "check_callback": true
+        // jstree is loaded by the screen
+        jQuery("#tree").jstree({
+            "core": {
+                "themes": {
+                    "url": "/common/js/node_modules/jstree/dist/themes/default/style.min.css"
                 },
-                "contextmenu": {
-                    "items": function(node) {
-                        return {
-                            'create1': {
-                                'label': "New Folder",
-                                'action': function() { callCreateDocumentTree(node.id); }
-                            },
-                            'create2': {
-                                'label': "New Content in Folder",
-                                'action': function() { callCreateDocument(node.id); }
-                            },
-                            'rename1': {
-                                'label': "Rename Folder",
-                                'action': function() { callRenameDocumentTree(node.id); }
-                            },
-                            'delete1': {
-                                'label': "Delete Folder",
-                                'action': function() {
-                                    var li = node.li_attr || {};
-                                    callDeleteDocument(node.id, li.contentId, li.AssocType, li.fromDate);
-                                }
+                "data": rawdata,
+                "check_callback": true
+            },
+            "contextmenu": {
+                "items": function(node) {
+                    return {
+                        'create1': {
+                            'label': "New Folder",
+                            'action': function() { callCreateDocumentTree(node.id); }
+                        },
+                        'create2': {
+                            'label': "New Content in Folder",
+                            'action': function() { callCreateDocument(node.id); }
+                        },
+                        'rename1': {
+                            'label': "Rename Folder",
+                            'action': function() { callRenameDocumentTree(node.id); }
+                        },
+                        'delete1': {
+                            'label': "Delete Folder",
+                            'action': function() {
+                                var li = node.li_attr || {};
+                                callDeleteDocument(node.id, li.contentId, li.AssocType, li.fromDate);
                             }
-                        };
-                    }
-                },
-                "plugins": ["themes", "contextmenu"]
-            });
+                        }
+                    };
+                }
+            },
+            "plugins": ["themes", "contextmenu"]
         });
     });
   }

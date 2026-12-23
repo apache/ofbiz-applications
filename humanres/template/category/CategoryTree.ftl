@@ -73,43 +73,42 @@ var rawdata = [
  <#-- create Tree-->
   function createTree() {
       jQuery(function () {
-        importLibrary(["/common/js/node_modules/jstree/dist/jstree.min.js"], function(){
+        // jstree is loaded by the screen
 
-            jQuery("#tree").jstree({
-                "core": {
-                    "themes": {
-                        "url": "/common/js/node_modules/jstree/dist/themes/default/style.min.css"
-                    },
-                    "data": function(node, callback) {
-                        var inst = this;
-                        if (node.id === '#') {
-                            callback.call(inst, rawdata);
-                        } else {
-                            jQuery.ajax({
-                                url: "<@ofbizUrl>getHRChild</@ofbizUrl>",
-                                type: "POST",
-                                data: {
-                                    "partyId": node.id,
-                                    "additionParam": "','category",
-                                    "hrefString": "viewprofile?partyId=",
-                                    "onclickFunction": "callDocument"
-                                },
-                                success: function(data) {
-                                    callback.call(inst, convertNodes(data.hrTree));
-                                }
-                            });
-                        }
-                    },
-                    "check_callback": true
+        jQuery("#tree").jstree({
+            "core": {
+                "themes": {
+                    "url": "/common/js/node_modules/jstree/dist/themes/default/style.min.css"
                 },
-                "state": {"key": "humanres_party_tree"},
-                "contextmenu": {"items": customMenu},
-                "plugins": ["themes", "state", "contextmenu"]
-            });
+                "data": function(node, callback) {
+                    var inst = this;
+                    if (node.id === '#') {
+                        callback.call(inst, rawdata);
+                    } else {
+                        jQuery.ajax({
+                            url: "<@ofbizUrl>getHRChild</@ofbizUrl>",
+                            type: "POST",
+                            data: {
+                                "partyId": node.id,
+                                "additionParam": "','category",
+                                "hrefString": "viewprofile?partyId=",
+                                "onclickFunction": "callDocument"
+                            },
+                            success: function(data) {
+                                callback.call(inst, convertNodes(data.hrTree));
+                            }
+                        });
+                    }
+                },
+                "check_callback": true
+            },
+            "state": {"key": "humanres_party_tree"},
+            "contextmenu": {"items": customMenu},
+            "plugins": ["themes", "state", "contextmenu"]
+        });
 
-            jQuery("#tree").on('ready.jstree', function() {
-                jQuery("#tree").jstree(true).open_node('${partyId}');
-            });
+        jQuery("#tree").on('ready.jstree', function() {
+            jQuery("#tree").jstree(true).open_node('${partyId}');
         });
       });
   }

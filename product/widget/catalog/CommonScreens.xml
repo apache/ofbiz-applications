@@ -38,6 +38,8 @@ under the License.
                 <!-- <set field="layoutSettings.headerMiddleBackgroundUrl" value="" global="true"/> -->
                 <!-- <set field="layoutSettings.headerRightBackgroundUrl" value="" global="true"/> -->
                 <set field="activeApp" value="catalogmgr" global="true"/>
+                <!-- the category tree and the product store group tree of the left panel (categorytree, ProductStoreGroupTree) -->
+                <set field="layoutSettings.javaScripts[]" value="/common/js/node_modules/jstree/dist/jstree.min.js" global="true"/>
                 <set field="applicationMenuName" value="CatalogAppBar" global="true"/>
                 <set field="applicationMenuLocation" value="${parameters.mainMenuLocation}" global="true"/>
                 <set field="helpAnchor" from-field="helpAnchor" default-value="_catalog"/>

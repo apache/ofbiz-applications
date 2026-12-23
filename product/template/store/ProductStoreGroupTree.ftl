@@ -64,35 +64,34 @@ var rawdata = [
  <#-- create Tree-->
   function createTree() {
     jQuery(function () {
-        importLibrary(["/common/js/node_modules/jstree/dist/jstree.min.js"], function(){
-            jQuery("#tree").jstree({
-                "core": {
-                    "themes": {
-                        "url": "/common/js/node_modules/jstree/dist/themes/default/style.min.css"
-                    },
-                    "data": function(node, callback) {
-                        var inst = this;
-                        if (node.id === '#') {
-                            callback.call(inst, rawdata);
-                        } else {
-                            jQuery.ajax({
-                                url: "<@ofbizUrl>getProductStoreGroupRollupHierarchy</@ofbizUrl>",
-                                type: "POST",
-                                data: {
-                                    "parentGroupId": node.li_attr ? node.li_attr.parentGroupId : node.id,
-                                    "onclickFunction": "callDocument"
-                                },
-                                success: function(data) {
-                                    callback.call(inst, convertNodes(data.storeGroupTree));
-                                }
-                            });
-                        }
-                    },
-                    "check_callback": true
+        // jstree is loaded by the screen
+        jQuery("#tree").jstree({
+            "core": {
+                "themes": {
+                    "url": "/common/js/node_modules/jstree/dist/themes/default/style.min.css"
                 },
-                "state": {"key": "product_store_group_tree"},
-                "plugins": ["themes", "state"]
-            });
+                "data": function(node, callback) {
+                    var inst = this;
+                    if (node.id === '#') {
+                        callback.call(inst, rawdata);
+                    } else {
+                        jQuery.ajax({
+                            url: "<@ofbizUrl>getProductStoreGroupRollupHierarchy</@ofbizUrl>",
+                            type: "POST",
+                            data: {
+                                "parentGroupId": node.li_attr ? node.li_attr.parentGroupId : node.id,
+                                "onclickFunction": "callDocument"
+                            },
+                            success: function(data) {
+                                callback.call(inst, convertNodes(data.storeGroupTree));
+                            }
+                        });
+                    }
+                },
+                "check_callback": true
+            },
+            "state": {"key": "product_store_group_tree"},
+            "plugins": ["themes", "state"]
         });
     });
   }

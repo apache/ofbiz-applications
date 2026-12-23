@@ -73,54 +73,53 @@ var rawdata = [
  <#-- create Tree-->
   function createTree() {
     jQuery(function () {
-        importLibrary(["/common/js/node_modules/jstree/dist/jstree.min.js"], function(){
-            <#if stillInCatalogManager>
-            localStorage.removeItem('product_category_tree');
-            </#if>
-            jQuery("#tree").jstree({
-                "core": {
-                    "themes": {
-                        "url": "/common/js/node_modules/jstree/dist/themes/default/style.min.css"
-                    },
-                    "data": function(node, callback) {
-                        var inst = this;
-                        if (node.id === '#') {
-                            callback.call(inst, rawdata);
-                        } else {
-                            jQuery.ajax({
-                                url: "getChild",
-                                type: "POST",
-                                data: {
-                                    "isCategoryType": node.li_attr ? node.li_attr.isCatalog : "true",
-                                    "isCatalog": node.li_attr ? node.li_attr.isCatalog : "true",
-                                    "productCategoryId": node.id,
-                                    "additionParam": "','category",
-                                    "hrefString": "EditCategory?productCategoryId=",
-                                    "onclickFunction": "callDocument"
-                                },
-                                success: function(data) {
-                                    callback.call(inst, convertNodes(data.treeData));
-                                }
-                            });
-                        }
-                    },
-                    "check_callback": true
+        // jstree is loaded by the screen
+        <#if stillInCatalogManager>
+        localStorage.removeItem('product_category_tree');
+        </#if>
+        jQuery("#tree").jstree({
+            "core": {
+                "themes": {
+                    "url": "/common/js/node_modules/jstree/dist/themes/default/style.min.css"
                 },
-                "state": {"key": "product_category_tree"},
-                "plugins": ["themes", "state"]
-            });
-            <#if !stillInCatalogManager>
-            jQuery("#tree").on('ready.jstree', function() {
-                <#if productCategoryId??>
-                jQuery("#tree").jstree(true).select_node('${productCategoryId}');
-                <#elseif prodCatalogId??>
-                jQuery("#tree").jstree(true).select_node('${prodCatalogId}');
-                <#elseif showProductCategoryId??>
-                jQuery("#tree").jstree(true).select_node('${showProductCategoryId}');
-                </#if>
-            });
+                "data": function(node, callback) {
+                    var inst = this;
+                    if (node.id === '#') {
+                        callback.call(inst, rawdata);
+                    } else {
+                        jQuery.ajax({
+                            url: "getChild",
+                            type: "POST",
+                            data: {
+                                "isCategoryType": node.li_attr ? node.li_attr.isCatalog : "true",
+                                "isCatalog": node.li_attr ? node.li_attr.isCatalog : "true",
+                                "productCategoryId": node.id,
+                                "additionParam": "','category",
+                                "hrefString": "EditCategory?productCategoryId=",
+                                "onclickFunction": "callDocument"
+                            },
+                            success: function(data) {
+                                callback.call(inst, convertNodes(data.treeData));
+                            }
+                        });
+                    }
+                },
+                "check_callback": true
+            },
+            "state": {"key": "product_category_tree"},
+            "plugins": ["themes", "state"]
+        });
+        <#if !stillInCatalogManager>
+        jQuery("#tree").on('ready.jstree', function() {
+            <#if productCategoryId??>
+            jQuery("#tree").jstree(true).select_node('${productCategoryId}');
+            <#elseif prodCatalogId??>
+            jQuery("#tree").jstree(true).select_node('${prodCatalogId}');
+            <#elseif showProductCategoryId??>
+            jQuery("#tree").jstree(true).select_node('${showProductCategoryId}');
             </#if>
         });
+        </#if>
     });
   }
 
