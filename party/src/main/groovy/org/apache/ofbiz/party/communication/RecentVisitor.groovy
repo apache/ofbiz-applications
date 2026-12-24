@@ -25,7 +25,7 @@ import org.apache.ofbiz.entity.util.EntityUtil
 
 lastDate = UtilDateTime.addDaysToTimestamp(UtilDateTime.nowTimestamp(), -21) // should be there the last 3 weeks.
 visits = select('partyId')
-             .from('Visit')
+             .from('VisitAndUserLogin')
              .where(EntityCondition.makeCondition('fromDate', EntityOperator.GREATER_THAN, lastDate))
              .distinct()
              .queryList()

@@ -3002,6 +3002,19 @@ under the License.
             <key-map field-name="partyId"/>
         </relation>
     </extend-entity>
+    <view-entity entity-name="VisitAndUserLogin"
+            package-name="org.apache.ofbiz.party.party"
+            title="Visit with the party of its UserLogin">
+      <member-entity entity-alias="VI" entity-name="Visit"/>
+      <member-entity entity-alias="UL" entity-name="UserLogin"/>
+      <alias-all entity-alias="VI">
+        <exclude field="partyId"/>
+      </alias-all>
+      <alias entity-alias="UL" name="partyId"/>
+      <view-link entity-alias="VI" rel-entity-alias="UL" rel-optional="true">
+        <key-map field-name="userLoginId"/>
+      </view-link>
+    </view-entity>
     <view-entity entity-name="PartyExport" package-name="org.apache.ofbiz.accounting.reports">
         <member-entity entity-alias="PRT" entity-name="Party"/>
         <member-entity entity-alias="GRP" entity-name="PartyGroup"/>
