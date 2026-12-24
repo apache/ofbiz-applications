@@ -66,6 +66,18 @@
     <test-case case-name="auto-accounting-ledger-tests">
         <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.AutoAcctgLedgerTests"/>
     </test-case>
+    <test-case case-name="accounting-transaction-balance-tests">
+        <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.AcctgTransBalanceTests"/>
+    </test-case>
+    <test-case case-name="inventory-posting-balance-tests">
+        <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.InventoryPostingBalanceTests"/>
+    </test-case>
+    <test-case case-name="work-effort-accounting-balance-tests">
+        <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.WorkEffortAccountingBalanceTests"/>
+    </test-case>
+    <test-case case-name="auto-accounting-direct-balance-tests">
+        <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.AutoAcctgDirectBalanceTests"/>
+    </test-case>
     <test-case case-name="accounting-sales-shipment-costing-tests">
         <jupiter-test-suite class-name="org.apache.ofbiz.accounting.accounting.SalesShipmentCostingTests"/>
     </test-case>
