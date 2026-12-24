@@ -21,6 +21,7 @@
 <resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://ofbiz.apache.org/dtds/ofbiz-properties.xsd">
     <property key="AccountingCheckAccountCannotBeUpdated">
         <value xml:lang="en">ERROR: Could not update Check Account.</value>
+        <value xml:lang="ko">오류: 당좌예금 계정을 수정할 수 없습니다.</value>
     </property>
     <property key="AccountingDeleteRateAmount">
         <value xml:lang="ar">لا يمكن إيجاد سجل مبلغ النسبة لإلغائها</value>
@@ -29,6 +30,7 @@
         <value xml:lang="fr">Impossible de supprimer le taux</value>
         <value xml:lang="it">Non è possibile trovare un record di RateAmount che deve essere cancellato</value>
         <value xml:lang="ja">削除するレート金額レコードが見つかりません</value>
+        <value xml:lang="ko">삭제할 환율 금액 레코드를 찾을 수 없습니다.</value>
         <value xml:lang="nl">RateAmount record niet gevonden om te verwijderen.</value>
         <value xml:lang="pt">Não foi possível localizar o registro a ser excluído RateAmount</value>
         <value xml:lang="zh">找不到要删除的费率金额（RateAmount）记录</value>
@@ -41,6 +43,7 @@
         <value xml:lang="fr">Erreur : impossible de créer la méthode de paiement (échec de la génération de sa séquence)</value>
         <value xml:lang="it">ERRORE: Non è possibile creare il metodo pagamento (fallimento generazione id)</value>
         <value xml:lang="ja">エラー: 支払方法IDを作成できません (ID生成失敗)</value>
+        <value xml:lang="ko">오류: 결제 수단 ID를 생성할 수 없습니다(ID 생성 실패).</value>
         <value xml:lang="nl">Error: betaalmethode niet aangemaakt (Genereren ID faalt).</value>
         <value xml:lang="pt">ERRO: Não foi possível criar Id de étodo de pagamento (falha ao gerar ID)</value>
         <value xml:lang="zh">错误：无法创建支付方法标识（生成标识时失败）</value>
@@ -53,6 +56,7 @@
         <value xml:lang="fr">Erreur : Impossible de créer le RIB : ${errorString}</value>
         <value xml:lang="it">ERRORE: Non è possibile creare il conto EFT (fallita scrittura): ${errorString}</value>
         <value xml:lang="ja">エラー: EFTアカウントを作成できません (書き込み失敗): ${errorString}</value>
+        <value xml:lang="ko">오류: EFT 계정을 생성할 수 없습니다(쓰기 실패): ${errorString}</value>
         <value xml:lang="nl">Error: EFT rekening niet aangemaakt; opslagfout: ${errorString}.</value>
         <value xml:lang="pt">ERRO: Não foi possível criar conta de EFT (falha de escrita): ${errorString}</value>
         <value xml:lang="zh">错误：无法创建电子资金转账账户（写操作失败）：${errorString}</value>
@@ -65,6 +69,7 @@
         <value xml:lang="fr">Erreur : Impossible de mettre à jour le RIB : ${errorString}</value>
         <value xml:lang="it">ERRORE: Non è possibile aggiornare il conto EFT (scrittura fallita): ${errorString}</value>
         <value xml:lang="ja">エラー: EFTアカウントを更新できません (書き込み失敗): ${errorString}</value>
+        <value xml:lang="ko">오류: EFT 계정을 수정할 수 없습니다(쓰기 실패): ${errorString}</value>
         <value xml:lang="nl">Error: EFT rekening niet bijgewerkt; opslagfout: ${errorString}.</value>
         <value xml:lang="pt">ERRO: Não foi possível atualizar Conta EFT (falha de escrita): ${errorString}</value>
         <value xml:lang="zh">错误：无法更新电子资金转账账户（写操作失败）：${errorString}</value>
@@ -77,6 +82,7 @@
         <value xml:lang="fr">Erreur : Impossible de mettre à jour le RIB : ${errorString}</value>
         <value xml:lang="it">ERRORE: Non è possibile aggiornare il conto EFT (fallita lettura): ${errorString}</value>
         <value xml:lang="ja">エラー: EFTアカウントを更新できません (読み込み失敗): ${errorString}</value>
+        <value xml:lang="ko">오류: EFT 계정을 수정할 수 없습니다(읽기 오류): ${errorString}</value>
         <value xml:lang="nl">Error: EFT rekening niet bijgewerkt; leesfout: ${errorString}.</value>
         <value xml:lang="pt">ERRO: Não foi possível atualizar Conta EFT (erro de leitura): ${errorString}</value>
         <value xml:lang="zh">错误：无法更新电子资金转账账户（读取时出错）：${errorString}</value>
@@ -88,6 +94,7 @@
         <value xml:lang="en">Party ID ${partyId} is not the owner of payment method ${paymentMethodId} and does not have permission to change it.</value>
         <value xml:lang="it">Il soggetto ${partyId} non è il propretario del metodo di pagamento ${paymentMethodId} non hai il permesso per cambiarlo.</value>
         <value xml:lang="ja">取引先ID ${partyId} は支払方法 ${paymentMethodId} の所有者ではないため変更する権限がありません。</value>
+        <value xml:lang="ko">관계자 ID ${partyId}은(는) 결제 수단 ${paymentMethodId}의 소유자가 아니며 변경 권한이 없습니다.</value>
         <value xml:lang="nl">Partij ${partyId} is niet de eigenaar van betaalmethode ${paymentMethodId}, en heeft geen permissies tot wijzigen.</value>
         <value xml:lang="pt">Participante com ID ${partyId} não é o proprietário do método de pagamento de US ${paymentMethodId} e não têm permissão para alterá-lo.</value>
         <value xml:lang="zh">会员标识 ${partyId} 不是支付方法 ${paymentMethodId} 的拥有者，无权修改它。</value>
@@ -95,6 +102,7 @@
     </property>
     <property key="AccountingFailedToProcessCaptureResult">
         <value xml:lang="en">Failed to process capture result: Could not find invoice ${invoiceId} due to entity error: ${errorString}</value>
+        <value xml:lang="ko">캡처 결과를 처리하지 못했습니다: 엔티티 오류로 인해 송장 ${invoiceId}을(를) 찾을 수 없습니다: ${errorString}</value>
     </property>
     <property key="AccountingFinAccountAuthorizationExpired">
         <value xml:lang="ar">انتهت صلاحية عملية التصريح ${paymentGatewayResponseId} منذ ${authExpiration}</value>
@@ -102,6 +110,7 @@
         <value xml:lang="en">Authorization transaction ${paymentGatewayResponseId} has expired as of ${authExpiration}</value>
         <value xml:lang="it">Autorizzazione transazione ${paymentGatewayResponseId} ha una scadenza del ${authExpiration}</value>
         <value xml:lang="ja">認証トランザクション ${paymentGatewayResponseId} は ${authExpiration} のため失効しています。</value>
+        <value xml:lang="ko">승인 거래 ${paymentGatewayResponseId}이(가) ${authExpiration} 기준으로 만료되었습니다.</value>
         <value xml:lang="nl">Authorisatietransactie #{paymentGatewayResponseId} is geexpireerd per ${authExpiration}.</value>
         <value xml:lang="pt">Autorização de transação de ${paymentGatewayResponseId} expirou como de ${authExpiration}</value>
         <value xml:lang="zh">授权交易 ${paymentGatewayResponseId} 已过期，原因是 ${authExpiration}</value>
@@ -113,6 +122,7 @@
         <value xml:lang="en">Account has been cancelled</value>
         <value xml:lang="it">Il conto è stato cancellato</value>
         <value xml:lang="ja">アカウントは取り消されています</value>
+        <value xml:lang="ko">계정이 취소되었습니다.</value>
         <value xml:lang="nl">Rekening werd geannuleerd.</value>
         <value xml:lang="pt">Conta foi cancelada</value>
         <value xml:lang="zh">账户已被取消了</value>
@@ -124,6 +134,7 @@
         <value xml:lang="en">Cannot authorize financial account due to: ${errorString}</value>
         <value xml:lang="it">Non è possibile autorizzare il conto finanziario per: ${errorString}</value>
         <value xml:lang="ja">金融アカウントは認証できません、理由: ${errorString}</value>
+        <value xml:lang="ko">사유로 인해 금융 계정을 승인할 수 없습니다: ${errorString}</value>
         <value xml:lang="nl">Fin. rekening kan niet worden geauthoriseerd vanwege: ${errorString}.</value>
         <value xml:lang="pt">Não é possível autorizar a conta financeira decorrente de: ${errorString}</value>
         <value xml:lang="zh">无法授权财务账目，原因是：${errorString}</value>
@@ -135,6 +146,7 @@
         <value xml:lang="en">Unable to expire financial account authorization: </value>
         <value xml:lang="it">Non è possibile cancellare l'autorizzazione per il conto finanziario: </value>
         <value xml:lang="ja">金融アカウントの認証を失効できません: </value>
+        <value xml:lang="ko">금융 계정 승인을 만료 처리할 수 없습니다: </value>
         <value xml:lang="nl">Fin. rekening authorisatie kan niet geexpireerd worden.</value>
         <value xml:lang="pt">Incapaz de expirar a autorização da conta financeira:</value>
         <value xml:lang="zh">无法过期财务账目授权：</value>
@@ -146,6 +158,7 @@
         <value xml:lang="en">Available balance does not match the actual balance; pending authorizations; cannot refund FinAccount at this time.</value>
         <value xml:lang="it">Bilancio disponibilie non corrisponde all'attuale bilancio; autorizzazioni in attesa; non è possibile rimborsare il conto finanziario in questo momento.</value>
         <value xml:lang="ja">有効な貸借が実際の貸借と一致しません、認証を保留します。金融アカウントは現在払出できません。</value>
+        <value xml:lang="ko">가용 잔액이 실제 잔액과 일치하지 않거나 보류 중인 승인이 있어 현재 금융 계정을 환불할 수 없습니다.</value>
         <value xml:lang="nl">Beschikbaar balans komt niet overeen met werkelijke balans; authorisaties in behandeling. Saldo Fin.rekening kan niet teruggestort worden</value>
         <value xml:lang="pt">Saldo disponível não corresponde ao saldo real, autorizações pendentes; não é possível reembolsar FinAccount neste momento.</value>
         <value xml:lang="zh">可动用结余与实际结余不一致；暂停授权；本次无法退款到财务账目。</value>
@@ -157,6 +170,7 @@
         <value xml:lang="en">Cannot locate product store from previous deposits; product store cannot be empty</value>
         <value xml:lang="it">Non è possibile localizzare il negozio dei precedenti depositi; il negozio non può essere vuoto</value>
         <value xml:lang="ja">前の預金から製品店舗を設立できません。製品店舗は空にできません</value>
+        <value xml:lang="ko">이전 입금에서 상점을 확인할 수 없습니다. 상점은 비워 둘 수 없습니다.</value>
         <value xml:lang="nl">Kan winkel van voorgaande deponeringen niet vinden. Winkel ID moet beschikbaar zijn.</value>
         <value xml:lang="pt">Não é possível localizar loja de produtos de depósitos anteriores; loja de produtos não pode estar vazia</value>
         <value xml:lang="zh">无法从以前的存款确定产品店铺；产品店铺不能为空</value>
@@ -168,6 +182,7 @@
         <value xml:lang="en">No authorization transaction found for the OrderPaymentPreference; cannot capture</value>
         <value xml:lang="it">Nessuna transazione di autorizzazione trovata per le preferenze pagamento ordine; non è possibile catturare</value>
         <value xml:lang="ja">注文支払設定に対する認証トランザクションが見つかりません。キャプチャできません</value>
+        <value xml:lang="ko">OrderPaymentPreference에 대한 승인 거래를 찾을 수 없어 캡처할 수 없습니다.</value>
         <value xml:lang="nl">Geen authorisatie-transactie gevonden voor de betaalpreferentie van de order. Kan niet ingenomen worden.</value>
         <value xml:lang="pt">Nenhuma autorização de transação encontrado para a OrderPaymentPreference; não é possível capturar</value>
         <value xml:lang="zh">找不到用于这个订单支付引用（OrderPaymentPreference）的授权交易；无法捕捉</value>
@@ -179,6 +194,7 @@
         <value xml:lang="en">Unable to create financial accout; no productStoreId on OrderHeader: ${orderId}</value>
         <value xml:lang="it">Non è possibile creare conto finanziario; nessun negozio impostato sulla testata ordine: ${orderId}</value>
         <value xml:lang="ja">金融アカウントを作成できません。製品店舗IDが注文ヘッダにありません: ${orderId}</value>
+        <value xml:lang="ko">금융 계정을 생성할 수 없습니다. OrderHeader에 productStoreId가 없습니다: ${orderId}</value>
         <value xml:lang="nl">Kan fin. rekening niet aanmaken. geen winkel ID vermeld in order ${orderId}.</value>
         <value xml:lang="pt">Não é possível criar accout financeira; sem productStoreId em OrderHeader: ${orderId}</value>
         <value xml:lang="zh">无法创建财务账目；订单头（OrderHeader）中没有产品店铺标识（productStoreId），订单编号：${orderId}</value>
@@ -190,6 +206,7 @@
         <value xml:lang="en">Unable to create financial account transaction!</value>
         <value xml:lang="it">Non è possibile creare un transazione di un conto finanziario!</value>
         <value xml:lang="ja">金融アカウント・トランザクションを作成できません!</value>
+        <value xml:lang="ko">금융 계정 거래를 생성할 수 없습니다!</value>
         <value xml:lang="nl">Kan geen transactie voor fin. rekening aanmaken.</value>
         <value xml:lang="pt">Não é possível criar transação na conta de financeiras!</value>
         <value xml:lang="zh">无法执行创建财务账目事务！</value>
@@ -201,6 +218,7 @@
         <value xml:lang="en">Could not find or create a service credit account</value>
         <value xml:lang="it">Non è possibile trovare o creare un servizio di accredito conto</value>
         <value xml:lang="ja">サービスクレジットアカウントが見つからないか、作成できません</value>
+        <value xml:lang="ko">서비스 크레딧 계정을 찾거나 생성할 수 없습니다.</value>
         <value xml:lang="nl">Service krediet rekening niet gevonden of aangemaakt.</value>
         <value xml:lang="pt">Não foi possível encontrar ou criar um serviço de conta de crédito</value>
         <value xml:lang="zh">无法找到或创建一个服务信用账户</value>
@@ -212,6 +230,7 @@
         <value xml:lang="en">Could not find authorization transaction.</value>
         <value xml:lang="it">Non è possibile trovare la transazione di autorizzazione.</value>
         <value xml:lang="ja">認証トランザクションが見つかりません。</value>
+        <value xml:lang="ko">승인 거래를 찾을 수 없습니다.</value>
         <value xml:lang="nl">Authorisatie transactie niet gevonden.</value>
         <value xml:lang="pt">Não foi possível encontrar autorização para a transação.</value>
         <value xml:lang="zh">无法找到授权事务。</value>
@@ -223,6 +242,7 @@
         <value xml:lang="en">Unable to locate financial account from account code</value>
         <value xml:lang="it">Non è possibile localizzare il conto finanziario dal codice conto</value>
         <value xml:lang="ja">アカウントコードから金融アカウントを設置できません</value>
+        <value xml:lang="ko">계정 코드로 금융 계정을 찾을 수 없습니다.</value>
         <value xml:lang="nl">Niet in staat fin. rekening van account ID te vinden.</value>
         <value xml:lang="pt">Não foi possível localizar a conta financeira do código de conta</value>
         <value xml:lang="zh">无法从账目代码得到财务账目</value>
@@ -234,6 +254,7 @@
         <value xml:lang="en">Cannot post FinAccountTrans with ID ${parameters.finAccountTransId} to GL, could not find ${creditDebit} ${requiredField}</value>
         <value xml:lang="it">Non post FinAccountTrans con ID ${parameters.finAccountTransId} in GL, could not find ${creditDebit} ${requiredField}</value>
         <value xml:lang="ja">ID ${parameters.finAccountTransId} の金融アカウントトランザクションを総勘定元帳(GL)に転記できません。${creditDebit} ${requiredField} が見つかりません。</value>
+        <value xml:lang="ko">ID ${parameters.finAccountTransId}의 금융 계정 거래를 GL에 전기할 수 없습니다. ${creditDebit} ${requiredField}을(를) 찾을 수 없습니다.</value>
         <value xml:lang="nl">Transactie ${parameters.finAccountTransId} niet verwerkt in grootboek: ${creditDebit} ${requiredField} niet gevonden.</value>
         <value xml:lang="pt">Não é possível enviar FinAccountTrans com ID ${parameters.finAccountTransId} para conntabilidade, não foi possível encontrar ${creditDebit} ${requiredField}</value>
         <value xml:lang="zh">无法把标识为 ${parameters.finAccountTransId} 的财务账目交易提交到普通日记账中，无法找到 ${creditDebit} ${requiredField}</value>
@@ -241,6 +262,7 @@
     </property>
     <property key="AccountingFinAccountCodeDecryptPermissionError">
         <value xml:lang="en">You do not have permission to run the FinAccount finAccountCode decryption migration</value>
+        <value xml:lang="ko">FinAccount finAccountCode 복호화 마이그레이션을 실행할 권한이 없습니다.</value>
     </property>
     <property key="AccountingFinAccountExpired">
         <value xml:lang="ar">انتهت صلاحية الحساب منذ ${thruDate}</value>
@@ -248,6 +270,7 @@
         <value xml:lang="en">Account has expired as of ${thruDate}</value>
         <value xml:lang="it">Conto scaduto dal ${thruDate}</value>
         <value xml:lang="ja">アカウントは ${thruDate} に失効しています</value>
+        <value xml:lang="ko">계정이 ${thruDate} 기준으로 만료되었습니다.</value>
         <value xml:lang="nl">Fin. rekening verlopen per ${thruDate}.</value>
         <value xml:lang="pt">Conta expirou a partir de ${thruDate}</value>
         <value xml:lang="zh">账目已过期，过期日期为 ${thruDate}</value>
@@ -259,6 +282,7 @@
         <value xml:lang="en">Account is currently frozen</value>
         <value xml:lang="it">Il conto è attualmente congelato</value>
         <value xml:lang="ja">アカウントは現在凍結されています</value>
+        <value xml:lang="ko">계정이 현재 동결 상태입니다.</value>
         <value xml:lang="nl">Rekening bevroren.</value>
         <value xml:lang="pt">Conta está congelada</value>
         <value xml:lang="zh">账目目前已被冻结</value>
@@ -270,6 +294,7 @@
         <value xml:lang="en">Both finAccountId and finAccountCode cannot be null; at least one is required</value>
         <value xml:lang="it">Entrambi finAccountId e finAccountCode non possono essere nulli; al minimo uno è richiesto</value>
         <value xml:lang="ja">金融アカウントIDと金融アカウントコードの両方とも空にできません。少なくとも１つは必須です</value>
+        <value xml:lang="ko">finAccountId와 finAccountCode를 모두 null로 둘 수 없습니다. 하나 이상은 필수입니다.</value>
         <value xml:lang="nl">Fin. rekening ID en fin. rekening code kunnen samen niet leeg zijn. Tenminste een van de twee is nodig.</value>
         <value xml:lang="pt">Ambos finAccountId e finAccountCode não podem ser nulos, pelo menos um é necessário</value>
         <value xml:lang="zh">财务账目标识（finAccountId）和财务账目代码（finAccountCode）不能同时为空；至少要提供一个</value>
@@ -281,6 +306,7 @@
         <value xml:lang="en">Invalid financial account; cannot locate account</value>
         <value xml:lang="it">Conto finanziario invalido; non è possibile localizzare il conto</value>
         <value xml:lang="ja">金融アカウントが無効です。アカウントを設置できません</value>
+        <value xml:lang="ko">유효하지 않은 금융 계정입니다. 계정을 찾을 수 없습니다.</value>
         <value xml:lang="nl">Ongeldige fin. rekening; rekening niet gevonden.</value>
         <value xml:lang="pt">Conta financeira Inválida, não é possível localizar a conta</value>
         <value xml:lang="zh">无效的财务账目；无法找到账目</value>
@@ -292,6 +318,7 @@
         <value xml:lang="en">FinAccount must be in active status</value>
         <value xml:lang="fr">Le compte financier doit être dans un état actif</value>
         <value xml:lang="ja">金融アカウントは有効ステータスである必要があります</value>
+        <value xml:lang="ko">FinAccount는 활성 상태여야 합니다.</value>
         <value xml:lang="nl">Fin. rekening moet actieve status hebben.</value>
         <value xml:lang="pt">FinAccount deve estar no estado ativo</value>
         <value xml:lang="zh">财务账目（FinAccount）必须处于有效状态</value>
@@ -303,6 +330,7 @@
         <value xml:lang="en">Account is not refunable</value>
         <value xml:lang="it">Il conto non è rimborsabile</value>
         <value xml:lang="ja">アカウントは払出できません</value>
+        <value xml:lang="ko">계정은 환불할 수 없습니다.</value>
         <value xml:lang="nl">Rekening is niet terugstortbaar.</value>
         <value xml:lang="pt">Conta não é reembolsável</value>
         <value xml:lang="zh">账目是不可偿还的</value>
@@ -314,6 +342,7 @@
         <value xml:lang="en">Amount should be a positive number.</value>
         <value xml:lang="it">L'importo dovrebbe essere un numero positivo.</value>
         <value xml:lang="ja">金額は正数の必要があります。</value>
+        <value xml:lang="ko">금액은 양수여야 합니다.</value>
         <value xml:lang="pt">Quantia deve ser um número positivo.</value>
         <value xml:lang="zh">金额应该是个正数。</value>
         <value xml:lang="zh-TW">金額應該是個正數.</value>
@@ -323,6 +352,7 @@
         <value xml:lang="en">Account is currently negative and pending replenishment</value>
         <value xml:lang="it">Il conto è attualmente negativo e in attesa di rifornimento</value>
         <value xml:lang="ja">アカウントは現在マイナスで、補充する必要があります</value>
+        <value xml:lang="ko">계정이 현재 마이너스 상태이며 충전 대기 중입니다.</value>
         <value xml:lang="pt">Conta está negativa e com reposição pendente</value>
         <value xml:lang="zh">账目目前是负的，并且暂停补充</value>
         <value xml:lang="zh-TW">帳目目前是負的,並且暫停補充</value>
@@ -332,6 +362,7 @@
         <value xml:lang="en">No payment method associated with replenish account</value>
         <value xml:lang="it">Nessun metodo pagamento associtao con il conto di rifornimento</value>
         <value xml:lang="ja">補充アカウントと関連付けられた支払方法がありません</value>
+        <value xml:lang="ko">충전 계정에 연결된 결제 수단이 없습니다.</value>
         <value xml:lang="pt">Nenhum método de pagamento associado à reposição de conta</value>
         <value xml:lang="zh">补充账户没有关联支付方法</value>
         <value xml:lang="zh-TW">補充帳戶沒有結合支付方法</value>
@@ -342,6 +373,7 @@
         <value xml:lang="en">No finAccountId found ${finAccountId}</value>
         <value xml:lang="it">Conto finanziario non trovato ${finAccountId}</value>
         <value xml:lang="ja">金融アカウントが見つかりません ${finAccountId}</value>
+        <value xml:lang="ko">finAccountId를 찾을 수 없습니다 ${finAccountId}</value>
         <value xml:lang="pt">Não foi possível encontrar finAccountId ${finAccountId}</value>
         <value xml:lang="zh">找不到财务账目标识（finAccountId） ${finAccountId}</value>
         <value xml:lang="zh-TW">找不到財務帳目標識(finAccountId) ${finAccountId}</value>
@@ -351,6 +383,7 @@
         <value xml:lang="en">FinAccount partially refunded; not enough replenish deposits to refund!</value>
         <value xml:lang="it">Conto finanziario parzialmente rimborsato; non ci sono abbastanza depositi per il rifornimento da rimborsare!</value>
         <value xml:lang="ja">金融アカウントは一部払出済です。払出には預入の補充が不十分です。</value>
+        <value xml:lang="ko">FinAccount가 부분 환불되었습니다. 환불하기에 충전 입금액이 부족합니다!</value>
         <value xml:lang="pt">FinAccount parcialmente reembolsada, não há depósitos de reposição suficiente para reembolsar!</value>
         <value xml:lang="zh">财务账目（FinAccount）部分还款；补充储蓄不足以还款！</value>
         <value xml:lang="zh-TW">財務帳目(FinAccount)部分還款;補充儲蓄不足以還款！</value>
@@ -361,6 +394,7 @@
         <value xml:lang="en">Financial account PIN/CODE combination not found</value>
         <value xml:lang="it">Conto finanziario combinazione PIN/CODE non trovata</value>
         <value xml:lang="ja">金融アカウントのPIN/コードの組み合わせが見つかりません</value>
+        <value xml:lang="ko">금융 계정 PIN/CODE 조합을 찾을 수 없습니다.</value>
         <value xml:lang="pt">Conta financeira PIN/Código não encontrada</value>
         <value xml:lang="zh">无法找到财务账目的这个密码/代码（PIN/CODE）组合</value>
         <value xml:lang="zh-TW">無法找到財務帳目的這個密碼/代碼(PIN/代碼)組合</value>
@@ -371,6 +405,7 @@
         <value xml:lang="en">No settings found for store ${productStoreId} for fin account type ${finAccountTypeId}</value>
         <value xml:lang="it">Nessuna configurazione trovata per il negozio ${productStoreId} per il tipo conto finanziario ${finAccountTypeId}</value>
         <value xml:lang="ja">店舗 ${productStoreId} に対する金融アカウント種類 ${finAccountTypeId} の設定が見つかりません</value>
+        <value xml:lang="ko">상점 ${productStoreId}의 금융 계정 유형 ${finAccountTypeId} 설정을 찾을 수 없습니다.</value>
         <value xml:lang="pt">Nenhuma configuração encontrada para a loja ${productStoreId} para conta financeira de tipo ${finAccountTypeId}</value>
         <value xml:lang="zh">没有找到店铺 ${productStoreId} 的设置，用于财务账目类型 ${finAccountTypeId}</value>
         <value xml:lang="zh-TW">沒有找到店鋪 ${productStoreId} 的設定,用於財務帳目類型 ${finAccountTypeId}</value>
@@ -381,6 +416,7 @@
         <value xml:lang="en">FinAccount not in valid status</value>
         <value xml:lang="fr">Le compte financier n'est pas dans un état valide</value>
         <value xml:lang="ja">金融アカウントは有効ステータスではありません</value>
+        <value xml:lang="ko">FinAccount가 유효한 상태가 아닙니다.</value>
         <value xml:lang="pt">FinAccount não tem estado válido</value>
         <value xml:lang="zh">财务账目（FinAccount）不处于有效状态</value>
         <value xml:lang="zh-TW">財務帳目(FinAccount)不處於有效狀態</value>
@@ -390,6 +426,7 @@
         <value xml:lang="en">Unknown replenish method found</value>
         <value xml:lang="it">Metodo rifornimento sconosciuto</value>
         <value xml:lang="ja">不明な補充方法が見つかりました</value>
+        <value xml:lang="ko">알 수 없는 충전 방법이 발견되었습니다.</value>
         <value xml:lang="pt">Método desconhecido para reabastecer encontrados</value>
         <value xml:lang="zh">找到的补充方法未知</value>
         <value xml:lang="zh-TW">找到的補充方法未知</value>
@@ -397,6 +434,7 @@
     <property key="AccountingFixedAssetNotFound">
         <value xml:lang="en">Fixed asset not found</value>
         <value xml:lang="fr">Immobilisation non trouvée</value>
+        <value xml:lang="ko">고정자산을 찾을 수 없습니다.</value>
     </property>
     <property key="AccountingGiftCardCannotBeCreated">
         <value xml:lang="ar">خطأ: لا يمكن خلق بطاقة الهدية (فشل توليد الدليل)</value>
@@ -404,6 +442,7 @@
         <value xml:lang="en">ERROR: Could not create GiftCard (id generation failure)</value>
         <value xml:lang="it">ERRORE: Non è possibile creare la carta regalo (fallita generazione id)</value>
         <value xml:lang="ja">エラー: ギフトカードを作成できません (ID生成失敗)</value>
+        <value xml:lang="ko">오류: GiftCard를 생성할 수 없습니다(ID 생성 실패).</value>
         <value xml:lang="pt">ERRO: Não foi possível criar vale presente (falha ao gerar ID)</value>
         <value xml:lang="zh">错误：无法创建礼品卡 (生成标识时出错）</value>
         <value xml:lang="zh-TW">錯誤:無法新建禮物卡 (產生標識時出錯)</value>
@@ -414,6 +453,7 @@
         <value xml:lang="en">ERROR: Could not create GiftCard (write failure): ${errorString}</value>
         <value xml:lang="it">ERRORE: Non è possibile creare la carta regalo (fallita scrittura): ${errorString}</value>
         <value xml:lang="ja">エラー: ギフトカードを作成できません (書き込み失敗): ${errorString}</value>
+        <value xml:lang="ko">오류: GiftCard를 생성할 수 없습니다(쓰기 실패): ${errorString}</value>
         <value xml:lang="pt">ERRO: Não foi possível criar vale presente (falha de escrita): ${errorString}</value>
         <value xml:lang="zh">错误：无法创建礼品卡（写操作失败）：${errorString}</value>
         <value xml:lang="zh-TW">錯誤:無法新建禮物卡(寫操作失敗):${errorString}</value>
@@ -424,6 +464,7 @@
         <value xml:lang="en">ERROR: Could not get GiftCard to update (read error): ${errorString}</value>
         <value xml:lang="it">ERRORE: Non è possibile aggiornare la carta regalo (fallita lettura): ${errorString}</value>
         <value xml:lang="ja">エラー: ギフトカードを更新できません (読み込み失敗): ${errorString}</value>
+        <value xml:lang="ko">오류: 수정할 GiftCard를 가져올 수 없습니다(읽기 오류): ${errorString}</value>
         <value xml:lang="pt">ERRO: Não foi possível obter vale presente para atualizar (erro de leitura): ${errorString}</value>
         <value xml:lang="zh">错误：无法得到要更新的礼品卡（读取失败）：${errorString}</value>
         <value xml:lang="zh-TW">錯誤:無法得到要更新的禮物卡(讀取失敗):${errorString}</value>
@@ -434,6 +475,7 @@
         <value xml:lang="en">Party ID ${partyId} is not the owner of payment method ${paymentMethodId} and does not have permission to change it.</value>
         <value xml:lang="it">Il soggetto ${partyId} non è il propretario del metodo di pagamento ${paymentMethodId} non hai il permesso per cambiarlo.</value>
         <value xml:lang="ja">取引先ID ${partyId} は支払方法 ${paymentMethodId} の所有者ではないため変更する権限がありません。</value>
+        <value xml:lang="ko">관계자 ID ${partyId}은(는) 결제 수단 ${paymentMethodId}의 소유자가 아니며 변경 권한이 없습니다.</value>
         <value xml:lang="pt">ID de Participante ${partyId} não é o proprietário do método de pagamento de ${paymentMethodId} e não têm permissão para alterá-lo.</value>
         <value xml:lang="zh">标识为 ${partyId} 的会员不是支付方法 ${paymentMethodId} 的拥有者，无权修改它。</value>
         <value xml:lang="zh-TW">標識為 ${partyId} 的團體不是支付方法 ${paymentMethodId} 的擁有者,無權修改它.</value>
@@ -444,6 +486,7 @@
         <value xml:lang="en">Cannot authorize gift certificate due to: ${errorString}</value>
         <value xml:lang="it">Non è possibile autorizzare la carta regalo: ${errorString}</value>
         <value xml:lang="ja">ギフトカードの認証ができません: ${errorString}</value>
+        <value xml:lang="ko">사유로 인해 상품권을 승인할 수 없습니다: ${errorString}</value>
         <value xml:lang="pt">Não é possível autorizar o certificado de presente devido a:  ${errorString}</value>
         <value xml:lang="zh">无法授权礼券，原因：${errorString}</value>
         <value xml:lang="zh-TW">無法授權禮券,原因:${errorString}</value>
@@ -454,6 +497,7 @@
         <value xml:lang="en">Unable to expire financial account authorization for Gift Certificate: </value>
         <value xml:lang="it">Non è possibile cancellare l'autorizzazione per il conto finanziario per il certificato regalo: </value>
         <value xml:lang="ja">ギフトカードに対する金融アカウントの認証を失効させることができません: </value>
+        <value xml:lang="ko">상품권에 대한 금융 계정 승인을 만료 처리할 수 없습니다: </value>
         <value xml:lang="pt">Incapaz de expirar a autorização para a conta financeira para vale presente:</value>
         <value xml:lang="zh">无法令礼券的财务账目授权失效，礼券为：</value>
         <value xml:lang="zh-TW">無法令禮券的財務帳目授權失效,禮券為:</value>
@@ -464,18 +508,21 @@
         <value xml:lang="en">No product associated with OrderItem, cannot fulfill gift card</value>
         <value xml:lang="it">Nessun prodotto associato alla riga ordine, non è possibile processare l'acquisto con carta regalo</value>
         <value xml:lang="ja">注文アイテムと関連付けられた製品がありません。ギフトカードの執行ができません</value>
+        <value xml:lang="ko">OrderItem에 연결된 품목이 없어 기프트카드를 이행할 수 없습니다.</value>
         <value xml:lang="pt">Nenhum produto associado OrderItem, não é possível honrar o cartão de presente</value>
         <value xml:lang="zh">没有产品与订单明细关联，无法应用礼品卡</value>
         <value xml:lang="zh-TW">沒有產品與訂單細項結合,無法使用禮物卡</value>
     </property>
     <property key="AccountingGiftCertificateNumberCannotFulfillFromSurvey">
         <value xml:lang="en">Unable to get survey response; cannot fulfill gift card reload</value>
+        <value xml:lang="ko">설문 응답을 가져올 수 없어 기프트카드 재충전을 이행할 수 없습니다.</value>
     </property>
     <property key="AccountingGiftCertificateNumberCannotFulfillFromSurveyAnswers">
         <value xml:lang="de">Kann keine Umfrageantworten von Umfrageantwort ermitteln; kann Geschenkkarte nicht verarbeiten</value>
         <value xml:lang="en">Unable to get survey response answers from survey response; cannot fulfill gift card</value>
         <value xml:lang="it">Non è possibile ottenere la risposta sondaggio dalle domande; non è possibile caricare la carta regalo</value>
         <value xml:lang="ja">評価の回答を取得できません。ギフトカードの執行ができません</value>
+        <value xml:lang="ko">설문 응답에서 설문 응답 답변을 가져올 수 없어 기프트카드를 이행할 수 없습니다.</value>
         <value xml:lang="pt">Não foi possível obter respostas da pesquisa, não pode atender ao cartão de presente</value>
         <value xml:lang="zh">无法从调查答复中获得调查答复的回答；不能应用礼品卡</value>
         <value xml:lang="zh-TW">無法從調查回應中獲得調查回應的回答;不能使用禮物卡</value>
@@ -485,6 +532,7 @@
         <value xml:lang="en">Unable to get payment configuration file</value>
         <value xml:lang="it">Non è possibile ottenere il file configurazione pagamento</value>
         <value xml:lang="ja">支払設定ファイルを取得できません</value>
+        <value xml:lang="ko">결제 설정 파일을 가져올 수 없습니다.</value>
         <value xml:lang="pt">Impossível obter arquivo de configuração de pagamento</value>
         <value xml:lang="zh">无法获得支付配置文件</value>
         <value xml:lang="zh-TW">無法獲得支付設定檔</value>
@@ -494,6 +542,7 @@
         <value xml:lang="en">Unable to get GiftCard from OrderPaymentPreference</value>
         <value xml:lang="it">Non è possibile localizzare il certificato regalo dalla preferenze pagamento dell'ordine</value>
         <value xml:lang="ja">注文支払設定からギフトカードを取得できません</value>
+        <value xml:lang="ko">OrderPaymentPreference에서 GiftCard를 가져올 수 없습니다.</value>
         <value xml:lang="pt">Não foi possível obter vale presente de OrderPaymentPreference</value>
         <value xml:lang="zh">不能从订单支付设置中获得礼品卡</value>
         <value xml:lang="zh-TW">不能從訂單支付偏好中取得禮物卡</value>
@@ -504,6 +553,7 @@
         <value xml:lang="en">Unable to process gift card purchase; no productStoreId on OrderHeader: ${orderId}</value>
         <value xml:lang="it">Non è possibile processare l'acquisto con la carta regalo; nessun negozio impostato sulla testata ordine: ${orderId}</value>
         <value xml:lang="ja">ギフトカードの支払を処理できません。注文ヘッダに製品店舗がありません: ${orderId}</value>
+        <value xml:lang="ko">기프트카드 구매를 처리할 수 없습니다. OrderHeader에 productStoreId가 없습니다: ${orderId}</value>
         <value xml:lang="pt">Não é possível processar de compra com o cartão do presente, sem productStoreId em OrderHeader: ${orderId}</value>
         <value xml:lang="zh">无法处理礼品卡购物；订单头中没有产品店铺标识，订单标识：${orderId}</value>
         <value xml:lang="zh-TW">無法處理禮物卡購物;訂單頭中沒有產品商店標識,訂單標識:${orderId}</value>
@@ -514,6 +564,7 @@
         <value xml:lang="en">Attempt to release GiftCard payment failed; not a valid GiftCard record</value>
         <value xml:lang="it">Tentivo di rilasciare il pagamento carta regalo fallito; non c'è un record valido</value>
         <value xml:lang="ja">ギフトカード支払の解放に失敗しました。ギフトカードレコードが有効ではありません</value>
+        <value xml:lang="ko">GiftCard 결제 해제 시도에 실패했습니다. 유효한 GiftCard 레코드가 아닙니다.</value>
         <value xml:lang="pt">Tentativa de liberar o pagamento GiftCard falhou; não é registro válido GiftCard</value>
         <value xml:lang="zh">尝试释放礼品卡支付时失败；不是有效的礼品卡记录</value>
         <value xml:lang="zh-TW">嘗試釋放禮物卡支付時失敗;不是有效的禮物卡記錄</value>
@@ -523,6 +574,7 @@
         <value xml:lang="en">Unable to process gift card reload; no productStoreId on OrderHeader: ${orderId}</value>
         <value xml:lang="it">Non è possibile processare la ricarica con la carta regalo; nessun negozio impostato sulla testata ordine: ${orderId}</value>
         <value xml:lang="ja">ギフトカードのチャージを処理できません。注文ヘッダに製品店舗IDがありません: ${orderId}</value>
+        <value xml:lang="ko">기프트카드 재충전을 처리할 수 없습니다. OrderHeader에 productStoreId가 없습니다: ${orderId}</value>
         <value xml:lang="pt">Não foi possível processar a recarga do cartão de presente, sem productStoreId em OrderHeader: ${orderId}</value>
         <value xml:lang="zh">无法处理礼品卡重新载入；订单头中没有产品店铺标识，订单标识：${orderId}</value>
         <value xml:lang="zh-TW">無法處理禮物卡重新載入;訂單頭中沒有產品商店標識,訂單標識:${orderId}</value>
@@ -532,6 +584,7 @@
         <value xml:lang="en">Unable to get survey response answers from survey response; cannot fulfill gift card reload</value>
         <value xml:lang="it">Non è possibile ottenere l'informazione relativa alla risposta sondaggio dalle domande; non è possibile ricaricare la carta regalo</value>
         <value xml:lang="ja">評価の回答を取得できません。ギフトカードのチャージが執行できません</value>
+        <value xml:lang="ko">설문 응답에서 설문 응답 답변을 가져올 수 없어 기프트카드 재충전을 이행할 수 없습니다.</value>
         <value xml:lang="pt">Não foi possível obter respostas da pesquisa, não é possível realizar recarga do cartão do presente</value>
         <value xml:lang="zh">无法从调查答复中获得调查答复的回答；不能重新载入礼品卡</value>
         <value xml:lang="zh-TW">無法從調查回應中獲得調查回應的回答;不能重新載入禮物卡</value>
@@ -542,6 +595,7 @@
         <value xml:lang="en">Error sending Gift Card notice email:  ${errorString}</value>
         <value xml:lang="it">Non è possibile inviaria email di notifica carta regalo: ${errorString}</value>
         <value xml:lang="ja">ギフトカード通知メール送信エラー: ${errorString}</value>
+        <value xml:lang="ko">기프트카드 안내 이메일 전송 오류:  ${errorString}</value>
         <value xml:lang="pt">Erro ao enviar e-mail de aviso do cartão de presente: ${errorString}</value>
         <value xml:lang="zh">发送礼品卡通知邮件时出错：${errorString}</value>
         <value xml:lang="zh-TW">發送禮物卡通知訊息時出錯:${errorString}</value>
@@ -551,6 +605,7 @@
         <value xml:lang="en">Unable to store fulfillment info:  ${errorString}</value>
         <value xml:lang="it">Non è possibile registrazione le informazioni di ricarica: ${errorString}</value>
         <value xml:lang="ja">執行情報が格納できません: ${errorString}</value>
+        <value xml:lang="ko">이행 정보를 저장할 수 없습니다:  ${errorString}</value>
         <value xml:lang="pt">Não é possível armazenar informações de cumprimento: ${errorString}</value>
         <value xml:lang="zh">无法存储执行信息：${errorString}</value>
         <value xml:lang="zh-TW">無法儲存責任履行履行資訊:${errorString}</value>
@@ -561,6 +616,7 @@
         <value xml:lang="en">Unable to create gift certificate number.</value>
         <value xml:lang="it">Non è possibile creare un numero certificato regalo.</value>
         <value xml:lang="ja">ギフトカード番号が作成できません</value>
+        <value xml:lang="ko">상품권 번호를 생성할 수 없습니다.</value>
         <value xml:lang="pt">Não é possível criar o número do vale presente.</value>
         <value xml:lang="zh">无法新建礼券编号。</value>
         <value xml:lang="zh-TW">無法新建禮券編號.</value>
@@ -571,6 +627,7 @@
         <value xml:lang="en">Gift certificate has expired as of  ${thruDate}</value>
         <value xml:lang="it">Certificato regalo scaduto dal ${thruDate}</value>
         <value xml:lang="ja">ギフトカードは ${thruDate} に失効しています</value>
+        <value xml:lang="ko">상품권이 ${thruDate} 기준으로 만료되었습니다.</value>
         <value xml:lang="pt">O cartão de presente expirou a partir de ${thruDate}</value>
         <value xml:lang="zh">礼券已过期，过期日期是 ${thruDate}</value>
         <value xml:lang="zh-TW">禮券已過期,過期日期是 ${thruDate}</value>
@@ -581,6 +638,7 @@
         <value xml:lang="en">Gift certificate not found ${finAccountId}</value>
         <value xml:lang="it">Certificato regalo non trovato ${finAccountId}</value>
         <value xml:lang="ja">ギフトカードが見つかりません ${finAccountId}</value>
+        <value xml:lang="ko">상품권을 찾을 수 없습니다 ${finAccountId}</value>
         <value xml:lang="pt">Cartão de presente não encontrado ${finAccountId}</value>
         <value xml:lang="zh">找不到礼券 ${finAccountId}</value>
         <value xml:lang="zh-TW">找不到禮券 ${finAccountId}</value>
@@ -591,6 +649,7 @@
         <value xml:lang="en">PIN number is not valid</value>
         <value xml:lang="it">Numero PIN non è valido</value>
         <value xml:lang="ja">PIN番号が無効です</value>
+        <value xml:lang="ko">PIN 번호가 유효하지 않습니다.</value>
         <value xml:lang="pt">Número do PIN não é válido</value>
         <value xml:lang="zh">PIN密码无效</value>
         <value xml:lang="zh-TW">PIN密碼無效</value>
@@ -601,6 +660,7 @@
         <value xml:lang="en">Unable to call refund service!</value>
         <value xml:lang="it">Non è possibile eseguire il servizio refund!</value>
         <value xml:lang="ja">返済サービスの呼び出しができません</value>
+        <value xml:lang="ko">환불 서비스를 호출할 수 없습니다!</value>
         <value xml:lang="pt">Não foi possível invocar serviço de reembolso!</value>
         <value xml:lang="zh">无法调用偿还（refund）服务！</value>
         <value xml:lang="zh-TW">無法呼叫償還(refund)服務！</value>
@@ -611,6 +671,7 @@
         <value xml:lang="en">Amount entered ${overrideAmount} is negative.</value>
         <value xml:lang="it">Importo inserito ${overrideAmount} è negativo.</value>
         <value xml:lang="ja">入力した金額 ${overrideAmount} がマイナスです。</value>
+        <value xml:lang="ko">입력한 금액 ${overrideAmount}이(가) 음수입니다.</value>
         <value xml:lang="pt">Quantia preenchida ${overrideAmount} é negativa.</value>
         <value xml:lang="zh">输入的金额 ${overrideAmount} 为负。</value>
         <value xml:lang="zh-TW">輸入的金額 ${overrideAmount} 為負.</value>
@@ -621,6 +682,7 @@
         <value xml:lang="en">Amount entered ${overrideAmount} is zero.</value>
         <value xml:lang="it">Importo inserito ${overrideAmount} è zero.</value>
         <value xml:lang="ja">入力した金額 ${overrideAmount} がゼロです。</value>
+        <value xml:lang="ko">입력한 금액 ${overrideAmount}이(가) 0입니다.</value>
         <value xml:lang="pt">Quantia preenchida ${overrideAmount} é zero.</value>
         <value xml:lang="zh">输入的金额 ${overrideAmount} 是零。</value>
         <value xml:lang="zh-TW">輸入的金額 ${overrideAmount} 是零.</value>
@@ -631,6 +693,7 @@
         <value xml:lang="en">Error processing payment authorization: ${errorString}</value>
         <value xml:lang="it">Errore esecuione autorizzazione pagamento: ${errorString}</value>
         <value xml:lang="ja">支払認証処理中にエラー: ${errorString}</value>
+        <value xml:lang="ko">결제 승인 처리 중 오류가 발생했습니다: ${errorString}</value>
         <value xml:lang="pt">Erro ao processar a autorização de pagamento: ${errorString}</value>
         <value xml:lang="zh">处理支付授权时出错：${errorString}</value>
         <value xml:lang="zh-TW">處理支付授權時出錯:${errorString}</value>
@@ -641,6 +704,7 @@
         <value xml:lang="en">ERROR: Could not find Payment Method to delete (read failure ${errorString})</value>
         <value xml:lang="it">ERRORE: Non è possibile trovare il metodo di pagmento da cancellare (lettura fallita ${errorString})</value>
         <value xml:lang="ja">エラー: 削除時に支払方法が見つかりません (読み込み失敗 ${errorString})</value>
+        <value xml:lang="ko">오류: 삭제할 결제 수단을 찾을 수 없습니다(읽기 실패 ${errorString}).</value>
         <value xml:lang="pt">ERRO: Não foi possível encontrar o método de pagamento para excluir (erro de leitura ${errorString})</value>
         <value xml:lang="zh">错误：找不到要删除的支付方法（读取错误 ${errorString}）</value>
         <value xml:lang="zh-TW">錯誤:找不到要刪除的支付方法(讀取錯誤 ${errorString})</value>
@@ -651,6 +715,7 @@
         <value xml:lang="en">ERROR: Could not find Payment Method to delete (write failure ${errorString})</value>
         <value xml:lang="it">ERRORE: Non è possibile trovare il metodo di pagmento da cancellare (scrittura fallita ${errorString})</value>
         <value xml:lang="ja">エラー: 削除時に支払方法が見つかりません (書き込み失敗 ${errorString})</value>
+        <value xml:lang="ko">오류: 삭제할 결제 수단을 찾을 수 없습니다(쓰기 실패 ${errorString}).</value>
         <value xml:lang="pt">ERRO: Não foi possível encontrar o método de pagamento para excluir (erro de escrita ${errorString})</value>
         <value xml:lang="zh">错误：找不到要删除的支付方法（写操作错误 ${errorString}）</value>
         <value xml:lang="zh-TW">錯誤:找不到要刪除的支付方法(寫操作錯誤 ${errorString})</value>
@@ -661,6 +726,7 @@
         <value xml:lang="en">You do not have permission to delete Payment Method for this partyId</value>
         <value xml:lang="it">Non hai il permesso per cancellare il metodo di pagamento per questo soggetto</value>
         <value xml:lang="ja">この取引先IDに対する支払方法を削除する権限がありません</value>
+        <value xml:lang="ko">이 partyId의 결제 수단을 삭제할 권한이 없습니다.</value>
         <value xml:lang="pt">Você não tem permissão para excluir este método de pagamento para partyId</value>
         <value xml:lang="zh">你无权删除用户的支付方法，用户标识是</value>
         <value xml:lang="zh-TW">你無權刪除使用者的支付方法,使用者標識是</value>
@@ -671,6 +737,7 @@
         <value xml:lang="en">You do not have permission to delete Payment Method for this partyId</value>
         <value xml:lang="it">Non hai il permesso per cancellare il metodo di pagamento per questo soggetto</value>
         <value xml:lang="ja">この取引先IDに対する支払方法を削除する権限がありません</value>
+        <value xml:lang="ko">이 partyId의 결제 수단을 삭제할 권한이 없습니다.</value>
         <value xml:lang="zh">你无权删除用户的支付方法，用户标识是</value>
         <value xml:lang="zh-TW">你無權刪除使用者的支付方法,使用者標識是</value>
     </property>
@@ -680,11 +747,13 @@
         <value xml:lang="en">Error updating payment status information: ${errorString}</value>
         <value xml:lang="it">Errore aggiornando lo stato del pagamento: ${errorString}</value>
         <value xml:lang="ja">支払ステータス情報の更新中にエラー: ${errorString}</value>
+        <value xml:lang="ko">결제 상태 정보 업데이트 중 오류가 발생했습니다: ${errorString}</value>
         <value xml:lang="zh">更新支付状态信息时出错：${errorString}</value>
         <value xml:lang="zh-TW">更新支付狀態資訊時出錯:${errorString}</value>
     </property>
     <property key="AccountingReturnTypeCannotBeNull">
         <value xml:lang="en">Return type cannot be null</value>
+        <value xml:lang="ko">반품 유형은 비워 둘 수 없습니다.</value>
     </property>
     <property key="AccountingTaxIdInvalidFormat">
         <value xml:lang="ar">دليل الضريبة ${parameters.partyTaxId} لم يدخل بطريقة صحيحة للمصلحة الضريبية المختارة ${taxAuthority.taxIdFormatPattern}</value>
@@ -692,6 +761,7 @@
         <value xml:lang="en">The tax ID ${parameters.partyTaxId} was not in a valid format for the selected tax authority ${taxAuthority.taxIdFormatPattern}</value>
         <value xml:lang="it">Id tasse ${parameters.partyTaxId} non è nel formato valido per l'autorità tasse selezionata ${taxAuthority.taxIdFormatPattern}</value>
         <value xml:lang="ja">税ID ${parameters.partyTaxId} は選択した税務機関 ${taxAuthority.taxIdFormatPattern} に対して有効な書式ではありません</value>
+        <value xml:lang="ko">세금 ID ${parameters.partyTaxId}의 형식이 선택한 세무 당국 ${taxAuthority.taxIdFormatPattern}에 유효하지 않습니다.</value>
         <value xml:lang="pt">O número de ID fiscal ${parameters.partyTaxId} não estava em um formato válido para a autoridade fiscal selecionada ${taxAuthority.taxIdFormatPattern}</value>
         <value xml:lang="zh">税务标识 ${parameters.partyTaxId} 格式无效，不能用于所选定的税务机构 ${taxAuthority.taxIdFormatPattern}</value>
         <value xml:lang="zh-TW">稅務標識 ${parameters.partyTaxId} 格式無效,不能用於所選定的稅務機構 ${taxAuthority.taxIdFormatPattern}</value>
@@ -701,21 +771,26 @@
         <value xml:lang="de">Datenfehler beim Ermitteln der Steuer Einstellungen: ${errorString}</value>
         <value xml:lang="en">Data error getting tax settings: ${errorString}</value>
         <value xml:lang="it">Errore di lettura impostazioni tasse: ${errorString}</value>
+        <value xml:lang="ko">세금 설정 조회 중 데이터 오류가 발생했습니다: ${errorString}</value>
         <value xml:lang="zh">获取税务设置时数据错误：${errorString}</value>
         <value xml:lang="zh-TW">獲取稅務設定時資料錯誤:${errorString}</value>
     </property>
     <property key="AccountingUpdateRateAmountAlreadyExist">
         <value xml:lang="en">The Rate amount already exist</value>
         <value xml:lang="fr">Le taux est déjà existant</value>
+        <value xml:lang="ko">환율 금액이 이미 존재합니다.</value>
     </property>
     <property key="AccountingUploadedFileDataNotFound">
         <value xml:lang="en">Uploaded file data not found</value>
+        <value xml:lang="ko">업로드된 파일 데이터를 찾을 수 없습니다.</value>
     </property>
     <property key="AccountingValidationFailedInvalidValues">
         <value xml:lang="en">Validation Failed - invalid values</value>
+        <value xml:lang="ko">유효성 검사 실패 - 값이 올바르지 않습니다.</value>
     </property>
     <property key="AccountingProcessingAuthResultEmpty">
         <value xml:lang="en">No authentification result available. Payment preference can't be checked.</value>
         <value xml:lang="de">Es ist kein Authentifizierungsergebnis vorhanden. Die Zahlungsmethode kann nicht überprüft werden.</value>
+        <value xml:lang="ko">사용 가능한 인증 결과가 없습니다. 결제 기본 설정을 확인할 수 없습니다.</value>
     </property>
 </resource>

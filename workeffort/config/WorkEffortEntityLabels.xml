@@ -24,6 +24,7 @@
         <value xml:lang="fr">Taux horaire escompté</value>
         <value xml:lang="it">Percentuale oraria scontata</value>
         <value xml:lang="ja">割引時間給</value>
+        <value xml:lang="ko">할인 시간당 단가</value>
         <value xml:lang="nl">Uurtarief - korting</value>
         <value xml:lang="ro">Procent Orar Redus</value>
         <value xml:lang="ru">Сниженные почасовые ставки</value>
@@ -34,6 +35,7 @@
     </property>
     <property key="RateType.description.FLC">
         <value xml:lang="en">Hourly rate - Fully loaded costprice</value>
+        <value xml:lang="ko">시간당 완전원가 단가</value>
         <value xml:lang="nl">Uurtarief - FLC</value>
         <value xml:lang="zh">小时价格——全负荷成本价格</value>
     </property>
@@ -42,6 +44,7 @@
         <value xml:lang="fr">Taux horaire des heures supplémentaires</value>
         <value xml:lang="it">Percentuale oraria straordinaria</value>
         <value xml:lang="ja">残業時間給</value>
+        <value xml:lang="ko">연장근무 시간당 단가</value>
         <value xml:lang="nl">Uurtarief - overtime</value>
         <value xml:lang="ro">Procent Orar Straordinar</value>
         <value xml:lang="ru">Почасовые ставки при переработке</value>
@@ -55,6 +58,7 @@
         <value xml:lang="fr">Taux horaire standard</value>
         <value xml:lang="it">Percentuale oraria standard</value>
         <value xml:lang="ja">標準時間給</value>
+        <value xml:lang="ko">표준 시간당 단가</value>
         <value xml:lang="nl">Uurtarief - standaard</value>
         <value xml:lang="ro">Procent Orar Standard</value>
         <value xml:lang="ru">Стандартные почасовые ставки</value>
@@ -68,6 +72,7 @@
         <value xml:lang="fr">Routage et association de tâche de routage</value>
         <value xml:lang="it">Associazione rotta e rotta compito</value>
         <value xml:lang="ja">ルーティングとタスク関連付けのルーティング</value>
+        <value xml:lang="ko">공정경로 및 공정 연결</value>
         <value xml:lang="nl">Koppeling schema-taak</value>
         <value xml:lang="ru">Связи между маршрутизацией и задачами маршрутизации</value>
         <value xml:lang="th">Routing และ Routing กลุ่มภารกิจ</value>
@@ -81,6 +86,7 @@
         <value xml:lang="fr">Détail/Ventilation</value>
         <value xml:lang="it">Interruzione/Dettaglio</value>
         <value xml:lang="ja">ブレークダウン/詳細</value>
+        <value xml:lang="ko">분해/상세</value>
         <value xml:lang="nl">Break down/detail</value>
         <value xml:lang="ro">Intrerupere/Detaliu</value>
         <value xml:lang="ru">Поломка/Подробно</value>
@@ -95,6 +101,7 @@
         <value xml:lang="fr">Simultanéité</value>
         <value xml:lang="it">Concorrenza</value>
         <value xml:lang="ja">多重度</value>
+        <value xml:lang="ko">동시성</value>
         <value xml:lang="nl">Gelijktijdig/parallel</value>
         <value xml:lang="ro">Concurenta</value>
         <value xml:lang="ru">Конкуренция</value>
@@ -109,6 +116,7 @@
         <value xml:lang="fr">Dépendance</value>
         <value xml:lang="it">Dipendenza</value>
         <value xml:lang="ja">依存度</value>
+        <value xml:lang="ko">의존관계</value>
         <value xml:lang="nl">Afhankelijkheid</value>
         <value xml:lang="ro">Dependenta</value>
         <value xml:lang="ru">Зависимость</value>
@@ -123,6 +131,7 @@
         <value xml:lang="fr">Phase</value>
         <value xml:lang="it">Fase</value>
         <value xml:lang="ja">フェーズ</value>
+        <value xml:lang="ko">단계</value>
         <value xml:lang="nl">Fase</value>
         <value xml:lang="th">ขั้นตอน</value>
         <value xml:lang="vi">Pha</value>
@@ -135,6 +144,7 @@
         <value xml:lang="fr">Priorité</value>
         <value xml:lang="it">Precedenza</value>
         <value xml:lang="ja">先行度</value>
+        <value xml:lang="ko">선행관계</value>
         <value xml:lang="nl">Voorloop</value>
         <value xml:lang="ro">Precedenta</value>
         <value xml:lang="ru">Преимущество</value>
@@ -149,6 +159,7 @@
         <value xml:lang="fr">Tâche</value>
         <value xml:lang="it">Compito</value>
         <value xml:lang="ja">タスク</value>
+        <value xml:lang="ko">업무</value>
         <value xml:lang="nl">Taak</value>
         <value xml:lang="th">ภารกิจ</value>
         <value xml:lang="vi">Tác vụ - Đầu việc</value>
@@ -160,6 +171,7 @@
         <value xml:lang="fr">Gabarit de</value>
         <value xml:lang="it">Template di</value>
         <value xml:lang="ja">テンプレート:</value>
+        <value xml:lang="ko">템플릿 원본</value>
         <value xml:lang="nl">Template:</value>
         <value xml:lang="ro">Template de</value>
         <value xml:lang="ru">Шаблон</value>
@@ -173,6 +185,7 @@
         <value xml:lang="fr">Assemblage</value>
         <value xml:lang="it">Assemblaggio</value>
         <value xml:lang="ja">組立中</value>
+        <value xml:lang="ko">조립</value>
         <value xml:lang="nl">Assemblage</value>
         <value xml:lang="ro">Asamblare</value>
         <value xml:lang="ru">Монтаж</value>
@@ -186,6 +199,7 @@
         <value xml:lang="fr">Fabrication</value>
         <value xml:lang="it">Produzione</value>
         <value xml:lang="ja">生産中</value>
+        <value xml:lang="ko">생산</value>
         <value xml:lang="nl">Fabricage</value>
         <value xml:lang="ro">Productie</value>
         <value xml:lang="ru">Производство</value>
@@ -199,6 +213,7 @@
         <value xml:lang="fr">Sous-traitance</value>
         <value xml:lang="it">Sotto-contratto</value>
         <value xml:lang="ja">二次請け</value>
+        <value xml:lang="ko">외주</value>
         <value xml:lang="ro">Sub-contract</value>
         <value xml:lang="ru">Субподряд</value>
         <value xml:lang="th">Sub-contracting</value>
@@ -212,6 +227,7 @@
         <value xml:lang="fr">Déploiement</value>
         <value xml:lang="it">Distribuzione</value>
         <value xml:lang="ja">設置</value>
+        <value xml:lang="ko">배포</value>
         <value xml:lang="nl">Installatie</value>
         <value xml:lang="ro">Distributie</value>
         <value xml:lang="ru">Развертывание</value>
@@ -226,6 +242,7 @@
         <value xml:lang="fr">Développement</value>
         <value xml:lang="it">Sviluppo</value>
         <value xml:lang="ja">開発</value>
+        <value xml:lang="ko">개발</value>
         <value xml:lang="nl">Ontwikkeling</value>
         <value xml:lang="ro">Dezvoltare</value>
         <value xml:lang="ru">Совершенствование</value>
@@ -240,6 +257,7 @@
         <value xml:lang="fr">Maintenance</value>
         <value xml:lang="it">Manutenzione</value>
         <value xml:lang="ja">保守</value>
+        <value xml:lang="ko">유지보수</value>
         <value xml:lang="nl">Onderhoud</value>
         <value xml:lang="ro">Intretinere</value>
         <value xml:lang="ru">Обслуживание</value>
@@ -254,6 +272,7 @@
         <value xml:lang="fr">Réunion</value>
         <value xml:lang="it">Incontro</value>
         <value xml:lang="ja">会議</value>
+        <value xml:lang="ko">회의</value>
         <value xml:lang="nl">Bijeenkomst</value>
         <value xml:lang="ro">Intalnire</value>
         <value xml:lang="ru">Встреча</value>
@@ -268,6 +287,7 @@
         <value xml:lang="fr">Phase</value>
         <value xml:lang="it">Fase</value>
         <value xml:lang="ja">フェーズ</value>
+        <value xml:lang="ko">단계</value>
         <value xml:lang="nl">Fase</value>
         <value xml:lang="ro">Faze</value>
         <value xml:lang="ru">Этап</value>
@@ -282,6 +302,7 @@
         <value xml:lang="fr">Ordre de fabrication</value>
         <value xml:lang="it">Ciclo di produzione</value>
         <value xml:lang="ja">本番運用</value>
+        <value xml:lang="ko">작업지시</value>
         <value xml:lang="nl">Productierun</value>
         <value xml:lang="ro">Ciclu Productie</value>
         <value xml:lang="ru">Производственный прогон</value>
@@ -296,6 +317,7 @@
         <value xml:lang="fr">Projet</value>
         <value xml:lang="it">Progetto</value>
         <value xml:lang="ja">プロジェクト</value>
+        <value xml:lang="ko">프로젝트</value>
         <value xml:lang="ro">Proiect</value>
         <value xml:lang="ru">Проект</value>
         <value xml:lang="th">โปรเจค</value>
@@ -309,6 +331,7 @@
         <value xml:lang="fr">Recherche</value>
         <value xml:lang="it">Ricerca</value>
         <value xml:lang="ja">研究</value>
+        <value xml:lang="ko">연구</value>
         <value xml:lang="nl">Onderzoek</value>
         <value xml:lang="ro">Cautare</value>
         <value xml:lang="ru">Исследование</value>
@@ -323,6 +346,7 @@
         <value xml:lang="fr">Support</value>
         <value xml:lang="it">Supporto</value>
         <value xml:lang="ja">サポート</value>
+        <value xml:lang="ko">지원</value>
         <value xml:lang="nl">Support/ondersteuning</value>
         <value xml:lang="ro">Suport</value>
         <value xml:lang="ru">Поддержка</value>
@@ -337,6 +361,7 @@
         <value xml:lang="fr">Courriel</value>
         <value xml:lang="it">Email</value>
         <value xml:lang="ja">Eメール</value>
+        <value xml:lang="ko">이메일</value>
         <value xml:lang="ro">Email</value>
         <value xml:lang="ru">Эл. почта</value>
         <value xml:lang="th">อีเมล</value>
@@ -349,6 +374,7 @@
         <value xml:lang="fr">Appel téléphonique</value>
         <value xml:lang="it">Chiamata telefonica</value>
         <value xml:lang="ja">通話</value>
+        <value xml:lang="ko">전화</value>
         <value xml:lang="ro">Chemare Telefonica</value>
         <value xml:lang="ru">Телефонный звонок</value>
         <value xml:lang="th">การเรียกโทรศัพท์</value>
@@ -362,6 +388,7 @@
         <value xml:lang="fr">Activité</value>
         <value xml:lang="it">Attività impegno di lavoro</value>
         <value xml:lang="ja">ワークフローの活動</value>
+        <value xml:lang="ko">워크플로우 활동</value>
         <value xml:lang="nl">Activiteit</value>
         <value xml:lang="ro">Activitati Sarcini de Lucru</value>
         <value xml:lang="ru">Действие Workflow</value>
@@ -375,6 +402,7 @@
         <value xml:lang="fr">Utilisation d'immobilisation (location)</value>
         <value xml:lang="it">Uso cespite (noleggio)</value>
         <value xml:lang="ja">固定資産の使用(レンタル)</value>
+        <value xml:lang="ko">고정자산 사용(임대)</value>
         <value xml:lang="nl">Gebruik productiemiddel</value>
         <value xml:lang="ro">Folosire Mijloc Fix (inchiriat)</value>
         <value xml:lang="ru">Использование ОС (аренда)</value>
@@ -390,6 +418,7 @@
         <value xml:lang="fr">Disponible</value>
         <value xml:lang="it">Disponibile</value>
         <value xml:lang="ja">可能</value>
+        <value xml:lang="ko">가용</value>
         <value xml:lang="nl">Beschikbaar</value>
         <value xml:lang="ro">Disponibil</value>
         <value xml:lang="ru">Доступный</value>
@@ -403,6 +432,7 @@
         <value xml:lang="fr">Voyage professionnel</value>
         <value xml:lang="it">Viaggio di lavoro</value>
         <value xml:lang="ja">業務出張</value>
+        <value xml:lang="ko">출장</value>
         <value xml:lang="nl">Dienstreis</value>
         <value xml:lang="vi">Du lịch thương mại</value>
         <value xml:lang="zh">商务旅行</value>
@@ -413,6 +443,7 @@
         <value xml:lang="fr">Séminaire d'entreprise</value>
         <value xml:lang="it">Eventi aziendali</value>
         <value xml:lang="ja">会社イベント</value>
+        <value xml:lang="ko">사내 행사</value>
         <value xml:lang="vi">Sự kiện doanh nghiệp</value>
         <value xml:lang="zh">公司事件</value>
         <value xml:lang="zh-TW">公司事件</value>
@@ -423,6 +454,7 @@
         <value xml:lang="fr">Evènement</value>
         <value xml:lang="it">Evento</value>
         <value xml:lang="ja">イベント</value>
+        <value xml:lang="ko">이벤트</value>
         <value xml:lang="nl">Event/gebeurtenis</value>
         <value xml:lang="ro">Eveniment</value>
         <value xml:lang="ru">Событие</value>
@@ -436,6 +468,7 @@
         <value xml:lang="fr">Réunion</value>
         <value xml:lang="it">Incontri</value>
         <value xml:lang="ja">会議</value>
+        <value xml:lang="ko">회의</value>
         <value xml:lang="nl">Bijeenkomst</value>
         <value xml:lang="vi">Cuộc họp</value>
         <value xml:lang="zh">会议</value>
@@ -445,6 +478,7 @@
         <value xml:lang="en">Milestone</value>
         <value xml:lang="fr">Jalon</value>
         <value xml:lang="ja">マイルストーン</value>
+        <value xml:lang="ko">마일스톤</value>
         <value xml:lang="nl">Mijlpaal</value>
         <value xml:lang="vi">Mốc thời gian</value>
         <value xml:lang="zh">里程碑</value>
@@ -455,6 +489,7 @@
         <value xml:lang="fr">Temps libre personnel</value>
         <value xml:lang="it">Tempo libero personale</value>
         <value xml:lang="ja">私用休暇</value>
+        <value xml:lang="ko">개인 휴가</value>
         <value xml:lang="vi">Thời gian nghỉ cá nhân</value>
         <value xml:lang="zh">个人空闲时间</value>
         <value xml:lang="zh-TW">個人空閒時間</value>
@@ -465,6 +500,7 @@
         <value xml:lang="fr">Phase de projet</value>
         <value xml:lang="it">Fase progetto</value>
         <value xml:lang="ja">プロジェクトフェーズ</value>
+        <value xml:lang="ko">프로젝트 단계</value>
         <value xml:lang="nl">Fase</value>
         <value xml:lang="ro">Faze Proiect</value>
         <value xml:lang="ru">Этап проекта</value>
@@ -478,6 +514,7 @@
         <value xml:lang="fr">Modèle de phase de projet</value>
         <value xml:lang="it">Fase progetto template</value>
         <value xml:lang="ja">プロジェクトフェーズテンプレート</value>
+        <value xml:lang="ko">프로젝트 단계 템플릿</value>
         <value xml:lang="nl">Fase template</value>
         <value xml:lang="vi">Mẫu pha dự án</value>
         <value xml:lang="zh">项目阶段模板</value>
@@ -488,6 +525,7 @@
         <value xml:lang="fr">En-tête d'ordre de fabrication</value>
         <value xml:lang="it">Testata ciclo di produzione</value>
         <value xml:lang="ja">本番運用ヘッダ</value>
+        <value xml:lang="ko">작업지시 헤더</value>
         <value xml:lang="nl">Header productierun</value>
         <value xml:lang="ro">Antet Cliclu Productie</value>
         <value xml:lang="ru">Заголовок произв. прогона</value>
@@ -501,6 +539,7 @@
         <value xml:lang="fr">Tâche d'ordre de fabrication</value>
         <value xml:lang="it">Compito ciclo di produzione</value>
         <value xml:lang="ja">本番運用タスク</value>
+        <value xml:lang="ko">작업지시 공정</value>
         <value xml:lang="nl">Taak productierun</value>
         <value xml:lang="ro">Tema Ciclu Productie</value>
         <value xml:lang="ru">Задача произв. прогона</value>
@@ -515,6 +554,7 @@
         <value xml:lang="fr">Programme</value>
         <value xml:lang="it">Programma</value>
         <value xml:lang="ja">プログラム</value>
+        <value xml:lang="ko">프로그램</value>
         <value xml:lang="nl">Programma</value>
         <value xml:lang="ro">Program</value>
         <value xml:lang="ru">Программа</value>
@@ -529,6 +569,7 @@
         <value xml:lang="fr">Projet</value>
         <value xml:lang="it">Progetto</value>
         <value xml:lang="ja">プロジェクト</value>
+        <value xml:lang="ko">프로젝트</value>
         <value xml:lang="ro">Proiect</value>
         <value xml:lang="ru">Проект</value>
         <value xml:lang="th">โปรเจค</value>
@@ -541,6 +582,7 @@
         <value xml:lang="fr">Modèle de projet</value>
         <value xml:lang="it">Progetto template</value>
         <value xml:lang="ja">プロジェクトテンプレート</value>
+        <value xml:lang="ko">프로젝트 템플릿</value>
         <value xml:lang="vi">Biểu mẫu dự án</value>
         <value xml:lang="zh">项目模板</value>
         <value xml:lang="zh-TW">專案模板</value>
@@ -550,6 +592,7 @@
         <value xml:lang="fr">Routage</value>
         <value xml:lang="it">Rotta</value>
         <value xml:lang="ja">ルーティング</value>
+        <value xml:lang="ko">공정경로</value>
         <value xml:lang="nl">Schema (productie)</value>
         <value xml:lang="ro">Ruta</value>
         <value xml:lang="ru">Маршрутизация</value>
@@ -563,6 +606,7 @@
         <value xml:lang="fr">Tâche de routage</value>
         <value xml:lang="it">Compito rotta</value>
         <value xml:lang="ja">タスクのルーティング</value>
+        <value xml:lang="ko">공정</value>
         <value xml:lang="nl">Taak (productie)</value>
         <value xml:lang="ro">Tema Ruta</value>
         <value xml:lang="ru">Задача маршрутизации</value>
@@ -577,6 +621,7 @@
         <value xml:lang="fr">Tâche</value>
         <value xml:lang="it">Compito</value>
         <value xml:lang="ja">タスク</value>
+        <value xml:lang="ko">업무</value>
         <value xml:lang="nl">Taak</value>
         <value xml:lang="ro">Tema</value>
         <value xml:lang="ru">Задача</value>
@@ -590,6 +635,7 @@
         <value xml:lang="fr">Modèle de tâche de projet</value>
         <value xml:lang="it">Compito progetto template</value>
         <value xml:lang="ja">プロジェクトタスクテンプレート</value>
+        <value xml:lang="ko">프로젝트 업무 템플릿</value>
         <value xml:lang="nl">Taak template</value>
         <value xml:lang="vi">Biểu mẫu công việc dự án</value>
         <value xml:lang="zh">项目任务模板</value>
@@ -600,6 +646,7 @@
         <value xml:lang="fr">Modèle</value>
         <value xml:lang="it">Template</value>
         <value xml:lang="ja">テンプレート</value>
+        <value xml:lang="ko">템플릿</value>
         <value xml:lang="vi">Biểu mẫu</value>
         <value xml:lang="zh">模板</value>
         <value xml:lang="zh-TW">模板</value>
@@ -609,6 +656,7 @@
         <value xml:lang="fr">Formation</value>
         <value xml:lang="it">Formazione</value>
         <value xml:lang="ja">教育訓練</value>
+        <value xml:lang="ko">교육훈련</value>
         <value xml:lang="vi">Đào tạo</value>
         <value xml:lang="zh">培训</value>
         <value xml:lang="zh-TW">教育訓練</value>
@@ -619,6 +667,7 @@
         <value xml:lang="fr">Processus de flux de travail</value>
         <value xml:lang="it">Processo impegno di lavoro</value>
         <value xml:lang="ja">ワークフロープロセス</value>
+        <value xml:lang="ko">워크플로우 프로세스</value>
         <value xml:lang="ro">Proces Sarcini de Lucru</value>
         <value xml:lang="ru">Процесс Workflow</value>
         <value xml:lang="th">วิธีการขั้นตอนการทำงาน</value>
@@ -632,6 +681,7 @@
         <value xml:lang="fr">Humain</value>
         <value xml:lang="it">Umano</value>
         <value xml:lang="ja">人</value>
+        <value xml:lang="ko">사용자</value>
         <value xml:lang="nl">Mens</value>
         <value xml:lang="th">เกี่ยวกับคน</value>
         <value xml:lang="vi">NGƯỜI</value>
@@ -644,6 +694,7 @@
         <value xml:lang="fr">Unité d'organisation</value>
         <value xml:lang="it">Unità organizzativa</value>
         <value xml:lang="ja">組織の単位</value>
+        <value xml:lang="ko">조직 단위</value>
         <value xml:lang="nl">OU (organisatie-eenheid)</value>
         <value xml:lang="th">เกี่ยวกับองค์กร</value>
         <value xml:lang="vi">Đơn vị tổ chức</value>
@@ -656,6 +707,7 @@
         <value xml:lang="fr">Ressource</value>
         <value xml:lang="it">Risorsa</value>
         <value xml:lang="ja">リソース</value>
+        <value xml:lang="ko">리소스</value>
         <value xml:lang="nl">Resource</value>
         <value xml:lang="th">แหล่งข้อมูล</value>
         <value xml:lang="vi">TÀI NGUYÊN</value>
@@ -668,6 +720,7 @@
         <value xml:lang="fr">Ensemble de ressources</value>
         <value xml:lang="it">Gruppo risorse</value>
         <value xml:lang="ja">リソース一式</value>
+        <value xml:lang="ko">리소스 세트</value>
         <value xml:lang="th">ตั้งแหล่งข้อมูล</value>
         <value xml:lang="vi">TẬP HỢP TÀI NGUYÊN</value>
         <value xml:lang="zh">资源集合</value>
@@ -679,6 +732,7 @@
         <value xml:lang="fr">Rôle</value>
         <value xml:lang="it">Ruolo</value>
         <value xml:lang="ja">ロール</value>
+        <value xml:lang="ko">역할</value>
         <value xml:lang="nl">Rol</value>
         <value xml:lang="th">สถานะ</value>
         <value xml:lang="vi">VAI TRÒ</value>
@@ -691,6 +745,7 @@
         <value xml:lang="fr">Système</value>
         <value xml:lang="it">Sistema</value>
         <value xml:lang="ja">システム</value>
+        <value xml:lang="ko">시스템</value>
         <value xml:lang="th">ระบบ</value>
         <value xml:lang="vi">HỆ THỐNG</value>
         <value xml:lang="zh">系统</value>

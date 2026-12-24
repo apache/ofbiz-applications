@@ -24,6 +24,7 @@
         <value xml:lang="en">Casual</value>
         <value xml:lang="fr">Convenance</value>
         <value xml:lang="ja">私事</value>
+        <value xml:lang="ko">개인사유</value>
         <value xml:lang="vi">Tình cờ</value>
         <value xml:lang="zh">临时</value>
         <value xml:lang="zh-TW">臨時</value>
@@ -33,6 +34,7 @@
         <value xml:lang="en">Medical</value>
         <value xml:lang="fr">Maladie</value>
         <value xml:lang="ja">疾病</value>
+        <value xml:lang="ko">질병</value>
         <value xml:lang="vi">Y tế</value>
         <value xml:lang="zh">疾病</value>
         <value xml:lang="zh-TW">疾病</value>
@@ -42,6 +44,7 @@
         <value xml:lang="en">Inland earned</value>
         <value xml:lang="fr">Congé payé</value>
         <value xml:lang="ja">国内取得</value>
+        <value xml:lang="ko">국내 취득</value>
         <value xml:lang="vi">Thu nhập quốc nội</value>
         <value xml:lang="zh">国内收入</value>
         <value xml:lang="zh-TW">國內收入</value>
@@ -51,6 +54,7 @@
         <value xml:lang="en">Loss of pay</value>
         <value xml:lang="fr">Sans solde</value>
         <value xml:lang="ja">無給</value>
+        <value xml:lang="ko">무급</value>
         <value xml:lang="vi">Mất thanh toán</value>
         <value xml:lang="zh">无薪</value>
         <value xml:lang="zh-TW">無薪</value>
@@ -60,6 +64,7 @@
         <value xml:lang="en">Restricted holiday</value>
         <value xml:lang="fr">Jour férié</value>
         <value xml:lang="ja">制限日</value>
+        <value xml:lang="ko">선택 휴일</value>
         <value xml:lang="vi">Kỳ nghỉ hạn chế</value>
         <value xml:lang="zh">受限的假期</value>
         <value xml:lang="zh-TW">受限的假期</value>
@@ -69,6 +74,7 @@
         <value xml:lang="en">Special day off</value>
         <value xml:lang="fr">Congé</value>
         <value xml:lang="ja">特別休暇</value>
+        <value xml:lang="ko">특별 휴가</value>
         <value xml:lang="vi">Ngày nghỉ đặc biệt</value>
         <value xml:lang="zh">特殊休假</value>
         <value xml:lang="zh-TW">特殊休假</value>

@@ -24,6 +24,7 @@
         <value xml:lang="en">Error finding previous/next product info: ${errMessage}</value>
         <value xml:lang="it">Errore nelle ricerca dei prodotti precedenti/successivi: ${errMessage}</value>
         <value xml:lang="ja">前/次の製品情報検索中にエラー: ${errMessage}.</value>
+        <value xml:lang="ko">이전/다음 품목 정보 조회 중 오류: ${errMessage}</value>
         <value xml:lang="zh">查找上一个/下一个产品信息时出错：${errMessage}</value>
         <value xml:lang="zh-TW">尋找上一個/下一個產品資訊時出錯:${errMessage}</value>
     </property>
@@ -32,6 +33,7 @@
         <value xml:lang="en">Both Index and ProductID cannot be null.</value>
         <value xml:lang="it">Entrambi indice e prodotto non possono essere vuoti.</value>
         <value xml:lang="ja">索引と製品IDの両方とも空にできません。</value>
+        <value xml:lang="ko">인덱스와 품목 ID는 모두 null일 수 없습니다.</value>
         <value xml:lang="zh">索引和产品标识都不能是空（null）。</value>
         <value xml:lang="zh-TW">索引和產品標識都不能是空(null).</value>
     </property>
@@ -40,6 +42,7 @@
         <value xml:lang="en">Problem reading product categories: ${errMessage}.</value>
         <value xml:lang="it">Problemi leggendo categorie prodotto: ${errMessage}.</value>
         <value xml:lang="ja">製品カテゴリの読み込み中にエラー: ${errMessage}.</value>
+        <value xml:lang="ko">품목 분류를 읽는 중 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="nl">Probleem inzake productcategoriën: ${errMessage}.</value>
         <value xml:lang="zh">读取产品分类时出错：${errMessage}。</value>
         <value xml:lang="zh-TW">讀取產品分類時出錯:${errMessage}.</value>
@@ -49,105 +52,137 @@
         <value xml:lang="en">Product not found in the current category.</value>
         <value xml:lang="it">Prodotto non trovato nell'attuale categoria.</value>
         <value xml:lang="ja">現在のカテゴリに製品が見つかりません。</value>
+        <value xml:lang="ko">현재 분류에서 품목을 찾을 수 없습니다.</value>
         <value xml:lang="nl">Product niet gevonden</value>
         <value xml:lang="zh">在当前分类中没有找到产品。</value>
         <value xml:lang="zh-TW">在當前分類中沒有找到產品.</value>
     </property>
     <property key="facility.assocProducts">
         <value xml:lang="en">Required Field Missing : Assoc Products</value>
+        <value xml:lang="ko">필수 항목 누락 : 연관 품목</value>
     </property>
     <property key="facility.contactMechId">
         <value xml:lang="en">Required Field Missing : Contact Mech Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 연락 수단 ID.</value>
     </property>
     <property key="facility.contactMechTypeId">
         <value xml:lang="en">Required Field Missing : Contact Mech Type Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 연락 수단 유형 ID.</value>
     </property>
     <property key="facility.containerId">
         <value xml:lang="en">Required Field Missing : Container ID</value>
+        <value xml:lang="ko">필수 항목 누락 : 용기 ID</value>
     </property>
     <property key="facility.emailAddress">
         <value xml:lang="en">Required Field Missing : Email Address.</value>
+        <value xml:lang="ko">필수 항목 누락 : 이메일 주소.</value>
     </property>
     <property key="facility.fromDate">
         <value xml:lang="en">Required Field Missing : From Date.</value>
+        <value xml:lang="ko">필수 항목 누락 : 시작일.</value>
     </property>
     <property key="facility.facilityId">
         <value xml:lang="en">Required Field Missing : Facility Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 시설 ID.</value>
     </property>
     <property key="facility.facilityIdTo">
         <value xml:lang="en">Required Field Missing : Facility Id To.</value>
+        <value xml:lang="ko">필수 항목 누락 : 대상 시설 ID.</value>
     </property>
     <property key="facility.inventoryCountDate">
         <value xml:lang="en">Required Fied Missing : Inventory Count Date.</value>
+        <value xml:lang="ko">필수 항목 누락 : 재고 실사 일자.</value>
     </property>
     <property key="facility.inventoryItemId">
         <value xml:lang="en">Required Field Missing : Inventory Item Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 재고 항목 ID.</value>
     </property>
     <property key="facility.inventoryItemVariance">
         <value xml:lang="en">Required Field Missing : Inventory Item Variance.</value>
+        <value xml:lang="ko">필수 항목 누락 : 재고 항목 차이 수량.</value>
     </property>
     <property key="facility.itemIssuanceId">
         <value xml:lang="en">Required Field Missing : Item Issuance Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 품목 출고 ID.</value>
     </property>
     <property key="facility.inventoryTransferId">
         <value xml:lang="en">Required Field Missing : Inventory Transfer Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 재고 이동 ID.</value>
     </property>
     <property key="facility.locationSeqId">
         <value xml:lang="en">Required Field Missing : Location Sequence Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 위치 일련번호 ID.</value>
     </property>
     <property key="facility.orderId">
         <value xml:lang="en">Required Field Missing : Order Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 주문 ID.</value>
     </property>
     <property key="facility.orderItems">
         <value xml:lang="en">Required Field Missing: Order Items.</value>
+        <value xml:lang="ko">필수 항목 누락: 주문 항목.</value>
     </property>
     <property key="facility.orderItemSeqId">
         <value xml:lang="en">Required Field Missing : Order Item Sequence Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 주문 항목 일련번호 ID.</value>
     </property>
     <property key="facility.OrderItemShipGrpInvRes">
         <value xml:lang="en">Required Field Missing : Order Item Ship Grp Inv Res.</value>
+        <value xml:lang="ko">필수 항목 누락 : 주문 항목 배송 그룹 재고 예약.</value>
     </property>
     <property key="facility.partyId">
         <value xml:lang="en">Requied Field Missing : Party Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 관계자 ID.</value>
     </property>
     <property key="facility.productId">
         <value xml:lang="en">Required Field Missing : Product Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 품목 ID.</value>
     </property>
     <property key="facility.promisedDatetime">
         <value xml:lang="en">Required Field Missing : Promised Date Time.</value>
+        <value xml:lang="ko">필수 항목 누락 : 약속 일시.</value>
     </property>
     <property key="facility.quantity">
         <value xml:lang="en">Required Field Missing : Quantity.</value>
+        <value xml:lang="ko">필수 항목 누락 : 수량.</value>
     </property>
     <property key="facility.quantityMoved">
         <value xml:lang="en">Required Field Missing : Quantity Moved.</value>
+        <value xml:lang="ko">필수 항목 누락 : 이동 수량.</value>
     </property>
     <property key="facility.requireInventory">
         <value xml:lang="en">Required Field Missing : Require Inventory.</value>
+        <value xml:lang="ko">필수 항목 누락 : 재고 필요 여부.</value>
     </property>
     <property key="facility.reservedDatetime">
         <value xml:lang="en">Required Field Missing : Reserved Date Time</value>
+        <value xml:lang="ko">필수 항목 누락 : 예약 일시</value>
     </property>
     <property key="facility.reserveOrderEnumId">
         <value xml:lang="en">Required Field Missing : Reserve Order Enum Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 예약 주문 Enum ID.</value>
     </property>
 
     <property key="facility.shipGroupSeqId">
         <value xml:lang="en">Required Field Missing : Ship Group Sequence Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 배송 그룹 일련번호 ID.</value>
     </property>
     <property key="facility.statusId">
         <value xml:lang="en">Required Field Missing : Status Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 상태 ID.</value>
     </property>
     <property key="facility.targetLocationSeqId">
         <value xml:lang="en">Required Field Missing : Target Location Sequence Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 대상 위치 일련번호 ID.</value>
     </property>
     <property key="facility.xferQty">
         <value xml:lang="en">Required Field Missing : xferQty</value>
+        <value xml:lang="ko">필수 항목 누락 : xferQty</value>
     </property>
     <property key="ImageManagementErrorRmoveDefaultImage">
         <value xml:lang="de">Kann Bild nicht entfernen, es ist das Standardbild.</value>
         <value xml:lang="en">Unable to remove an image. It is the defualt image.</value>
         <value xml:lang="ja">画像の削除はできません。デフォルトの画像です。</value>
+        <value xml:lang="ko">이미지를 제거할 수 없습니다. 기본 이미지입니다.</value>
         <value xml:lang="th">ไม่สามารถลบรูปภาพ</value>
         <value xml:lang="zh">无法删除图片。它是缺省图片。</value>
         <value xml:lang="zh-TW">無法刪除圖片.它是預設圖片.</value>
@@ -157,6 +192,7 @@
         <value xml:lang="en">There is no link between the lot ${parameters.lotId} and the product ${parameters.productId}.</value>
         <value xml:lang="fr">Il n'y a pas de lien entre le lot ${parameters.lotId} et le produit ${parameters.productId}.</value>
         <value xml:lang="ja">ロット ${parameters.lotId} と製品 ${parameters.productId} にリンクがありません。</value>
+        <value xml:lang="ko">로트 ${parameters.lotId}와 품목 ${parameters.productId} 간 연결이 없습니다.</value>
         <value xml:lang="zh">在批次 ${parameters.lotId} 和产品 ${parameters.productId} 之间没有关联。</value>
         <value xml:lang="zh-TW">在批次 ${parameters.lotId} 和產品 ${parameters.productId} 之間沒有結合.</value>
     </property>
@@ -165,6 +201,7 @@
         <value xml:lang="en">Not enough stock for this lot.</value>
         <value xml:lang="fr">Pas assez de stock pour ce lot.</value>
         <value xml:lang="ja">このロットに十分な在庫がありません。</value>
+        <value xml:lang="ko">이 로트의 재고가 부족합니다.</value>
         <value xml:lang="zh">库存不足以满足这个批次。</value>
         <value xml:lang="zh-TW">庫存不足以滿足這個批次.</value>
     </property>
@@ -172,25 +209,31 @@
         <value xml:lang="en">The quantity entered (${parameters.quantity}) is higher than the quantity expected (${picklistItem.quantity}).</value>
         <value xml:lang="fr">La quantité entrée (${parameters.quantity}) est supérieure à  la quantité attendue (${picklistItem.quantity}).</value>
         <value xml:lang="ja">入力した数量 (${parameters.quantity}) が期待した数量 (${picklistItem.quantity}) より大きい。</value>
+        <value xml:lang="ko">입력한 수량(${parameters.quantity})이 예상 수량(${picklistItem.quantity})보다 큽니다.</value>
         <value xml:lang="zh">输入的数量（${parameters.quantity}）大于期望的数量（${picklistItem.quantity}）。</value>
     </property>
     <property key="ProductCannotCreateTheTargetDirectory">
         <value xml:lang="en">Cannot create the target directory.</value>
+        <value xml:lang="ko">대상 디렉터리를 생성할 수 없습니다.</value>
     </property>
      <property key="ProductCannotReplaceBecauseBothImagesAreTheSameImage">
        <value xml:lang="en">Cannot replace because both images are the same image.</value>
+       <value xml:lang="ko">두 이미지가 동일하여 대체할 수 없습니다.</value>
     </property>
     <property key="ProductCannotReplaceImage">
         <value xml:lang="en">Cannot replace image.</value>
+        <value xml:lang="ko">이미지를 대체할 수 없습니다.</value>
     </property>
     <property key="ProductImageManagementPermissionError">
         <value xml:lang="en">You do not have permission to manage images ("IMAGE_MANAGEMENT_ADMIN" needed).</value>
+        <value xml:lang="ko">이미지 관리 권한이 없습니다("IMAGE_MANAGEMENT_ADMIN" 필요).</value>
     </property>
     <property key="ProductCreateCommunicationEventProductPermissionError">
         <value xml:lang="de">Berechtigungsfehler beim Erstellen des Produkt Communication Events</value>
         <value xml:lang="en">Create Communication Event Product Permission Error</value>
         <value xml:lang="it">Errore di permesso durante la creazione evento comunicazione prodotto</value>
         <value xml:lang="ja">通信イベント製品作成権限エラー</value>
+        <value xml:lang="ko">통신 이벤트 품목 생성 권한 오류</value>
         <value xml:lang="zh">创建沟通事件产品权限时出错</value>
         <value xml:lang="zh-TW">新建通訊事件產品權限時出錯</value>
     </property>
@@ -198,6 +241,7 @@
         <value xml:lang="de">FEHLER: Bestellpostionen sind nicht alle gepackt</value>
         <value xml:lang="en">ERROR: All order items are not packed</value>
         <value xml:lang="ja">エラー: すべての注文アイテムが梱包されていません</value>
+        <value xml:lang="ko">오류: 모든 주문 항목이 포장되지 않았습니다</value>
         <value xml:lang="nl">Orderregels zijn niet verpakt</value>
         <value xml:lang="zh">错误：所有订单明细都没有包装</value>
         <value xml:lang="zh-TW">錯誤:所有訂單細項都沒有包裝</value>
@@ -206,20 +250,24 @@
         <value xml:lang="de">FEHLER: Bestellpostionen sind nicht alle verifiziert</value>
         <value xml:lang="en">ERROR: All order items are not verified</value>
         <value xml:lang="ja">エラー: すべての注文アイテムが確認されていません</value>
+        <value xml:lang="ko">오류: 모든 주문 항목이 확인되지 않았습니다</value>
         <value xml:lang="nl">Orderregels zijn niet geverifieerd</value>
         <value xml:lang="zh">错误：所有订单明细都没有验证</value>
         <value xml:lang="zh-TW">錯誤:所有訂單細項都沒有驗證</value>
     </property>
     <property key="ProductErrorCreatingNewVirtualProductFromVariantProducts">
         <value xml:lang="en">Error creating new virtual product from variant products: ${errorString}</value>
+        <value xml:lang="ko">파생형 품목에서 신규 가상 품목 생성 중 오류: ${errorString}</value>
     </property>
     <property key="ProductErrorsOccurInParsingImageProperties.xml">
         <value xml:lang="en">Errors occur in parsing ImageProperties.xml: ${errorString}</value>
+        <value xml:lang="ko">ImageProperties.xml 구문 분석 중 오류 발생: ${errorString}</value>
     </property>
     <property key="ProductErrorEnteredBothDimensionAndPackageInputBoxField">
         <value xml:lang="de">FEHLER: Maßangaben und Verpackung wurden angegeben, beide Felder zusammen können nicht verarbeitet werden (bitte nur eins von beiden angeben)</value>
         <value xml:lang="en">ERROR: Entered Dimension and Package input box, both the fields cannot be processed together (should enter one of them)</value>
         <value xml:lang="ja">エラー: 寸法と梱包箱の両方は同時に指定できません (1つのみ入力してください)</value>
+        <value xml:lang="ko">오류: 치수와 포장 입력란을 모두 입력했습니다. 두 항목은 함께 처리할 수 없으며 하나만 입력해야 합니다</value>
         <value xml:lang="zh">错误：输入的尺寸和包装输入框，不能同时处理这两个数据项（应该输入其中之一）</value>
         <value xml:lang="zh-TW">錯誤:輸入的尺寸和包裝輸入框,不能同時處理這兩個數據項(應該輸入其中之一)</value>
     </property>
@@ -228,6 +276,7 @@
         <value xml:lang="en">ERROR: Inventory Item Label Id Not Found</value>
         <value xml:lang="it">Errore riga etichetta inventario non trovata</value>
         <value xml:lang="ja">エラー: 在庫アイテムラベルIDが見つかりません</value>
+        <value xml:lang="ko">오류: 재고 항목 라벨 ID를 찾을 수 없습니다</value>
         <value xml:lang="zh">发生库存明细标签标识无法找到的错误</value>
         <value xml:lang="zh-TW">發生庫存細項標簽識別無法找到的錯誤</value>
     </property>
@@ -235,6 +284,7 @@
         <value xml:lang="de">FEHLER: Warenausgabe hat keine gültige shipmentItemSeqId zurückgegeben</value>
         <value xml:lang="en">ERROR: Issue item did not return a valid shipmentItemSeqId</value>
         <value xml:lang="ja">エラー: 発行したアイテムが有効な発送アイテム連番IDを戻しませんでした</value>
+        <value xml:lang="ko">오류: 출고 품목이 유효한 shipmentItemSeqId를 반환하지 않았습니다</value>
         <value xml:lang="zh">错误：发货没有返回一个有效的送货明细序号标识（shipmentItemSeqId）</value>
         <value xml:lang="zh-TW">錯誤:發貨沒有返回一個有效的出貨細項序號標識(shipmentItemSeqId)</value>
     </property>
@@ -242,6 +292,7 @@
         <value xml:lang="de">FEHLER: Keine Lagerreservierungen verfügbar, kann diesen Artikel nicht kommissionieren</value>
         <value xml:lang="en">ERROR: No inventory reservations available; cannot pick this item</value>
         <value xml:lang="ja">エラー: 有効な在庫予約がありません。このアイテムをピッキングできません</value>
+        <value xml:lang="ko">오류: 사용 가능한 재고 예약이 없어 이 품목을 피킹할 수 없습니다</value>
         <value xml:lang="nl">Fout: geen voorraadreservering aanwezig: dit artikel kan niet gepickt worden</value>
         <value xml:lang="zh">错误：没有可用的库存预留；无法分拣这个明细</value>
         <value xml:lang="zh-TW">錯誤:沒有可用的庫存預留;無法揀貨這個細項</value>
@@ -250,6 +301,7 @@
         <value xml:lang="de">FEHLER: Keine Artikel zum Versenden bereit, kann nicht fortfahren</value>
         <value xml:lang="en">ERROR: No items currently set to be shipped cannot complete</value>
         <value xml:lang="ja">エラー: 発送完了できない状態のアイテムはありません</value>
+        <value xml:lang="ko">오류: 현재 출하 대상으로 설정된 품목이 없어 완료할 수 없습니다</value>
         <value xml:lang="zh">错误：当前没有明细设置为要送货，不能完成</value>
         <value xml:lang="zh-TW">錯誤:當前沒有細項設置為要送貨,不能完成</value>
     </property>
@@ -257,6 +309,7 @@
         <value xml:lang="de">FEHLER: Keine Versandgruppen Sequenz Id gefunden, kann nicht fortfahren</value>
         <value xml:lang="en">ERROR: No ship group sequence Id found, cannot process</value>
         <value xml:lang="ja">エラー: 発送グループ連番IDが見つかりません。処理できません</value>
+        <value xml:lang="ko">오류: 배송 그룹 일련번호 ID를 찾을 수 없어 처리할 수 없습니다</value>
         <value xml:lang="zh">错误：没有找到送货组序号标识，不能处理</value>
         <value xml:lang="zh-TW">錯誤:沒有找到送貨群組序號標識,不能處理</value>
     </property>
@@ -264,6 +317,7 @@
         <value xml:lang="de">FEHLER: Nicht genug Lagerreservierungen verfügbar, kann Artikel nicht abgleichen</value>
         <value xml:lang="en">ERROR: Not enough inventory reservation available; cannot verify the item</value>
         <value xml:lang="ja">エラー: 十分な在庫予約がありません。アイテムを確認できません</value>
+        <value xml:lang="ko">오류: 사용 가능한 재고 예약이 부족하여 품목을 확인할 수 없습니다</value>
         <value xml:lang="zh">错误：没有可用的足够的库存预留；无法验证这个明细</value>
         <value xml:lang="zh-TW">錯誤:沒有可用的足夠的庫存預留;無法驗證這個細項</value>
     </property>
@@ -271,6 +325,7 @@
         <value xml:lang="de">FEHLER: Nicht ale Felder (Länge, Breite, Höhe) bei der Größe angegeben</value>
         <value xml:lang="en">ERROR: Not entered all fields (length, width and height) in Dimension</value>
         <value xml:lang="ja">エラー: 寸法のすべての項目が入力されていません (長さ、幅、および重量)</value>
+        <value xml:lang="ko">오류: 치수의 모든 항목(길이, 너비, 높이)이 입력되지 않았습니다</value>
         <value xml:lang="zh">错误：没有输入尺寸的全部数据项（长、宽、高）</value>
         <value xml:lang="zh-TW">錯誤:沒有輸入尺寸的全部資料項目(長、寬、高)</value>
     </property>
@@ -278,6 +333,7 @@
         <value xml:lang="de">FEHLER: Keine gültige Bestellposition für Produkt [${productId}] mit Menge [${quantity}] gefunden</value>
         <value xml:lang="en">ERROR: No valid order item found for product [${productId}] with quantity [${quantity}]</value>
         <value xml:lang="ja">エラー: 製品 [${productId}] の数量 [${quantity}] で有効な注文アイテムが見つかりません</value>
+        <value xml:lang="ko">오류: 품목 [${productId}]의 수량 [${quantity}]에 대한 유효한 주문 항목을 찾을 수 없습니다</value>
         <value xml:lang="zh">错误：没有找到有效的订单明细，查找条件：产品 [${productId}]，数量 [${quantity}]</value>
         <value xml:lang="zh-TW">錯誤:沒有找到有效的訂單細項,尋找條件:產品 [${productId}],數量 [${quantity}]</value>
     </property>
@@ -285,6 +341,7 @@
         <value xml:lang="de">FEHLER: Anzahl der Pakete kann nicht größer als die Bestellmenge sein</value>
         <value xml:lang="en">ERROR: Number of package cannot be greater than the number of ordered quantity</value>
         <value xml:lang="ja">エラー: パッケージの数は注文数量よりも大きくできません</value>
+        <value xml:lang="ko">오류: 포장 수량은 주문 수량보다 클 수 없습니다</value>
         <value xml:lang="zh">错误：包装数量不能大于已下订单数量</value>
         <value xml:lang="zh-TW">錯誤:包裝數量不能大於已下訂單數量</value>
     </property>
@@ -292,6 +349,7 @@
         <value xml:lang="de">FEHLER: Paketgewicht kann nicht null/0 sein, es sollte größer als 0 sein</value>
         <value xml:lang="en">ERROR: Package weight cannot be null/zero, it should be greater than zero</value>
         <value xml:lang="ja">エラー: パッケージの重量は空/ゼロにできません。ゼロより大きくしてください</value>
+        <value xml:lang="ko">오류: 포장 중량은 null 또는 0일 수 없으며 0보다 커야 합니다</value>
         <value xml:lang="nl">FOUT: Gewicht kan niet nul zijn</value>
         <value xml:lang="zh">错误：包装重量不能为空（null）/0，而应该大于0</value>
         <value xml:lang="zh-TW">錯誤:包裝重量不能為空(null)/0,而應該大於0</value>
@@ -300,6 +358,7 @@
         <value xml:lang="de">FEHLER: Lieferposition kann nicht gelöscht werden, zuerst muss der zugehörige Content gelöscht werden</value>
         <value xml:lang="en">ERROR: Shipment Item cannot be deleted and require Shipment Package Content to be deleted first</value>
         <value xml:lang="ja">エラー: 発送アイテムを削除できません。発送パッケージ内容を先に削除してください</value>
+        <value xml:lang="ko">오류: 출하 항목은 삭제할 수 없으며 먼저 출하 포장 내용을 삭제해야 합니다</value>
         <value xml:lang="zh">错误：不能删除送货明细，需要先删除送货包装内容</value>
         <value xml:lang="zh-TW">錯誤:不能刪除出貨細項,需要先刪除出貨包裝內容</value>
     </property>
@@ -307,6 +366,7 @@
         <value xml:lang="de">FEHLER: Liefereinheit kann nicht gelöscht werden, zuerst muss der zugehörige Content gelöscht werden</value>
         <value xml:lang="en">ERROR: Shipment Package cannot be deleted and require Shipment Package Content to be deleted first</value>
         <value xml:lang="ja">エラー: 発送パッケージを削除できません。発送パッケージ内容を先に削除してください</value>
+        <value xml:lang="ko">오류: 출하 포장은 삭제할 수 없으며 먼저 출하 포장 내용을 삭제해야 합니다</value>
         <value xml:lang="zh">错误：不能删除送货包装，需要先删除送货包装内容</value>
         <value xml:lang="zh-TW">錯誤:不能刪除出貨包裝,需要先刪除出貨包裝內容</value>
     </property>
@@ -314,6 +374,7 @@
         <value xml:lang="de">FEHLER: Bestätigte Menge entspricht nicht der reservierten Menge für Artikel #${productId} [bestätigte Menge = ${verifiedQty} / reservierte Menge = ${reservedQty}]</value>
         <value xml:lang="en">ERROR: Verified quantity does not match the reserved quantity for item #${productId} [verified qty = ${verifiedQty} / reserved qty = ${reservedQty}]</value>
         <value xml:lang="ja">エラー: 確認した数量が予約数量と一致しません。アイテム #${productId} [確認数量 = ${verifiedQty} / 予約数量 = ${reservedQty}]</value>
+        <value xml:lang="ko">오류: 확인 수량이 품목 #${productId}의 예약 수량과 일치하지 않습니다. [확인 수량 = ${verifiedQty} / 예약 수량 = ${reservedQty}]</value>
         <value xml:lang="zh">错误：已验证的数量与已预留的数量不一致，明细 #${productId} [已验证数量 = ${verifiedQty} / 已预留数量 = ${reservedQty}]</value>
         <value xml:lang="zh-TW">錯誤:已驗證的數量與已預留的數量不一致,細項 #${productId} [已驗證數量 = ${verifiedQty} / 已預留數量 = ${reservedQty}]</value>
     </property>
@@ -324,6 +385,7 @@
         <value xml:lang="fr">La réf. de type d'association est absente.</value>
         <value xml:lang="it">Tipo Associazione è mancante.</value>
         <value xml:lang="ja">関連付け種類IDが正しくありません。</value>
+        <value xml:lang="ko">연관 유형 ID가 누락되었습니다.</value>
         <value xml:lang="ro">Tip Asociatie lipseste.</value>
         <value xml:lang="ru">Отсутствует код типа ассоциации.</value>
         <value xml:lang="th">รหัสกลุ่มประเภทซึ่งหาไม่พบ</value>
@@ -337,6 +399,7 @@
         <value xml:lang="fr">Le nom d'attribut est absent.</value>
         <value xml:lang="it">Nome Attributo è mancante.</value>
         <value xml:lang="ja">属性名称が正しくありません。</value>
+        <value xml:lang="ko">속성명이 누락되었습니다.</value>
         <value xml:lang="ro">Nume Atribut lipseste.</value>
         <value xml:lang="ru">Отсутствует имя атрибута.</value>
         <value xml:lang="th">ชื่อแอททริบิวต์ซึ่งหาไม่พบ</value>
@@ -350,6 +413,7 @@
         <value xml:lang="fr">Impossible de créer l'attribut (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile creare l'attributo (errore scrittura).</value>
         <value xml:lang="ja">属性が作成できません(書き込みエラー)。</value>
+        <value xml:lang="ko">속성을 생성할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila crearea atributului (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно создать атрибут (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถสร้างแอททริบิวต์ (เขียนผิดพลาด).</value>
@@ -363,6 +427,7 @@
         <value xml:lang="fr">Impossible de créer le mot-clé (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile creare le chiavi (errore scrittura).</value>
         <value xml:lang="ja">キーワードが作成できません(書き込みエラー)。</value>
+        <value xml:lang="ko">키워드를 생성할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila crearea cheilor (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно создать ключевые слова (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถสร้างคีย์เวิร์ด (เขียนผิดลาด).</value>
@@ -376,6 +441,7 @@
         <value xml:lang="fr">Impossible de créer l'association à l'article (existe déjà).</value>
         <value xml:lang="it">Non è possibile creare l'associazione prodotto (già esistente).</value>
         <value xml:lang="ja">製品関連付けが作成できません(すでに存在します)。</value>
+        <value xml:lang="ko">품목 연관을 생성할 수 없습니다(이미 존재함).</value>
         <value xml:lang="ro">Nu este posibila crearea asociere produs (deja existente).</value>
         <value xml:lang="ru">Невозможно создать ассоциации продукта (уже существуют).</value>
         <value xml:lang="th">ไม่สามารถสร้างกลุ่มสินค้า (ยังคงมีอยู่).</value>
@@ -389,6 +455,7 @@
         <value xml:lang="fr">Impossible de créer l'association à l'article (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile creare associazione prodotto (errore scrittura).</value>
         <value xml:lang="ja">製品関連付けが作成できません(書き込みエラー)。</value>
+        <value xml:lang="ko">품목 연관을 생성할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila crearea asocierii produs (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно создать ассоциацию продукта (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถสร้างกลุ่มสินค้า (เขียนผิดลาด).</value>
@@ -402,6 +469,7 @@
         <value xml:lang="fr">Impossible de créer le mot-clé de l'article (existe déjà).</value>
         <value xml:lang="it">Non è possibile creare voce chiave-prodotto (già esistenti).</value>
         <value xml:lang="ja">製品キーワードが作成できません(すでに存在します)。</value>
+        <value xml:lang="ko">품목-키워드 항목을 생성할 수 없습니다(이미 존재함).</value>
         <value xml:lang="ro">Nu este posibila crearea campului cheie-produs (deja existenta).</value>
         <value xml:lang="ru">Невозможно создать элемент ключевого слова (уже существует).</value>
         <value xml:lang="th">ไม่สามารถสร้างการกรอกคีย์เวิร์ดสินค้า (ยังคงมีอยู่).</value>
@@ -415,6 +483,7 @@
         <value xml:lang="fr">Impossible de créer le mot-clé de l'article (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile creare voce chiave-prodotto (errore scrittura).</value>
         <value xml:lang="ja">製品キーワードが作成できません(書き込みエラー)。</value>
+        <value xml:lang="ko">품목-키워드 항목을 생성할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila crearea vocii cheie-produsd (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно создать элемент ключевого слова (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถสร้างการกรอกคีย์เวิร์ดสินค้า (เขียนผิดพลาด)</value>
@@ -428,6 +497,7 @@
         <value xml:lang="fr">Impossible de supprimer l'attribut (erreur d'écriture)</value>
         <value xml:lang="it">Non è possibile cancellare attributo (errore scrittura).</value>
         <value xml:lang="ja">属性を削除できません(書き込みエラー)。</value>
+        <value xml:lang="ko">속성을 삭제할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila stergerea atributului (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно удалить атрибут (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถลบแอททริบิวต์ (เขียนผิดพลาด).</value>
@@ -441,6 +511,7 @@
         <value xml:lang="fr">Impossible de supprimer le mot-clé de l'article (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile cancellare chiavi-prodotto (errore scrittura).</value>
         <value xml:lang="ja">製品キーワードを削除できません(書き込みエラー)。</value>
+        <value xml:lang="ko">품목 키워드를 제거할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila stergerea cheie -produs (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно удалить элемент ключевого слова (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถลบคีย์เวิร์ดสินค้า (เขียนผิดพลาด).</value>
@@ -454,6 +525,7 @@
         <value xml:lang="fr">Impossible de supprimer le mot-clé de l'article (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile cancellare associazione prodotto (non esiste).</value>
         <value xml:lang="ja">製品関連付けを削除できません(存在しません)。</value>
+        <value xml:lang="ko">품목 연관을 제거할 수 없습니다(존재하지 않음).</value>
         <value xml:lang="ro">Nu este posibila stergerea asocierea produs (nu exista).</value>
         <value xml:lang="ru">Невозможно удалить ассоциацию продукта (не существует).</value>
         <value xml:lang="th">ไม่สามารถลบกลุ่มสินค้า (ไม่มีอยู่).</value>
@@ -467,6 +539,7 @@
         <value xml:lang="fr">Impossible de supprimer l'association à l'article (n'existe pas).</value>
         <value xml:lang="it">Non è possibile cancellare associazione prodotto (errore scrittura).</value>
         <value xml:lang="ja">製品関連付けを削除できません(書き込みエラー)。</value>
+        <value xml:lang="ko">품목 연관을 제거할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila stergere asociere produs (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно удалить ассоциацию продукта (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถลบกลุ่มสินค้า (เขียนผิดพลาด).</value>
@@ -480,6 +553,7 @@
         <value xml:lang="fr">Impossible de supprimer le mot-clé de l'article (n'existe pas).</value>
         <value xml:lang="it">Non è possibile cancellare chiave-prodotto (non esiste).</value>
         <value xml:lang="ja">製品キーワードを削除できません(存在しません)。</value>
+        <value xml:lang="ko">품목-키워드를 제거할 수 없습니다(존재하지 않음);</value>
         <value xml:lang="ru">Невозможно удалить ключевое слово (не существует).</value>
         <value xml:lang="th">ไม่สามารถลบคีย์เวิร์ดสินค้า (ไม่มีอยู่);</value>
         <value xml:lang="zh">没有删除产品-关键字(不存在)。</value>
@@ -492,6 +566,7 @@
         <value xml:lang="fr">Impossible de supprimer le mot-clé de l'article (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile cancellare chiave-prodotto (errore scrittura);</value>
         <value xml:lang="ja">製品キーワードを削除できません(書き込みエラー)。</value>
+        <value xml:lang="ko">품목-키워드를 제거할 수 없습니다(쓰기 오류);</value>
         <value xml:lang="ro">Nu este posibila stergerea cheie-produs (eroare la scriere);</value>
         <value xml:lang="ru">Невозможно удалить ключевое слово (ошибка записи);</value>
         <value xml:lang="th">ไม่สามารถลบคีย์เวิร์ดสินค้า (เขียนผิดพลาด)</value>
@@ -505,6 +580,7 @@
         <value xml:lang="fr">Impossible de mettre à jour l'attribut (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile aggiornare attributo (errore scrittura).</value>
         <value xml:lang="ja">属性を更新できません(書き込みエラー)。</value>
+        <value xml:lang="ko">속성을 수정할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila actualizarea atribut (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно обновить атрибут (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถอัพเดทแอททริบิวต์ (เขียนผิดพลาด).</value>
@@ -518,6 +594,7 @@
         <value xml:lang="fr">Impossible de mettre à jour l'association à l'article (erreur d'écriture).</value>
         <value xml:lang="it">Non è possibile aggiornare associazione prodotto (errore scrittura).</value>
         <value xml:lang="ja">製品関連付けを更新できません(書き込みエラー)。</value>
+        <value xml:lang="ko">품목 연관을 수정할 수 없습니다(쓰기 오류).</value>
         <value xml:lang="ro">Nu este posibila actualizarea asociatie produs (eroare la scriere).</value>
         <value xml:lang="ru">Невозможно обновить ассоциацию продукта (ошибка записи).</value>
         <value xml:lang="th">ไม่สามารถอัพเดทกลุ่มสินค้า (เขียนผิดพลาด).</value>
@@ -531,6 +608,7 @@
         <value xml:lang="fr">Erreur en obtenant la liste d'article à l'index : ${gee}.</value>
         <value xml:lang="it">Errore leggendo la lista prodotti per indice: ${gee}.</value>
         <value xml:lang="ja">製品一覧取得エラー、インデックス: ${gee}。</value>
+        <value xml:lang="ko">인덱싱할 품목 목록 조회 중 오류가 발생했습니다: ${gee}.</value>
         <value xml:lang="ro">Eroare la citirea listei produs indexat: ${gee}.</value>
         <value xml:lang="ru">Ошибка получения списка продуктов по индексу: ${gee}.</value>
         <value xml:lang="th">ผิดพลาดการดึงค่ารายการสินค้าไปยังดัชนี: ${gee}.</value>
@@ -544,6 +622,7 @@
         <value xml:lang="fr">Les erreurs suivantes sont apparues :</value>
         <value xml:lang="it">I seguenti errori sono occorsi:</value>
         <value xml:lang="ja">次のエラーが発生しました:</value>
+        <value xml:lang="ko">다음 오류가 발생했습니다:</value>
         <value xml:lang="ro">Urmatoarele erori au aparut:</value>
         <value xml:lang="ru">Произошли следующие ошибки:</value>
         <value xml:lang="th">ผิดพลาดตามที่เกิดขึ้น:</value>
@@ -557,6 +636,7 @@
         <value xml:lang="fr">La date de début manque.</value>
         <value xml:lang="it">Data Da è mancante.</value>
         <value xml:lang="ja">開始日が正しくありません。</value>
+        <value xml:lang="ko">시작일이 누락되었습니다.</value>
         <value xml:lang="ro">Data De la lipseste.</value>
         <value xml:lang="ru">Отсутствует дата начала.</value>
         <value xml:lang="th">จากวันที่ซึ่งหาไม่พบ</value>
@@ -570,6 +650,7 @@
         <value xml:lang="fr">La création de mot-clé est terminée pour ${numProds} articless,</value>
         <value xml:lang="it">Creazione Chiave completata per ${numProds} prodotto(i).</value>
         <value xml:lang="ja">${numProds} 製品のキーワードが作成されました。</value>
+        <value xml:lang="ko">${numProds}개 품목의 키워드 생성이 완료되었습니다.</value>
         <value xml:lang="ro">Creare Cheie completa pentru ${numProds} produs(e).</value>
         <value xml:lang="ru">Создание ключевых слов для ${numProds} продуктов завершено.</value>
         <value xml:lang="th">การสร้างคีย์เวิร์ดทั้งหมดสำหรับ ${numProds} สินค้า.</value>
@@ -583,6 +664,7 @@
         <value xml:lang="fr">La création de mot-clé est terminée pour ${numProds} articles, avec des erreurs dans ${errProds} articles (voir la log - journal de bord - pour plus de détails).</value>
         <value xml:lang="it">Creazione Chiave completata per ${numProds} prodotto(i), con errori in ${errProds} prodotto(i) (vedi il log per maggiori dettagli).</value>
         <value xml:lang="ja">${numProds} 製品のキーワードが作成されましたが、${errProds} 製品でエラーがありました (詳細はログを参照してください)。</value>
+        <value xml:lang="ko">${numProds}개 품목의 키워드 생성이 완료되었으나, ${errProds}개 품목에서 오류가 발생했습니다(자세한 내용은 로그를 참조하십시오).</value>
         <value xml:lang="ro">Creare Cheie complectata pentru ${numProds} produs(e), cu erori in ${errProds} produs(e) (vezi log pentru mai multe detalii).</value>
         <value xml:lang="ru">Создание ключевых слов завершено для ${numProds} продуктов, с ошибками в ${errProds} продуктах (подробности в лог файле).</value>
         <value xml:lang="th">การสร้างคีย์เวิร์ดทั้งหมดสำหรับ${numProds} สินค้า, ด้วยผิดพลาดใน ${errProds} สินค้า (ดูในลอกสำหรับข้อมูลที่มากกว่า).</value>
@@ -596,6 +678,7 @@
         <value xml:lang="fr">Le mot-clé est absent.</value>
         <value xml:lang="it">Chiave mancante.</value>
         <value xml:lang="ja">製品のキーワードが正しくありません。</value>
+        <value xml:lang="ko">키워드가 누락되었습니다.</value>
         <value xml:lang="ro">Chieie lipsa.</value>
         <value xml:lang="ru">Отсутствует ключевое слово.</value>
         <value xml:lang="th">คีย์เวิร์ดซึ่งหาไม่พบ</value>
@@ -609,6 +692,7 @@
         <value xml:lang="fr">Aucune réf. d'article indiquée, ne peut mettre à jour les mots-clés.</value>
         <value xml:lang="it">Nessun Codice Prodotto specificato, non è possibile aggiornare le chiavi.</value>
         <value xml:lang="ja">製品IDが指定されていません、キーワードが更新できません。</value>
+        <value xml:lang="ko">품목 ID가 지정되지 않아 키워드를 수정할 수 없습니다.</value>
         <value xml:lang="ro">Nici-un Cod Produs specificat, nu este posibila actualizarea cheilor.</value>
         <value xml:lang="ru">Невозможно обновить ключевые слова потому-что не указан код продукта.</value>
         <value xml:lang="th">ไม่ระบุรหัสสินค้า, ไม่สามารถอัพเดทคีย์เวิร์ด.</value>
@@ -622,6 +706,7 @@
         <value xml:lang="fr">Vous n'avez pas les autorisations suffisantes pour ${updatemode} le CATALOGUE (CATALOG_${updateMode} ou CATALOG_ADMIN requis).</value>
         <value xml:lang="it">Non hai permessi sufficienti per ${updateMode} CATALOG (permesso CATALOG_${updateMode} o CATALOG_ADMIN necessario).</value>
         <value xml:lang="ja">${updateMode} カタログに対する権限がありません、CATALOG_${updateMode} または CATALOG_ADMIN 権限が必要です。</value>
+        <value xml:lang="ko">${updateMode} CATALOG에 대한 권한이 부족합니다(CATALOG_${updateMode} 또는 CATALOG_ADMIN 필요).</value>
         <value xml:lang="ro">Nu aidestule permise pentru ${updateMode} CATALOG (este necesar permisul CATALOG_${updateMode} sau CATALOG_ADMIN).</value>
         <value xml:lang="ru">У вас нет достаточных прав для ${updateMode} CATALOG (необходимы права CATALOG_${updateMode} или CATALOG_ADMIN).</value>
         <value xml:lang="th">คุณไม่มีการอนุญาตเพียงพอถึง ${updateMode} CATALOG (CATALOG_${updateMode} หรือ CATALOG_ADMIN ต้องการ).</value>
@@ -635,6 +720,7 @@
         <value xml:lang="fr">La réf. de "l'article vers" est absente.</value>
         <value xml:lang="it">Codice Prodotto A mancante.</value>
         <value xml:lang="ja">製品ID(先)が正しくありません。</value>
+        <value xml:lang="ko">대상 품목 ID가 누락되었습니다.</value>
         <value xml:lang="ro">Cod Produs A lipseste.</value>
         <value xml:lang="ru">Отсутствует К продукту.</value>
         <value xml:lang="th">รหัสสินค้าซึ่งหาไม่พบ</value>
@@ -648,6 +734,7 @@
         <value xml:lang="fr">La réf. d'article est absente.</value>
         <value xml:lang="it">Codice Prodotto mancante.</value>
         <value xml:lang="ja">製品IDが正しくありません。</value>
+        <value xml:lang="ko">품목 ID가 누락되었습니다.</value>
         <value xml:lang="ro">Cod Produs lipseste.</value>
         <value xml:lang="ru">Отсутствует код продукта.</value>
         <value xml:lang="th">รหัสสินค้าซึ่งหาไม่พบ</value>
@@ -661,6 +748,7 @@
         <value xml:lang="fr">Le "l'article vers" avec la réf. ${productidTo} non trouvé.</value>
         <value xml:lang="it">Prodotto A con Codice ${productIdTo} non trovato.</value>
         <value xml:lang="ja">製品ID(先) ${productIdTo} が見つかりません。</value>
+        <value xml:lang="ko">ID ${productIdTo}의 대상 품목을 찾을 수 없습니다.</value>
         <value xml:lang="ro">Nu gaseste Produs A cu Cod ${productIdTo}.</value>
         <value xml:lang="ru">Не найден продукт с кодом ${productIdTo}.</value>
         <value xml:lang="th">สินค้าถึงด้วยรหัส ${productIdTo} ไม่พบ.</value>
@@ -674,6 +762,7 @@
         <value xml:lang="fr">Produit avec la réf. ${productId} non trouvé.</value>
         <value xml:lang="it">Prodotto con Codice ${productId} non trovato.</value>
         <value xml:lang="ja">製品ID ${productId} が見つかりません。</value>
+        <value xml:lang="ko">ID ${productId}의 품목을 찾을 수 없습니다.</value>
         <value xml:lang="ro">Produs cu Cod ${productId} negasit.</value>
         <value xml:lang="ru">Продукт с кодом ${productId} не найден.</value>
         <value xml:lang="th">สินค้าด้วยรหัส${productId} ไม่พบ.</value>
@@ -687,6 +776,7 @@
         <value xml:lang="fr">L'article avec la réf. "${productId}", non trouvé. Ne peut mettre à jour les mots-clés.</value>
         <value xml:lang="it">Prodotto con Codice "${productId}", non trovato; non è possibile aggiornare le chiavi.</value>
         <value xml:lang="ja">製品ID ${productId} が見つかりません、キーワードを更新することができません。</value>
+        <value xml:lang="ko">ID "${productId}"의 품목을 찾을 수 없어 키워드를 수정할 수 없습니다.</value>
         <value xml:lang="ro">Produs cu Cod "${productId}", negasit; nu este posibila actualizarea cheilor.</value>
         <value xml:lang="ru">Продукт с кодом "${productId}" не найден; невозможно обновить ключевые слова.</value>
         <value xml:lang="th">สินค้าด้วยรหัส "${productId}", ไม่พบ; ไม่สามารถอัพเดทคีย์เวิร์ด.</value>
@@ -700,6 +790,7 @@
         <value xml:lang="fr">Quantité non formatée correctement.</value>
         <value xml:lang="it">Quantità non formattata correttamente.</value>
         <value xml:lang="ja">数量の書式が正しくありません。</value>
+        <value xml:lang="ko">수량 형식이 올바르지 않습니다.</value>
         <value xml:lang="ro">Cantitatea nu este formatata corect.</value>
         <value xml:lang="ru">Неверный формат количества.</value>
         <value xml:lang="th">จำนวนไม่ตรงรูปแบบอย่างถูกต้อง</value>
@@ -713,6 +804,7 @@
         <value xml:lang="fr">N° de séquence non composé correctement.</value>
         <value xml:lang="it">Numero Sequence non formattato correttamente.</value>
         <value xml:lang="ja">連番の書式が正しくありません。</value>
+        <value xml:lang="ko">SequenceNum 형식이 올바르지 않습니다.</value>
         <value xml:lang="ro">Numar Secventa ne formatat corect.</value>
         <value xml:lang="ru">Неверный формат последовательного номера.</value>
         <value xml:lang="th">หมายเลขรายการไม่ตรงรูปแบบอย่างถูกต้อง</value>
@@ -726,6 +818,7 @@
         <value xml:lang="fr">Le mode indiqué de mise à jour: "${updatemode}" n'est pas supporté.</value>
         <value xml:lang="it">Specificato modo di aggiornamento: "${updateMode}" non è supportato.</value>
         <value xml:lang="ja">指定された更新モード: "${updateMode}" はサポートされていません。</value>
+        <value xml:lang="ko">지정된 수정 모드: "${updateMode}"은(는) 지원되지 않습니다.</value>
         <value xml:lang="ro">Modul de actualizare specificat: "${updateMode}" nu a fost suportat.</value>
         <value xml:lang="ru">Указанный режим обновления: "${updateMode}" не поддерживается.</value>
         <value xml:lang="th">เฉพาะอัพเดทวิธีการ: "${updateMode}" ไม่สนับสนุน.</value>
@@ -739,6 +832,7 @@
         <value xml:lang="fr">Date de fin non composée correctement.</value>
         <value xml:lang="it">Data A non formattata correttamente.</value>
         <value xml:lang="ja">終了日の書式が正しくありません。</value>
+        <value xml:lang="ko">종료일 형식이 올바르지 않습니다.</value>
         <value xml:lang="ro">Data A nu este formatata corect.</value>
         <value xml:lang="ru">Формат конечной даты неверный.</value>
         <value xml:lang="th">ถึงวันที่ไม่ตรงรูปแบบที่ถูกต้อง</value>
@@ -752,6 +846,7 @@
         <value xml:lang="fr">Le mode de mise à jour n'a pas été indiqué, mais est exigé.</value>
         <value xml:lang="it">Modo di Aggiornamento non è stato specificato, ma è richiesto.</value>
         <value xml:lang="ja">更新モードが指定されていません、入力してください。</value>
+        <value xml:lang="ko">수정 모드가 지정되지 않았습니다. 필수 입력 항목입니다.</value>
         <value xml:lang="ro">Mod de Actualizare nu a fost specificat, dar este cerut.</value>
         <value xml:lang="ru">Требуется режим обновления, но он не указан.</value>
         <value xml:lang="th">อัพเดทวิธีการไม่ระบุ แต่ต้องการ</value>
@@ -764,6 +859,7 @@
         <value xml:lang="fr">La réf. de type de caractéristique d'article ne doit contenir que des lettres, le tiret bas "_" et des chiffres. Recommencez SVP</value>
         <value xml:lang="it">Il tipo caratteristica prodotto deve contenere solamente lettere, underscore e numeri. Prego reinserire</value>
         <value xml:lang="ja">製品機能種類IDは文字、アンダースコア、および数字のみで指定してください。再入力してください。</value>
+        <value xml:lang="ko">품목 특성 TypeId는 영문자, 밑줄 및 숫자만 포함할 수 있습니다. 다시 입력하십시오</value>
         <value xml:lang="zh">产品特征类型标识必须只包含字符、下划线和数字。请重新输入</value>
         <value xml:lang="zh-TW">產品特色類型識別必須只包含字元、下劃線和數字.請重新輸入</value>
     </property>
@@ -772,6 +868,7 @@
         <value xml:lang="en">Please, fill the product field before</value>
         <value xml:lang="fr">Sélectionnez le produit d'abord</value>
         <value xml:lang="ja">先に製品フィールドを入力してください</value>
+        <value xml:lang="ko">먼저 품목 필드를 입력하십시오</value>
         <value xml:lang="zh">请先填写产品域</value>
         <value xml:lang="zh-TW">請先填寫產品域</value>
     </property>
@@ -780,6 +877,7 @@
         <value xml:lang="en">The lotId is forbidden for the product ${parameters.productId}.</value>
         <value xml:lang="fr">Le numéro de lot est interdit pour ce produit ${parameters.productId}.</value>
         <value xml:lang="ja">製品 ${parameters.productId} に対するロットIDは許されていません。</value>
+        <value xml:lang="ko">품목 ${parameters.productId}에 대해서는 lotId를 사용할 수 없습니다.</value>
         <value xml:lang="zh">批次标识对产品 ${parameters.productId} 而言是禁用的。</value>
         <value xml:lang="zh-TW">批次標識對產品 ${parameters.productId} 而言是禁用的.</value>
     </property>
@@ -788,6 +886,7 @@
         <value xml:lang="en">The lotId is mandatory for the product ${parameters.productId}.</value>
         <value xml:lang="fr">Le numéro de lot est obligatoire pour ce produit ${parameters.productId}.</value>
         <value xml:lang="ja">製品 ${parameters.productId} に対するロットIDは必須です。</value>
+        <value xml:lang="ko">품목 ${parameters.productId}에 대해서는 lotId가 필수입니다.</value>
         <value xml:lang="zh">批次标识对产品 ${parameters.productId} 而言是必须的。</value>
         <value xml:lang="zh-TW">批次標識對產品 ${parameters.productId} 而言是必須的.</value>
     </property>
@@ -796,6 +895,7 @@
         <value xml:lang="en">This Product is not in any Location</value>
         <value xml:lang="fr">Ce produit ne se trouve en aucun emplacement</value>
         <value xml:lang="ja">この製品はどの場所にも存在しません</value>
+        <value xml:lang="ko">해당 품목은 어떤 위치에도 없습니다</value>
         <value xml:lang="zh">这个产品不在任何地方</value>
         <value xml:lang="zh-TW">這個產品不在任何地方</value>
     </property>
@@ -803,6 +903,7 @@
         <value xml:lang="de">Die Anzahl der Bestellungen muss größer als 0 sein. Bitte erneut eingeben um das Kommissionierblatt zu drucken.</value>
         <value xml:lang="en">The number of orders must be greater then zero. Please re-enter to print pick sheet.</value>
         <value xml:lang="ja">注文数量はゼロより大きくしてください。ピッキングシートを印刷するため再度入力してください</value>
+        <value xml:lang="ko">피킹시트를 인쇄하려면 주문 건수는 0보다 커야 합니다. 다시 입력하십시오.</value>
         <value xml:lang="zh">订单数量必须大于0。请重新输入打印分拣表单。</value>
         <value xml:lang="zh-TW">訂單數量必須大於0.請重新輸入列印揀貨表單.</value>
     </property>
@@ -810,23 +911,28 @@
         <value xml:lang="de">Die Anzahl der Bestellungen darf nicht leer sein. Bitte erneut eingeben um das Kommissionierblatt zu drucken.</value>
         <value xml:lang="en">The number of orders must not be empty. Please re-enter to print pick sheet.</value>
         <value xml:lang="ja">注文数量は空にできません。ピッキングシートを印刷するため再度入力してください</value>
+        <value xml:lang="ko">피킹시트를 인쇄하려면 주문 건수를 비워 둘 수 없습니다. 다시 입력하십시오.</value>
         <value xml:lang="zh">订单数量必须不是空。请重新输入打印分拣表单。</value>
         <value xml:lang="zh-TW">訂單數量必須不是空.請重新輸入列印揀貨表單.</value>
     </property>
     <property key="ProductPleaseChooseImageToReplace">
         <value xml:lang="en">Please choose image to replace.</value>
+        <value xml:lang="ko">교체할 이미지를 선택하십시오.</value>
     </property>
     <property key="ProductPleaseChooseReplacementImage">
         <value xml:lang="en">Please choose replacement image.</value>
+        <value xml:lang="ko">대체 이미지를 선택하십시오.</value>
     </property>
     <property key="ProductPleaseSelectImage">
         <value xml:lang="en">Please select Image.</value>
+        <value xml:lang="ko">이미지를 선택하십시오.</value>
     </property>
     <property key="ProductRemoveCommunicationEventProductPermissionError">
         <value xml:lang="de">Produkt Berechtigungsfehler beim Löschen des Kommunikationsevents</value>
         <value xml:lang="en">Remove Communication Event Product Permission Error</value>
         <value xml:lang="it">Errore permesso durante la rimozione dell'evento comunicazione prodotto</value>
         <value xml:lang="ja">通信イベント製品削除権限エラー</value>
+        <value xml:lang="ko">커뮤니케이션 이벤트 품목 제거 권한 오류</value>
         <value xml:lang="zh">删除沟通事件时发生产品权限出错</value>
         <value xml:lang="zh-TW">刪除通訊事件時發生產品權限出錯</value>
     </property>
@@ -836,6 +942,7 @@
         <value xml:lang="fr">Ce retour n'est pas encore accepté ou déjà reçu.</value>
         <value xml:lang="it">Questo non è ancora accettato o già ricevuto.</value>
         <value xml:lang="ja">この返品は未受付または受取済です。</value>
+        <value xml:lang="ko">이 반품은 아직 승인되지 않았거나 이미 입고되었습니다.</value>
         <value xml:lang="ru">Этот возврат еще не подтвержден или уже получен.</value>
         <value xml:lang="th">การคืนค่านี้ไม่ยอมรับหรือได้รับเรียบร้อยแล้ว</value>
         <value xml:lang="zh">还没有接受或接收到这个退货。</value>
@@ -847,6 +954,7 @@
         <value xml:lang="fr">Le retour est demandé.</value>
         <value xml:lang="it">Il reso è richiesto.</value>
         <value xml:lang="ja">返品がリクエストされました。</value>
+        <value xml:lang="ko">반품이 요청되었습니다.</value>
         <value xml:lang="ru">Запрошен возврат.</value>
         <value xml:lang="th">การคืนค่าการร้องขอ</value>
         <value xml:lang="zh">已请求退货。</value>
@@ -858,11 +966,13 @@
         <value xml:lang="fr">Le changement de statut de ${productReview.statusId} à ${parameters.statusId} n'est pas autorisé</value>
         <value xml:lang="it">Cambio di stato non è valido: da ${productReview.statusId} a ${parameters.statusId}</value>
         <value xml:lang="ja">ステータスの変更が有効ではありません: ${productReview.statusId} から ${parameters.statusId}</value>
+        <value xml:lang="ko">상태 변경이 올바르지 않습니다: ${productReview.statusId}에서 ${parameters.statusId}(으)로</value>
         <value xml:lang="zh">状态变化无效：从 ${productReview.statusId} 变为 ${parameters.statusId}</value>
         <value xml:lang="zh-TW">狀態變化無效:從 ${productReview.statusId} 變為 ${parameters.statusId}</value>
     </property>
     <property key="ProductScaleAdditionalImageInAllDifferentSizesIsImpossible">
         <value xml:lang="en">Scale additional image in all different sizes is impossible: ${errorString}</value>
+        <value xml:lang="ko">추가 이미지를 모든 다른 크기로 조정할 수 없습니다: ${errorString}</value>
     </property>
     <property key="productSearchEvents.added_param_features">
         <value xml:lang="de">${numAdded} Merkmale hinzugefügt mit ID ${productFeatureId}</value>
@@ -871,6 +981,7 @@
         <value xml:lang="fr">Ajout de ${numAdded} caractéristiques avec la réf. ${productFeatureId}]</value>
         <value xml:lang="it">Aggiunta(e) ${numAdded} caratteristiche con Codice ${productFeatureId}</value>
         <value xml:lang="ja">ID ${productFeatureId} の ${numAdded} 機能を追加しました</value>
+        <value xml:lang="ko">ID ${productFeatureId}의 특성 ${numAdded}개를 추가했습니다</value>
         <value xml:lang="ro">Adauga ${numAdded} caracteristici cu Codul ${productFeatureId}</value>
         <value xml:lang="ru">Добавлены ${numAdded} особенностей с кодом ${productFeatureId}</value>
         <value xml:lang="th">เพิ่ม ${numAdded} ลักษณะด้วยรหัส ${productFeatureId}</value>
@@ -884,6 +995,7 @@
         <value xml:lang="fr">Ajout de ${numAdded} articles membres de la catégorie.</value>
         <value xml:lang="it">Aggiunti ${numAdded} membri prodotto categoria.</value>
         <value xml:lang="ja">${numAdded} 製品カテゴリメンバが追加されました。</value>
+        <value xml:lang="ko">품목 분류 구성원 ${numAdded}개를 추가했습니다.</value>
         <value xml:lang="ro">Adaugati ${numAdded} membri produs categorie.</value>
         <value xml:lang="ru">Добавлены ${numAdded} членов категории продуктов.</value>
         <value xml:lang="th">เพิ่ม ${numAdded} สมาชิกหมวดหมู่สินค้า.</value>
@@ -897,6 +1009,7 @@
         <value xml:lang="fr">Erreur pendant le remplacement de types de données</value>
         <value xml:lang="it">Errore di casting tipi dato</value>
         <value xml:lang="ja">データタイプキャストエラー</value>
+        <value xml:lang="ko">데이터 유형 변환 중 오류가 발생했습니다</value>
         <value xml:lang="ro">Eroare de casting tip data</value>
         <value xml:lang="ru">Ошибка приведение типов данных</value>
         <value xml:lang="th">Error: ผิดพลาด ! การคัดเลือกประเภทข้อมูล</value>
@@ -910,6 +1023,7 @@
         <value xml:lang="fr">Erreur survenue pendant la recherche</value>
         <value xml:lang="it">Errore nella ricerca risultati</value>
         <value xml:lang="ja">検索結果取得エラー</value>
+        <value xml:lang="ko">검색 결과 조회 중 오류가 발생했습니다</value>
         <value xml:lang="ro">Eroare in cautarea resultatelor </value>
         <value xml:lang="ru">Ошибка получения результатов поиска</value>
         <value xml:lang="th">Error: ผิดพลาด ! การดึงค่าผลลัพธ์การค้นหา</value>
@@ -923,6 +1037,7 @@
         <value xml:lang="fr">Erreur dans les résultats de recherche : ${errSearchResult}.</value>
         <value xml:lang="it">Errore leggendo i risultati di ricerca: ${errSearchResult}.</value>
         <value xml:lang="ja">検索結果取得エラー: ${errSearchResult}。</value>
+        <value xml:lang="ko">검색 결과 조회 중 오류가 발생했습니다: ${errSearchResult}.</value>
         <value xml:lang="ro">Eroare citind resultatele de cautare: ${errSearchResult}.</value>
         <value xml:lang="ru">Ошибка получения результатов поиска: ${errSearchResult}.</value>
         <value xml:lang="th">ผิดพลาดการดึงค่าผลลัพธ์การค้นหา: ${errSearchResult}.</value>
@@ -936,6 +1051,7 @@
         <value xml:lang="fr">${numExpired} articles périmés.</value>
         <value xml:lang="it">${numExpired} righe Scadute.</value>
         <value xml:lang="ja">${numExpired} アイテム失効済。</value>
+        <value xml:lang="ko">${numExpired}개 항목이 만료되었습니다.</value>
         <value xml:lang="ro">${numExpired} linii Expirate.</value>
         <value xml:lang="ru">Устарели ${numExpired} позиций.</value>
         <value xml:lang="th">หมดอายุ ${numExpired} รายการ.</value>
@@ -949,6 +1065,7 @@
         <value xml:lang="fr">Le champ "Date de début" n'a pas été convenablement formaté : ${errDateFormat}.</value>
         <value xml:lang="it">La Data Da non è stata formattata propriamente: ${errDateFormat}.</value>
         <value xml:lang="ja">開始日の書式が正しくありません: ${errDateFormat}。</value>
+        <value xml:lang="ko">시작일 형식이 올바르지 않습니다: ${errDateFormat}.</value>
         <value xml:lang="ro">Data De La nu a fost formatata: ${errDateFormat}.</value>
         <value xml:lang="ru">Неверный формат даты начала: ${errDateFormat}.</value>
         <value xml:lang="th">จากวันที่ไม่ตรงรูปแบบอย่างถูกต้อ ${errDateFormat}.</value>
@@ -962,6 +1079,7 @@
         <value xml:lang="fr">Aucun résultat trouvé, probablement parce qu'il y avait une erreur ou aucunes contrainte.</value>
         <value xml:lang="it">Nessun risultato trovato, probabilmente perché c'era un'errore o nessuna costrizione.</value>
         <value xml:lang="ja">結果はありません。エラーが発生したか、制約がありません。</value>
+        <value xml:lang="ko">결과가 없습니다. 오류가 발생했거나 조건이 없을 수 있습니다.</value>
         <value xml:lang="ro">Nici-un rezultat gasit, probabil pentru ca era o eroare si nici-o constrangere.</value>
         <value xml:lang="ru">Результаты не найдены, вероятно по причине ошибке или по условиям.</value>
         <value xml:lang="th">ไม่พบผลลัพธ์, อย่างถูกต้องเพราะมีข้อผิดพลาดหรือไม่เป็นข้อจำกัด</value>
@@ -975,6 +1093,7 @@
         <value xml:lang="fr">Suppression de ${numRemoved} caractéristiques avec la réf. ${productFeatureId}]</value>
         <value xml:lang="it">Cancellato(i) ${numRemoved} caratteristiche con Codice ${productFeatureId}</value>
         <value xml:lang="ja">ID ${productFeatureId} の ${numAdded} 機能を削除しました</value>
+        <value xml:lang="ko">ID ${productFeatureId}의 특성 ${numRemoved}개를 제거했습니다</value>
         <value xml:lang="ro">Sters(i) ${numRemoved} caracteristici cu Cod ${productFeatureId}</value>
         <value xml:lang="ru">Удалены ${numRemoved} особенностей с кодом ${productFeatureId}</value>
         <value xml:lang="th">ลบ ${numRemoved} ลักษณะด้วยรหัส ${productFeatureId}</value>
@@ -988,6 +1107,7 @@
         <value xml:lang="fr">${numRemoved} articles supprimés.</value>
         <value xml:lang="it">${numRemoved} righe cancellate.</value>
         <value xml:lang="ja">${numRemoved} アイテム削除しました。</value>
+        <value xml:lang="ko">${numRemoved}개 항목을 제거했습니다.</value>
         <value xml:lang="ru">удалено ${numRemoved} позиций.</value>
         <value xml:lang="th">ลบ ${numRemoved} รายการ.</value>
         <value xml:lang="zh">已删除 ${numRemoved} 明细。</value>
@@ -1000,6 +1120,7 @@
         <value xml:lang="fr">Le champ "Date de fin" n'est pas convenablement formaté : ${errDateFormat}.</value>
         <value xml:lang="it">La Data A non è stata formattata propriamente: ${errDateFormat}.</value>
         <value xml:lang="ja">終了日が正しい書式ではありません: ${errDateFormat}.</value>
+        <value xml:lang="ko">종료일의 형식이 올바르지 않습니다: ${errDateFormat}.</value>
         <value xml:lang="ro">Data A nu a fost formatata: ${errDateFormat}.</value>
         <value xml:lang="ru">Неверный формат конечной даты: ${errDateFormat}.</value>
         <value xml:lang="th">ถึงวันที่ไม่ตรงรูปแบบอย่างถูกต้อง: ${errDateFormat}.</value>
@@ -1013,6 +1134,7 @@
         <value xml:lang="fr">La "Réf. d'article" et la "Réf. d'article vers" n'ont pu être définis.</value>
         <value xml:lang="it">Entrambi productId e productIdTo non sono stati definiti.</value>
         <value xml:lang="ja">製品IDと製品ID(先)の両方とも指定することはできません。</value>
+        <value xml:lang="ko">productId와 productIdTo를 모두 지정할 수 없습니다.</value>
         <value xml:lang="ro">Amandoua productId si productIdTo nu au fost definite.</value>
         <value xml:lang="ru">Нельзя определять одновременно productId и productIdTo.</value>
         <value xml:lang="th">ทั้งรหัสสินค้าและถึงรหัสสินค้าไม่สามารถระบุ</value>
@@ -1026,6 +1148,7 @@
         <value xml:lang="fr">La "Réf. d'article" et la "Réf. d'article vers" ne peuvent être toutes les 2 nulles.</value>
         <value xml:lang="it">Entrambi productId e productIdTo non possono essere nulli.</value>
         <value xml:lang="ja">製品IDと製品ID(先)の両方とも空にすることはできません。</value>
+        <value xml:lang="ko">productId와 productIdTo를 모두 비워둘 수 없습니다.</value>
         <value xml:lang="ro">Amandoua productId si productIdTo nu pot sa fie nuli.</value>
         <value xml:lang="ru">Значения productId и productIdTo не могут быть пустыми одновременно.</value>
         <value xml:lang="th">ทั้งรหัสสินค้าและถึงรหัสสินค้าไม่สามารถเป็นค่าว่าง</value>
@@ -1039,6 +1162,7 @@
         <value xml:lang="fr">Ne peut construire l'arbre de caractéristiques : la liste de caractéristiques est nulle.</value>
         <value xml:lang="it">Non è possibli costruire l'albero delle caratteristiche build feature tree: featureList è nulla.</value>
         <value xml:lang="ja">機能ツリーを構築することができません。機能リストは空です。</value>
+        <value xml:lang="ko">특성 트리를 생성할 수 없습니다: featureList가 null입니다.</value>
         <value xml:lang="ro">Nu este posibla construirea arborelui caracteristicilor build feature tree: featureList este nula.</value>
         <value xml:lang="ru">Не могу построить дерево особенностей: пустое значение featureList.</value>
         <value xml:lang="th">ไม่สามารถสร้างลักษณะต้นไม้: รายการลักษณะเป็นค่าว่าง.</value>
@@ -1052,6 +1176,7 @@
         <value xml:lang="fr">Liste d'articles retournés vide.</value>
         <value xml:lang="it">Lista vuota di prodotti restituita.</value>
         <value xml:lang="ja">戻された製品リストが空です。</value>
+        <value xml:lang="ko">반환된 품목 목록이 비어 있습니다.</value>
         <value xml:lang="ro">Restituita-Lista goala de produse.</value>
         <value xml:lang="ru">Возвращен пустой список продуктов.</value>
         <value xml:lang="th">กลับไปยังสินค้าของรายการที่ว่าง.</value>
@@ -1065,6 +1190,7 @@
         <value xml:lang="fr">Liste de caractéristiques sélectionnables trouvées vide.</value>
         <value xml:lang="it">Lista vuota di caratteristiche selezionabili trovate.</value>
         <value xml:lang="ja">選択可能機能リストが空です。</value>
+        <value xml:lang="ko">선택 가능한 특성 목록이 비어 있습니다.</value>
         <value xml:lang="ro">A Gasit o Lista goala de caracteristici selectionabile.</value>
         <value xml:lang="ru">Найден пустой список выбираемых особенностей.</value>
         <value xml:lang="th">พบรายการการเลือกลักษณะสินค้าว่าง</value>
@@ -1076,6 +1202,7 @@
         <value xml:lang="en">Entity error quick add variant data</value>
         <value xml:lang="it">Errore durante la lettura dei dati per l'aggiunta variante veloce.</value>
         <value xml:lang="ja">別型データのクイック追加でエンティティエラー</value>
+        <value xml:lang="ko">변형 품목 데이터 빠른 추가 중 엔티티 오류</value>
         <value xml:lang="zh">快速添加多样化产品数据时发生实体错误</value>
         <value xml:lang="zh-TW">快速增加多樣化產品資料時發生資料實體錯誤</value>
     </property>
@@ -1086,6 +1213,7 @@
         <value xml:lang="fr">Erreur dans la variante associée avec la réf. ${productIdTo}, l'erreur était : ${errMessage}.</value>
         <value xml:lang="it">Errore nella ricerca associata alla variante con Codice ${productIdTo}, errore era: ${errMessage}.</value>
         <value xml:lang="ja">ID ${productIdTo} に関連付けられた別型の検索エラー: ${errMessage}.</value>
+        <value xml:lang="ko">ID ${productIdTo}와 연관된 변형 품목을 조회하는 중 오류가 발생했습니다. 오류: ${errMessage}.</value>
         <value xml:lang="ro">Eroare in cautarea asociata variantei cu Cod ${productIdTo}, eroarea era: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка поиска ассоциированного варианта с кодом ${productIdTo}, ошибка: ${errMessage}.</value>
         <value xml:lang="th">ผิดพลาดการค้นหากลุ่มการเปลี่ยนแปลงด้วยรหัส ${productIdTo}, ผิดพลาดคือ: ${errMessage}.</value>
@@ -1099,6 +1227,7 @@
         <value xml:lang="fr">Le groupe de caractéristiques est revenu vide.</value>
         <value xml:lang="it">Raggruppamento Caratteristiche tornano indietro vuote.</value>
         <value xml:lang="ja">機能グループが空で戻されました。</value>
+        <value xml:lang="ko">특성 그룹화 결과가 비어 있습니다.</value>
         <value xml:lang="ro">Ragrupamentul Caracteristici se intoarce inapoi gol.</value>
         <value xml:lang="ru">Группировка особенностей вернулась пустая.</value>
         <value xml:lang="th">กลุ่มลักษณะสินค้ากลับมาว่าง</value>
@@ -1112,6 +1241,7 @@
         <value xml:lang="fr">L'exemple de caractéristique est revenu vide.</value>
         <value xml:lang="it">Caratteristiche esempio torna indietro vuota.</value>
         <value xml:lang="ja">機能サンプルが空で戻されました。</value>
+        <value xml:lang="ko">특성 샘플 결과가 비어 있습니다.</value>
         <value xml:lang="ro">Caracteristici exemplu se intorc inapoi goale.</value>
         <value xml:lang="ru">Пример особенности вернулся пустой.</value>
         <value xml:lang="th">ตัวอย่างลักษณะสินค้ากลับมาว่าง</value>
@@ -1125,6 +1255,7 @@
         <value xml:lang="fr">Réf. d'article non valide.</value>
         <value xml:lang="it">Codice Prodotto passato non è valido.</value>
         <value xml:lang="ja">渡された製品IDが正しくありません</value>
+        <value xml:lang="ko">전달된 productId가 올바르지 않습니다.</value>
         <value xml:lang="ro">Cod Produs trecut nu este valid.</value>
         <value xml:lang="ru">Передано неверное значение кода продукта.</value>
         <value xml:lang="th">ผ่านรหัสสินค้าใช้ไม่ได้</value>
@@ -1138,6 +1269,7 @@
         <value xml:lang="fr">Problème à la lecture de l'entité des caractéristiques d'article : ${errMessage}.</value>
         <value xml:lang="it">Problema leggendo l'entità caratteristiche prodotto: ${errMessage}.</value>
         <value xml:lang="ja">製品機能エンティティ: ${errMessage} の読み込みエラー。</value>
+        <value xml:lang="ko">품목 특성 엔티티를 읽는 중 문제가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Problema citind entitatea caracteristicii produs: ${errMessage}.</value>
         <value xml:lang="ru">Проблема при чтении объекта особенностей продукта: ${errMessage}.</value>
         <value xml:lang="th">ปัญหาการอ่านเอนทิตีลักษณะสินค้า: ${errMessage}.</value>
@@ -1151,6 +1283,7 @@
         <value xml:lang="fr">Problème à la lecture des caractéristiques d'article.</value>
         <value xml:lang="it">Problema leggendo caratteristiche prodotto.</value>
         <value xml:lang="ja">製品機能の読み込みエラー。</value>
+        <value xml:lang="ko">품목 특성을 읽는 중 문제가 발생했습니다.</value>
         <value xml:lang="ro">Problema la citire caracteristici produs.</value>
         <value xml:lang="ru">Проблема при чтении особенностей продукта.</value>
         <value xml:lang="th">ปัญหาการอ่านลักษณะสินค้า</value>
@@ -1164,6 +1297,7 @@
         <value xml:lang="fr">Problème à la lecture des caractéristiques d'article : ${errProductFeatures}.</value>
         <value xml:lang="it">Problema leggendo caratteristiche prodotto: ${errProductFeatures}.</value>
         <value xml:lang="ja">製品機能: ${errProductFeatures} の読み込みエラー。</value>
+        <value xml:lang="ko">품목 특성을 읽는 중 문제가 발생했습니다: ${errProductFeatures}.</value>
         <value xml:lang="ro">Problema la citire caracteristici produs: ${errProductFeatures}.</value>
         <value xml:lang="ru">Проблема при чтении особенностей продукта: ${errProductFeatures}.</value>
         <value xml:lang="th">ปัญหาการอ่านลักษณะสินค้า: ${errProductFeatures}.</value>
@@ -1177,6 +1311,7 @@
         <value xml:lang="fr">Problème à la lecture de l'entité d'article.</value>
         <value xml:lang="it">Problema leggendo entità prodotto.</value>
         <value xml:lang="ja">製品エンティティの取得エラー。</value>
+        <value xml:lang="ko">품목 엔티티를 가져오는 중 문제가 발생했습니다.</value>
         <value xml:lang="ro">Problema la citirea entitatii produs.</value>
         <value xml:lang="ru">Проблемы при обращении к объекта продукта.</value>
         <value xml:lang="th">ปัญหาการดึงค่าเอนทิตีสินค้า</value>
@@ -1190,6 +1325,7 @@
         <value xml:lang="fr">Problème dans l'association d'article : ${errMessage}.</value>
         <value xml:lang="it">Problema leggendo relazione associazione prodotto: ${errMessage}.</value>
         <value xml:lang="ja">製品関連付けの関係エラー: ${errMessage}.</value>
+        <value xml:lang="ko">품목 연관 관계 처리 중 문제가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Problema la citirea relatiei asociere produs: ${errMessage}.</value>
         <value xml:lang="ru">Проблемы с отношениями ассоциаций продукта: ${errMessage}.</value>
         <value xml:lang="th">ปัญหาความสัมพันธ์กลุ่มสินค้า: ${errMessage}.</value>
@@ -1203,6 +1339,7 @@
         <value xml:lang="fr">Problème à la lecture de l'entité d'article : ${errMessage}.</value>
         <value xml:lang="it">Problemi leggendo entità prodotto: ${errMessage}.</value>
         <value xml:lang="ja">製品エンティティ読み込みエラー: ${errMessage}.</value>
+        <value xml:lang="ko">품목 엔티티를 읽는 중 문제가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Probleme la citirea entitatii produs: ${errMessage}.</value>
         <value xml:lang="ru">Проблемы при чтении объекта продукта: ${errMessage}.</value>
         <value xml:lang="th">ปัญหาการอ่านเอนทิตีสินค้า: ${errMessage}.</value>
@@ -1214,11 +1351,13 @@
         <value xml:lang="en">Product not found with ID</value>
         <value xml:lang="it">Prodotto non trovato per codice</value>
         <value xml:lang="ja">製品IDが見つかりません。</value>
+        <value xml:lang="ko">해당 ID의 품목을 찾을 수 없습니다</value>
         <value xml:lang="zh">没有找到产品，标识是</value>
         <value xml:lang="zh-TW">沒有找到產品識別是</value>
     </property>
     <property key="ProductSubscriptionCouldntBeExpired">
         <value xml:lang="en">Subscription couldn't be expired for subscriptionId: ${subscriptionId}</value>
+        <value xml:lang="ko">subscriptionId: ${subscriptionId}에 대해 구독을 만료 처리할 수 없습니다</value>
     </property>
     <property key="productutilservices.did_not_find_any_valid_variants_for_virtual_ID">
         <value xml:lang="de">Keine gültigen Varianten gefunden für virtuelles Produkt mit der ID [${productId}], kein Merge durchgeführt...</value>
@@ -1227,6 +1366,7 @@
         <value xml:lang="fr">Aucune variante valide pour la réf. virtuelle [${productId}], pas de fusion...</value>
         <value xml:lang="it">Non è possibile trovare qualsiasi variante valida per Codice virtuale [${productId}], non facendo la fusione...</value>
         <value xml:lang="ja">仮想ID [${productId}] に対する別型が見つかりません。マージできません...</value>
+        <value xml:lang="ko">가상 ID [${productId}]에 대해 유효한 변형 품목을 찾지 못했습니다. 병합을 수행하지 않습니다...</value>
         <value xml:lang="ro">Nu este posibila gasirea variantei valide pe Cod virtual [${productId}], ne fiind facuta fuziunea...</value>
         <value xml:lang="ru">Не найдены правильные варианты для виртуального кода [${productId}], слияние не выполнено...</value>
         <value xml:lang="th">ไม่สามารถค้นหาทุก ๆ ค่าที่เปลี่ยนแปลงสำหรับรหัสเกือบทั้งหมด [${productId}], ไม่ทำรวมเข้าด้วยกัน...</value>
@@ -1240,6 +1380,7 @@
         <value xml:lang="fr">Erreur de base de données (entité) lors de l'exécution de clearAllVirtualProductImageNames : ${errMessage}.</value>
         <value xml:lang="it">Errore nell'esecuzione Entità clearAllVirtualProductImageNames: ${errMessage}.</value>
         <value xml:lang="ja">clearAllVirtualProductImageNamesの実行中にエンティティエラー: ${errMessage}.</value>
+        <value xml:lang="ko">clearAllVirtualProductImageNames 실행 중 엔티티 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare in executia Entitatii clearAllVirtualProductImageNames: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка объекта при выполнении clearAllVirtualProductImageNames: ${errMessage}.</value>
         <value xml:lang="th">เอนทิตีผิดพลาดการดำเนินการ clearAllVirtualProductImageNames: ${errMessage}.</value>
@@ -1253,6 +1394,7 @@
         <value xml:lang="fr">Erreur de base de données (entité) lors de l'exécution de discVirtualsWithDiscVariants : ${errMessage}.</value>
         <value xml:lang="it">Errore nell'esecuzione Entità discVirtualsWithDiscVariants: ${errMessage}.</value>
         <value xml:lang="ja">discVirtualsWithDiscVariantsの実行中にエンティティエラー: ${errMessage}.</value>
+        <value xml:lang="ko">discVirtualsWithDiscVariants 실행 중 엔티티 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare in executie Entitate discVirtualsWithDiscVariants: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка объекта при выполнении discVirtualsWithDiscVariants: ${errMessage}.</value>
         <value xml:lang="th">เอนทิตีผิดพลาดการดำเนินการ discVirtualsWithDiscVariants: ${errMessage}.</value>
@@ -1266,6 +1408,7 @@
         <value xml:lang="fr">Erreur de base de données (entité) lors de l'exécution de makeStandAloneFromSingleVariantVirtuals : ${errMessage}.</value>
         <value xml:lang="it">Errore nell'esecuzione Entità makeStandAloneFromSingleVariantVirtuals: ${errMessage}.</value>
         <value xml:lang="ja">makeStandAloneFromSingleVariantVirtualsの実行中にエンティティエラー: ${errMessage}.</value>
+        <value xml:lang="ko">makeStandAloneFromSingleVariantVirtuals 실행 중 엔티티 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare in executie Entitate makeStandAloneFromSingleVariantVirtuals: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка объекта при выполнении makeStandAloneFromSingleVariantVirtuals: ${errMessage}.</value>
         <value xml:lang="th">เอนทิตีผิดพลาดการดำเนินการmakeStandAloneFromSingleVariantVirtuals: ${errMessage}.</value>
@@ -1279,6 +1422,7 @@
         <value xml:lang="fr">Erreur de base de données (entité) lors de l'exécution de removeCategoryMembersOfDiscProducts : ${errMessage}.</value>
         <value xml:lang="it">Errore nell'esecuzione Entità removeCategoryMembersOfDiscProducts: ${errMessage}.</value>
         <value xml:lang="ja">removeCategoryMembersOfDiscProductsの実行中にエンティティエラー: ${errMessage}.</value>
+        <value xml:lang="ko">removeCategoryMembersOfDiscProducts 실행 중 엔티티 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare in executie Entitate removeCategoryMembersOfDiscProducts: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка объекта при выполнении removeCategoryMembersOfDiscProducts: ${errMessage}.</value>
         <value xml:lang="th">เอนทิตีผิดพลาดการดำเนินการ removeCategoryMembersOfDiscProducts: ${errMessage}.</value>
@@ -1292,6 +1436,7 @@
         <value xml:lang="fr">Erreur de base de données (entité) lors de l'exécution de removeDuplicateOpenEndedCategoryMembers : ${errMessage}.</value>
         <value xml:lang="it">Errore nell'esecuzione Entità removeDuplicateOpenEndedCategoryMembers: ${errMessage}.</value>
         <value xml:lang="ja">removeDuplicateOpenEndedCategoryMembersの実行中にエンティティエラー: ${errMessage}.</value>
+        <value xml:lang="ko">removeDuplicateOpenEndedCategoryMembers 실행 중 엔티티 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare in executie Entitate removeDuplicateOpenEndedCategoryMembers: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка объекта при выполнении removeDuplicateOpenEndedCategoryMembers: ${errMessage}.</value>
         <value xml:lang="th">เอนทิตีผิดพลาดการดำเนินการ removeDuplicateOpenEndedCategoryMembers: ${errMessage}.</value>
@@ -1305,6 +1450,7 @@
         <value xml:lang="fr">Erreur de base de données (entité) lors de l'exécution de setAllProductImageNames : ${errMessage}.</value>
         <value xml:lang="it">Errore nell'esecuzione Entità setAllProductImageNames: ${errMessage}.</value>
         <value xml:lang="ja">setAllProductImageNamesの実行中にエンティティエラー: ${errMessage}.</value>
+        <value xml:lang="ko">setAllProductImageNames 실행 중 엔티티 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare in executie Entitate setAllProductImageNames: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка объекта при выполнении setAllProductImageNames: ${errMessage}.</value>
         <value xml:lang="th">เอนทิตีผิดพลาดการดำเนินการ setAllProductImageNames: ${errMessage}.</value>
@@ -1318,6 +1464,7 @@
         <value xml:lang="fr">Erreur de base de données (entité) lors de l'exécution de attachProductFeaturesToCategory : ${errMessage}.</value>
         <value xml:lang="it">Errore in attachProductFeaturesToCategory: ${errMessage}.</value>
         <value xml:lang="ja">attachProductFeaturesToCategoryでエラー: ${errMessage}.</value>
+        <value xml:lang="ko">attachProductFeaturesToCategory 처리 중 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare in attachProductFeaturesToCategory: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка в attachProductFeaturesToCategory: ${errMessage}.</value>
         <value xml:lang="th">ผิดพลาดใน attachProductFeaturesToCategory: ${errMessage}.</value>
@@ -1331,6 +1478,7 @@
         <value xml:lang="fr">Plusieur variantes valides pour la réf. virtuelle [${productId}], pas de fusion...</value>
         <value xml:lang="it">Trovati più di una variante valida per Codice virtuale [${productId}], non facendo la fusione...</value>
         <value xml:lang="ja">仮想ID [${productId}] に対する別型が複数見つかりました、マージできません...</value>
+        <value xml:lang="ko">가상 ID [${productId}]에 대해 유효한 변형 품목이 2건 이상 발견되었습니다. 병합을 수행하지 않습니다...</value>
         <value xml:lang="ro">Au fost gasite mai multe variante valide pentru Cod virtual [${productId}], ne fiind facuta fuziunea...</value>
         <value xml:lang="ru">Найдено более одного правильного варианта для витруального кода [${productId}], слияние не выполнено...</value>
         <value xml:lang="th">พบมากกว่าหนึ่งการเปลี่ยนแปลงสำหรับรหัสเกือบทั้งหมด [${productId}], ไม่ทำรวมเข้าด้วยกัน...</value>
@@ -1342,6 +1490,7 @@
         <value xml:lang="en">Null Product entity not valid</value>
         <value xml:lang="it">Entità Product nulla non valida</value>
         <value xml:lang="ja">製品エンティティは空にできません</value>
+        <value xml:lang="ko">null 품목 엔티티는 유효하지 않습니다</value>
         <value xml:lang="zh">Null不能作为产品实体</value>
         <value xml:lang="zh-TW">Null不能作為產品資料實體</value>
     </property>
@@ -1350,6 +1499,7 @@
         <value xml:lang="en">An error occured during writing</value>
         <value xml:lang="fr">Une erreur est survenue lors de l'écriture</value>
         <value xml:lang="ja">書き込み中にエラーが発生しました</value>
+        <value xml:lang="ko">쓰기 중 오류가 발생했습니다</value>
         <value xml:lang="zh">写的过程中发生一个错误</value>
         <value xml:lang="zh-TW">寫的過程中發生一個錯誤</value>
     </property>
@@ -1358,6 +1508,7 @@
         <value xml:lang="en">One current image dimension is null</value>
         <value xml:lang="fr">Une des dimensions de l'image courrante est nulle</value>
         <value xml:lang="ja">現在の画像の寸法が空です</value>
+        <value xml:lang="ko">현재 이미지 치수 중 하나가 null입니다</value>
         <value xml:lang="zh">一个当前图像尺寸是null</value>
         <value xml:lang="zh-TW">一個當前圖像尺寸是null</value>
     </property>
@@ -1366,6 +1517,7 @@
         <value xml:lang="en">One parameter is null</value>
         <value xml:lang="fr">Un des paramètres est nul</value>
         <value xml:lang="ja">パラメータが空です</value>
+        <value xml:lang="ko">매개변수 중 하나가 null입니다</value>
         <value xml:lang="zh">一个参数是null</value>
         <value xml:lang="zh-TW">一個參數是null</value>
     </property>
@@ -1374,6 +1526,7 @@
         <value xml:lang="en">Transform is non-invertible</value>
         <value xml:lang="fr">La transformation n'est pas réversible</value>
         <value xml:lang="ja">変換は非可逆的です</value>
+        <value xml:lang="ko">변환을 되돌릴 수 없습니다</value>
         <value xml:lang="zh">转换是不可逆的</value>
         <value xml:lang="zh-TW">轉換是不可逆的</value>
     </property>
@@ -1382,6 +1535,7 @@
         <value xml:lang="en">Unable to create target directory</value>
         <value xml:lang="fr">Impossible de créer le dossier cible</value>
         <value xml:lang="ja">対象のディレクトリが作成できません</value>
+        <value xml:lang="ko">대상 디렉터리를 생성할 수 없습니다</value>
         <value xml:lang="zh">无法创建目标目录</value>
         <value xml:lang="zh-TW">無法新建目標目錄</value>
     </property>
@@ -1390,6 +1544,7 @@
         <value xml:lang="en">Unable to parse</value>
         <value xml:lang="fr">Impossible d'analyser</value>
         <value xml:lang="ja">解析できません</value>
+        <value xml:lang="ko">구문 분석할 수 없습니다</value>
         <value xml:lang="zh">无法解析</value>
         <value xml:lang="zh-TW">無法解析</value>
     </property>
@@ -1398,6 +1553,7 @@
         <value xml:lang="en">Unable to scale original image</value>
         <value xml:lang="fr">Impossible de redimensionner l'image originale</value>
         <value xml:lang="ja">元の画像をスケール変更できません</value>
+        <value xml:lang="ko">원본 이미지의 크기를 조정할 수 없습니다</value>
         <value xml:lang="zh">无法缩放原始图像</value>
         <value xml:lang="zh-TW">無法縮放原始圖像</value>
     </property>
@@ -1408,6 +1564,7 @@
         <value xml:lang="fr">Erreur de base de données (entité) lors de l'exécution de l'ajout rapide de données variantes : ${errMessage}.</value>
         <value xml:lang="it">Errora Entità aggiunta variante data: ${errMessage}.</value>
         <value xml:lang="ja">別型データのクイック追加でエンティティエラー: ${errMessage}.</value>
+        <value xml:lang="ko">변형 품목 데이터 빠른 추가 중 엔티티 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare Entitate adaugata varianta data: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка объекта быстрого добавления варианта объекта: ${errMessage}.</value>
         <value xml:lang="th">เอนทิตีผิดพลาดเพิ่มข้อมูลการเปลี่ยนแปลงอย่างรวดเร็ว: ${errMessage}.</value>
@@ -1421,6 +1578,7 @@
         <value xml:lang="fr">La caractéristiques TypeSize n'est pas un nombre : ${featureTypeSizeStr}.</value>
         <value xml:lang="it">featureTypeSize non è un numero: ${featureTypeSizeStr}.</value>
         <value xml:lang="ja">機能種類サイズが数字ではありません: ${featureTypeSizeStr}.</value>
+        <value xml:lang="ko">featureTypeSize가 숫자가 아닙니다: ${featureTypeSizeStr}.</value>
         <value xml:lang="ro">featureTypeSize nu este un numar: ${featureTypeSizeStr}.</value>
         <value xml:lang="ru">featureTypeSize не является номером: ${featureTypeSizeStr}.</value>
         <value xml:lang="th">ขนาดประเภทลักษณะไม่ใช่หมายเลข: ${featureTypeSizeStr}.</value>
@@ -1434,6 +1592,7 @@
         <value xml:lang="fr">La réf. de caractéristique d'article pour le type de caractéristique ${i} n'a pas été trouvée.</value>
         <value xml:lang="it">La productFeatureId per caratteristica tipo numero ${i} non è stata trovata.</value>
         <value xml:lang="ja">製品種類番号 ${i} に対する製品機能IDが見つかりません。</value>
+        <value xml:lang="ko">특성 유형 번호 ${i}에 대한 productFeatureId를 찾을 수 없습니다.</value>
         <value xml:lang="ro">La productFeatureId pentru caracteristica tip numar ${i} nu a fost gasita.</value>
         <value xml:lang="ru">productFeatureId для номера типа особенности ${i} не найден.</value>
         <value xml:lang="th">รหัสลักษณะสินค้าสำหรับหมายเลขประเภทลักษณะ ${i} ไม่พบ.</value>
@@ -1447,6 +1606,7 @@
         <value xml:lang="fr">La réf. d'article est indispensable mais manque.</value>
         <value xml:lang="it">productId è richiesto ma è mancante.</value>
         <value xml:lang="ja">必要な製品IDが正しくありません。</value>
+        <value xml:lang="ko">productId는 필수 항목이나 누락되었습니다.</value>
         <value xml:lang="ro">productId este cerut dar lipseste.</value>
         <value xml:lang="ru">Отсутствует обязательный код продукта.</value>
         <value xml:lang="th">รหัสสินค้าต้องการแต่ซึ่งหาไม่พบ</value>
@@ -1460,6 +1620,7 @@
         <value xml:lang="fr">Article avec la réf. ${productId} non trouvé.</value>
         <value xml:lang="it">Prodotto non trovato con Codice: ${productId}.</value>
         <value xml:lang="ja">製品ID: ${productId} の製品が見つかりません。</value>
+        <value xml:lang="ko">품목 ID: ${productId}에 해당하는 품목을 찾을 수 없습니다.</value>
         <value xml:lang="ro">Produs negasit cu Codul: ${productId}.</value>
         <value xml:lang="ru">Продукт с кодом ${productId} не найден.</value>
         <value xml:lang="th">สินค้าไม่พบด้วยรหัส: ${productId}.</value>
@@ -1473,6 +1634,7 @@
         <value xml:lang="fr">Création résussie de la variante d'article : réf. ${variantProductId} (inclut l'association, et les caractéristiques standards pour la variante).</value>
         <value xml:lang="it">Variante prodotto con Codice: ${variantProductId} creato con successo (incluse associazioni, e caratteristiche standard per la variante).</value>
         <value xml:lang="ja">id: ${variantProductId} の別型製品が正しく作成されました(別型の関連付け、および標準機能を含め)。</value>
+        <value xml:lang="ko">ID: ${variantProductId}의 변형 품목이 성공적으로 생성되었습니다(변형에 대한 연관 및 표준 특성 포함).</value>
         <value xml:lang="ro">Varianta produs cu Cod: ${variantProductId} creat cu succes (incluse asocieri si caracteristici standard pe varianta).</value>
         <value xml:lang="ru">Вариант продукта с кодом ${variantProductId} успешно создан (включая ассоциацию и стандартные, для вариантов, особенности).</value>
         <value xml:lang="th">ประสบผลสำเร็จสร้างการเปลี่ยนแปลงสินค้าด้วยรหัส: ${variantProductId} (รวมกลุ่ม, และลักษณะพื้นฐานสำหรับการเปลี่ยนแปลง).</value>
@@ -1486,6 +1648,7 @@
         <value xml:lang="fr">Erreur de transaction pendant l'ajout rapide des données de variante : ${errMessage}.</value>
         <value xml:lang="it">Transazione errore creazione aggiunta veloce variante data: ${errMessage}.</value>
         <value xml:lang="ja">別型データのクイック追加時にトランザクションエラー: ${errMessage}.</value>
+        <value xml:lang="ko">변형 품목 데이터 빠른 추가 생성 중 트랜잭션 오류가 발생했습니다: ${errMessage}.</value>
         <value xml:lang="ro">Eroare de Tranzactie la crearea adaugarea rapide a variantei data: ${errMessage}.</value>
         <value xml:lang="ru">Ошибка транзакции создания быстрого добавления варианта продукта: ${errMessage}.</value>
         <value xml:lang="th">รายการผิดพลาดการสร้างการเพิ่มข้อมูลการเปลี่ยนแปลงอย่างรวดเร็ว: ${errMessage}.</value>
@@ -1495,6 +1658,7 @@
     <property key="ShipmentCanChangeStatusPermissionError">
         <value xml:lang="en">Cannot perform this operation when the shipment [${testShipment.shipmentId}] is in the ${testShipmentStatus.description} [${testShipment.statusId}] status."</value>
         <value xml:lang="fr">Impossible de réaliser l'opération demandée quand l'expédition [${testShipment.shipmentId}] est dans le statut ${testShipmentStatus.description} [${testShipment.statusId}]</value>
+        <value xml:lang="ko">출하 [${testShipment.shipmentId}]의 상태가 ${testShipmentStatus.description} [${testShipment.statusId}]인 경우 이 작업을 수행할 수 없습니다."</value>
     </property>
     <property key="variantevents.variantProductId_required_but_missing_enter_an_id">
         <value xml:lang="de">variantProductId wir benötigt, fehlt aber, bitte geben Sie eine ID für die neue Produktvariante an.</value>
@@ -1503,6 +1667,7 @@
         <value xml:lang="fr">La réf. de variante d'article est indispensable mais manque. S'il vous plaît entrez une réf. pour la nouvelle variante d'article.</value>
         <value xml:lang="it">Il codice della variante prodotto è richiesto ma mancante.</value>
         <value xml:lang="ja">必要な別型製品IDが正しくありません。新規別型製品のIDを入力してください。</value>
+        <value xml:lang="ko">variantProductId는 필수 항목이나 누락되었습니다. 신규 변형 품목의 ID를 입력하십시오.</value>
         <value xml:lang="ro">variantProductId este cerut dar lipseste, va rugam introduceti un Cod pentru noua Varianta produs.</value>
         <value xml:lang="ru">Отсутствует необходимый variantProductId, пожалуйста введите код для нового варианта продукта.</value>
         <value xml:lang="th">รหัสการเปลี่ยนแปลงสินค้าต้องการแต่ไม่พบ, กรุณากรอกรหัสสำหรับการเปลี่ยนแปลงสินค้าใหม่.</value>
@@ -1511,110 +1676,146 @@
     </property>
     <property key="ProductRequiredFieldMissingAttrName">
         <value xml:lang="en">Required Field Missing : Attr Name.</value>
+        <value xml:lang="ko">필수 항목 누락 : Attr Name.</value>
     </property>
     <property key="ProductRequiredFieldMissingAvailable">
         <value xml:lang="en">Required Field Missing :Available.</value>
+        <value xml:lang="ko">필수 항목 누락 :Available.</value>
     </property>
     <property key="ProductRequiredFieldMissingAvailableOrNotRequired">
         <value xml:lang="en">Required Field Missing :Available Or Not Required.</value>
+        <value xml:lang="ko">필수 항목 누락 :Available Or Not Required.</value>
     </property>
     <property key="ProductRequiredFieldMissingCanceledQuantity">
         <value xml:lang="en">Required Field Missing :Canceled Quantity. </value>
+        <value xml:lang="ko">필수 항목 누락 :Canceled Quantity. </value>
     </property>
     <property key="ProductRequiredFieldMissingCategoryId">
         <value xml:lang="en">Required Field Missing : Category Id. </value>
+        <value xml:lang="ko">필수 항목 누락 : Category Id. </value>
     </property>
     <property key="ProductRequiredFieldMissingFacilityId">
         <value xml:lang="en">Required Field Missing :Facility Id.  </value>
+        <value xml:lang="ko">필수 항목 누락 :Facility Id.  </value>
     </property>
     <property key="ProductRequiredFieldMissingIdCode">
         <value xml:lang="en">Required Field Missing : Id Code. </value>
+        <value xml:lang="ko">필수 항목 누락 : Id Code. </value>
     </property>
     <property key="ProductRequiredFieldMissingImageUrl">
         <value xml:lang="en">Required Field Missing : Image Url. </value>
+        <value xml:lang="ko">필수 항목 누락 : Image Url. </value>
     </property>
     <property key="ProductRequiredFieldMissingInventoryItem">
         <value xml:lang="en">Required Field Missing : Inventory Item. </value>
+        <value xml:lang="ko">필수 항목 누락 : 재고 항목. </value>
     </property>
     <property key="ProductRequiredFieldMissingInventoryItemId">
         <value xml:lang="en">Required Field Missing :Inventory Item Id. </value>
+        <value xml:lang="ko">필수 항목 누락 :재고 항목 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingItemShipList">
         <value xml:lang="en">Required Field Missing :Item Ship List. </value>
+        <value xml:lang="ko">필수 항목 누락 :Item Ship List. </value>
     </property>
     <property key="ProductRequiredFieldMissingItemIssuanceId">
         <value xml:lang="en">Required Field Missing :Item Issuance Id. </value>
+        <value xml:lang="ko">필수 항목 누락 :Item Issuance Id. </value>
     </property>
     <property key="ProductRequiredFieldMissingNewItemQuantity">
         <value xml:lang="en">Required Field Missing :New Item Quantity. </value>
+        <value xml:lang="ko">필수 항목 누락 :New Item Quantity. </value>
     </property>
     <property key="ProductRequiredFieldMissingOrderId">
         <value xml:lang="en">Required Field Missing : Order Id.</value>
+        <value xml:lang="ko">필수 항목 누락 : 주문 ID.</value>
     </property>
     <property key="ProductRequiredFieldMissingOrderItemSeqId">
         <value xml:lang="en">Required Field Missing :Order Item Seq Id. </value>
+        <value xml:lang="ko">필수 항목 누락 :Order Item Seq Id. </value>
     </property>
     <property key="ProductRequiredFieldMissingProductCategoryId">
         <value xml:lang="en">Required Field Missing : Product Category Id.</value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 품목 분류 ID.</value>
     </property>
     <property key="ProductRequiredFieldMissingProductCategoryIdTo">
         <value xml:lang="en">Required Field Missing :Product Category Id To. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 품목 분류 ID 종료. </value>
     </property>
     <property key="ProductRequiredFieldMissingProductCost">
         <value xml:lang="en">Required Field Missing : Product Cost. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 품목 원가. </value>
     </property>
     <property key="ProductRequiredFieldMissingProductFeatureApplTypeId">
         <value xml:lang="en">Required Field Missing : Product Feature Appl TypeId. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 품목 특성 적용 유형 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingProductFeatureTypeId">
         <value xml:lang="en">Required Field Missing : Product Feature TypeId. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 품목 특성 유형 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingProductId">
         <value xml:lang="en">Required Field Missing : Product Id. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 품목 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingProductStoreId">
         <value xml:lang="en">Required Field Missing : Product Store Id. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 상점 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingPromisedDatetime">
         <value xml:lang="en">Required Field Missing :Promised Date time. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 약속 일시. </value>
     </property>
     <property key="ProductRequiredFieldMissingQuantity">
         <value xml:lang="en">Required Field Missing : Quantity.</value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 수량.</value>
     </property>
     <property key="ProductRequiredFieldMissingQuantityAccepted">
         <value xml:lang="en">Required Field Missing :Quantity Accepted. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 인수 수량. </value>
     </property>
     <property key="ProductRequiredFieldMissingQuantityNotReserved">
         <value xml:lang="en">Required Field Missing : Quantity Not Reserved.</value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 미예약 수량.</value>
     </property>
     <property key="ProductRequiredFieldMissingReceiptId">
         <value xml:lang="en">Required Field Missing :Receipt Id. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 입고 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingRequireInventory">
         <value xml:lang="en">Required Field Missing :Require Inventory.</value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 재고 필요 여부.</value>
     </property>
     <property key="ProductRequiredFieldMissingShipGroupSeqId">
         <value xml:lang="en">Required Field Missing :Ship Group Seq Id. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 배송 그룹 일련 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingShipmentId">
         <value xml:lang="en">Required Field Missing :Shipment Id. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 출하 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingShipmentItemSeqId">
         <value xml:lang="en">Required Field Missing :Shipment Item SeqId. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 출하 항목 일련 ID. </value>
     </property>
     <property key="ProductRequiredFieldMissingShipmentShipGroupFacilityList">
         <value xml:lang="en">Required Field Missing : Shipment Ship Group Facility List.</value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 출하 배송 그룹 창고 목록.</value>
     </property>
     <property key="ProductRequiredFieldMissingSubscriptionId">
         <value xml:lang="en">Required Field Missing : Subscription Id.</value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 구독 ID.</value>
     </property>
     <property key="ProductRequiredFieldMissingTaskCost">
         <value xml:lang="en">Required Field Missing : Task Cost. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 업무 원가. </value>
     </property>
     <property key="ProductRequiredFieldMissingTotalIssuedQty">
         <value xml:lang="en">Required Field Missing :Total Issued Qty. </value>
+        <value xml:lang="ko">필수 항목이 누락되었습니다: 총 출고 수량. </value>
     </property>
     <property key="CatalogViewPermissionError">
         <value xml:lang="en">You do not have permission to view Catalog Manager category data.</value>
+        <value xml:lang="ko">카탈로그 관리자 품목 분류 데이터를 조회할 권한이 없습니다.</value>
     </property>
 </resource>

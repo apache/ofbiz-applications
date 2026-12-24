@@ -21,57 +21,72 @@
     <property key="CharacterSet.description.ISO-8859-1">
         <value xml:lang="en">ISO-8859-1</value>
         <value xml:lang="es">ISO-8859-1 Inglés</value>
+        <value xml:lang="ko">ISO-8859-1</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-10">
         <value xml:lang="en">ISO-8859-10</value>
+        <value xml:lang="ko">ISO-8859-10</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-2">
         <value xml:lang="en">ISO-8859-2</value>
+        <value xml:lang="ko">ISO-8859-2</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-3">
         <value xml:lang="en">ISO-8859-3</value>
+        <value xml:lang="ko">ISO-8859-3</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-4">
         <value xml:lang="en">ISO-8859-4</value>
+        <value xml:lang="ko">ISO-8859-4</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-5">
         <value xml:lang="en">ISO-8859-5</value>
+        <value xml:lang="ko">ISO-8859-5</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-6">
         <value xml:lang="en">ISO-8859-6</value>
         <value xml:lang="es">ISO-8859-6 Latino/árabe</value>
+        <value xml:lang="ko">ISO-8859-6</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-7">
         <value xml:lang="en">ISO-8859-7</value>
+        <value xml:lang="ko">ISO-8859-7</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-8">
         <value xml:lang="en">ISO-8859-8</value>
         <value xml:lang="es">ISO-8859-8 Latino/Hebreo</value>
+        <value xml:lang="ko">ISO-8859-8</value>
     </property>
     <property key="CharacterSet.description.ISO-8859-9">
         <value xml:lang="en">ISO-8859-9</value>
         <value xml:lang="es">ISO-8859-9 ?</value>
+        <value xml:lang="ko">ISO-8859-9</value>
     </property>
     <property key="CharacterSet.description.US-ASCII">
         <value xml:lang="en">US-ASCII</value>
+        <value xml:lang="ko">US-ASCII</value>
     </property>
     <property key="CharacterSet.description.UTF-16">
         <value xml:lang="en">UTF-16</value>
         <value xml:lang="es">Unicode 16 bit</value>
         <value xml:lang="fr">Unicode 16 bit</value>
+        <value xml:lang="ko">UTF-16</value>
     </property>
     <property key="CharacterSet.description.UTF-8">
         <value xml:lang="en">UTF-8</value>
         <value xml:lang="es">Unicode 8 bit</value>
         <value xml:lang="fr">Unicode 8 bit</value>
+        <value xml:lang="ko">UTF-8</value>
     </property>
     <property key="Content.description.CTNT_MASTER_EXAMPLE">
         <value xml:lang="en">Example</value>
         <value xml:lang="fr">Exemple</value>
+        <value xml:lang="ko">예제</value>
     </property>
     <property key="Content.description.CTNT_MASTER_TURNOVER">
         <value xml:lang="en">Turnover (product)</value>
         <value xml:lang="fr">Rotation (des stocks)</value>
+        <value xml:lang="ko">회전(품목)</value>
     </property>
     <property key="ContentAssocPredicate.description.categorizes">
         <value xml:lang="da">kategorier</value>
@@ -81,6 +96,7 @@
         <value xml:lang="fr">Classifie</value>
         <value xml:lang="it">Categorie</value>
         <value xml:lang="ja">分類</value>
+        <value xml:lang="ko">분류</value>
         <value xml:lang="pt">Categorizar</value>
         <value xml:lang="th">จัดหมวดหมู่</value>
         <value xml:lang="vi">Chuyên mục</value>
@@ -95,6 +111,7 @@
         <value xml:lang="fr">Définit</value>
         <value xml:lang="it">Definizione</value>
         <value xml:lang="ja">定義</value>
+        <value xml:lang="ko">정의</value>
         <value xml:lang="pt">Define</value>
         <value xml:lang="th">กำหนด</value>
         <value xml:lang="vi">Định nghĩa</value>
@@ -109,6 +126,7 @@
         <value xml:lang="fr">Etend</value>
         <value xml:lang="it">Estendi</value>
         <value xml:lang="ja">拡張</value>
+        <value xml:lang="ko">확장</value>
         <value xml:lang="pt">estende</value>
         <value xml:lang="th">ยืดเวลาออกไป</value>
         <value xml:lang="vi">Mở rộng</value>
@@ -123,6 +141,7 @@
         <value xml:lang="fr">Est membre de</value>
         <value xml:lang="it">Mrembro-di</value>
         <value xml:lang="ja">メンバ所属元</value>
+        <value xml:lang="ko">소속</value>
         <value xml:lang="pt">Membro-de</value>
         <value xml:lang="th">สมาชิกของ</value>
         <value xml:lang="vi">Thành viên của</value>
@@ -137,6 +156,7 @@
         <value xml:lang="fr">Référence</value>
         <value xml:lang="it">Riferimenti</value>
         <value xml:lang="ja">参照</value>
+        <value xml:lang="ko">참조</value>
         <value xml:lang="pt">referências</value>
         <value xml:lang="th">อ้างอิง</value>
         <value xml:lang="vi">Tham chiếu</value>
@@ -151,6 +171,7 @@
         <value xml:lang="fr">Apparenté à</value>
         <value xml:lang="it">Relativo-a</value>
         <value xml:lang="ja">関連先</value>
+        <value xml:lang="ko">관련</value>
         <value xml:lang="pt">relacionado a</value>
         <value xml:lang="th">เกี่ยวข้องกัน</value>
         <value xml:lang="vi">Liên quan tới</value>
@@ -165,6 +186,7 @@
         <value xml:lang="fr">Transforme en sujet</value>
         <value xml:lang="it">File principale</value>
         <value xml:lang="ja">Topify</value>
+        <value xml:lang="ko">토픽화</value>
         <value xml:lang="pt">Arquivos principais</value>
         <value xml:lang="th">topifies</value>
         <value xml:lang="vi">Topify (Twitter)</value>
@@ -179,6 +201,7 @@
         <value xml:lang="fr">Traduction alternative</value>
         <value xml:lang="it">Locale Alternativo</value>
         <value xml:lang="ja">代替地域</value>
+        <value xml:lang="ko">대체 로케일</value>
         <value xml:lang="pt">Locale alternativo</value>
         <value xml:lang="ro">Local Alternativ</value>
         <value xml:lang="th">ทางเลือก</value>
@@ -194,6 +217,7 @@
         <value xml:lang="fr">Attribut</value>
         <value xml:lang="it">Attributo</value>
         <value xml:lang="ja">属性</value>
+        <value xml:lang="ko">속성</value>
         <value xml:lang="pt">Atributo</value>
         <value xml:lang="ro">Atribut</value>
         <value xml:lang="th">คุณสมบัติ</value>
@@ -209,6 +233,7 @@
         <value xml:lang="fr">Auteur</value>
         <value xml:lang="it">Autore</value>
         <value xml:lang="ja">作者</value>
+        <value xml:lang="ko">작성자</value>
         <value xml:lang="pt">Autor</value>
         <value xml:lang="ro">Autor</value>
         <value xml:lang="th">ผู้สร้าง</value>
@@ -224,6 +249,7 @@
         <value xml:lang="fr">Département</value>
         <value xml:lang="it">Dipartimento</value>
         <value xml:lang="ja">部門</value>
+        <value xml:lang="ko">부서</value>
         <value xml:lang="pt">Departamento</value>
         <value xml:lang="ro">Departament</value>
         <value xml:lang="th">แผนก</value>
@@ -239,6 +265,7 @@
         <value xml:lang="fr">Description</value>
         <value xml:lang="it">Descrizione</value>
         <value xml:lang="ja">詳細</value>
+        <value xml:lang="ko">설명</value>
         <value xml:lang="pt">Descrição</value>
         <value xml:lang="ro">Descrere</value>
         <value xml:lang="th">รายละเอียด</value>
@@ -254,6 +281,7 @@
         <value xml:lang="fr">Lien graphique</value>
         <value xml:lang="it">Grafico Link</value>
         <value xml:lang="ja">図形リンク</value>
+        <value xml:lang="ko">그래프 링크</value>
         <value xml:lang="pt">Imagem de link</value>
         <value xml:lang="ro">Grafic Link</value>
         <value xml:lang="th">เชื่อมต่อกับกราฟ</value>
@@ -268,6 +296,7 @@
         <value xml:lang="fr">Exemple de</value>
         <value xml:lang="it">Instanza Di</value>
         <value xml:lang="ja">実体元</value>
+        <value xml:lang="ko">인스턴스</value>
         <value xml:lang="pt">Instância de</value>
         <value xml:lang="ro">Instanta De</value>
         <value xml:lang="th">ตัวอย่างของ</value>
@@ -283,6 +312,7 @@
         <value xml:lang="fr">Entrée de liste</value>
         <value xml:lang="it">Lista Voce</value>
         <value xml:lang="ja">エントリ一覧</value>
+        <value xml:lang="ko">목록 항목</value>
         <value xml:lang="pt">Lista de entradas</value>
         <value xml:lang="ro">Lista Date</value>
         <value xml:lang="th">รายการกรอกข้อมูล</value>
@@ -298,6 +328,7 @@
         <value xml:lang="fr">Lien de publication</value>
         <value xml:lang="it">Pubblica link</value>
         <value xml:lang="ja">公開リンク</value>
+        <value xml:lang="ko">게시 링크</value>
         <value xml:lang="pt">Publicar link</value>
         <value xml:lang="ro">Publica link</value>
         <value xml:lang="th">เชื่อมต่อกับการพิมพ์</value>
@@ -313,6 +344,7 @@
         <value xml:lang="fr">Contenu relatif</value>
         <value xml:lang="it">Contenuto Relativo</value>
         <value xml:lang="ja">関連コンテンツ</value>
+        <value xml:lang="ko">관련 콘텐츠</value>
         <value xml:lang="pt">Conteúdo relacionado</value>
         <value xml:lang="ro">Contenut Relativ</value>
         <value xml:lang="th">เชื่อมกับหัวข้อ</value>
@@ -328,6 +360,7 @@
         <value xml:lang="fr">Réponse</value>
         <value xml:lang="it">Risposta</value>
         <value xml:lang="ja">回答</value>
+        <value xml:lang="ko">응답</value>
         <value xml:lang="pt">Resposta</value>
         <value xml:lang="ro">Raspuns</value>
         <value xml:lang="th">คำตอบ</value>
@@ -343,6 +376,7 @@
         <value xml:lang="fr">Définition de la structure du document</value>
         <value xml:lang="it">Definizione Struttura Documento</value>
         <value xml:lang="ja">文書構造定義</value>
+        <value xml:lang="ko">문서 구조 정의</value>
         <value xml:lang="pt">Definição da estrutura do documento</value>
         <value xml:lang="ro">Definitie Structura Document</value>
         <value xml:lang="th">โครงสร้างของเอกสาร</value>
@@ -358,6 +392,7 @@
         <value xml:lang="fr">Sous-site</value>
         <value xml:lang="it">Sotto Sito</value>
         <value xml:lang="ja">副サイト</value>
+        <value xml:lang="ko">하위 사이트</value>
         <value xml:lang="pt">SubSite</value>
         <value xml:lang="ro">Sub Sit</value>
         <value xml:lang="th">ที่ตั้งย่อย</value>
@@ -373,6 +408,7 @@
         <value xml:lang="fr">Sous-section</value>
         <value xml:lang="it">Sotto Sezione</value>
         <value xml:lang="ja">副セクション</value>
+        <value xml:lang="ko">하위 섹션</value>
         <value xml:lang="pt">Subseção</value>
         <value xml:lang="ro">Sub Sectie</value>
         <value xml:lang="th">กลุ่มย่อย</value>
@@ -388,6 +424,7 @@
         <value xml:lang="fr">Résumé</value>
         <value xml:lang="it">Sommario</value>
         <value xml:lang="ja">サマリ</value>
+        <value xml:lang="ko">요약</value>
         <value xml:lang="pt">Resumo</value>
         <value xml:lang="ro">Sumar</value>
         <value xml:lang="th">สรุป</value>
@@ -402,6 +439,7 @@
         <value xml:lang="fr">Gabarit de membre</value>
         <value xml:lang="it">Membro Template</value>
         <value xml:lang="ja">テンプレートメンバ</value>
+        <value xml:lang="ko">템플릿 멤버</value>
         <value xml:lang="pt">Membro modelo</value>
         <value xml:lang="ro">Membru Template</value>
         <value xml:lang="th">รูปแบบสมาชิก</value>
@@ -417,6 +455,7 @@
         <value xml:lang="fr">Matière</value>
         <value xml:lang="it">Argomento</value>
         <value xml:lang="ja">トピック</value>
+        <value xml:lang="ko">주제</value>
         <value xml:lang="pt">Tópico</value>
         <value xml:lang="ro">Argument</value>
         <value xml:lang="th">หัวข้อ</value>
@@ -432,6 +471,7 @@
         <value xml:lang="fr">Arborescence enfant</value>
         <value xml:lang="it">Albero Figlio</value>
         <value xml:lang="ja">ツリー下位(子)</value>
+        <value xml:lang="ko">하위 노드</value>
         <value xml:lang="pt">Mostrar descendentes</value>
         <value xml:lang="ro">Arbore Fiu</value>
         <value xml:lang="th">แผนผังรูปต้นไม้ระยะต้นๆ</value>
@@ -447,6 +487,7 @@
         <value xml:lang="fr">Définition de transformation</value>
         <value xml:lang="it">Definizione Trasformazione</value>
         <value xml:lang="ja">変換定義</value>
+        <value xml:lang="ko">변환 정의</value>
         <value xml:lang="pt">Definição de transformação</value>
         <value xml:lang="ro">Definitie Transformatie</value>
         <value xml:lang="th">คำอธิบายการเปลี่ยนรูป</value>
@@ -462,6 +503,7 @@
         <value xml:lang="fr">Création d'enfant</value>
         <value xml:lang="it">Creare Figlio</value>
         <value xml:lang="ja">下位(子)作成</value>
+        <value xml:lang="ko">하위 생성</value>
         <value xml:lang="pt">Criar filho</value>
         <value xml:lang="ro">Creare Fiu</value>
         <value xml:lang="th">สร้าง</value>
@@ -477,6 +519,7 @@
         <value xml:lang="fr">Suppression d'enfant</value>
         <value xml:lang="it">Cancellare Figlio</value>
         <value xml:lang="ja">下位(子)削除</value>
+        <value xml:lang="ko">하위 삭제</value>
         <value xml:lang="pt">Excluir filho</value>
         <value xml:lang="ro">Stergere Fiu</value>
         <value xml:lang="th">ลบ</value>
@@ -492,6 +535,7 @@
         <value xml:lang="fr">Mise à jour d'enfant </value>
         <value xml:lang="it">Aggiornare Figlio</value>
         <value xml:lang="ja">下位(子)更新</value>
+        <value xml:lang="ko">하위 수정</value>
         <value xml:lang="pt">Atualização de filho</value>
         <value xml:lang="ro">Actualizare Fiu</value>
         <value xml:lang="th">เปลี่ยนแปลง</value>
@@ -507,6 +551,7 @@
         <value xml:lang="fr">Visualisation d'enfant</value>
         <value xml:lang="it">Mostra Figlio</value>
         <value xml:lang="ja">下位(子)表示</value>
+        <value xml:lang="ko">하위 조회</value>
         <value xml:lang="pt">Ver filho</value>
         <value xml:lang="ro">Afiseaza Fiu</value>
         <value xml:lang="th">ดู</value>
@@ -522,6 +567,7 @@
         <value xml:lang="fr">Administrateur de contenu</value>
         <value xml:lang="it">Amministra Contenuto</value>
         <value xml:lang="ja">コンテンツ管理</value>
+        <value xml:lang="ko">콘텐츠 관리</value>
         <value xml:lang="pt">Administrar conteúdo</value>
         <value xml:lang="ro">Administreaza Continutul</value>
         <value xml:lang="th">หัวข้อของผู้ดแลระบบ</value>
@@ -537,6 +583,7 @@
         <value xml:lang="fr">Création de Contenu</value>
         <value xml:lang="it">Creare Contenuto</value>
         <value xml:lang="ja">コンテンツ作成</value>
+        <value xml:lang="ko">콘텐츠 생성</value>
         <value xml:lang="pt">Criar conteúdo</value>
         <value xml:lang="ro">Creare Continut</value>
         <value xml:lang="th">หัวข้อที่สร้าง</value>
@@ -552,6 +599,7 @@
         <value xml:lang="fr">Création de sous-contenu</value>
         <value xml:lang="it">Creare Sotto Contenuto</value>
         <value xml:lang="ja">副コンテンツ管理</value>
+        <value xml:lang="ko">하위 콘텐츠 생성</value>
         <value xml:lang="pt">Criar subconteúdo</value>
         <value xml:lang="ro">Creare Sub Continut</value>
         <value xml:lang="th">สร้างหัวข้อย่อย</value>
@@ -567,6 +615,7 @@
         <value xml:lang="fr">Effacer le contenu</value>
         <value xml:lang="it">Cancella Contenuto</value>
         <value xml:lang="ja">コンテンツ削除</value>
+        <value xml:lang="ko">콘텐츠 삭제</value>
         <value xml:lang="pt">Excluir conteúdo</value>
         <value xml:lang="ro">Sterge Continut</value>
         <value xml:lang="th">หัวข้อที่ลบ</value>
@@ -582,6 +631,7 @@
         <value xml:lang="fr">Lien de contenu</value>
         <value xml:lang="it">Link Contenuto</value>
         <value xml:lang="ja">コンテンツリンク</value>
+        <value xml:lang="ko">콘텐츠 링크</value>
         <value xml:lang="pt">Link do conteúdo</value>
         <value xml:lang="ro">Link Continut</value>
         <value xml:lang="th">หัวข้อที่เชื่อมต่อ</value>
@@ -596,6 +646,7 @@
         <value xml:lang="fr">Lien de contenu depuis</value>
         <value xml:lang="it">Link Contenuto Da</value>
         <value xml:lang="ja">コンテンツリンク(元)</value>
+        <value xml:lang="ko">콘텐츠 링크(원본)</value>
         <value xml:lang="pt">Link do conteúdo de</value>
         <value xml:lang="ro">Link Continut De la</value>
         <value xml:lang="th">หัวข้อที่เชื่อมต่อจาก</value>
@@ -610,6 +661,7 @@
         <value xml:lang="fr">Lien de contenu vers</value>
         <value xml:lang="it">Link Contenuto A</value>
         <value xml:lang="ja">コンテンツリンク(先)</value>
+        <value xml:lang="ko">콘텐츠 링크(대상)</value>
         <value xml:lang="pt">Link do conteúdo para</value>
         <value xml:lang="ro">Link Continut la </value>
         <value xml:lang="th">หัวข้อที่เชื่อมถึง</value>
@@ -624,6 +676,7 @@
         <value xml:lang="fr">Publication de Contenu</value>
         <value xml:lang="it">Pubblica Contenuto</value>
         <value xml:lang="ja">コンテンツ公開</value>
+        <value xml:lang="ko">콘텐츠 게시</value>
         <value xml:lang="pt">Publicar conteúdo</value>
         <value xml:lang="ro">Publica Continut</value>
         <value xml:lang="th">หัวข้อที่ประกาศ</value>
@@ -638,6 +691,7 @@
         <value xml:lang="fr">Publication de contenu</value>
         <value xml:lang="it">Pubblica Contenuto</value>
         <value xml:lang="ja">コンテンツ公開</value>
+        <value xml:lang="ko">콘텐츠 게시</value>
         <value xml:lang="pt">Publicar conteúdo</value>
         <value xml:lang="ro">Publicare Continut</value>
         <value xml:lang="th">หัวข้อที่ประกาศ</value>
@@ -652,6 +706,7 @@
         <value xml:lang="fr">Répondre au contenu</value>
         <value xml:lang="it">Risposta Contenuto</value>
         <value xml:lang="ja">コンテンツ回答</value>
+        <value xml:lang="ko">콘텐츠 응답</value>
         <value xml:lang="pt">Responder conteúdo</value>
         <value xml:lang="ro">Raspuns Continut</value>
         <value xml:lang="th">หัวข้อคำตอบ</value>
@@ -666,6 +721,7 @@
         <value xml:lang="fr">Mise à jour de contenu</value>
         <value xml:lang="it">Aggiorna Contenuto</value>
         <value xml:lang="ja">コンテンツ更新</value>
+        <value xml:lang="ko">콘텐츠 수정</value>
         <value xml:lang="pt">Atualizar conteúdo</value>
         <value xml:lang="ro">Actualizeaza Continut</value>
         <value xml:lang="th">หัวข้อที่เปลี่ยนแปลง</value>
@@ -680,6 +736,7 @@
         <value xml:lang="fr">Visualisation de contenu</value>
         <value xml:lang="it">Mostra Contenuto</value>
         <value xml:lang="ja">コンテンツ表示</value>
+        <value xml:lang="ko">콘텐츠 조회</value>
         <value xml:lang="pt">Visualizar conteúdo</value>
         <value xml:lang="ro">Afiseaza Continutul</value>
         <value xml:lang="th">หัวข้อที่ดู</value>
@@ -694,6 +751,7 @@
         <value xml:lang="fr">Visualisation de description courte</value>
         <value xml:lang="it">Mostra Descrizione Corta</value>
         <value xml:lang="ja">簡単な説明を表示</value>
+        <value xml:lang="ko">요약 설명 조회</value>
         <value xml:lang="pt">Ver descrição curta</value>
         <value xml:lang="ro">Afiseaza Descriere Scurt</value>
         <value xml:lang="th">แสดงรายละเอียดสั้นๆ</value>
@@ -708,6 +766,7 @@
         <value xml:lang="fr">A le rôle d'administrateur</value>
         <value xml:lang="it">Ha Ruolo Amministratore</value>
         <value xml:lang="ja">管理者ロールを保持</value>
+        <value xml:lang="ko">관리자 역할 보유</value>
         <value xml:lang="pt">Tem papel de Admin</value>
         <value xml:lang="ro">Are Drept de Administrator</value>
         <value xml:lang="th">มีข้อบังคับของผู้ดูแลระบบ</value>
@@ -722,6 +781,7 @@
         <value xml:lang="fr">A le rôle d'auteur</value>
         <value xml:lang="it">Ha Ruolo Autore</value>
         <value xml:lang="ja">作者ロールを保持</value>
+        <value xml:lang="ko">작성자 역할 보유</value>
         <value xml:lang="pt">Tem papel de autor</value>
         <value xml:lang="ro">Are Drept de Autor</value>
         <value xml:lang="th">มีข้อบังคับของผู้สร้าง</value>
@@ -736,6 +796,7 @@
         <value xml:lang="fr">A le rôle de rédacteur</value>
         <value xml:lang="it">Ha Ruolo Editore</value>
         <value xml:lang="ja">編集者ロールを保持</value>
+        <value xml:lang="ko">편집자 역할 보유</value>
         <value xml:lang="pt">Tem papel de Editor</value>
         <value xml:lang="ro">Are Drept de Editor</value>
         <value xml:lang="th">มีข้อบังคับของผู้แก้ไข</value>
@@ -750,6 +811,7 @@
         <value xml:lang="fr">A le rôle de propriétaire</value>
         <value xml:lang="it">Ha Ruolo Utente</value>
         <value xml:lang="ja">所有者ロールを保持</value>
+        <value xml:lang="ko">소유자 역할 보유</value>
         <value xml:lang="pt">Tem papel de proprietário</value>
         <value xml:lang="ro">Are Drept de Utilizator</value>
         <value xml:lang="th">มีข้อบังคับของผู้ใช้</value>
@@ -764,6 +826,7 @@
         <value xml:lang="fr">A le rôle d'éditeur</value>
         <value xml:lang="it">Ha Ruolo Pubblicatore</value>
         <value xml:lang="ja">公開者ロールを保持</value>
+        <value xml:lang="ko">게시자 역할 보유</value>
         <value xml:lang="pt">Tem papel de editor</value>
         <value xml:lang="ro">Are Drept de Publicator</value>
         <value xml:lang="th">มีข้อบังคับของผู้ประกาศ</value>
@@ -778,6 +841,7 @@
         <value xml:lang="fr">A le rôle d'utilisateur</value>
         <value xml:lang="it">Ha Ruolo Utente</value>
         <value xml:lang="ja">ユーザロールを保持</value>
+        <value xml:lang="ko">사용자 역할 보유</value>
         <value xml:lang="pt">Tem papel de usuário</value>
         <value xml:lang="ro">Are Drept de Utilizator</value>
         <value xml:lang="th">มีข้อบังคับของผู้ใช้</value>
@@ -793,6 +857,7 @@
         <value xml:lang="fr">Non applicable</value>
         <value xml:lang="it">Non Applicabile</value>
         <value xml:lang="ja">適用外</value>
+        <value xml:lang="ko">해당 없음</value>
         <value xml:lang="pt">Não aplicável</value>
         <value xml:lang="ro">Ne Aplicabil</value>
         <value xml:lang="th">ไม่สามารถนำไปใช้ได้</value>
@@ -807,6 +872,7 @@
         <value xml:lang="fr">Publicité</value>
         <value xml:lang="it">Pubblicità</value>
         <value xml:lang="ja">広告</value>
+        <value xml:lang="ko">광고</value>
         <value xml:lang="pt">Publicidade</value>
         <value xml:lang="ro">Publicitate</value>
         <value xml:lang="th">การประกาศ</value>
@@ -822,6 +888,7 @@
         <value xml:lang="fr">Article</value>
         <value xml:lang="it">Articolo</value>
         <value xml:lang="ja">記事</value>
+        <value xml:lang="ko">기사</value>
         <value xml:lang="pt">Artigo</value>
         <value xml:lang="ro">Articol</value>
         <value xml:lang="th">ข้อย่อย</value>
@@ -837,6 +904,7 @@
         <value xml:lang="fr">Commentaire</value>
         <value xml:lang="it">Commento</value>
         <value xml:lang="ja">コメント</value>
+        <value xml:lang="ko">댓글</value>
         <value xml:lang="pt">Comentário</value>
         <value xml:lang="ro">Comentariu</value>
         <value xml:lang="th">ข้อคิดเห็น</value>
@@ -851,6 +919,7 @@
         <value xml:lang="fr">Information sur l'entreprise</value>
         <value xml:lang="it">Informazione Azienda</value>
         <value xml:lang="ja">会社情報</value>
+        <value xml:lang="ko">회사 정보</value>
         <value xml:lang="pt">Informações da empresa</value>
         <value xml:lang="ro">Informatie Firma</value>
         <value xml:lang="th">ข้อมูลบริษัท</value>
@@ -865,6 +934,7 @@
         <value xml:lang="fr">Description</value>
         <value xml:lang="it">Descrizione</value>
         <value xml:lang="ja">詳細</value>
+        <value xml:lang="ko">설명</value>
         <value xml:lang="pt">Descrição</value>
         <value xml:lang="ro">Descriere</value>
         <value xml:lang="th">รายละเอียด</value>
@@ -879,6 +949,7 @@
         <value xml:lang="fr">FAQ</value>
         <value xml:lang="it">Domande Frequenti</value>
         <value xml:lang="ja">よくある質問(FAQ)</value>
+        <value xml:lang="ko">FAQ</value>
         <value xml:lang="pt">Perguntas Freqüentes</value>
         <value xml:lang="ro">Intrebari Frecvente</value>
         <value xml:lang="th">คำถามที่ถามบ่อยๆ</value>
@@ -893,6 +964,7 @@
         <value xml:lang="fr">Remarques</value>
         <value xml:lang="it">Riscontro</value>
         <value xml:lang="ja">フィードバック</value>
+        <value xml:lang="ko">피드백</value>
         <value xml:lang="pt">Opinião</value>
         <value xml:lang="ro">Riscontru</value>
         <value xml:lang="th">ผลตอบรับ</value>
@@ -907,6 +979,7 @@
         <value xml:lang="fr">Informations générales</value>
         <value xml:lang="it">Informazione Generale</value>
         <value xml:lang="ja">一般情報</value>
+        <value xml:lang="ko">일반 정보</value>
         <value xml:lang="pt">Informações Gerais</value>
         <value xml:lang="ro">Informatii Generale</value>
         <value xml:lang="th">ข้อมูลทั่วไป</value>
@@ -921,6 +994,7 @@
         <value xml:lang="fr">Contenu principal</value>
         <value xml:lang="it">Contenuto Principale</value>
         <value xml:lang="ja">主コンテンツ</value>
+        <value xml:lang="ko">메인 콘텐츠</value>
         <value xml:lang="pt">Conteúdo principal</value>
         <value xml:lang="ro">Continut Principal</value>
         <value xml:lang="th">หัวข้อหลัก</value>
@@ -935,6 +1009,7 @@
         <value xml:lang="fr">Message</value>
         <value xml:lang="it">Messaggio</value>
         <value xml:lang="ja">メッセージ</value>
+        <value xml:lang="ko">메시지</value>
         <value xml:lang="pt">Mensagem</value>
         <value xml:lang="ro">Mesaj</value>
         <value xml:lang="th">ข้อความ</value>
@@ -949,6 +1024,7 @@
         <value xml:lang="fr">Propriétaire</value>
         <value xml:lang="it">Proprietario</value>
         <value xml:lang="ja">所有者</value>
+        <value xml:lang="ko">소유자</value>
         <value xml:lang="pt">Proprietário</value>
         <value xml:lang="ro">Proprietar</value>
         <value xml:lang="th">เจ้าของ</value>
@@ -963,6 +1039,7 @@
         <value xml:lang="fr">information sur le produit</value>
         <value xml:lang="it">Informazione Prodotto</value>
         <value xml:lang="ja">製品情報</value>
+        <value xml:lang="ko">품목 정보</value>
         <value xml:lang="pt">Informações do produto</value>
         <value xml:lang="ro">Informatii Produs</value>
         <value xml:lang="th">ข้อมูลสินค้า</value>
@@ -975,6 +1052,7 @@
         <value xml:lang="en">Project Info</value>
         <value xml:lang="it">Informazione progetto</value>
         <value xml:lang="ja">プロジェクト情報</value>
+        <value xml:lang="ko">프로젝트 정보</value>
         <value xml:lang="pt">Informações do projeto</value>
         <value xml:lang="vi">Thông tin dự án</value>
         <value xml:lang="zh">项目信息</value>
@@ -987,6 +1065,7 @@
         <value xml:lang="fr">Réponse</value>
         <value xml:lang="it">Risposta</value>
         <value xml:lang="ja">回答</value>
+        <value xml:lang="ko">응답</value>
         <value xml:lang="pt">Resposta</value>
         <value xml:lang="ro">Raspuns</value>
         <value xml:lang="th">คำตอบ</value>
@@ -1001,6 +1080,7 @@
         <value xml:lang="fr">Section</value>
         <value xml:lang="it">Sezione</value>
         <value xml:lang="ja">セクション</value>
+        <value xml:lang="ko">섹션</value>
         <value xml:lang="pt">Seção</value>
         <value xml:lang="ro">Sectiune</value>
         <value xml:lang="th">กลุ่ม</value>
@@ -1015,6 +1095,7 @@
         <value xml:lang="fr">Source générale</value>
         <value xml:lang="it">Sorgente Generale</value>
         <value xml:lang="ja">一般ソース</value>
+        <value xml:lang="ko">일반 소스</value>
         <value xml:lang="pt">Fonte geral</value>
         <value xml:lang="ro">Sursa Generala</value>
         <value xml:lang="th">แหล่งที่มาทั่วไป</value>
@@ -1029,6 +1110,7 @@
         <value xml:lang="fr">Sous-contenu</value>
         <value xml:lang="it">Sotto Contenuto</value>
         <value xml:lang="ja">副コンテンツ</value>
+        <value xml:lang="ko">하위 콘텐츠</value>
         <value xml:lang="pt">Sub conteúdo</value>
         <value xml:lang="ro">Sub Continut</value>
         <value xml:lang="th">หัวข้อย่อย</value>
@@ -1043,6 +1125,7 @@
         <value xml:lang="fr">Résumé</value>
         <value xml:lang="it">Sommario</value>
         <value xml:lang="ja">サマリ</value>
+        <value xml:lang="ko">요약</value>
         <value xml:lang="pt">Resumo</value>
         <value xml:lang="ro">Breviar</value>
         <value xml:lang="th">สรุป</value>
@@ -1057,6 +1140,7 @@
         <value xml:lang="fr">Sujet</value>
         <value xml:lang="it">Argomento</value>
         <value xml:lang="ja">トピック</value>
+        <value xml:lang="ko">주제</value>
         <value xml:lang="pt">Tópico</value>
         <value xml:lang="ro">Argument</value>
         <value xml:lang="th">หัวข้อ</value>
@@ -1071,6 +1155,7 @@
         <value xml:lang="fr">Utilisateur</value>
         <value xml:lang="it">Utente</value>
         <value xml:lang="ja">ユーザ</value>
+        <value xml:lang="ko">사용자</value>
         <value xml:lang="pt">Usuário</value>
         <value xml:lang="ro">Utilizator</value>
         <value xml:lang="th">ผู้ใช้</value>
@@ -1085,6 +1170,7 @@
         <value xml:lang="fr">Non applicable</value>
         <value xml:lang="it">Non Applicabile</value>
         <value xml:lang="ja">適用外</value>
+        <value xml:lang="ko">해당 없음</value>
         <value xml:lang="pt">Não aplicável</value>
         <value xml:lang="ro">Ne Aplicabil</value>
         <value xml:lang="th">ไม่สามารถนำไปใช้ได้</value>
@@ -1099,6 +1185,7 @@
         <value xml:lang="fr">Annotation</value>
         <value xml:lang="it">Annotazione</value>
         <value xml:lang="ja">アノテーション</value>
+        <value xml:lang="ko">주석</value>
         <value xml:lang="pt">Anotação</value>
         <value xml:lang="ro">Anotare</value>
         <value xml:lang="th">คำอธิบายประกอบ</value>
@@ -1111,6 +1198,7 @@
         <value xml:lang="en">Blog Root</value>
         <value xml:lang="it">Blog principal</value>
         <value xml:lang="ja">ブログルート</value>
+        <value xml:lang="ko">블로그 루트</value>
         <value xml:lang="pt">Blog raiz</value>
         <value xml:lang="vi">Gốc blog</value>
         <value xml:lang="zh">博客的根</value>
@@ -1123,6 +1211,7 @@
         <value xml:lang="fr">Liste de contenu</value>
         <value xml:lang="it">Lista Contenuto</value>
         <value xml:lang="ja">コンテンツ一覧</value>
+        <value xml:lang="ko">콘텐츠 목록</value>
         <value xml:lang="pt">Lista de conteúdo</value>
         <value xml:lang="ro">Lista Continut</value>
         <value xml:lang="th">รายการหัวข้อ</value>
@@ -1135,6 +1224,7 @@
         <value xml:lang="en">Decorator</value>
         <value xml:lang="it">Decoratore</value>
         <value xml:lang="ja">デコレータ</value>
+        <value xml:lang="ko">데코레이터</value>
         <value xml:lang="pt">Decorator</value>
         <value xml:lang="vi">Trang trí</value>
         <value xml:lang="zh">修饰程序</value>
@@ -1147,6 +1237,7 @@
         <value xml:lang="fr">Département</value>
         <value xml:lang="it">Dipartimento</value>
         <value xml:lang="ja">部門</value>
+        <value xml:lang="ko">부서</value>
         <value xml:lang="pt">Departamento</value>
         <value xml:lang="ro">Departament</value>
         <value xml:lang="th">แผนก</value>
@@ -1161,6 +1252,7 @@
         <value xml:lang="fr">Document</value>
         <value xml:lang="it">Documento</value>
         <value xml:lang="ja">文書</value>
+        <value xml:lang="ko">문서</value>
         <value xml:lang="pt">Documento</value>
         <value xml:lang="ro">Document</value>
         <value xml:lang="th">เอกสาร</value>
@@ -1173,6 +1265,7 @@
         <value xml:lang="en">FAQ Root</value>
         <value xml:lang="it">FAQ principale</value>
         <value xml:lang="ja">よくある質問(FAQ)ルート</value>
+        <value xml:lang="ko">FAQ 루트</value>
         <value xml:lang="pt">FAQ raiz</value>
         <value xml:lang="vi">Gốc Câu hỏi thường gặp</value>
         <value xml:lang="zh">常见问题的根</value>
@@ -1185,6 +1278,7 @@
         <value xml:lang="fr">Racine de publication du forum</value>
         <value xml:lang="it">Radice Forum punto pubblico</value>
         <value xml:lang="ja">フォーラムルート公開場所</value>
+        <value xml:lang="ko">포럼 루트 게시 지점</value>
         <value xml:lang="pt">Ponto raiz de publicação do forum</value>
         <value xml:lang="ro">Radice Forum punct public</value>
         <value xml:lang="th">ที่มาของข้อคิดเห็น</value>
@@ -1199,6 +1293,7 @@
         <value xml:lang="fr">Racine du graphisme</value>
         <value xml:lang="it">Radice Grafico</value>
         <value xml:lang="ja">図形ルート</value>
+        <value xml:lang="ko">그래프 루트</value>
         <value xml:lang="pt">Raiz do grafo</value>
         <value xml:lang="ro">Radacina Grafic</value>
         <value xml:lang="th">ที่มาของกราฟ</value>
@@ -1211,6 +1306,7 @@
         <value xml:lang="en">Menu Container</value>
         <value xml:lang="it">Contenitore menu</value>
         <value xml:lang="ja">メニューコンテナ</value>
+        <value xml:lang="ko">메뉴 컨테이너</value>
         <value xml:lang="pt">Container de menu</value>
         <value xml:lang="vi">Nơi chứa thực đơn (menu)</value>
         <value xml:lang="zh">菜单容器</value>
@@ -1223,6 +1319,7 @@
         <value xml:lang="fr">Noeud d'ébauche</value>
         <value xml:lang="it">Nodo Contorno</value>
         <value xml:lang="ja">概要ノード</value>
+        <value xml:lang="ko">개요 노드</value>
         <value xml:lang="pt">Nó de estrutura</value>
         <value xml:lang="ro">Nod Contur</value>
         <value xml:lang="th">สรุปส่วนสำคัญ</value>
@@ -1237,6 +1334,7 @@
         <value xml:lang="fr">Noeud de page</value>
         <value xml:lang="it">Nodo Pagina</value>
         <value xml:lang="ja">ページノード</value>
+        <value xml:lang="ko">페이지 노드</value>
         <value xml:lang="pt">Nó de página</value>
         <value xml:lang="ro">Nod Pagina</value>
         <value xml:lang="th">หน้า</value>
@@ -1251,6 +1349,7 @@
         <value xml:lang="fr">Personnes</value>
         <value xml:lang="it">Gente</value>
         <value xml:lang="ja">人々</value>
+        <value xml:lang="ko">사용자</value>
         <value xml:lang="pt">Pessoas</value>
         <value xml:lang="ro">Lume</value>
         <value xml:lang="th">ประชาชน</value>
@@ -1265,6 +1364,7 @@
         <value xml:lang="fr">Personne</value>
         <value xml:lang="it">Persona</value>
         <value xml:lang="ja">人</value>
+        <value xml:lang="ko">개인</value>
         <value xml:lang="pt">Pessoa</value>
         <value xml:lang="ro">Persoana</value>
         <value xml:lang="th">บุคคล</value>
@@ -1279,6 +1379,7 @@
         <value xml:lang="fr">Paramètre fictif</value>
         <value xml:lang="it">Place Holder</value>
         <value xml:lang="ja">プレースホルダ</value>
+        <value xml:lang="ko">플레이스홀더</value>
         <value xml:lang="pt">Reserva de lugar</value>
         <value xml:lang="ro">Place Holder</value>
         <value xml:lang="th">เจ้าของสถานที่</value>
@@ -1293,6 +1394,7 @@
         <value xml:lang="fr">Définition de structure (comme DTD)</value>
         <value xml:lang="it">Definizione Struttura (come DTD)</value>
         <value xml:lang="ja">構造定義 (例 DTD)</value>
+        <value xml:lang="ko">구조 정의(예: DTD)</value>
         <value xml:lang="pt">Definição de estrutura (como DTD)</value>
         <value xml:lang="ro">Definitie Struttura (ca DTD)</value>
         <value xml:lang="th">คำอธิบายโครงสร้าง</value>
@@ -1307,6 +1409,7 @@
         <value xml:lang="fr">Feuille de structure</value>
         <value xml:lang="it">Foglia Struttura</value>
         <value xml:lang="ja">構造リーフ</value>
+        <value xml:lang="ko">구조 리프</value>
         <value xml:lang="pt">Folha de estrutura</value>
         <value xml:lang="ro">Foaie Structura</value>
         <value xml:lang="th">หน้าโครงสร้าง</value>
@@ -1321,6 +1424,7 @@
         <value xml:lang="fr">Noeud de structure</value>
         <value xml:lang="it">Nodo Struttura</value>
         <value xml:lang="ja">構造ノード</value>
+        <value xml:lang="ko">구조 노드</value>
         <value xml:lang="pt">Nó de estrutura</value>
         <value xml:lang="ro">Nod Structura</value>
         <value xml:lang="th">ส่วนโครงสร้าง</value>
@@ -1335,6 +1439,7 @@
         <value xml:lang="fr">Noeud de sous-page</value>
         <value xml:lang="it">Nodo Sotto Pagina</value>
         <value xml:lang="ja">副ページノード</value>
+        <value xml:lang="ko">하위 페이지 노드</value>
         <value xml:lang="pt">Nó de sub página</value>
         <value xml:lang="ro">Nod Sub Pagina</value>
         <value xml:lang="th">ส่วนของหน้าย่อย</value>
@@ -1349,6 +1454,7 @@
         <value xml:lang="fr">Gabarit de forme</value>
         <value xml:lang="it">Template o Form</value>
         <value xml:lang="ja">テンプレートまたはフォーム</value>
+        <value xml:lang="ko">템플릿 또는 양식</value>
         <value xml:lang="pt">Modelo ou formulário</value>
         <value xml:lang="ro">Template sau Form</value>
         <value xml:lang="th">Template หรือ รูปแบบ</value>
@@ -1363,6 +1469,7 @@
         <value xml:lang="fr">Sujet</value>
         <value xml:lang="it">Argomento</value>
         <value xml:lang="ja">トピック</value>
+        <value xml:lang="ko">주제</value>
         <value xml:lang="pt">Tópico</value>
         <value xml:lang="ro">Argument</value>
         <value xml:lang="th">หัวข้อ</value>
@@ -1377,6 +1484,7 @@
         <value xml:lang="fr">Racine d'arborescence</value>
         <value xml:lang="it">Radice Albero</value>
         <value xml:lang="ja">ツリールート</value>
+        <value xml:lang="ko">트리 루트</value>
         <value xml:lang="pt">Raiz de árvore</value>
         <value xml:lang="ro">Radacina Arbore</value>
         <value xml:lang="th">ที่มาของแผนผังรูปต้นไม้</value>
@@ -1391,6 +1499,7 @@
         <value xml:lang="fr">Définition de transformation (comme XSLT)</value>
         <value xml:lang="it">Definizione Trasformazione (come XSLT)</value>
         <value xml:lang="ja">変換定義 (例 XSLT)</value>
+        <value xml:lang="ko">변환 정의(예: XSLT)</value>
         <value xml:lang="pt">Definição de transformação (como XSLT)</value>
         <value xml:lang="ro">Definitie Transformare (ca XSLT)</value>
         <value xml:lang="th">การกำหนดการแปรรูป (เหมือนกับ XSLT)</value>
@@ -1405,6 +1514,7 @@
         <value xml:lang="fr">Point de publication</value>
         <value xml:lang="it">Punto Pubblico</value>
         <value xml:lang="ja">公開場所</value>
+        <value xml:lang="ko">게시 지점</value>
         <value xml:lang="pt">Ponto de publicação</value>
         <value xml:lang="ro">Punct Public</value>
         <value xml:lang="th">ความคิดเห็นที่ลงประกาศ</value>
@@ -1419,6 +1529,7 @@
         <value xml:lang="fr">Affaires</value>
         <value xml:lang="it">Affari</value>
         <value xml:lang="ja">業務</value>
+        <value xml:lang="ko">업무</value>
         <value xml:lang="pt">Negócios</value>
         <value xml:lang="ro">Afaceri</value>
         <value xml:lang="th">ธุรกิจ</value>
@@ -1433,6 +1544,7 @@
         <value xml:lang="fr">Fabrication</value>
         <value xml:lang="it">Produzione</value>
         <value xml:lang="ja">生産</value>
+        <value xml:lang="ko">생산</value>
         <value xml:lang="pt">Fabricação</value>
         <value xml:lang="ro">Productie</value>
         <value xml:lang="th">การผลิต</value>
@@ -1447,6 +1559,7 @@
         <value xml:lang="fr">Détail</value>
         <value xml:lang="it">Commercio Dettaglio</value>
         <value xml:lang="ja">小売</value>
+        <value xml:lang="ko">소매</value>
         <value xml:lang="pt">Varejo</value>
         <value xml:lang="ro">Comert Detaliat</value>
         <value xml:lang="th">การขายปลีก</value>
@@ -1461,6 +1574,7 @@
         <value xml:lang="fr">Service</value>
         <value xml:lang="it">Servizio</value>
         <value xml:lang="ja">サービス</value>
+        <value xml:lang="ko">서비스</value>
         <value xml:lang="pt">Serviço</value>
         <value xml:lang="ro">Serviciu</value>
         <value xml:lang="th">การบริการ</value>
@@ -1475,6 +1589,7 @@
         <value xml:lang="fr">Financier</value>
         <value xml:lang="it">Finanza</value>
         <value xml:lang="ja">金融</value>
+        <value xml:lang="ko">금융</value>
         <value xml:lang="pt">Financeira</value>
         <value xml:lang="ro">Finanta</value>
         <value xml:lang="th">การเงิน</value>
@@ -1489,6 +1604,7 @@
         <value xml:lang="fr">Légal</value>
         <value xml:lang="it">Legale</value>
         <value xml:lang="ja">法律</value>
+        <value xml:lang="ko">법률</value>
         <value xml:lang="pt">Legal</value>
         <value xml:lang="ro">Legala</value>
         <value xml:lang="th">ถูกต้องตามกฎหมาย</value>
@@ -1503,6 +1619,7 @@
         <value xml:lang="fr">Personnel</value>
         <value xml:lang="it">Personale</value>
         <value xml:lang="ja">個人</value>
+        <value xml:lang="ko">개인</value>
         <value xml:lang="pt">Pessoal</value>
         <value xml:lang="ro">Personal</value>
         <value xml:lang="th">ส่วนบุคคล</value>
@@ -1517,6 +1634,7 @@
         <value xml:lang="fr">Politique</value>
         <value xml:lang="it">Politica</value>
         <value xml:lang="ja">政治</value>
+        <value xml:lang="ko">정치</value>
         <value xml:lang="pt">Político</value>
         <value xml:lang="ro">Politica</value>
         <value xml:lang="th">การเมือง</value>
@@ -1531,6 +1649,7 @@
         <value xml:lang="fr">Racine</value>
         <value xml:lang="it">Radice</value>
         <value xml:lang="ja">ルート</value>
+        <value xml:lang="ko">루트</value>
         <value xml:lang="pt">RAIZ</value>
         <value xml:lang="th">ต้นกำเนิด</value>
         <value xml:lang="vi">Cơ bản</value>
@@ -1544,6 +1663,7 @@
         <value xml:lang="fr">Technologie</value>
         <value xml:lang="it">Tecnologia</value>
         <value xml:lang="ja">技術</value>
+        <value xml:lang="ko">기술</value>
         <value xml:lang="pt">Tecnologia</value>
         <value xml:lang="ro">Tehnologie</value>
         <value xml:lang="th">เทคโนโลยี</value>
@@ -1558,6 +1678,7 @@
         <value xml:lang="fr">Matériel informatique</value>
         <value xml:lang="it">Hardware</value>
         <value xml:lang="ja">ハードウェア</value>
+        <value xml:lang="ko">하드웨어</value>
         <value xml:lang="pt">Hardware</value>
         <value xml:lang="ro">Hardware</value>
         <value xml:lang="th">ฮาร์ดแวร์</value>
@@ -1572,6 +1693,7 @@
         <value xml:lang="fr">Service</value>
         <value xml:lang="it">Servizi</value>
         <value xml:lang="ja">サービス</value>
+        <value xml:lang="ko">서비스</value>
         <value xml:lang="pt">Serviço</value>
         <value xml:lang="ro">Servicii</value>
         <value xml:lang="th">การบริการ</value>
@@ -1586,6 +1708,7 @@
         <value xml:lang="fr">Logiciel</value>
         <value xml:lang="it">Software</value>
         <value xml:lang="ja">ソフトウェア</value>
+        <value xml:lang="ko">소프트웨어</value>
         <value xml:lang="pt">Software</value>
         <value xml:lang="ro">Software</value>
         <value xml:lang="th">ซอฟต์แวร์</value>
@@ -1595,15 +1718,18 @@
     </property>
     <property key="DataCategory.categoryName.TECH_SOFT_JAVA">
         <value xml:lang="en">Java</value>
+        <value xml:lang="ko">Java</value>
         <value xml:lang="th">ภาษาจาวา</value>
     </property>
     <property key="DataCategory.categoryName.TECH_SOFT_LINUX">
         <value xml:lang="en">Linux</value>
+        <value xml:lang="ko">Linux</value>
         <value xml:lang="th">ระบบปฏิบัติการลีนุกซ์</value>
     </property>
     <property key="DataCategory.categoryName.TECH_SOFT_OFBIZ">
         <value xml:lang="en">Apache OFBiz</value>
         <value xml:lang="ja">OFBiz</value>
+        <value xml:lang="ko">Apache OFBiz</value>
         <value xml:lang="th">เปิดสำหรับทางธุรกิจ</value>
         <value xml:lang="zh">OFBiz</value>
         <value xml:lang="zh-TW">OFBiz</value>
@@ -1613,6 +1739,7 @@
         <value xml:lang="en">Template</value>
         <value xml:lang="it">Template</value>
         <value xml:lang="ja">テンプレート</value>
+        <value xml:lang="ko">템플릿</value>
         <value xml:lang="pt">Modelo</value>
         <value xml:lang="vi">Biểu mẫu</value>
         <value xml:lang="zh">模板</value>
@@ -1623,6 +1750,7 @@
         <value xml:lang="en">Audio</value>
         <value xml:lang="it">Audio</value>
         <value xml:lang="ja">オーディオ</value>
+        <value xml:lang="ko">오디오</value>
         <value xml:lang="pt">Áudio</value>
         <value xml:lang="vi">Âm thanh</value>
         <value xml:lang="zh">音频</value>
@@ -1635,6 +1763,7 @@
         <value xml:lang="fr">Dossier (relative à la racine d'application web)</value>
         <value xml:lang="it">File (relativo alla radice dell'applicazione web)</value>
         <value xml:lang="ja">ファイル(webappルートからの相対パス)</value>
+        <value xml:lang="ko">파일(webapp 루트 기준 상대 경로)</value>
         <value xml:lang="pt">Arquivo (relativo à raiz do aplicativo web)</value>
         <value xml:lang="ro">Fisier (relativ la radacina aplicatiei web)</value>
         <value xml:lang="th">ไฟล์ (เกี่ยวกับที่มาของโปรแกรมประยุกต์)</value>
@@ -1649,6 +1778,7 @@
         <value xml:lang="fr">Dossier binaire (relative à la racine d'application web)</value>
         <value xml:lang="it">File Binario (relativo alla radice dell'applicazione web)</value>
         <value xml:lang="ja">バイナリファイル(webappルートからの相対パス)</value>
+        <value xml:lang="ko">바이너리 파일(webapp 루트 기준 상대 경로)</value>
         <value xml:lang="pt">Arquivo binário (relativo à raiz do aplicativo web)</value>
         <value xml:lang="ro">Fisier Binar (relativ la radacina aplicatiei web)</value>
         <value xml:lang="th">2 ไฟล์ (เกี่ยวกับที่มาของโปรแกรมประยุกต์)</value>
@@ -1663,6 +1793,7 @@
         <value xml:lang="fr">Texte long</value>
         <value xml:lang="it">Testo Lungo</value>
         <value xml:lang="ja">長いテキスト</value>
+        <value xml:lang="ko">긴 텍스트</value>
         <value xml:lang="pt">Texto longo</value>
         <value xml:lang="ro">Text Lung</value>
         <value xml:lang="th">ตัวอักษรยาว ๆ </value>
@@ -1677,6 +1808,7 @@
         <value xml:lang="fr">Image</value>
         <value xml:lang="it">Immagine</value>
         <value xml:lang="ja">画像</value>
+        <value xml:lang="ko">이미지</value>
         <value xml:lang="pt">Imagem</value>
         <value xml:lang="ro">Imagine</value>
         <value xml:lang="th">รูปภาพ</value>
@@ -1691,6 +1823,7 @@
         <value xml:lang="fr">Lien hypertexte</value>
         <value xml:lang="it">Link Ipertestuale</value>
         <value xml:lang="ja">ハイパーリンク</value>
+        <value xml:lang="ko">하이퍼링크</value>
         <value xml:lang="pt">Hiperlink</value>
         <value xml:lang="ro">Link Hipertextual</value>
         <value xml:lang="th">ลิงค์ย่อย</value>
@@ -1705,6 +1838,7 @@
         <value xml:lang="fr">Dossier local</value>
         <value xml:lang="it">File Locale</value>
         <value xml:lang="ja">ローカルファイル</value>
+        <value xml:lang="ko">로컬 파일</value>
         <value xml:lang="pt">Arquivo local</value>
         <value xml:lang="ro">Fisier Local</value>
         <value xml:lang="th">ที่อยู่ของไฟล์</value>
@@ -1719,6 +1853,7 @@
         <value xml:lang="fr">Dossier binaire local</value>
         <value xml:lang="it">File Binario Locale</value>
         <value xml:lang="ja">ローカルバイナリファイル</value>
+        <value xml:lang="ko">로컬 바이너리 파일</value>
         <value xml:lang="pt">Arquivo binário local</value>
         <value xml:lang="ro">Fisier Binar Local</value>
         <value xml:lang="th">ที่อยู่ของไฟล์ที่ 2</value>
@@ -1733,6 +1868,7 @@
         <value xml:lang="fr">Dossier (relatif à OFBIZ_HOME)</value>
         <value xml:lang="it">File (relativo alla OFBIZ_HOME)</value>
         <value xml:lang="ja">ファイル(OFBIZ_HOMEからの相対パス)</value>
+        <value xml:lang="ko">파일(OFBIZ_HOME 기준 상대 경로)</value>
         <value xml:lang="pt">Arquivo (relativo a OFBIZ_HOME)</value>
         <value xml:lang="ro">Fisier (relativ la OFBIZ_HOME)</value>
         <value xml:lang="th">ไฟล์ (เกี่ยวกับ OFBIZ_HOME)</value>
@@ -1747,6 +1883,7 @@
         <value xml:lang="fr">Dossier binaire (relatif à OFBIZ_HOME)</value>
         <value xml:lang="it">File Binario (relativo alla OFBIZ_HOME)</value>
         <value xml:lang="ja">バイナリファイル(OFBIZ_HOMEからの相対パス)</value>
+        <value xml:lang="ko">바이너리 파일(OFBIZ_HOME 기준 상대 경로)</value>
         <value xml:lang="pt">Arquivo binário (relativo a OFBIZ_HOME)</value>
         <value xml:lang="ro">Fisier Binar (relativ la OFBIZ_HOME)</value>
         <value xml:lang="th">ไฟล์ที่ 2 (เกี่ยวกับ OFBIZ_HOME)</value>
@@ -1761,6 +1898,7 @@
         <value xml:lang="fr">Autre</value>
         <value xml:lang="it">Altro</value>
         <value xml:lang="ja">その他</value>
+        <value xml:lang="ko">기타</value>
         <value xml:lang="pt">Outros</value>
         <value xml:lang="ro">Alte obiecte</value>
         <value xml:lang="th">อื่น ๆ</value>
@@ -1775,6 +1913,7 @@
         <value xml:lang="fr">Texte court</value>
         <value xml:lang="it">Testo Corto</value>
         <value xml:lang="ja">短いテキスト</value>
+        <value xml:lang="ko">짧은 텍스트</value>
         <value xml:lang="pt">Texto curto</value>
         <value xml:lang="ro">Text Scurt</value>
         <value xml:lang="th">ตัวอักษรสั้น ๆ</value>
@@ -1789,6 +1928,7 @@
         <value xml:lang="fr">Sondage</value>
         <value xml:lang="it">Sondaggio</value>
         <value xml:lang="ja">評価</value>
+        <value xml:lang="ko">설문</value>
         <value xml:lang="pt">Pesquisa</value>
         <value xml:lang="ro">Sondaj</value>
         <value xml:lang="th">สำรวจ</value>
@@ -1803,6 +1943,7 @@
         <value xml:lang="fr">Réponse de sondage</value>
         <value xml:lang="it">Risposta Sondaggio</value>
         <value xml:lang="ja">評価回答</value>
+        <value xml:lang="ko">설문 응답</value>
         <value xml:lang="pt">Resposta da pesquisa</value>
         <value xml:lang="ro">Raspuns Sondaj</value>
         <value xml:lang="th">สำรวจคำตอบ</value>
@@ -1817,6 +1958,7 @@
         <value xml:lang="fr">Ressource URL</value>
         <value xml:lang="it">Risorsa URL</value>
         <value xml:lang="ja">URLリソース</value>
+        <value xml:lang="ko">URL 리소스</value>
         <value xml:lang="pt">URL do recurso</value>
         <value xml:lang="ro">Resursa URL</value>
         <value xml:lang="th">แหล่งที่มาของ URL</value>
@@ -1829,6 +1971,7 @@
         <value xml:lang="en">Video</value>
         <value xml:lang="it">Video</value>
         <value xml:lang="ja">ビデオ</value>
+        <value xml:lang="ko">비디오</value>
         <value xml:lang="pt">Vídeo</value>
         <value xml:lang="vi">Phim hình</value>
         <value xml:lang="zh">视频</value>
@@ -1836,6 +1979,7 @@
     </property>
     <property key="DataTemplateType.description.FTL">
         <value xml:lang="en">FreeMarker</value>
+        <value xml:lang="ko">FreeMarker</value>
         <value xml:lang="zh-TW">FreeMarker</value>
     </property>
     <property key="DataTemplateType.description.NONE">
@@ -1845,6 +1989,7 @@
         <value xml:lang="fr">Aucun gabarit</value>
         <value xml:lang="it">Nessun Template</value>
         <value xml:lang="ja">テンプレートなし</value>
+        <value xml:lang="ko">템플릿 없음</value>
         <value xml:lang="pt">Nenhum modelo</value>
         <value xml:lang="ro">Nici-un Model</value>
         <value xml:lang="th">ไม่มี Template</value>
@@ -1859,6 +2004,7 @@
         <value xml:lang="fr">Screen widget</value>
         <value xml:lang="it">Screen widget</value>
         <value xml:lang="ja">画面ウィジット</value>
+        <value xml:lang="ko">화면 위젯</value>
         <value xml:lang="pt">Screen widget</value>
         <value xml:lang="ro">Screen widget</value>
         <value xml:lang="th">หน้า widget</value>
@@ -1868,10 +2014,12 @@
     </property>
     <property key="DataTemplateType.description.WM">
         <value xml:lang="en">WebMacro</value>
+        <value xml:lang="ko">WebMacro</value>
         <value xml:lang="th">เว็บ Macro</value>
     </property>
     <property key="DataTemplateType.description.XSLT">
         <value xml:lang="en">XSLT</value>
+        <value xml:lang="ko">XSLT</value>
     </property>
     <property key="DocumentType.description.BILL_OF_LADING">
         <value xml:lang="da">Kannossement</value>
@@ -1881,6 +2029,7 @@
         <value xml:lang="fr">Connaissement</value>
         <value xml:lang="it">Polizza di carico</value>
         <value xml:lang="ja">船荷証券(B/L)</value>
+        <value xml:lang="ko">선하증권(B/L)</value>
         <value xml:lang="pt">Nota de transporte</value>
         <value xml:lang="th">รายการของสินค้า</value>
         <value xml:lang="vi">Vận đơn</value>
@@ -1895,6 +2044,7 @@
         <value xml:lang="fr">Documentation d'export</value>
         <value xml:lang="it">Documentazione esportata</value>
         <value xml:lang="ja">輸出書類</value>
+        <value xml:lang="ko">수출 서류</value>
         <value xml:lang="pt">Documentação de exportação</value>
         <value xml:lang="th">การเตรียมเอกสารส่งออก</value>
         <value xml:lang="vi">Xuất tài liệu ra</value>
@@ -1909,6 +2059,7 @@
         <value xml:lang="fr">Manifeste</value>
         <value xml:lang="it">Manifesto</value>
         <value xml:lang="ja">マニフェスト</value>
+        <value xml:lang="ko">적하목록</value>
         <value xml:lang="pt">Manifeso</value>
         <value xml:lang="th">รายการสินค้า</value>
         <value xml:lang="vi">Kê khai</value>
@@ -1923,6 +2074,7 @@
         <value xml:lang="fr">Autre document expédié</value>
         <value xml:lang="it">Altro documento di spedizione</value>
         <value xml:lang="ja">その他出荷書類</value>
+        <value xml:lang="ko">기타 출하 서류</value>
         <value xml:lang="pt">Outros documentos de envio</value>
         <value xml:lang="th">เอกสารการขนส่งอื่น ๆ</value>
         <value xml:lang="vi">OTHER_SHIP_DOCUMENT</value>
@@ -1937,6 +2089,7 @@
         <value xml:lang="fr">Fiche de conditionnement</value>
         <value xml:lang="it">Lista di imballo</value>
         <value xml:lang="ja">梱包伝票</value>
+        <value xml:lang="ko">포장 전표</value>
         <value xml:lang="pt">Embalagem</value>
         <value xml:lang="th">สลิปการห่อสินค้า</value>
         <value xml:lang="vi">PACKAGING_SLIP</value>
@@ -1951,6 +2104,7 @@
         <value xml:lang="fr">Document de chargement en port</value>
         <value xml:lang="it">Documento di carico</value>
         <value xml:lang="ja">港湾手数料書類</value>
+        <value xml:lang="ko">항만 수수료 서류</value>
         <value xml:lang="pt">Documento de carga em porto</value>
         <value xml:lang="th">เอกสารการเปลี่ยนพอร์ท</value>
         <value xml:lang="vi">Tài liệu thay đổi Cảng</value>
@@ -1965,6 +2119,7 @@
         <value xml:lang="fr">Document d'expédition</value>
         <value xml:lang="it">Documento di spedizione</value>
         <value xml:lang="ja">出荷書類</value>
+        <value xml:lang="ko">출하 서류</value>
         <value xml:lang="pt">Documento de envio</value>
         <value xml:lang="th">เอกสารการขนส่ง</value>
         <value xml:lang="vi">Tài liệu chuyển hàng</value>
@@ -1979,6 +2134,7 @@
         <value xml:lang="fr">Adresse courriel de l'auteur ou créateur du thème</value>
         <value xml:lang="it">Indirizzo eMail dell'autore o creatore del soggetto.</value>
         <value xml:lang="ja">主題の作者のEメールアドレス</value>
+        <value xml:lang="ko">주제의 작성자 또는 생성자의 이메일 주소입니다.</value>
         <value xml:lang="pt">Endereço de E-mail do autor ou criador do assunto.</value>
         <value xml:lang="ro">Adresa eMail a autorulu sau creatorului acestui subiect</value>
         <value xml:lang="th">ที่อยู่อีเมล์ของผู้เขียนหรือผู้สร้างหัวข้อ</value>
@@ -1994,6 +2150,7 @@
         <value xml:lang="fr">Nom de l'auteur ou créateur du thème</value>
         <value xml:lang="it">Nome dell'autore o creatore di questo soggetto.</value>
         <value xml:lang="ja">主題の作者の名前</value>
+        <value xml:lang="ko">주제의 작성자 또는 생성자 이름입니다.</value>
         <value xml:lang="pt">Nome do autor ou criador do assunto.</value>
         <value xml:lang="ro">Numele autorului sau creatului acestui subiect.</value>
         <value xml:lang="th">ชื่อของผู้เขียนหรือผู้สร้างหัวข้อ</value>
@@ -2009,6 +2166,7 @@
         <value xml:lang="fr">La date et l'heure de l'événement thème aura lieu, de préférence dans le format standard suivant : [aaaa-mm-jj hh:mm:ss]. </value>
         <value xml:lang="it">La data e ora dove il soggetto dell'evento è successo, preferibilmente nel formato standard discendente: [yyyy-MM-dd hh:mm:ss].</value>
         <value xml:lang="ja">主題のイベントが発生した日時、降順、標準書式: [yyyy-MM-dd hh:mm:ss]。</value>
+        <value xml:lang="ko">주제 이벤트가 발생한 일시이며, 가능한 경우 내림차순 표준 형식 [yyyy-MM-dd hh:mm:ss]를 사용합니다.</value>
         <value xml:lang="pt">A data e hora em que o evento do assunto realizou-se, preferencialmente no formato padrão decrescente: [aaaa-MM-dd hh].</value>
         <value xml:lang="ro">Data si ora cand s-a intamplat  subiectul evenimentului, de preferita in format standard descrescator: [AAAA-LL-ZZ hh:mm:ss].</value>
         <value xml:lang="th">วันและเวลาที่หัวข้อที่อยู่, ควรให้อยู่ในรูปแบบมาตรฐาน : [yyyy-MM-dd hh:mm:ss]</value>
@@ -2024,6 +2182,7 @@
         <value xml:lang="fr">Endroit où l'évènement de thème aura lieu</value>
         <value xml:lang="it">La locazione dove il soggetto dell'evento è successo</value>
         <value xml:lang="ja">主題のイベントが発生した場所。</value>
+        <value xml:lang="ko">주제 이벤트가 발생한 위치입니다.</value>
         <value xml:lang="pt">O local onde ocorreu o evento referente ao  assunto.</value>
         <value xml:lang="ro">Locul unde  s-a intamplat subiectul evenimentului.</value>
         <value xml:lang="th">ที่ตั้งของหัวข้อที่วางอยู่นี้</value>
@@ -2039,6 +2198,7 @@
         <value xml:lang="fr">Le nom de la personne impliqué dans l'évènement de thème</value>
         <value xml:lang="it">Il nome di una persona coinvolta nel soggetto evento.</value>
         <value xml:lang="ja">主題のイベントに関係した人の名前。</value>
+        <value xml:lang="ko">주제 이벤트에 관련된 개인의 이름입니다.</value>
         <value xml:lang="pt">O nome de uma pessoa envolvida no evento do assunto.</value>
         <value xml:lang="ro">Numele unei persoane implicata in subiectul evenimentului.</value>
         <value xml:lang="th">ชื่อของบุคคลที่เกี่ยวข้องกับหัวข้อ</value>
@@ -2048,6 +2208,7 @@
     </property>
     <property key="MimeType.description.application/msword">
         <value xml:lang="en">Microsoft Word</value>
+        <value xml:lang="ko">Microsoft Word</value>
         <value xml:lang="zh">微软Word</value>
         <value xml:lang="zh-TW">微軟Word</value>
     </property>
@@ -2058,6 +2219,7 @@
         <value xml:lang="fr">Donnée binaire arbitraire</value>
         <value xml:lang="it">Dati Binari Arbitrari</value>
         <value xml:lang="ja">任意のバイナリデータ</value>
+        <value xml:lang="ko">임의 바이너리 데이터</value>
         <value xml:lang="pt">Dados binários aleatórios</value>
         <value xml:lang="ro">Date Binare Arbitrare</value>
         <value xml:lang="th">ข้อมูลที่สอง</value>
@@ -2070,6 +2232,7 @@
         <value xml:lang="fr">Format de document portable Adobe (PDF)</value>
         <value xml:lang="it">Formato Adobe Portable Document (PDF)</value>
         <value xml:lang="ja">Adobe PDF</value>
+        <value xml:lang="ko">Adobe Portable Document Format (PDF)</value>
         <value xml:lang="vi">Adobe PDF</value>
         <value xml:lang="zh">Adobe PDF</value>
         <value xml:lang="zh-TW">Adobe PDF</value>
@@ -2081,6 +2244,7 @@
         <value xml:lang="fr">Application postscript/Script </value>
         <value xml:lang="it">Applicazione/Script Postsctipt</value>
         <value xml:lang="ja">Postscriptアプリケーション/スクリプト</value>
+        <value xml:lang="ko">PostScript 애플리케이션/스크립트</value>
         <value xml:lang="pt">Post script Script/aplicativo</value>
         <value xml:lang="ro">Aplicatie/Script Postsctipt</value>
         <value xml:lang="th">เขียนประกาศ โปรแกรม/เขียน</value>
@@ -2090,11 +2254,13 @@
     </property>
     <property key="MimeType.description.application/vnd.ms-excel">
         <value xml:lang="en">Microsoft Excel</value>
+        <value xml:lang="ko">Microsoft Excel</value>
         <value xml:lang="zh">微软Excel</value>
         <value xml:lang="zh-TW">微軟Excel</value>
     </property>
     <property key="MimeType.description.application/vnd.ms-powerpoint">
         <value xml:lang="en">Microsoft PowerPoint</value>
+        <value xml:lang="ko">Microsoft PowerPoint</value>
         <value xml:lang="zh">微软PowerPoint</value>
         <value xml:lang="zh-TW">微軟PowerPoint</value>
     </property>
@@ -2103,6 +2269,7 @@
         <value xml:lang="en">OpenOffice OpenDocument Spreadsheet</value>
         <value xml:lang="it">Foglio di lavoro OpenOffice OpenDocument</value>
         <value xml:lang="ja">OpenOffice OpenDocument スプレッドシート</value>
+        <value xml:lang="ko">OpenOffice OpenDocument 스프레드시트</value>
         <value xml:lang="pt">Planilha do OpenDocument OpenOffice</value>
         <value xml:lang="zh">OpenOffice文档</value>
         <value xml:lang="zh-TW">OpenOffice檔案</value>
@@ -2114,6 +2281,7 @@
         <value xml:lang="fr">Texte OpenOffice OpenDocument</value>
         <value xml:lang="it">Documento di Testo OpenOffice Open</value>
         <value xml:lang="ja">OpenOffice OpenDocument テキスト</value>
+        <value xml:lang="ko">OpenOffice OpenDocument 텍스트</value>
         <value xml:lang="pt">Documento de texto do OpenOffice OpenDocument</value>
         <value xml:lang="ro">Document de Test OpenOffice Open</value>
         <value xml:lang="th">OpenOffice OpenDocument ตัวอักษร</value>
@@ -2127,6 +2295,7 @@
         <value xml:lang="fr">Sondage</value>
         <value xml:lang="it">Sondaggio</value>
         <value xml:lang="ja">評価</value>
+        <value xml:lang="ko">설문</value>
         <value xml:lang="pt">Pesquisa</value>
         <value xml:lang="ro">Sondaj</value>
         <value xml:lang="th">สำรวจ</value>
@@ -2141,6 +2310,7 @@
         <value xml:lang="fr">Réponse de sondage</value>
         <value xml:lang="it">Risposta Sondaggio</value>
         <value xml:lang="ja">評価回答</value>
+        <value xml:lang="ko">설문 응답</value>
         <value xml:lang="pt">Resposta da pesquisa</value>
         <value xml:lang="ro">Raspuns Sondaj</value>
         <value xml:lang="th">สำรวจคำตอบ</value>
@@ -2153,6 +2323,7 @@
         <value xml:lang="en">Shockwave Flash Movie</value>
         <value xml:lang="it">Filem Shockwave flash</value>
         <value xml:lang="ja">Shockwave Flash ムービー</value>
+        <value xml:lang="ko">Shockwave Flash 동영상</value>
         <value xml:lang="pt">Shockwave Flash Movie</value>
         <value xml:lang="zh">Flash影片</value>
         <value xml:lang="zh-TW">Flash影片</value>
@@ -2162,6 +2333,7 @@
         <value xml:lang="en">Gzipped Tar archive file</value>
         <value xml:lang="it">File archivio Gzipped Tar</value>
         <value xml:lang="ja">Gzip Tar アーカイブファイル</value>
+        <value xml:lang="ko">Gzip Tar 아카이브 파일</value>
         <value xml:lang="pt">Arquivo tar.gz</value>
         <value xml:lang="zh">Gzip Tar压缩文件</value>
         <value xml:lang="zh-TW">Gzip Tar壓縮檔案</value>
@@ -2173,6 +2345,7 @@
         <value xml:lang="fr">Dossier compressé ZIP</value>
         <value xml:lang="it">File ZIP compresso</value>
         <value xml:lang="ja">ZIP 圧縮ファイル</value>
+        <value xml:lang="ko">ZIP 압축 파일</value>
         <value xml:lang="pt">Arquivo compactado em ZIP</value>
         <value xml:lang="th">ZIP การบีบอัดไฟล์</value>
         <value xml:lang="zh">ZIP压缩文件</value>
@@ -2185,6 +2358,7 @@
         <value xml:lang="fr">Données ZIP</value>
         <value xml:lang="it">Dati ZIP</value>
         <value xml:lang="ja">ZIP データ</value>
+        <value xml:lang="ko">ZIP 데이터</value>
         <value xml:lang="pt">Dados ZIP</value>
         <value xml:lang="ro">Date ZIP</value>
         <value xml:lang="th">ข้อมูล ZIP</value>
@@ -2198,6 +2372,7 @@
         <value xml:lang="fr">Audio basique</value>
         <value xml:lang="it">Audio Base</value>
         <value xml:lang="ja">基本オーディオ</value>
+        <value xml:lang="ko">기본 오디오</value>
         <value xml:lang="pt">Áudio básico</value>
         <value xml:lang="ro">Audio Baza</value>
         <value xml:lang="th">เสียงพื้นฐาน</value>
@@ -2212,6 +2387,7 @@
         <value xml:lang="fr">Audio MPEG</value>
         <value xml:lang="it">Audio MPEG</value>
         <value xml:lang="ja">MPEG オーディオ</value>
+        <value xml:lang="ko">MPEG 오디오</value>
         <value xml:lang="pt">Áudio MPEG</value>
         <value xml:lang="ro">Audio MPEG</value>
         <value xml:lang="th">เสียงประเภท MPEG</value>
@@ -2223,6 +2399,7 @@
         <value xml:lang="en">WAX Audio</value>
         <value xml:lang="it">WAX Audio</value>
         <value xml:lang="ja">WAX オーディオ</value>
+        <value xml:lang="ko">WAX 오디오</value>
         <value xml:lang="pt">Áudio WAX</value>
         <value xml:lang="zh">WAX音频</value>
         <value xml:lang="zh-TW">WAX音頻</value>
@@ -2232,6 +2409,7 @@
         <value xml:lang="en">WMA Audio</value>
         <value xml:lang="it">WMA Audio</value>
         <value xml:lang="ja">WMA オーディオ</value>
+        <value xml:lang="ko">WMA 오디오</value>
         <value xml:lang="pt">Áudio WMA</value>
         <value xml:lang="zh">WMA音频</value>
         <value xml:lang="zh-TW">WMA音頻</value>
@@ -2243,6 +2421,7 @@
         <value xml:lang="fr">Image GIF</value>
         <value xml:lang="it">Immagine GIF</value>
         <value xml:lang="ja">GIF 画像</value>
+        <value xml:lang="ko">GIF 이미지</value>
         <value xml:lang="pt">Imagem GIF</value>
         <value xml:lang="ro">Imagine GIF</value>
         <value xml:lang="th">รูปภาพประเภท GIF</value>
@@ -2257,6 +2436,7 @@
         <value xml:lang="fr">Image JPG/JPEG</value>
         <value xml:lang="it">Immagine JPEG/JPG</value>
         <value xml:lang="ja">JPEG/JPG 画像</value>
+        <value xml:lang="ko">JPEG/JPG 이미지</value>
         <value xml:lang="pt">Imagem JPEG/JPG</value>
         <value xml:lang="ro">Imagine JPEG/JPG</value>
         <value xml:lang="th">รูปภาพประเภท JPEG/JPG</value>
@@ -2271,6 +2451,7 @@
         <value xml:lang="fr">Image progressive JPG/JPEG</value>
         <value xml:lang="it">Immagine progressiva JPEG/JPG</value>
         <value xml:lang="ja">プログレッシブ JPEG/JPG 画像</value>
+        <value xml:lang="ko">프로그레시브 JPEG/JPG 이미지</value>
         <value xml:lang="pt">Imagem JPEG/JPG progressiva</value>
         <value xml:lang="th">รูปภาพที่พัฒนาขึ้น JPEG/JPG</value>
         <value xml:lang="zh">渐进JPEG/JPG图像</value>
@@ -2283,6 +2464,7 @@
         <value xml:lang="fr">Image PNG</value>
         <value xml:lang="it">Immagine PNG</value>
         <value xml:lang="ja">PNG 画像</value>
+        <value xml:lang="ko">PNG 이미지</value>
         <value xml:lang="pt">Imagem PNG</value>
         <value xml:lang="ro">Imagine PNG</value>
         <value xml:lang="th">รูปภาพ PNG</value>
@@ -2297,6 +2479,7 @@
         <value xml:lang="fr">Image TIFF</value>
         <value xml:lang="it">Immagine TIFF</value>
         <value xml:lang="ja">TIFF 画像</value>
+        <value xml:lang="ko">TIFF 이미지</value>
         <value xml:lang="pt">Imagem TIFF</value>
         <value xml:lang="ro">Imagine TIFF</value>
         <value xml:lang="th">รูปภาพ TIFF</value>
@@ -2310,6 +2493,7 @@
         <value xml:lang="fr">Message de corps externe</value>
         <value xml:lang="it">Corpo Messagio Esterno</value>
         <value xml:lang="ja">外部本文メッセージ</value>
+        <value xml:lang="ko">외부 본문 메시지</value>
         <value xml:lang="pt">Mensagem externa do corpo</value>
         <value xml:lang="ro">Corp Mesajo Extern</value>
         <value xml:lang="th">ข้อความภายนอก</value>
@@ -2324,6 +2508,7 @@
         <value xml:lang="fr">Message HTTP</value>
         <value xml:lang="it">Messaggio HTTP</value>
         <value xml:lang="ja">HTTP メッセージ</value>
+        <value xml:lang="ko">HTTP 메시지</value>
         <value xml:lang="pt">Mensagem HTTP</value>
         <value xml:lang="ro">Mesaj HTTP</value>
         <value xml:lang="th">ข้อความ HTTP</value>
@@ -2338,6 +2523,7 @@
         <value xml:lang="fr">Nouveaux messages</value>
         <value xml:lang="it">News Messaggio</value>
         <value xml:lang="ja">ニュースメッセージ</value>
+        <value xml:lang="ko">뉴스 메시지</value>
         <value xml:lang="pt">Mensagem de notícias</value>
         <value xml:lang="ro">Nou Mesaj</value>
         <value xml:lang="th">ข้อความข่าว</value>
@@ -2352,6 +2538,7 @@
         <value xml:lang="fr">Message partiel</value>
         <value xml:lang="it">Messaggio Parziale</value>
         <value xml:lang="ja">一部メッセージ</value>
+        <value xml:lang="ko">부분 메시지</value>
         <value xml:lang="pt">Mensagem parcial</value>
         <value xml:lang="ro">Mesaj Partial</value>
         <value xml:lang="th">ข้อความบางส่วน</value>
@@ -2366,6 +2553,7 @@
         <value xml:lang="fr">Message en-tête RFC 822</value>
         <value xml:lang="it">RFC 822 Headered Message</value>
         <value xml:lang="ja">RFC 822 ヘッダメッセージ</value>
+        <value xml:lang="ko">RFC 822 헤더 메시지</value>
         <value xml:lang="pt">RFC 822 Headered besked</value>
         <value xml:lang="ro">RFC 822 Titlu Mesaj</value>
         <value xml:lang="th">RFC 822 หัวข้อข้อความ</value>
@@ -2378,6 +2566,7 @@
         <value xml:lang="fr">Message HTTPS/S-HTTP</value>
         <value xml:lang="it">Messaggio HTTPS/S-HTTP</value>
         <value xml:lang="ja">HTTPS/S-HTTP メッセージ</value>
+        <value xml:lang="ko">HTTPS/S-HTTP 메시지</value>
         <value xml:lang="pt">Mensagem HTTPS/S-HTTP.</value>
         <value xml:lang="ro">Mesaj HTTPS/S-HTTP</value>
         <value xml:lang="th">ข้อความ HTTPS/S-HTTP </value>
@@ -2389,6 +2578,7 @@
         <value xml:lang="en">Mesh Model</value>
         <value xml:lang="fr">Modèle de grille</value>
         <value xml:lang="ja">Mesh モデル</value>
+        <value xml:lang="ko">메시 모델</value>
         <value xml:lang="pt">Modelo Mesh</value>
         <value xml:lang="th">แบบจำลองที่ทำงานร่วมกัน</value>
         <value xml:lang="zh">网格模型</value>
@@ -2401,6 +2591,7 @@
         <value xml:lang="fr">Modèle VRML</value>
         <value xml:lang="it">VRML Model</value>
         <value xml:lang="ja">VRML モデル</value>
+        <value xml:lang="ko">VRML 모델</value>
         <value xml:lang="pt">Modelo VRML</value>
         <value xml:lang="ro">VRML Model</value>
         <value xml:lang="th">แบบจำลอง VRML</value>
@@ -2410,6 +2601,7 @@
     <property key="MimeType.description.multipart/alternative">
         <value xml:lang="en">Mutliple Alternative Multipart</value>
         <value xml:lang="ja">マルチパートオールタナティブ</value>
+        <value xml:lang="ko">다중 대체 멀티파트</value>
         <value xml:lang="th">หลายๆ ทางเลือก</value>
         <value xml:lang="zh">多个二选一多段内容</value>
         <value xml:lang="zh-TW">多個二選一多段內容</value>
@@ -2418,6 +2610,7 @@
         <value xml:lang="en">Digest of Messages Multipart</value>
         <value xml:lang="fr">Sommaire de messages multipart</value>
         <value xml:lang="ja">マルチパートダイジェスト</value>
+        <value xml:lang="ko">메시지 다이제스트 멀티파트</value>
         <value xml:lang="th">บทสรุปของหลาย ๆ ข้อความ</value>
         <value xml:lang="zh">消息多段内容的摘要</value>
         <value xml:lang="zh-TW">訊息多段內容的摘要</value>
@@ -2426,6 +2619,7 @@
         <value xml:lang="en">Encrypted Multipart</value>
         <value xml:lang="fr">Multipart codé</value>
         <value xml:lang="ja">マルチパートエンクリプテッド</value>
+        <value xml:lang="ko">암호화 멀티파트</value>
         <value xml:lang="th">การสร้างรหัสลับ</value>
         <value xml:lang="zh">加密的多段内容</value>
         <value xml:lang="zh-TW">加密的多段內容</value>
@@ -2434,6 +2628,7 @@
         <value xml:lang="en">Form Data Multipart</value>
         <value xml:lang="fr">Donnée de forme multipart </value>
         <value xml:lang="ja">マルチパートフォームデータ</value>
+        <value xml:lang="ko">양식 데이터 멀티파트</value>
         <value xml:lang="pt">Formulário de dados Multipart</value>
         <value xml:lang="th">รูปแบบส่วนของข้อมูล</value>
         <value xml:lang="zh">表单数据多段内容</value>
@@ -2444,6 +2639,7 @@
         <value xml:lang="fr">Type multipart varié</value>
         <value xml:lang="it">Mixed Type Multipart</value>
         <value xml:lang="ja">マルチパートミックスド</value>
+        <value xml:lang="ko">혼합형 멀티파트</value>
         <value xml:lang="th">รวมประเภทซึ่งเป็นหลาย ๆ ส่วน</value>
         <value xml:lang="zh">混合类型多段内容</value>
         <value xml:lang="zh-TW">混合類型多段內容</value>
@@ -2452,6 +2648,7 @@
         <value xml:lang="en">Related Multipart</value>
         <value xml:lang="fr">Multipart apparenté</value>
         <value xml:lang="ja">マルチパートリテーテッド</value>
+        <value xml:lang="ko">관련 멀티파트</value>
         <value xml:lang="pt">Multipart relacionado</value>
         <value xml:lang="th">ส่วนที่เกี่ยวข้องกัน</value>
         <value xml:lang="zh">内嵌的多段内容</value>
@@ -2461,6 +2658,7 @@
         <value xml:lang="en">Signed Multipart</value>
         <value xml:lang="fr">Multipart signé</value>
         <value xml:lang="ja">マルチパートサインド</value>
+        <value xml:lang="ko">서명 멀티파트</value>
         <value xml:lang="th">ส่วนเดียว</value>
         <value xml:lang="zh">签名的多段内容</value>
         <value xml:lang="zh-TW">簽章的多段內容</value>
@@ -2471,6 +2669,7 @@
         <value xml:lang="fr">Texte CSS</value>
         <value xml:lang="it">Testo CSS</value>
         <value xml:lang="ja">CSS テキスト</value>
+        <value xml:lang="ko">CSS 텍스트</value>
         <value xml:lang="pt">Texto CSS</value>
         <value xml:lang="ro">Text CSS</value>
         <value xml:lang="th">ตัวอักษรแบบ CSS</value>
@@ -2484,6 +2683,7 @@
         <value xml:lang="fr">Valeur de texte séparée par une virgule (CSV)</value>
         <value xml:lang="it">Valore di testo separati da virgola</value>
         <value xml:lang="ja">CSV - カンマ区切りテキスト</value>
+        <value xml:lang="ko">CSV 쉼표 구분 텍스트 </value>
         <value xml:lang="pt">CSV - Texto com valores separados por vírgulas</value>
         <value xml:lang="th">ใช้เครื่องหมายจุลภาคคั่นคาตัวอักษร</value>
         <value xml:lang="vi">CSV- Giá trị cách nhau bởi dấu phẩy</value>
@@ -2497,6 +2697,7 @@
         <value xml:lang="fr">Texte enrichi</value>
         <value xml:lang="it">Testo Arrichito</value>
         <value xml:lang="ja">エンリッチテキスト</value>
+        <value xml:lang="ko">확장 텍스트</value>
         <value xml:lang="pt">Texto enriquecido</value>
         <value xml:lang="ro">Text Arhiva</value>
         <value xml:lang="th">ตกแต่งตัวอักษร</value>
@@ -2511,6 +2712,7 @@
         <value xml:lang="fr">Texte HTML</value>
         <value xml:lang="it">Testo HTML</value>
         <value xml:lang="ja">HTML テキスト</value>
+        <value xml:lang="ko">HTML 텍스트</value>
         <value xml:lang="pt">Texto HTML</value>
         <value xml:lang="ro">Text HTML</value>
         <value xml:lang="th">ตัวอักษร HTML</value>
@@ -2525,6 +2727,7 @@
         <value xml:lang="fr">Texte simple</value>
         <value xml:lang="it">Testo Piatto</value>
         <value xml:lang="ja">プレーンテキスト</value>
+        <value xml:lang="ko">일반 텍스트</value>
         <value xml:lang="pt">Texto sem formatação</value>
         <value xml:lang="ro">Text Plat</value>
         <value xml:lang="th">ตัวอักษรธรรมดา</value>
@@ -2539,6 +2742,7 @@
         <value xml:lang="fr">Texte riche</value>
         <value xml:lang="it">Testo Ricco</value>
         <value xml:lang="ja">リッチテキスト</value>
+        <value xml:lang="ko">리치 텍스트</value>
         <value xml:lang="pt">Formato RTF</value>
         <value xml:lang="ro">Test Bogat</value>
         <value xml:lang="th">ตัวอักษรสีเข้ม</value>
@@ -2553,6 +2757,7 @@
         <value xml:lang="fr">Texte riche (RTF)</value>
         <value xml:lang="it">Testo RTF Ricco</value>
         <value xml:lang="ja">RTF リッチテキスト</value>
+        <value xml:lang="ko">RTF 리치 텍스트</value>
         <value xml:lang="pt">Texto enriquecido RTF</value>
         <value xml:lang="ro">Text RTF Bogat</value>
         <value xml:lang="th">ตัวอักษรแบบ RTF ที่สีเข้ม</value>
@@ -2567,6 +2772,7 @@
         <value xml:lang="fr">Texte SGML</value>
         <value xml:lang="it">Testo SGML</value>
         <value xml:lang="ja">SGML テキスト</value>
+        <value xml:lang="ko">SGML 텍스트</value>
         <value xml:lang="pt">Texto SGML</value>
         <value xml:lang="ro">Text SGML</value>
         <value xml:lang="th">ตัวอักษร SGML</value>
@@ -2580,6 +2786,7 @@
         <value xml:lang="fr">Valeur de texte séparée par une tabulation</value>
         <value xml:lang="it">Tab Separato Valore Testo</value>
         <value xml:lang="ja">タブ区切りテキスト</value>
+        <value xml:lang="ko">탭 구분 텍스트</value>
         <value xml:lang="pt">Texto com valores separados por TABs</value>
         <value xml:lang="ro">Tab Separare Valoare Text</value>
         <value xml:lang="th">ใช้แท็บคั่นค่าตัวอักษร</value>
@@ -2592,6 +2799,7 @@
         <value xml:lang="en">diff for patching files</value>
         <value xml:lang="it">diff per files di patch</value>
         <value xml:lang="ja">diff 差分ファイル</value>
+        <value xml:lang="ko">파일 패치용 diff</value>
         <value xml:lang="pt">diff para Patch de arquivos</value>
         <value xml:lang="vi">So sánh để tạo tập tin vá</value>
         <value xml:lang="zh">补丁文件</value>
@@ -2602,6 +2810,7 @@
         <value xml:lang="en">electronic business card</value>
         <value xml:lang="it">carta business elettronica</value>
         <value xml:lang="ja">vCard 電子名刺</value>
+        <value xml:lang="ko">전자 명함</value>
         <value xml:lang="pt">cartão de visita eletrônico</value>
         <value xml:lang="vi">Thiếp giới thiệu điện tử (e-card)</value>
         <value xml:lang="zh">电子名片卡</value>
@@ -2614,6 +2823,7 @@
         <value xml:lang="fr">Texte XML</value>
         <value xml:lang="it">Testo XML</value>
         <value xml:lang="ja">XML テキスト</value>
+        <value xml:lang="ko">XML 텍스트</value>
         <value xml:lang="pt">Texto XML</value>
         <value xml:lang="ro">Text XML</value>
         <value xml:lang="th">ตัวอักษร XML</value>
@@ -2626,6 +2836,7 @@
         <value xml:lang="en">AVI Video</value>
         <value xml:lang="it">Video AVI</value>
         <value xml:lang="ja">AVI ビデオ</value>
+        <value xml:lang="ko">AVI 비디오</value>
         <value xml:lang="pt">Vídeo AVI</value>
         <value xml:lang="zh">AVI视频</value>
         <value xml:lang="zh-TW">AVI視頻</value>
@@ -2634,6 +2845,7 @@
         <value xml:lang="en">MPEG-4 (H.264) Video</value>
         <value xml:lang="it">Video MPEG-4 (H.264)</value>
         <value xml:lang="ja">MPEG-4 (H.264) ビデオ</value>
+        <value xml:lang="ko">MPEG-4 (H.264) 비디오</value>
         <value xml:lang="pt">Vídeo MPEG-4 (H.264)</value>
         <value xml:lang="zh">MPEG-4 (H.264)视频</value>
         <value xml:lang="zh-TW">MPEG-4 (H.264)視頻</value>
@@ -2643,6 +2855,7 @@
         <value xml:lang="fr">Vidéo MPEG/MPG</value>
         <value xml:lang="it">Video MPEG/MPG</value>
         <value xml:lang="ja">MPEG/MPG ビデオ</value>
+        <value xml:lang="ko">MPEG/MPG 비디오</value>
         <value xml:lang="pt">Vídeo MPEG/MPG</value>
         <value xml:lang="ro">Video MPEG/MPG</value>
         <value xml:lang="th">วิดีโอแบบ MPEG/MPG</value>
@@ -2654,6 +2867,7 @@
         <value xml:lang="fr">Vidéo Quicktime</value>
         <value xml:lang="it">Video Quicktime</value>
         <value xml:lang="ja">Quicktime ビデオ</value>
+        <value xml:lang="ko">Quicktime 비디오</value>
         <value xml:lang="pt">Vídeo QuickTime</value>
         <value xml:lang="ro">Video Quicktime</value>
         <value xml:lang="th">วิดีโอแบบใช้เวลารวดเร็ว</value>
@@ -2664,6 +2878,7 @@
         <value xml:lang="en">Flash Streaming Video</value>
         <value xml:lang="it">Video flash in streaming</value>
         <value xml:lang="ja">Flash ストリーミングビデオ</value>
+        <value xml:lang="ko">Flash 스트리밍 비디오</value>
         <value xml:lang="pt">Streaming de vídeo Flash</value>
         <value xml:lang="vi">Phát thông tin kiểu Flash</value>
         <value xml:lang="zh">Flash流视频</value>
@@ -2673,6 +2888,7 @@
         <value xml:lang="en">ASF Video</value>
         <value xml:lang="it">Video ASF</value>
         <value xml:lang="ja">ASF ビデオ</value>
+        <value xml:lang="ko">ASF 비디오</value>
         <value xml:lang="pt">Vídeo ASF</value>
         <value xml:lang="zh">ASF视频</value>
         <value xml:lang="zh-TW">ASF視頻</value>
@@ -2681,6 +2897,7 @@
         <value xml:lang="en">WM Video</value>
         <value xml:lang="it">Video WM</value>
         <value xml:lang="ja">WM ビデオ</value>
+        <value xml:lang="ko">WM 비디오</value>
         <value xml:lang="pt">Vídeo WM</value>
         <value xml:lang="zh">WM视频</value>
         <value xml:lang="zh-TW">WM視頻</value>
@@ -2689,6 +2906,7 @@
         <value xml:lang="en">WMV Video</value>
         <value xml:lang="it">Video WMV</value>
         <value xml:lang="ja">WMV ビデオ</value>
+        <value xml:lang="ko">WMV 비디오</value>
         <value xml:lang="pt">Vídeo WMV</value>
         <value xml:lang="zh">WMV视频</value>
         <value xml:lang="zh-TW">WMV視頻</value>
@@ -2697,6 +2915,7 @@
         <value xml:lang="en">WMX Video</value>
         <value xml:lang="it">Video WMX</value>
         <value xml:lang="ja">WMX ビデオ</value>
+        <value xml:lang="ko">WMX 비디오</value>
         <value xml:lang="pt">Vídeo WMX</value>
         <value xml:lang="zh">WMX视频</value>
         <value xml:lang="zh-TW">WMX視頻</value>
@@ -2705,6 +2924,7 @@
         <value xml:lang="en">WVX Video</value>
         <value xml:lang="it">Video WVX</value>
         <value xml:lang="ja">WVX ビデオ</value>
+        <value xml:lang="ko">WVX 비디오</value>
         <value xml:lang="pt">Vídeo WVX</value>
         <value xml:lang="zh">WVX视频</value>
         <value xml:lang="zh-TW">WVX視頻</value>
@@ -2717,6 +2937,7 @@
         <value xml:lang="fr">Ajouter au panier</value>
         <value xml:lang="it">Aggiungi Al Carrello</value>
         <value xml:lang="ja">買い物かごに追加</value>
+        <value xml:lang="ko">장바구니 추가</value>
         <value xml:lang="pt">Adicionar ao carrinho</value>
         <value xml:lang="ro">Pune in cos</value>
         <value xml:lang="th">เพิ่มลงตะกร้า</value>
@@ -2732,6 +2953,7 @@
         <value xml:lang="fr">Passer à la caisse</value>
         <value xml:lang="it">Check-Out</value>
         <value xml:lang="ja">チェックアウト</value>
+        <value xml:lang="ko">체크아웃</value>
         <value xml:lang="pt">Fechar compra</value>
         <value xml:lang="ro">Check-Out</value>
         <value xml:lang="th">ออกจากการทำรายการ</value>
@@ -2747,6 +2969,7 @@
         <value xml:lang="fr">Profil du client</value>
         <value xml:lang="it">Profilo Cliente</value>
         <value xml:lang="ja">顧客プロファイル</value>
+        <value xml:lang="ko">고객 프로필</value>
         <value xml:lang="pt">Perfil do cliente</value>
         <value xml:lang="ro">Profil Client</value>
         <value xml:lang="th">ประวัติส่วนตัวของลูกค้า</value>
@@ -2762,6 +2985,7 @@
         <value xml:lang="fr">Sondage général</value>
         <value xml:lang="it">Sondaggio Generale</value>
         <value xml:lang="ja">一般抽出</value>
+        <value xml:lang="ko">일반 설문조사</value>
         <value xml:lang="pt">Pesquisa geral</value>
         <value xml:lang="ro">Sondaj General</value>
         <value xml:lang="th">การสำรวจทั่วไป</value>
@@ -2777,6 +3001,7 @@
         <value xml:lang="fr">Placement d'ordre d'achat</value>
         <value xml:lang="it">Collocare Ordine Acquisto</value>
         <value xml:lang="ja">購買注文選定</value>
+        <value xml:lang="ko">발주 등록</value>
         <value xml:lang="pt">Colocação de ordem de compra</value>
         <value xml:lang="ro">Introducere Comanda Cumparare</value>
         <value xml:lang="th">กำหนดรายการสั่งซื้อ</value>
@@ -2792,6 +3017,7 @@
         <value xml:lang="fr">Placement d'une ligne de commande d'achat</value>
         <value xml:lang="it">Collocare Riga Ordine Acquisto</value>
         <value xml:lang="ja">購買注文アイテム選定</value>
+        <value xml:lang="ko">발주 품목 등록</value>
         <value xml:lang="pt">Inserção de Item de pedidos de compra</value>
         <value xml:lang="ro">Introducere Linie Comanda Cumparare</value>
         <value xml:lang="th">การกำหนดรายการสั่งซื้อสินค้า</value>
@@ -2807,6 +3033,7 @@
         <value xml:lang="fr">Sondage aléatoire</value>
         <value xml:lang="it">Sondaggio Casuale</value>
         <value xml:lang="ja">無作為抽出</value>
+        <value xml:lang="ko">무작위 설문조사</value>
         <value xml:lang="pt">Pesquisa aleatória</value>
         <value xml:lang="ro">Sondaj Cazual</value>
         <value xml:lang="th">สุ่มการสำรวจ</value>
@@ -2822,6 +3049,7 @@
         <value xml:lang="fr">Placement d'une commande de vente</value>
         <value xml:lang="it">Collocare Ordine Vendita</value>
         <value xml:lang="ja">販売注文選定</value>
+        <value xml:lang="ko">수주 등록</value>
         <value xml:lang="pt">Colocação de ordem de venda</value>
         <value xml:lang="ro">Introducere Comanda Vanzare</value>
         <value xml:lang="th">การกำหนดรายการขายสินค้า</value>
@@ -2837,6 +3065,7 @@
         <value xml:lang="fr">(Oui/Non)</value>
         <value xml:lang="it">Booleano (Si/No)</value>
         <value xml:lang="ja">二者択一 (はい/いいえ)</value>
+        <value xml:lang="ko">불리언(예/아니오)</value>
         <value xml:lang="pt">Booleano (sim/não)</value>
         <value xml:lang="ro">Booleano (Da/Nu)</value>
         <value xml:lang="th">Boolean (ใช่/ไม่ใช่)</value>
@@ -2852,6 +3081,7 @@
         <value xml:lang="fr">Enregistrement de contenu</value>
         <value xml:lang="it">Record Contenuto</value>
         <value xml:lang="ja">内容記録</value>
+        <value xml:lang="ko">콘텐츠 레코드</value>
         <value xml:lang="pt">Registro de conteúdo</value>
         <value xml:lang="ro">Inregistrare Continut</value>
         <value xml:lang="th">หัวข้อการบันทึก</value>
@@ -2864,6 +3094,7 @@
         <value xml:lang="en">Country</value>
         <value xml:lang="it">Paese</value>
         <value xml:lang="ja">国</value>
+        <value xml:lang="ko">국가</value>
         <value xml:lang="pt">País</value>
         <value xml:lang="vi">Đất nước</value>
         <value xml:lang="zh">国家</value>
@@ -2877,6 +3108,7 @@
         <value xml:lang="fr">Numéro de la carte de crédit</value>
         <value xml:lang="it">Numero Carta Credito</value>
         <value xml:lang="ja">クレジットカード番号</value>
+        <value xml:lang="ko">신용카드 번호</value>
         <value xml:lang="pt">Número do cartão de crédito</value>
         <value xml:lang="ro">Numero Carte Credit</value>
         <value xml:lang="th">สร้างหมายเลขบัตร</value>
@@ -2892,6 +3124,7 @@
         <value xml:lang="fr">Caractères de datation (mm/dd/yyyy)</value>
         <value xml:lang="it">Data Stringa (mm/dd/yyyy)</value>
         <value xml:lang="ja">日付文字列 (mm/dd/yyyy)</value>
+        <value xml:lang="ko">일자 문자열(mm/dd/yyyy)</value>
         <value xml:lang="pt">String de data (dd/mm/aaaa)</value>
         <value xml:lang="ro">Data Caractere (mm/dd/yyyy)</value>
         <value xml:lang="th">วัน (mm/dd/yyyy)</value>
@@ -2907,6 +3140,7 @@
         <value xml:lang="fr">Adresse courriel</value>
         <value xml:lang="it">Indirizzo Email</value>
         <value xml:lang="ja">Eメールアドレス</value>
+        <value xml:lang="ko">이메일 주소</value>
         <value xml:lang="pt">Endereço de e-mail</value>
         <value xml:lang="ro">Adresa Email</value>
         <value xml:lang="th">ที่อยู่อีเมล์</value>
@@ -2920,6 +3154,7 @@
         <value xml:lang="fr">Enumération</value>
         <value xml:lang="it">Enumerare</value>
         <value xml:lang="ja">列挙</value>
+        <value xml:lang="ko">열거형</value>
         <value xml:lang="pt">Enumeração</value>
         <value xml:lang="vi">Liệt kê</value>
         <value xml:lang="zh">枚举</value>
@@ -2930,6 +3165,7 @@
         <value xml:lang="en">Geo List</value>
         <value xml:lang="it">Lista geografia</value>
         <value xml:lang="ja">位置一覧</value>
+        <value xml:lang="ko">지역 목록</value>
         <value xml:lang="pt">Lista de geo</value>
         <value xml:lang="vi">Danh sách địa điểm địa lý (Geo)</value>
         <value xml:lang="zh">地理列表</value>
@@ -2943,6 +3179,7 @@
         <value xml:lang="fr">Numéro de carte cadeau</value>
         <value xml:lang="it">Numero Carta Omaggio</value>
         <value xml:lang="ja">ギフトカード番号</value>
+        <value xml:lang="ko">기프트카드 번호</value>
         <value xml:lang="pt">Número do cartão de presente</value>
         <value xml:lang="ro">Numero Carte Omagiu</value>
         <value xml:lang="th">หมายเลขบัตรของขวัญ</value>
@@ -2958,6 +3195,7 @@
         <value xml:lang="fr">Numérique (devise)</value>
         <value xml:lang="it">Numerico (Valuta)</value>
         <value xml:lang="ja">数字(通貨)</value>
+        <value xml:lang="ko">숫자(통화)</value>
         <value xml:lang="pt">Numérico (moeda)</value>
         <value xml:lang="ro">Numeric (Valuta)</value>
         <value xml:lang="th">เป็นตัวเลข (ที่ใช้กันทั่วไป)</value>
@@ -2973,6 +3211,7 @@
         <value xml:lang="fr">Numérique (flottant)</value>
         <value xml:lang="it">Numerico (Float)</value>
         <value xml:lang="ja">数字(浮動小数)</value>
+        <value xml:lang="ko">숫자(실수)</value>
         <value xml:lang="pt">Numérico (Float)</value>
         <value xml:lang="ro">Numeric (Float)</value>
         <value xml:lang="th">เป็นตัวเลข (Float)</value>
@@ -2988,6 +3227,7 @@
         <value xml:lang="fr">Numérique (long)</value>
         <value xml:lang="it">Numerico (Long)</value>
         <value xml:lang="ja">数字(長整数)</value>
+        <value xml:lang="ko">숫자(정수)</value>
         <value xml:lang="pt">Numérico (Long)</value>
         <value xml:lang="ro">Numeric (Long)</value>
         <value xml:lang="th">เป็นตัวเลข (Long)</value>
@@ -3003,6 +3243,7 @@
         <value xml:lang="fr">Option sélectionnée</value>
         <value xml:lang="it">Opzione Selezionata</value>
         <value xml:lang="ja">選択オプション</value>
+        <value xml:lang="ko">선택 옵션</value>
         <value xml:lang="pt">Opção selecionada</value>
         <value xml:lang="ro">Optiune Selectionata</value>
         <value xml:lang="th">เลือกทางเลือก</value>
@@ -3018,6 +3259,7 @@
         <value xml:lang="fr">Mot de passe</value>
         <value xml:lang="it">Password</value>
         <value xml:lang="ja">パスワード</value>
+        <value xml:lang="ko">비밀번호</value>
         <value xml:lang="pt">Senha</value>
         <value xml:lang="ro">Parola</value>
         <value xml:lang="th">รหัสผ่าน</value>
@@ -3033,6 +3275,7 @@
         <value xml:lang="fr">Ligne séparatrice</value>
         <value xml:lang="it">Separatore Riga</value>
         <value xml:lang="ja">区切り線</value>
+        <value xml:lang="ko">구분선</value>
         <value xml:lang="pt">Linha separadora</value>
         <value xml:lang="ro">Separator Linie</value>
         <value xml:lang="th">เส้นคั่นบรรทัด</value>
@@ -3048,6 +3291,7 @@
         <value xml:lang="fr">Texte séparateur</value>
         <value xml:lang="it">Separatore Testo</value>
         <value xml:lang="ja">区切りテキスト</value>
+        <value xml:lang="ko">구분 텍스트</value>
         <value xml:lang="pt">Texto separador</value>
         <value xml:lang="ro">Separator Text</value>
         <value xml:lang="th">เส้นคั่นตัวอักษร</value>
@@ -3060,6 +3304,7 @@
         <value xml:lang="en">State/Province</value>
         <value xml:lang="it">Stato/Provincia</value>
         <value xml:lang="ja">都道府県//地方</value>
+        <value xml:lang="ko">시/도</value>
         <value xml:lang="pt">Estado/província</value>
         <value xml:lang="vi">Tỉnh/Thành phố</value>
         <value xml:lang="zh">省市自治区</value>
@@ -3073,6 +3318,7 @@
         <value xml:lang="fr">Texte multi-lignes</value>
         <value xml:lang="it">Testo (riga-multipla)</value>
         <value xml:lang="ja">テキスト(複数行)</value>
+        <value xml:lang="ko">텍스트(여러 줄)</value>
         <value xml:lang="pt">Texto (linhas múltiplas)</value>
         <value xml:lang="ro">Text (Linie-multipla)</value>
         <value xml:lang="th">ตัวอักษร (หลายบรรทัด)</value>
@@ -3088,6 +3334,7 @@
         <value xml:lang="fr">Texte long (ligne-simple)</value>
         <value xml:lang="it">Testo Lungo (singola-riga)</value>
         <value xml:lang="ja">長いテキスト(1行)</value>
+        <value xml:lang="ko">긴 텍스트(한 줄)</value>
         <value xml:lang="pt">Texto longo (única linha)</value>
         <value xml:lang="ro">Testo Lungo (o linie)</value>
         <value xml:lang="th">ข้อความยาว (บรรทัดเดียว)</value>
@@ -3103,6 +3350,7 @@
         <value xml:lang="fr">Texte court (ligne-simple)</value>
         <value xml:lang="it">Testo Corto (singola-riga)</value>
         <value xml:lang="ja">短いテキスト(1行)</value>
+        <value xml:lang="ko">짧은 텍스트(한 줄)</value>
         <value xml:lang="pt">Texto curto (única linha)</value>
         <value xml:lang="ro">Text Scurt (o linie)</value>
         <value xml:lang="th">ข้อความสั้น (บรรทัดเดียว)</value>
@@ -3112,6 +3360,7 @@
     </property>
     <property key="SurveyQuestionType.description.URL">
         <value xml:lang="en">URL</value>
+        <value xml:lang="ko">URL</value>
         <value xml:lang="zh">网址</value>
         <value xml:lang="zh-TW">網址</value>
     </property>
@@ -3119,6 +3368,7 @@
         <value xml:lang="en">Blog Root</value>
         <value xml:lang="fr">Racine du blog</value>
         <value xml:lang="ja">ブログルート</value>
+        <value xml:lang="ko">블로그 루트</value>
         <value xml:lang="pt">Raiz do Blog</value>
         <value xml:lang="vi">Gốc blog</value>
         <value xml:lang="zh">博客根</value>
@@ -3128,6 +3378,7 @@
         <value xml:lang="en">Default Page</value>
         <value xml:lang="fr">Page par défaut</value>
         <value xml:lang="ja">デフォルトページ</value>
+        <value xml:lang="ko">기본 페이지</value>
         <value xml:lang="pt">Página padrão</value>
         <value xml:lang="vi">Trang mặc định</value>
         <value xml:lang="zh">缺省页面</value>
@@ -3137,6 +3388,7 @@
         <value xml:lang="en">Error Root</value>
         <value xml:lang="fr">Erreur</value>
         <value xml:lang="ja">エラールート</value>
+        <value xml:lang="ko">오류 루트</value>
         <value xml:lang="pt">Raiz de erro</value>
         <value xml:lang="vi">Lỗi gốc</value>
         <value xml:lang="zh">错误根</value>
@@ -3146,6 +3398,7 @@
         <value xml:lang="en">Forum Root</value>
         <value xml:lang="fr">Racine du forum</value>
         <value xml:lang="ja">フォーラムルート</value>
+        <value xml:lang="ko">포럼 루트</value>
         <value xml:lang="pt">Raiz do Fórum</value>
         <value xml:lang="vi">Diễn đàn gốc</value>
         <value xml:lang="zh">论坛根</value>
@@ -3155,6 +3408,7 @@
         <value xml:lang="en">Menu Root</value>
         <value xml:lang="fr">Racine du menu</value>
         <value xml:lang="ja">メニュールート</value>
+        <value xml:lang="ko">메뉴 루트</value>
         <value xml:lang="pt">Menu raiz</value>
         <value xml:lang="vi">Thực đơn gốc</value>
         <value xml:lang="zh">菜单根</value>
@@ -3167,6 +3421,7 @@
         <value xml:lang="fr">Point de publication</value>
         <value xml:lang="it">Punto Pubblico</value>
         <value xml:lang="ja">公開場所</value>
+        <value xml:lang="ko">게시 지점</value>
         <value xml:lang="pt">Ponto de publicação</value>
         <value xml:lang="ro">Punct Public</value>
         <value xml:lang="th">ความคิดเห็นที่ลงประกาศ</value>

@@ -28,6 +28,7 @@
         <value xml:lang="hi-IN">दलाली दर</value>
         <value xml:lang="it">Provvigione</value>
         <value xml:lang="ja">委託レート</value>
+        <value xml:lang="ko">수수료율</value>
         <value xml:lang="nl">Commisie</value>
         <value xml:lang="pt-BR">Comissão</value>
         <value xml:lang="ro">Provizion</value>
@@ -45,6 +46,7 @@
         <value xml:lang="hi-IN">प्रदर्शन करे</value>
         <value xml:lang="it">Esposizione</value>
         <value xml:lang="ja">展示</value>
+        <value xml:lang="ko">별첨</value>
         <value xml:lang="nl">Bewijsstuk/inzending/tentoonstelling</value>
         <value xml:lang="pt-BR">Exibição</value>
         <value xml:lang="ro">Expozitie</value>
@@ -63,6 +65,7 @@
         <value xml:lang="hi-IN">मूल्य निर्धारण करे</value>
         <value xml:lang="it">Quotazione</value>
         <value xml:lang="ja">価格設定</value>
+        <value xml:lang="ko">가격</value>
         <value xml:lang="nl">Prijsstelling</value>
         <value xml:lang="pt-BR">Preço</value>
         <value xml:lang="ro">Cotare</value>
@@ -81,6 +84,7 @@
         <value xml:lang="hi-IN">अनुभाग</value>
         <value xml:lang="it">Sezione</value>
         <value xml:lang="ja">セクション</value>
+        <value xml:lang="ko">조항</value>
         <value xml:lang="nl">Sectie</value>
         <value xml:lang="pt-BR">Seção</value>
         <value xml:lang="ro">Sectie</value>
@@ -99,6 +103,7 @@
         <value xml:lang="hi-IN">उप-करार</value>
         <value xml:lang="it">Sotto-Contratto</value>
         <value xml:lang="ja">副契約</value>
+        <value xml:lang="ko">부속 계약</value>
         <value xml:lang="nl">Sub-contract</value>
         <value xml:lang="pt-BR">Subcontrato</value>
         <value xml:lang="ro">Sub-Contract</value>
@@ -117,6 +122,7 @@
         <value xml:lang="hi-IN">दलाली</value>
         <value xml:lang="it">Provvigione</value>
         <value xml:lang="ja">委託</value>
+        <value xml:lang="ko">수수료</value>
         <value xml:lang="nl">Commisie-contract</value>
         <value xml:lang="pt-BR">Comissão</value>
         <value xml:lang="ru">Комиссии</value>
@@ -134,6 +140,7 @@
         <value xml:lang="hi-IN">रोजगार</value>
         <value xml:lang="it">Impiego</value>
         <value xml:lang="ja">雇用</value>
+        <value xml:lang="ko">고용</value>
         <value xml:lang="nl">Arbeidscontract</value>
         <value xml:lang="pt-BR">Emprego</value>
         <value xml:lang="ro">Sarcina</value>
@@ -149,6 +156,7 @@
         <value xml:lang="hi-IN">उपयोगकर्ता लाइसेंस अनुबंध</value>
         <value xml:lang="it">Contratto licenza utente finale</value>
         <value xml:lang="ja">エンドユーザライセンス契約</value>
+        <value xml:lang="ko">최종 사용자 라이선스 계약</value>
         <value xml:lang="nl">EULA - gebruikslicentie</value>
         <value xml:lang="pt-BR">Licença de software do usuário final</value>
         <value xml:lang="vi">Điều khoản giấy phép của người dùng cuối</value>
@@ -163,6 +171,7 @@
         <value xml:lang="hi-IN">अन्य</value>
         <value xml:lang="it">Altro</value>
         <value xml:lang="ja">その他</value>
+        <value xml:lang="ko">기타</value>
         <value xml:lang="nl">Ander contract</value>
         <value xml:lang="pt-BR">Outro</value>
         <value xml:lang="ro">Alte</value>
@@ -180,6 +189,7 @@
         <value xml:lang="hi-IN">उत्पाद</value>
         <value xml:lang="it">Prodotto</value>
         <value xml:lang="ja">製品</value>
+        <value xml:lang="ko">품목</value>
         <value xml:lang="nl">Productovereenkomst</value>
         <value xml:lang="pt-BR">Produto</value>
         <value xml:lang="ro">Produs</value>
@@ -197,6 +207,7 @@
         <value xml:lang="hi-IN">क्रय</value>
         <value xml:lang="it">Acquisti</value>
         <value xml:lang="ja">購買</value>
+        <value xml:lang="ko">구매</value>
         <value xml:lang="nl">Inkoopcontract</value>
         <value xml:lang="pt-BR">Compra</value>
         <value xml:lang="ro">Cumparari-achizitii</value>
@@ -214,6 +225,7 @@
         <value xml:lang="hi-IN">विक्रय</value>
         <value xml:lang="it">Vendite</value>
         <value xml:lang="ja">販売</value>
+        <value xml:lang="ko">판매</value>
         <value xml:lang="nl">Verkoopcontract</value>
         <value xml:lang="pt-BR">Vendas</value>
         <value xml:lang="ro">Vanzari</value>
@@ -231,6 +243,7 @@
         <value xml:lang="hi-IN">गतिविधि का अनुरोध</value>
         <value xml:lang="it">Richiesta Attività</value>
         <value xml:lang="ja">活動リクエスト</value>
+        <value xml:lang="ko">활동 요청</value>
         <value xml:lang="nl">Activiteitsaanvraag</value>
         <value xml:lang="pt-BR">Pedido de atividade</value>
         <value xml:lang="ro">Cerere Activitate</value>
@@ -248,6 +261,7 @@
         <value xml:lang="hi-IN">सम्मेलन</value>
         <value xml:lang="it">Conferenza</value>
         <value xml:lang="ja">カンファレンス</value>
+        <value xml:lang="ko">컨퍼런스</value>
         <value xml:lang="nl">Conferentie</value>
         <value xml:lang="pt-BR">Conferencia</value>
         <value xml:lang="ro">Conferinta</value>
@@ -265,6 +279,7 @@
         <value xml:lang="hi-IN">ग्राहक सेवा फोन</value>
         <value xml:lang="it">Chiamata Servizio Clienti</value>
         <value xml:lang="ja">顧客サービスコール</value>
+        <value xml:lang="ko">고객 서비스 통화</value>
         <value xml:lang="pt-BR">Chamada de suporte ao cliente</value>
         <value xml:lang="ro">Chemare Serviciu Clienti</value>
         <value xml:lang="ru">Сервисный звонок заказчика</value>
@@ -281,6 +296,7 @@
         <value xml:lang="hi-IN">पूछ-ताछ</value>
         <value xml:lang="it">Interrogazione</value>
         <value xml:lang="ja">照会</value>
+        <value xml:lang="ko">문의</value>
         <value xml:lang="nl">Aanvraag</value>
         <value xml:lang="pt-BR">Enquete</value>
         <value xml:lang="ro">Interogatie</value>
@@ -298,6 +314,7 @@
         <value xml:lang="hi-IN">बैठक</value>
         <value xml:lang="it">Incontro</value>
         <value xml:lang="ja">ミーティング</value>
+        <value xml:lang="ko">회의</value>
         <value xml:lang="nl">Bijeenkomst</value>
         <value xml:lang="pt-BR">Reunião</value>
         <value xml:lang="ro">Intalnire</value>
@@ -315,6 +332,7 @@
         <value xml:lang="hi-IN">बिक्री का पालन करें</value>
         <value xml:lang="it">Sollecito Vendita</value>
         <value xml:lang="ja">販売フォローアップ</value>
+        <value xml:lang="ko">영업 후속 조치</value>
         <value xml:lang="nl">Verkoop - follow-up</value>
         <value xml:lang="pt-BR">Pós-venda</value>
         <value xml:lang="ro">Solicita Vanzare</value>
@@ -332,6 +350,7 @@
         <value xml:lang="hi-IN">संगोष्ठी</value>
         <value xml:lang="it">Seminario</value>
         <value xml:lang="ja">セミナー</value>
+        <value xml:lang="ko">세미나</value>
         <value xml:lang="nl">Seminar</value>
         <value xml:lang="pt-BR">Seminário</value>
         <value xml:lang="ro">Seminar</value>
@@ -349,6 +368,7 @@
         <value xml:lang="hi-IN">समर्थन फोन</value>
         <value xml:lang="it">Chiamata Supporto</value>
         <value xml:lang="ja">サポートコール</value>
+        <value xml:lang="ko">지원 통화</value>
         <value xml:lang="nl">Support call</value>
         <value xml:lang="pt-BR">Ligação de suporte</value>
         <value xml:lang="ro">Chemare Suport</value>
@@ -367,6 +387,7 @@
         <value xml:lang="hi-IN">ऑटो ईमेल</value>
         <value xml:lang="it">Email Automatica</value>
         <value xml:lang="ja">自動Eメール</value>
+        <value xml:lang="ko">자동 이메일</value>
         <value xml:lang="pt-BR">E-mail automático</value>
         <value xml:lang="ro">Email Automatic</value>
         <value xml:lang="ru">Автоматическая эл. почта</value>
@@ -384,6 +405,7 @@
         <value xml:lang="hi-IN">टिप्पणी/नोट</value>
         <value xml:lang="it">Commento/Nota</value>
         <value xml:lang="ja">コメント/注釈</value>
+        <value xml:lang="ko">의견/메모</value>
         <value xml:lang="pt-BR">Comentário</value>
         <value xml:lang="ro">Comentariu/Nota</value>
         <value xml:lang="ru">Комментарий/Заметка</value>
@@ -401,6 +423,7 @@
         <value xml:lang="hi-IN">ईमेल</value>
         <value xml:lang="it">Email</value>
         <value xml:lang="ja">Eメール</value>
+        <value xml:lang="ko">이메일</value>
         <value xml:lang="pt-BR">E-mail</value>
         <value xml:lang="ro">Email</value>
         <value xml:lang="ru">Эл. почта</value>
@@ -418,6 +441,7 @@
         <value xml:lang="hi-IN">आमने सामने</value>
         <value xml:lang="it">Faccia a Faccia</value>
         <value xml:lang="ja">対面</value>
+        <value xml:lang="ko">대면</value>
         <value xml:lang="nl">Bila/Face-to-Face</value>
         <value xml:lang="pt-BR">Cara a cara</value>
         <value xml:lang="ro">Fata in Fata</value>
@@ -434,6 +458,7 @@
         <value xml:lang="fr">Télécopie</value>
         <value xml:lang="hi-IN">फैक्स</value>
         <value xml:lang="ja">FAX</value>
+        <value xml:lang="ko">팩스</value>
         <value xml:lang="ru">Факс</value>
         <value xml:lang="th">แฟกซ์</value>
         <value xml:lang="zh">传真</value>
@@ -448,6 +473,7 @@
         <value xml:lang="hi-IN">पत्र</value>
         <value xml:lang="it">Lettera</value>
         <value xml:lang="ja">手紙</value>
+        <value xml:lang="ko">서신</value>
         <value xml:lang="nl">Brief/post</value>
         <value xml:lang="pt-BR">Carta</value>
         <value xml:lang="ro">Scrisoare</value>
@@ -466,6 +492,7 @@
         <value xml:lang="hi-IN">फोन</value>
         <value xml:lang="it">Telefono</value>
         <value xml:lang="ja">電話</value>
+        <value xml:lang="ko">전화</value>
         <value xml:lang="nl">Telefoon</value>
         <value xml:lang="pt-BR">Telefone</value>
         <value xml:lang="ro">Telefon</value>
@@ -484,6 +511,7 @@
         <value xml:lang="hi-IN">वेब साइट</value>
         <value xml:lang="it">Sito Web</value>
         <value xml:lang="ja">Webサイト</value>
+        <value xml:lang="ko">웹사이트</value>
         <value xml:lang="nl">Website</value>
         <value xml:lang="pt-BR">Página Web</value>
         <value xml:lang="ro">Sit Web</value>
@@ -503,6 +531,7 @@
         <value xml:lang="hi-IN">देयकांकन(बिलिंग)(एपी) ईमेल</value>
         <value xml:lang="it">Email Fatturazione (AP)</value>
         <value xml:lang="ja">請求(AP)Eメール</value>
+        <value xml:lang="ko">청구(AP) 이메일</value>
         <value xml:lang="nl">Factuur e-mailadres</value>
         <value xml:lang="pt-BR">E-mail para cobrança</value>
         <value xml:lang="ru">Эл. почта по вопросам оплаты (AP)</value>
@@ -521,6 +550,7 @@
         <value xml:lang="hi-IN">देयकांकन(बिलिंग)(एपी) पता</value>
         <value xml:lang="it">Indirizzo di fatturazione</value>
         <value xml:lang="ja">請求(AP)住所</value>
+        <value xml:lang="ko">청구(AP) 주소</value>
         <value xml:lang="nl">Factuuradres (crediteur)</value>
         <value xml:lang="pt-BR">Endereço para cobrança</value>
         <value xml:lang="ro">Adresa Facturare (AP)</value>
@@ -536,6 +566,7 @@
         <value xml:lang="en">Billing Destination Fax Number</value>
         <value xml:lang="fr">Numéro de télécopie du service comptabilité</value>
         <value xml:lang="ja">請求先FAX番号</value>
+        <value xml:lang="ko">청구처 팩스 번호</value>
         <value xml:lang="vi">Số fax của nơi thanh toán</value>
         <value xml:lang="zh">寄账单目的地传真号码</value>
         <value xml:lang="zh-TW">寄送帳單目的地傳真號碼</value>
@@ -549,6 +580,7 @@
         <value xml:lang="hi-IN">मुख्य फैक्स नंबर</value>
         <value xml:lang="it">Numero Fax Principale</value>
         <value xml:lang="ja">主FAX番号</value>
+        <value xml:lang="ko">기본 팩스 번호</value>
         <value xml:lang="nl">Faxnummer</value>
         <value xml:lang="pt-BR">Número de fax principal</value>
         <value xml:lang="ro">Numar Fax Principal</value>
@@ -567,6 +599,7 @@
         <value xml:lang="hi-IN">दूसरा फैक्स नंबर</value>
         <value xml:lang="it">Numero Fax Secondario</value>
         <value xml:lang="ja">副FAX番号</value>
+        <value xml:lang="ko">보조 팩스 번호</value>
         <value xml:lang="nl">Secundair Faxnummer</value>
         <value xml:lang="pt-BR">Número de fax alternativo</value>
         <value xml:lang="ro">Numar Fax Secundar</value>
@@ -582,6 +615,7 @@
         <value xml:lang="en">Shipping Destination Fax Number</value>
         <value xml:lang="fr">Numéro de télécopie du service expédition</value>
         <value xml:lang="ja">発送先FAX番号</value>
+        <value xml:lang="ko">배송지 팩스 번호</value>
         <value xml:lang="vi">Số fax nơi chuyển hàng đến</value>
         <value xml:lang="zh">送货目的地传真号码</value>
         <value xml:lang="zh-TW">送貨目的地傳真號碼</value>
@@ -595,6 +629,7 @@
         <value xml:lang="hi-IN">सामान्य पत्राचार का पता</value>
         <value xml:lang="it">Indirizzo Generale Corrispondenza</value>
         <value xml:lang="ja">通常連絡住所</value>
+        <value xml:lang="ko">일반 서신 주소</value>
         <value xml:lang="nl">Algemeen adres</value>
         <value xml:lang="pt-BR">Endereço para correspondência</value>
         <value xml:lang="ro">Adresa Generala Corespondenta</value>
@@ -610,6 +645,7 @@
         <value xml:lang="en">Primary Marketing Email Address</value>
         <value xml:lang="fr">Adresse courriel du service marketing</value>
         <value xml:lang="ja">主マーケティング電子メールアドレス</value>
+        <value xml:lang="ko">기본 마케팅 이메일 주소</value>
         <value xml:lang="vi">Địa chỉ thư điện tử tiếp thị chính</value>
         <value xml:lang="zh">主要的市场电子邮件地址</value>
         <value xml:lang="zh-TW">主要的市場電子郵件位址</value>
@@ -623,6 +659,7 @@
         <value xml:lang="hi-IN">आदेश अधिसूचना ईमेल का पता</value>
         <value xml:lang="it">Indirizzo e-mail notifica ordine</value>
         <value xml:lang="ja">注文通知Eメールアドレス</value>
+        <value xml:lang="ko">주문 알림 이메일 주소</value>
         <value xml:lang="nl">Ordernotificatie emailadres</value>
         <value xml:lang="pt-BR">E-mail para notificação de pedidos</value>
         <value xml:lang="ro">Adresa Email Notificare Comenzi</value>
@@ -641,6 +678,7 @@
         <value xml:lang="hi-IN">अन्य ईमेल पता</value>
         <value xml:lang="it">Altro Indirizzo Email</value>
         <value xml:lang="ja">その他Eメールアドレス</value>
+        <value xml:lang="ko">기타 이메일 주소</value>
         <value xml:lang="nl">Alternatief emailadres</value>
         <value xml:lang="pt-BR">E-mail secundário</value>
         <value xml:lang="ro">Alta Adresa Email</value>
@@ -659,6 +697,7 @@
         <value xml:lang="hi-IN">भुगतान (एआर) ईमेल</value>
         <value xml:lang="it">Email Pagamento (AR) </value>
         <value xml:lang="ja">支払(AR)Eメール</value>
+        <value xml:lang="ko">결제(AR) 이메일</value>
         <value xml:lang="nl">Betaal (crediteur) emailadres</value>
         <value xml:lang="pt-BR">E-mail para pagamento</value>
         <value xml:lang="ru">Эл. почта по вопросам получения оплаты (AR)</value>
@@ -676,6 +715,7 @@
         <value xml:lang="hi-IN">भुगतान (एआर) का पता</value>
         <value xml:lang="it">Indirizzo Pagamento (AR)</value>
         <value xml:lang="ja">支払(AR)住所</value>
+        <value xml:lang="ko">결제(AR) 주소</value>
         <value xml:lang="nl">Factuuradres (debiteur/klant)</value>
         <value xml:lang="pt-BR">Endereço para pagamento</value>
         <value xml:lang="ro">Adresa Plata (AR)</value>
@@ -694,6 +734,7 @@
         <value xml:lang="hi-IN">सहायक का फोन नंबर</value>
         <value xml:lang="it">Numero Telefono Assistente</value>
         <value xml:lang="ja">アシスタント電話番号</value>
+        <value xml:lang="ko">비서 전화번호</value>
         <value xml:lang="nl">Telefoonnummer Assistent</value>
         <value xml:lang="pt-BR">Telefone de assistente</value>
         <value xml:lang="ro">Numar Telefon Asistent</value>
@@ -712,6 +753,7 @@
         <value xml:lang="hi-IN">देयकांकन(बिलिंग)(एपी) फोन नंबर</value>
         <value xml:lang="it">Numero telefono di fatturazione</value>
         <value xml:lang="ja">請求(AP)電話番号</value>
+        <value xml:lang="ko">청구(AP) 전화번호</value>
         <value xml:lang="pt-BR">Telefone para cobrança</value>
         <value xml:lang="ro">Numar Telefon Facturare (AP)</value>
         <value xml:lang="ru">Телефонный номер по вопросам оплаты (AP)</value>
@@ -728,6 +770,7 @@
         <value xml:lang="hi-IN">डायरेक्ट आवक डायलन फोन नंबर</value>
         <value xml:lang="it">Numero telefono interno diretto per connettersi</value>
         <value xml:lang="ja">直通電話番号</value>
+        <value xml:lang="ko">직통 전화번호</value>
         <value xml:lang="pt-BR">Ramal</value>
         <value xml:lang="vi">Số điện thoại quay số trực tiếp</value>
         <value xml:lang="zh">直拨电话号码</value>
@@ -742,6 +785,7 @@
         <value xml:lang="hi-IN">मुख्य घर का फोन नंबर</value>
         <value xml:lang="it">Numero Telefono Casa Principale</value>
         <value xml:lang="ja">主自宅電話番号</value>
+        <value xml:lang="ko">기본 자택 전화번호</value>
         <value xml:lang="nl">Prive telefoonnummer</value>
         <value xml:lang="pt-BR">Telefone particular principal</value>
         <value xml:lang="ro">Numar Telefon Casa Principala</value>
@@ -760,6 +804,7 @@
         <value xml:lang="hi-IN">मुख्य मोबाइल फोन नंबर</value>
         <value xml:lang="it">Numero Telefono Mobile Principale</value>
         <value xml:lang="ja">主携帯電話番号</value>
+        <value xml:lang="ko">기본 휴대전화 번호</value>
         <value xml:lang="nl">Telefoon mobiel</value>
         <value xml:lang="pt-BR">Celular principal</value>
         <value xml:lang="ro">Numar Telefon Mobil Principal</value>
@@ -778,6 +823,7 @@
         <value xml:lang="hi-IN">भुगतान (एआर) का फोन नंबर</value>
         <value xml:lang="it">Numero Telefono Pagamento (AR)</value>
         <value xml:lang="ja">支払(AP)電話番号</value>
+        <value xml:lang="ko">결제(AR) 전화번호</value>
         <value xml:lang="nl">Betaling (AR) telefoon nr.</value>
         <value xml:lang="pt-BR">Telefone para pagamento</value>
         <value xml:lang="ro">Numar Telefon Plata (AR)</value>
@@ -795,6 +841,7 @@
         <value xml:lang="hi-IN">त्वरित कॉल फ़ोन नंबर</value>
         <value xml:lang="it">Numero di telefono per chiamate veloci</value>
         <value xml:lang="ja">クイックコール電話番号</value>
+        <value xml:lang="ko">빠른 통화 전화번호</value>
         <value xml:lang="pt-BR">Telefone para chamadas rápidas</value>
         <value xml:lang="vi">Số điện thoại liên lạc nóng</value>
         <value xml:lang="zh">快速呼叫电话号码</value>
@@ -809,6 +856,7 @@
         <value xml:lang="hi-IN">शिपिंग का गंतव्य फ़ोन नंबर</value>
         <value xml:lang="it">Numero di telefono per la spedizione</value>
         <value xml:lang="ja">発送先電話番号</value>
+        <value xml:lang="ko">배송지 전화번호</value>
         <value xml:lang="nl">Telefoon nr. verzendadres</value>
         <value xml:lang="pt-BR">Telefone do destinatário</value>
         <value xml:lang="ro">Numar Telefon Destinatie Expediere</value>
@@ -827,6 +875,7 @@
         <value xml:lang="hi-IN">शिपिंग का मूल फ़ोन नंबर</value>
         <value xml:lang="it">Numero Telefono Origine Spedizione</value>
         <value xml:lang="ja">発送元電話番号</value>
+        <value xml:lang="ko">출하지 전화번호</value>
         <value xml:lang="pt-BR">Telefone do remetente</value>
         <value xml:lang="ro">Numar Telefon Origine Expediere</value>
         <value xml:lang="ru">Телефон в пункте отгрузки</value>
@@ -844,6 +893,7 @@
         <value xml:lang="hi-IN">मुख्य कार्य फ़ोन नंबर</value>
         <value xml:lang="it">Numero Telefono Lavoro Principale</value>
         <value xml:lang="ja">主職場電話番号</value>
+        <value xml:lang="ko">기본 회사 전화번호</value>
         <value xml:lang="nl">Zakelijk telefoonnummer</value>
         <value xml:lang="pt-BR">Telefone comercial</value>
         <value xml:lang="ro">Numar Telefon Serviciu Principal</value>
@@ -862,6 +912,7 @@
         <value xml:lang="hi-IN">दूसरा कार्य फ़ोन नंबर</value>
         <value xml:lang="it">Numero Telefono Lavoro Secondario</value>
         <value xml:lang="ja">副職場電話番号</value>
+        <value xml:lang="ko">보조 회사 전화번호</value>
         <value xml:lang="pt-BR">Telefone comercial alternativo</value>
         <value xml:lang="ro">Numar Telefon Serviciu Secundar</value>
         <value xml:lang="ru">Вспомогательный рабочий телефонный номер</value>
@@ -879,6 +930,7 @@
         <value xml:lang="hi-IN">पिछला पता</value>
         <value xml:lang="it">Indirizzo Precedente</value>
         <value xml:lang="ja">前回住所</value>
+        <value xml:lang="ko">이전 주소</value>
         <value xml:lang="nl">Vorig adres</value>
         <value xml:lang="pt-BR">Endereço anterior</value>
         <value xml:lang="ru">Предыдущий адрес</value>
@@ -896,6 +948,7 @@
         <value xml:lang="hi-IN">प्राथमिक ईमेल पता</value>
         <value xml:lang="it">Indirizzo Primario Email</value>
         <value xml:lang="ja">主Eメールアドレス</value>
+        <value xml:lang="ko">기본 이메일 주소</value>
         <value xml:lang="nl">Primair emailadres</value>
         <value xml:lang="pt-BR">E-mail principal</value>
         <value xml:lang="ro">Adresa Primara Email</value>
@@ -914,6 +967,7 @@
         <value xml:lang="hi-IN">प्राथमिक पता</value>
         <value xml:lang="it">Indirizzo Primario</value>
         <value xml:lang="ja">主住所</value>
+        <value xml:lang="ko">기본 주소</value>
         <value xml:lang="nl">Primair adres</value>
         <value xml:lang="pt-BR">Endereço primário</value>
         <value xml:lang="ro">Adresa Primara</value>
@@ -932,6 +986,7 @@
         <value xml:lang="hi-IN">प्राथमिक फ़ोन नंबर</value>
         <value xml:lang="it">Numero Telefono Principale</value>
         <value xml:lang="ja">主電話番号</value>
+        <value xml:lang="ko">기본 전화번호</value>
         <value xml:lang="nl">Algemeen telefoonnummer</value>
         <value xml:lang="pt-BR">Telefone principal</value>
         <value xml:lang="ro">Numero Telefon Principal</value>
@@ -950,6 +1005,7 @@
         <value xml:lang="hi-IN">प्राथमिक वेबसाइट यूआरएल(URL)</value>
         <value xml:lang="it">URL Primario Sito Web</value>
         <value xml:lang="ja">主WebサイトURL</value>
+        <value xml:lang="ko">기본 웹사이트 URL</value>
         <value xml:lang="nl">Website URL</value>
         <value xml:lang="pt-BR">Página web principal</value>
         <value xml:lang="ro">URL Primar Sit Web</value>
@@ -968,6 +1024,7 @@
         <value xml:lang="hi-IN">क्रय वापसी का पता</value>
         <value xml:lang="it">Indirizzo restituzione acquisto</value>
         <value xml:lang="ja">購買返品住所</value>
+        <value xml:lang="ko">매입 반품 주소</value>
         <value xml:lang="nl">Aankoop retouradres</value>
         <value xml:lang="pt-BR">Endereço para devolução de compra</value>
         <value xml:lang="ro">Adresa Returnare Cumparare</value>
@@ -986,6 +1043,7 @@
         <value xml:lang="hi-IN">शिपिंग का गंतव्य पता</value>
         <value xml:lang="it">Indirizzo per la spedizione</value>
         <value xml:lang="ja">発送先住所</value>
+        <value xml:lang="ko">배송지 주소</value>
         <value xml:lang="nl">Verzendadres</value>
         <value xml:lang="pt-BR">Endereço de destino</value>
         <value xml:lang="ro">Adresa Destinatie Expediere</value>
@@ -1004,6 +1062,7 @@
         <value xml:lang="hi-IN">शिपिंग का मूल पता</value>
         <value xml:lang="it">Indirizzo origine spedizione</value>
         <value xml:lang="ja">発送元住所</value>
+        <value xml:lang="ko">출하지 주소</value>
         <value xml:lang="nl">Adres afzender</value>
         <value xml:lang="pt-BR">Endereço do remetente</value>
         <value xml:lang="ro">Adresa Origine Expediere</value>
@@ -1023,6 +1082,7 @@
         <value xml:lang="hi-IN">इंटरनेट डोमेन का नाम</value>
         <value xml:lang="it">Nome Dominio Internet</value>
         <value xml:lang="ja">インターネットドメイン名</value>
+        <value xml:lang="ko">인터넷 도메인명</value>
         <value xml:lang="nl">Internet domeinnaam</value>
         <value xml:lang="pt-BR">Domínio na internet</value>
         <value xml:lang="ro">Nume Domeniu Internet</value>
@@ -1042,6 +1102,7 @@
         <value xml:lang="hi-IN">इलेक्ट्रॉनिक पता</value>
         <value xml:lang="it">Indirizzo Elettronico</value>
         <value xml:lang="ja">電子住所</value>
+        <value xml:lang="ko">전자 주소</value>
         <value xml:lang="nl">Electronisch adres</value>
         <value xml:lang="pt-BR">Endereço eletrônico</value>
         <value xml:lang="ro">Adresa Electronica</value>
@@ -1061,6 +1122,7 @@
         <value xml:lang="hi-IN">ईमेल पता</value>
         <value xml:lang="it">Indirizzo Email</value>
         <value xml:lang="ja">Eメールアドレス</value>
+        <value xml:lang="ko">이메일 주소</value>
         <value xml:lang="nl">Emailadres</value>
         <value xml:lang="pt-BR">Endereço de e-mail</value>
         <value xml:lang="ro">Adresa Email</value>
@@ -1074,6 +1136,7 @@
         <value xml:lang="de">Fileserver</value>
         <value xml:lang="en">File server</value>
         <value xml:lang="fr">Serveur de fichier</value>
+        <value xml:lang="ko">파일 서버</value>
     </property>
     <property key="ContactMechType.description.INTERNAL_PARTYID">
         <value xml:lang="ar">ملاحظة طرف داخلية</value>
@@ -1082,6 +1145,7 @@
         <value xml:lang="en">Internal Party Note</value>
         <value xml:lang="fr">Note Interne</value>
         <value xml:lang="ja">内部取引先連絡</value>
+        <value xml:lang="ko">내부 관계자 메모</value>
         <value xml:lang="vi">Ghi chú tác nhân nội bộ</value>
         <value xml:lang="zh">内部会员便笺</value>
         <value xml:lang="zh-TW">內部團體便箋</value>
@@ -1096,6 +1160,7 @@
         <value xml:lang="hi-IN">इंटरनेट आईपी(IP) पता</value>
         <value xml:lang="it">Indirizzo Internet IP</value>
         <value xml:lang="ja">インターネットIPアドレス</value>
+        <value xml:lang="ko">인터넷 IP 주소</value>
         <value xml:lang="nl">Internet IP adres</value>
         <value xml:lang="pt-BR">Endereço de IP</value>
         <value xml:lang="ro">Adresa Internet IP</value>
@@ -1111,6 +1176,7 @@
         <value xml:lang="en">LDAP Address</value>
         <value xml:lang="fr">Annuaire (URL)</value>
         <value xml:lang="ja">LDAPアドレス</value>
+        <value xml:lang="ko">LDAP 주소</value>
         <value xml:lang="vi">Địa chỉ LDAP</value>
         <value xml:lang="zh">LDAP地址</value>
         <value xml:lang="zh-TW">LDAP位址</value>
@@ -1125,6 +1191,7 @@
         <value xml:lang="hi-IN">डाक का पता</value>
         <value xml:lang="it">Indirizzo Postale</value>
         <value xml:lang="ja">郵送住所</value>
+        <value xml:lang="ko">우편 주소</value>
         <value xml:lang="nl">Postadres</value>
         <value xml:lang="pt-BR">Endereço postal</value>
         <value xml:lang="ro">Adresa Postala</value>
@@ -1144,6 +1211,7 @@
         <value xml:lang="hi-IN">फ़ोन नंबर</value>
         <value xml:lang="it">Numero Telefono</value>
         <value xml:lang="ja">電話番号</value>
+        <value xml:lang="ko">전화번호</value>
         <value xml:lang="nl">Telefoonnummer</value>
         <value xml:lang="pt-BR">Número de telefone</value>
         <value xml:lang="ro">Numar de Telefon</value>
@@ -1163,6 +1231,7 @@
         <value xml:lang="hi-IN">वेब यूआरएल(URL)/पता</value>
         <value xml:lang="it">URL Web/Indirizzo</value>
         <value xml:lang="ja">Web URL/アドレス</value>
+        <value xml:lang="ko">웹 URL/주소</value>
         <value xml:lang="nl">Webadres / URL</value>
         <value xml:lang="pt-BR">Endereço na internet (URL)</value>
         <value xml:lang="ro">URL Web/Adresa</value>
@@ -1181,6 +1250,7 @@
         <value xml:lang="hi-IN">तलाकशुदा</value>
         <value xml:lang="it">Divorziato/a</value>
         <value xml:lang="ja">離婚</value>
+        <value xml:lang="ko">이혼</value>
         <value xml:lang="nl">Gescheiden</value>
         <value xml:lang="pt-BR">Divorciado</value>
         <value xml:lang="ro">Divortat/a</value>
@@ -1199,6 +1269,7 @@
         <value xml:lang="hi-IN">विवाहित</value>
         <value xml:lang="it">Sposato/a</value>
         <value xml:lang="ja">既婚</value>
+        <value xml:lang="ko">기혼</value>
         <value xml:lang="nl">Gehuwd</value>
         <value xml:lang="pt-BR">Casado</value>
         <value xml:lang="ro">Casatorit/a</value>
@@ -1217,6 +1288,7 @@
         <value xml:lang="hi-IN">अलग</value>
         <value xml:lang="it">Separato/a</value>
         <value xml:lang="ja">別居</value>
+        <value xml:lang="ko">별거</value>
         <value xml:lang="nl">Gescheiden</value>
         <value xml:lang="pt-BR">Separado</value>
         <value xml:lang="ro">Separat/a</value>
@@ -1235,6 +1307,7 @@
         <value xml:lang="hi-IN">एकल</value>
         <value xml:lang="it">Singolo/a</value>
         <value xml:lang="ja">独身</value>
+        <value xml:lang="ko">미혼</value>
         <value xml:lang="nl">Ongehuwd</value>
         <value xml:lang="pt-BR">Solteiro</value>
         <value xml:lang="ro">Single</value>
@@ -1253,6 +1326,7 @@
         <value xml:lang="hi-IN">विधवा</value>
         <value xml:lang="it">Vedovo/a</value>
         <value xml:lang="ja">死別</value>
+        <value xml:lang="ko">사별</value>
         <value xml:lang="nl">Weduwe/weduwnaar</value>
         <value xml:lang="pt-BR">Viúvo</value>
         <value xml:lang="ro">Vaduv/a</value>
@@ -1271,6 +1345,7 @@
         <value xml:lang="hi-IN">सभा</value>
         <value xml:lang="it">Assemblatore</value>
         <value xml:lang="ja">会議</value>
+        <value xml:lang="ko">조립</value>
         <value xml:lang="nl">Assemblage</value>
         <value xml:lang="pt-BR">Montagem</value>
         <value xml:lang="th">กลุ่มคน</value>
@@ -1286,6 +1361,7 @@
         <value xml:lang="hi-IN">संवर्ग</value>
         <value xml:lang="it">Quadro</value>
         <value xml:lang="ja">幹部</value>
+        <value xml:lang="ko">간부</value>
         <value xml:lang="nl">Kader</value>
         <value xml:lang="pt-BR">Estrutura</value>
         <value xml:lang="th">กลุ่มคน</value>
@@ -1301,6 +1377,7 @@
         <value xml:lang="hi-IN">रासायनिक</value>
         <value xml:lang="it">Chimico</value>
         <value xml:lang="ja">化学</value>
+        <value xml:lang="ko">화학</value>
         <value xml:lang="nl">Chemisch</value>
         <value xml:lang="pt-BR">Químico</value>
         <value xml:lang="th">ทางเคมี</value>
@@ -1317,6 +1394,7 @@
         <value xml:lang="hi-IN">निदेशक</value>
         <value xml:lang="it">Direttore</value>
         <value xml:lang="ja">取締役</value>
+        <value xml:lang="ko">이사</value>
         <value xml:lang="nl">Directeur</value>
         <value xml:lang="pt-BR">Diretor</value>
         <value xml:lang="th">ผู้จัดการ</value>
@@ -1334,6 +1412,7 @@
         <value xml:lang="hi-IN">कर्मचारी</value>
         <value xml:lang="it">Impiegato</value>
         <value xml:lang="ja">従業員</value>
+        <value xml:lang="ko">직원</value>
         <value xml:lang="nl">Medewerker</value>
         <value xml:lang="pt-BR">Empregado</value>
         <value xml:lang="th">พนักงาน</value>
@@ -1350,6 +1429,7 @@
         <value xml:lang="hi-IN">विनिर्माण</value>
         <value xml:lang="it">Addetto alla produzione</value>
         <value xml:lang="ja">製造</value>
+        <value xml:lang="ko">제조</value>
         <value xml:lang="nl">Fabricage</value>
         <value xml:lang="pt-BR">Produção</value>
         <value xml:lang="th">การผลิต</value>
@@ -1366,6 +1446,7 @@
         <value xml:lang="hi-IN">वार्षिक राजस्व</value>
         <value xml:lang="it">Revisore annuale</value>
         <value xml:lang="ja">年収</value>
+        <value xml:lang="ko">연매출</value>
         <value xml:lang="nl">Jaarlijkse inkomsten</value>
         <value xml:lang="pt-BR">Receita bruta anual</value>
         <value xml:lang="vi">Lợi nhuận hàng năm</value>
@@ -1380,6 +1461,7 @@
         <value xml:lang="hi-IN">समान रोजगार अवसर आयोग(EEOC)</value>
         <value xml:lang="it">Commissione pari opportunità impiegati (EEOC)</value>
         <value xml:lang="ja">米連邦雇用機会均等委員会(EEOC)</value>
+        <value xml:lang="ko">EEOC(고용기회균등위원회)</value>
         <value xml:lang="vi">EEOC (Hoa hồng cơ hội ngang bằng dành cho nhân viên)</value>
         <value xml:lang="zh">公平就业机会委员会</value>
         <value xml:lang="zh-TW">公平就業機會委員會</value>
@@ -1393,6 +1475,7 @@
         <value xml:lang="hi-IN">आय</value>
         <value xml:lang="it">Tasse</value>
         <value xml:lang="ja">収入</value>
+        <value xml:lang="ko">소득</value>
         <value xml:lang="nl">Inkomsten</value>
         <value xml:lang="pt-BR">Renda</value>
         <value xml:lang="ro">Taxe</value>
@@ -1411,6 +1494,7 @@
         <value xml:lang="hi-IN">उद्योग</value>
         <value xml:lang="it">Industria</value>
         <value xml:lang="ja">業種</value>
+        <value xml:lang="ko">업종</value>
         <value xml:lang="nl">Industrie/sector</value>
         <value xml:lang="pt-BR">Indústria</value>
         <value xml:lang="ro">Industrie</value>
@@ -1428,6 +1512,7 @@
         <value xml:lang="hi-IN">अल्पसंख्यक</value>
         <value xml:lang="it">Minoritario</value>
         <value xml:lang="ja">マイノリティ</value>
+        <value xml:lang="ko">소수자</value>
         <value xml:lang="nl">Minderheid</value>
         <value xml:lang="pt-BR">Minoria</value>
         <value xml:lang="ro">Minoritar</value>
@@ -1445,6 +1530,7 @@
         <value xml:lang="hi-IN">कर्मचारियों की संख्या</value>
         <value xml:lang="it">Numero di impiegati</value>
         <value xml:lang="ja">従業員数</value>
+        <value xml:lang="ko">직원 수</value>
         <value xml:lang="nl">Aantal medewerkers</value>
         <value xml:lang="pt-BR">Número de empregados</value>
         <value xml:lang="vi">Số nhân viên</value>
@@ -1460,6 +1546,7 @@
         <value xml:lang="hi-IN">संगठन</value>
         <value xml:lang="it">Organizzazione</value>
         <value xml:lang="ja">組織</value>
+        <value xml:lang="ko">조직</value>
         <value xml:lang="nl">Organisatie</value>
         <value xml:lang="pt-BR">Organização</value>
         <value xml:lang="ro">Organizatie</value>
@@ -1477,6 +1564,7 @@
         <value xml:lang="hi-IN">स्वामित्व</value>
         <value xml:lang="it">Proprietà</value>
         <value xml:lang="ja">所有権</value>
+        <value xml:lang="ko">소유권</value>
         <value xml:lang="nl">Eigenaarschap</value>
         <value xml:lang="pt-BR">Propriedade</value>
         <value xml:lang="vi">Sở hữu</value>
@@ -1491,6 +1579,7 @@
         <value xml:lang="hi-IN">व्यक्ति</value>
         <value xml:lang="it">Persona</value>
         <value xml:lang="ja">人</value>
+        <value xml:lang="ko">개인</value>
         <value xml:lang="nl">Persoon</value>
         <value xml:lang="pt-BR">Pessoa</value>
         <value xml:lang="ro">Persoana</value>
@@ -1508,6 +1597,7 @@
         <value xml:lang="hi-IN">SIC कोड</value>
         <value xml:lang="it">Codice SIC</value>
         <value xml:lang="ja">米国標準産業分類(SIC)</value>
+        <value xml:lang="ko">SIC 코드</value>
         <value xml:lang="nl">SIC code</value>
         <value xml:lang="pt-BR">Código SIC</value>
         <value xml:lang="vi">Mã SIC</value>
@@ -1522,6 +1612,7 @@
         <value xml:lang="hi-IN">आकार</value>
         <value xml:lang="it">Grandezza</value>
         <value xml:lang="ja">サイズ</value>
+        <value xml:lang="ko">규모</value>
         <value xml:lang="nl">Grootte</value>
         <value xml:lang="pt-BR">Tamanho</value>
         <value xml:lang="ro">Marime</value>
@@ -1539,6 +1630,7 @@
         <value xml:lang="hi-IN">व्यापार</value>
         <value xml:lang="it">Commercio</value>
         <value xml:lang="ja">貿易</value>
+        <value xml:lang="ko">무역</value>
         <value xml:lang="nl">Handel</value>
         <value xml:lang="pt-BR">Comércio</value>
         <value xml:lang="vi">Thương mại</value>
@@ -1553,6 +1645,7 @@
         <value xml:lang="hi-IN">खुदरा</value>
         <value xml:lang="it">Al dettaglio</value>
         <value xml:lang="ja">小売</value>
+        <value xml:lang="ko">소매</value>
         <value xml:lang="nl">Retail</value>
         <value xml:lang="pt-BR">Varejo</value>
         <value xml:lang="vi">Bán lẻ</value>
@@ -1567,6 +1660,7 @@
         <value xml:lang="hi-IN">थोक</value>
         <value xml:lang="it">All'ingrosso</value>
         <value xml:lang="ja">卸売</value>
+        <value xml:lang="ko">도매</value>
         <value xml:lang="nl">Groothandel</value>
         <value xml:lang="pt-BR">Atacado</value>
         <value xml:lang="vi">Bán buôn</value>
@@ -1581,6 +1675,7 @@
         <value xml:lang="hi-IN">मान दर्ज़ा</value>
         <value xml:lang="it">Valore classifica</value>
         <value xml:lang="ja">価値評価</value>
+        <value xml:lang="ko">가치 등급</value>
         <value xml:lang="nl">Waarde</value>
         <value xml:lang="pt-BR">Classificação de valor</value>
         <value xml:lang="vi">Đánh giá giá trị</value>
@@ -1593,6 +1688,7 @@
         <value xml:lang="fr">Contenu à usage interne</value>
         <value xml:lang="it">Contenuto interno</value>
         <value xml:lang="ja">内部コンテンツ</value>
+        <value xml:lang="ko">내부 콘텐츠</value>
         <value xml:lang="nl">Interne content</value>
         <value xml:lang="pt-BR">Conteúdo interno</value>
         <value xml:lang="vi">Thông tin nội bộ</value>
@@ -1605,6 +1701,7 @@
         <value xml:lang="fr">URL vers un logo</value>
         <value xml:lang="it">URL immagine logo</value>
         <value xml:lang="ja">ロゴ画像URL</value>
+        <value xml:lang="ko">로고 이미지 URL</value>
         <value xml:lang="pt-BR">URL do logotipo</value>
         <value xml:lang="vi">URL ảnh Logo</value>
         <value xml:lang="zh">标志图片网址</value>
@@ -1616,6 +1713,7 @@
         <value xml:lang="fr">Contenu concernant l'utilisateur</value>
         <value xml:lang="it">Contenuto definito dell'utente</value>
         <value xml:lang="ja">ユーザ定義コンテンツ</value>
+        <value xml:lang="ko">사용자 정의 콘텐츠</value>
         <value xml:lang="nl">Content gedefineerd door gebruiker</value>
         <value xml:lang="pt-BR">Conteúdo definido por usuário</value>
         <value xml:lang="vi">Thông tin riêng của người dùng</value>
@@ -1628,6 +1726,7 @@
         <value xml:lang="fr">Informations transporteur</value>
         <value xml:lang="it">Informazioni spedizione fornitore</value>
         <value xml:lang="ja">ベンダ発送情報</value>
+        <value xml:lang="ko">공급업체 출하 정보</value>
         <value xml:lang="nl">Vendor verzendinfo</value>
         <value xml:lang="pt-BR">Informação do transportador</value>
         <value xml:lang="vi">Thông tin chuyển hàng của nhà bán hàng</value>
@@ -1643,6 +1742,7 @@
         <value xml:lang="hi-IN">खाता</value>
         <value xml:lang="it">Utenza</value>
         <value xml:lang="ja">アカウント所有者</value>
+        <value xml:lang="ko">계정 소유자</value>
         <value xml:lang="nl">Account van</value>
         <value xml:lang="pt-BR">Conta</value>
         <value xml:lang="vi">Tài khoản sở hữu bởi</value>
@@ -1657,6 +1757,7 @@
         <value xml:lang="hi-IN">एजेंट</value>
         <value xml:lang="it">Agente</value>
         <value xml:lang="ja">代理人</value>
+        <value xml:lang="ko">대리인</value>
         <value xml:lang="nl">Agent/vertegenwoordiger</value>
         <value xml:lang="pt-BR">Representante</value>
         <value xml:lang="ro">Agent</value>
@@ -1674,6 +1775,7 @@
         <value xml:lang="hi-IN">सहायक</value>
         <value xml:lang="it">Assistente</value>
         <value xml:lang="ja">アシスタント</value>
+        <value xml:lang="ko">비서</value>
         <value xml:lang="nl">Assistent</value>
         <value xml:lang="pt-BR">Assistente</value>
         <value xml:lang="vi">Trợ lý</value>
@@ -1688,6 +1790,7 @@
         <value xml:lang="hi-IN">ब्लॉग उपयोगकर्ता</value>
         <value xml:lang="it">Utente blog</value>
         <value xml:lang="ja">ブログユーザ</value>
+        <value xml:lang="ko">블로그 사용자</value>
         <value xml:lang="pt-BR">Usuário do blog</value>
         <value xml:lang="ro">Blog Utilizator</value>
         <value xml:lang="ru">Пользователь блога</value>
@@ -1704,6 +1807,7 @@
         <value xml:lang="hi-IN">निचला(Child)</value>
         <value xml:lang="it">Figlio</value>
         <value xml:lang="ja">下位(子)</value>
+        <value xml:lang="ko">하위</value>
         <value xml:lang="nl">Afstammeling</value>
         <value xml:lang="pt-BR">Filho</value>
         <value xml:lang="vi">Con</value>
@@ -1718,6 +1822,7 @@
         <value xml:lang="hi-IN">संपर्क</value>
         <value xml:lang="it">Contatto</value>
         <value xml:lang="ja">連絡</value>
+        <value xml:lang="ko">연락처</value>
         <value xml:lang="nl">Contact</value>
         <value xml:lang="pt-BR">Contato</value>
         <value xml:lang="ro">Contact</value>
@@ -1735,6 +1840,7 @@
         <value xml:lang="hi-IN">ग्राहक</value>
         <value xml:lang="it">Cliente</value>
         <value xml:lang="ja">顧客</value>
+        <value xml:lang="ko">고객</value>
         <value xml:lang="nl">Client/klant</value>
         <value xml:lang="pt-BR">Cliente</value>
         <value xml:lang="ro">Client</value>
@@ -1752,6 +1858,7 @@
         <value xml:lang="hi-IN">वितरक</value>
         <value xml:lang="it">Distributore</value>
         <value xml:lang="ja">ディストリビュータ</value>
+        <value xml:lang="ko">유통업체</value>
         <value xml:lang="nl">Distributiekanaal</value>
         <value xml:lang="pt-BR">Distribuidor</value>
         <value xml:lang="ro">Distribuitor</value>
@@ -1769,6 +1876,7 @@
         <value xml:lang="hi-IN">कर्मचारी</value>
         <value xml:lang="it">Impiegato</value>
         <value xml:lang="ja">従業員</value>
+        <value xml:lang="ko">직원</value>
         <value xml:lang="nl">Aanstelling</value>
         <value xml:lang="pt-BR">Empregado</value>
         <value xml:lang="ro">Functionar</value>
@@ -1786,6 +1894,7 @@
         <value xml:lang="hi-IN">मित्र</value>
         <value xml:lang="it">Amico</value>
         <value xml:lang="ja">友人</value>
+        <value xml:lang="ko">친구</value>
         <value xml:lang="nl">Vriend</value>
         <value xml:lang="pt-BR">Amigo</value>
         <value xml:lang="vi">Bạn</value>
@@ -1801,6 +1910,7 @@
         <value xml:lang="hi-IN">समूह के सदस्य</value>
         <value xml:lang="it">Gruppo membro</value>
         <value xml:lang="ja">組織メンバ</value>
+        <value xml:lang="ko">조직 구성원</value>
         <value xml:lang="nl">Lid groep</value>
         <value xml:lang="pt-BR">Membro de grupo</value>
         <value xml:lang="ro">Membru Grup</value>
@@ -1818,6 +1928,7 @@
         <value xml:lang="hi-IN">होस्ट सर्वर के आगंतुक</value>
         <value xml:lang="it">Visitatore server host</value>
         <value xml:lang="ja">ホストサーバ訪問者</value>
+        <value xml:lang="ko">호스트 서버 방문자</value>
         <value xml:lang="pt-BR">Visitante de Servidor</value>
         <value xml:lang="ro">Vizitator Server Host</value>
         <value xml:lang="ru">Посетитель хостинга</value>
@@ -1834,6 +1945,7 @@
         <value xml:lang="hi-IN">मुख्य स्वामी</value>
         <value xml:lang="it">Proprietario</value>
         <value xml:lang="ja">リード所有者</value>
+        <value xml:lang="ko">리드 소유자</value>
         <value xml:lang="nl">Lead eigenaar/manager</value>
         <value xml:lang="pt-BR">Proprietário principal</value>
         <value xml:lang="vi">Đầu mối sở hữu bởi</value>
@@ -1848,6 +1960,7 @@
         <value xml:lang="hi-IN">मुख्य रिश्ता</value>
         <value xml:lang="it">Relazione di proprietà</value>
         <value xml:lang="ja">リード関係</value>
+        <value xml:lang="ko">리드 관계</value>
         <value xml:lang="nl">Lead relatie</value>
         <value xml:lang="vi">Quan hệ của đầu mối</value>
         <value xml:lang="zh">线索关系</value>
@@ -1862,6 +1975,7 @@
         <value xml:lang="hi-IN">प्रबंधक</value>
         <value xml:lang="it">Capo ufficio</value>
         <value xml:lang="ja">マネージャ</value>
+        <value xml:lang="ko">관리자</value>
         <value xml:lang="nl">Manager</value>
         <value xml:lang="pt-BR">Gerente</value>
         <value xml:lang="ro">Sef oficiu</value>
@@ -1880,6 +1994,7 @@
         <value xml:lang="hi-IN">स्वामी</value>
         <value xml:lang="it">Proprietario</value>
         <value xml:lang="ja">所有者</value>
+        <value xml:lang="ko">소유자</value>
         <value xml:lang="nl">Eigenaar</value>
         <value xml:lang="pt-BR">Proprietário</value>
         <value xml:lang="vi">Sở hữu</value>
@@ -1894,6 +2009,7 @@
         <value xml:lang="hi-IN">जनक(Parent)</value>
         <value xml:lang="it">Padre</value>
         <value xml:lang="ja">上位(親)</value>
+        <value xml:lang="ko">상위</value>
         <value xml:lang="pt-BR">Precursor</value>
         <value xml:lang="vi">Cha</value>
         <value xml:lang="zh">上级</value>
@@ -1907,6 +2023,7 @@
         <value xml:lang="hi-IN">जनक खाता(Parent account)</value>
         <value xml:lang="it">Utenza padre</value>
         <value xml:lang="ja">上位(親)のアカウント</value>
+        <value xml:lang="ko">상위 계정</value>
         <value xml:lang="pt-BR">Conta precursora</value>
         <value xml:lang="vi">Tài khoản cha</value>
         <value xml:lang="zh">上级账户</value>
@@ -1920,6 +2037,7 @@
         <value xml:lang="hi-IN">साथी</value>
         <value xml:lang="it">Socio</value>
         <value xml:lang="ja">パートナー</value>
+        <value xml:lang="ko">파트너</value>
         <value xml:lang="nl">Partnerschap</value>
         <value xml:lang="pt-BR">Sócio</value>
         <value xml:lang="ro">Asociat</value>
@@ -1936,6 +2054,7 @@
         <value xml:lang="fr">Rapporter à</value>
         <value xml:lang="it">Riporta a</value>
         <value xml:lang="ja">報告先</value>
+        <value xml:lang="ko">보고 대상</value>
         <value xml:lang="nl">Rapporteert aan</value>
         <value xml:lang="pt-BR">Relatar-se a</value>
         <value xml:lang="vi">Báo cáo đến</value>
@@ -1950,6 +2069,7 @@
         <value xml:lang="hi-IN">बिक्री संबद्ध</value>
         <value xml:lang="it">Affiliato vendite</value>
         <value xml:lang="ja">販売アフィリエイト</value>
+        <value xml:lang="ko">판매 제휴사</value>
         <value xml:lang="nl">Verkoopfiliaal</value>
         <value xml:lang="pt-BR">Parceiro de vendas</value>
         <value xml:lang="ro">Afiliat Vanzare</value>
@@ -1966,6 +2086,7 @@
         <value xml:lang="hi-IN">पति या पत्नी</value>
         <value xml:lang="it">Sposo</value>
         <value xml:lang="ja">配偶者</value>
+        <value xml:lang="ko">배우자</value>
         <value xml:lang="nl">Ega(a)</value>
         <value xml:lang="pt-BR">Esposo</value>
         <value xml:lang="vi">Vợ/Chồng</value>
@@ -1980,6 +2101,7 @@
         <value xml:lang="hi-IN">प्रदायक</value>
         <value xml:lang="it">Fornitore</value>
         <value xml:lang="ja">サプライヤ</value>
+        <value xml:lang="ko">공급업체</value>
         <value xml:lang="nl">Leverancier</value>
         <value xml:lang="pt-BR">Fornecedor</value>
         <value xml:lang="ro">Furnizor</value>
@@ -1997,6 +2119,7 @@
         <value xml:lang="hi-IN">आईएसपी(ISP) आगंतुक</value>
         <value xml:lang="it">Visitatore ISP</value>
         <value xml:lang="ja">ISP訪問者</value>
+        <value xml:lang="ko">ISP 방문자</value>
         <value xml:lang="pt-BR">Visitante ISP</value>
         <value xml:lang="ro">Visitator ISP</value>
         <value xml:lang="ru">Посетитель интернет-провайдера</value>
@@ -2013,6 +2136,7 @@
         <value xml:lang="hi-IN">वेब मास्टर</value>
         <value xml:lang="it">Web master</value>
         <value xml:lang="ja">Webマスタ</value>
+        <value xml:lang="ko">웹 마스터</value>
         <value xml:lang="pt-BR">Web master</value>
         <value xml:lang="ro">Web Master</value>
         <value xml:lang="ru">Web мастер</value>
@@ -2030,6 +2154,7 @@
         <value xml:lang="hi-IN">स्वचालित(Automated) एजेंट</value>
         <value xml:lang="it">Agente automatizzato</value>
         <value xml:lang="ja">自動エージェント</value>
+        <value xml:lang="ko">자동 에이전트</value>
         <value xml:lang="pt-BR">Agente automático</value>
         <value xml:lang="ro">Agent Automatizat</value>
         <value xml:lang="ru">Автоматический агент</value>
@@ -2047,6 +2172,7 @@
         <value xml:lang="hi-IN">व्यापारसंध</value>
         <value xml:lang="it">Societa per azioni</value>
         <value xml:lang="ja">法人</value>
+        <value xml:lang="ko">법인</value>
         <value xml:lang="nl">Onderneming/corporatie</value>
         <value xml:lang="pt-BR">Empresa</value>
         <value xml:lang="ro">Societate pe Actiuni</value>
@@ -2065,6 +2191,7 @@
         <value xml:lang="hi-IN">परिवार</value>
         <value xml:lang="it">Famiglia</value>
         <value xml:lang="ja">家族</value>
+        <value xml:lang="ko">가족</value>
         <value xml:lang="nl">Familie</value>
         <value xml:lang="pt-BR">Família</value>
         <value xml:lang="ro">Familie</value>
@@ -2083,6 +2210,7 @@
         <value xml:lang="hi-IN">सरकारी एजेंसी</value>
         <value xml:lang="it">Agenzia governativa</value>
         <value xml:lang="ja">政府機関</value>
+        <value xml:lang="ko">정부 기관</value>
         <value xml:lang="nl">Overheidsinstantie</value>
         <value xml:lang="pt-BR">Agência governamental</value>
         <value xml:lang="ro">Agentie Guvernamentala</value>
@@ -2101,6 +2229,7 @@
         <value xml:lang="hi-IN">अनौपचारिक समूह</value>
         <value xml:lang="it">Gruppo informale</value>
         <value xml:lang="ja">非公式組織</value>
+        <value xml:lang="ko">비공식 조직</value>
         <value xml:lang="nl">Informele groep</value>
         <value xml:lang="pt-BR">Grupo informal</value>
         <value xml:lang="ro">Grup Informal</value>
@@ -2119,6 +2248,7 @@
         <value xml:lang="hi-IN">कानूनी संगठन</value>
         <value xml:lang="it">Organizzazione legale</value>
         <value xml:lang="ja">法的組織</value>
+        <value xml:lang="ko">법적 조직</value>
         <value xml:lang="nl">Legale entiteit/organisatie</value>
         <value xml:lang="pt-BR">Pessoa jurídica</value>
         <value xml:lang="ro">Organitie Legala</value>
@@ -2137,6 +2267,7 @@
         <value xml:lang="hi-IN">पार्टी समूह</value>
         <value xml:lang="it">Gruppo soggetto</value>
         <value xml:lang="ja">取引先グループ</value>
+        <value xml:lang="ko">관계자 조직</value>
         <value xml:lang="nl">Groep</value>
         <value xml:lang="pt-BR">Grupo de participantes</value>
         <value xml:lang="ro">Grup Subiect</value>
@@ -2155,6 +2286,7 @@
         <value xml:lang="hi-IN">व्यक्ति</value>
         <value xml:lang="it">Persona</value>
         <value xml:lang="ja">人</value>
+        <value xml:lang="ko">개인</value>
         <value xml:lang="nl">Persoon</value>
         <value xml:lang="pt-BR">Pessoa</value>
         <value xml:lang="ro">Persoana</value>
@@ -2173,6 +2305,7 @@
         <value xml:lang="hi-IN">टीम</value>
         <value xml:lang="it">Squadra</value>
         <value xml:lang="ja">チーム</value>
+        <value xml:lang="ko">팀</value>
         <value xml:lang="pt-BR">Equipe</value>
         <value xml:lang="ro">Echipa</value>
         <value xml:lang="ru">Рабочая группа</value>
@@ -2189,6 +2322,7 @@
         <value xml:lang="hi-IN">खाता</value>
         <value xml:lang="it">Utenza</value>
         <value xml:lang="ja">アカウント</value>
+        <value xml:lang="ko">계정</value>
         <value xml:lang="pt-BR">Conta</value>
         <value xml:lang="vi">Tài khoản</value>
         <value xml:lang="zh">账户</value>
@@ -2202,6 +2336,7 @@
         <value xml:lang="hi-IN">मुख्य खाता</value>
         <value xml:lang="it">Utenza leader</value>
         <value xml:lang="ja">アカウントリード</value>
+        <value xml:lang="ko">계정 리드</value>
         <value xml:lang="pt-BR">Conta principal</value>
         <value xml:lang="vi">Tài khoản đầu mối</value>
         <value xml:lang="zh">账户线索</value>
@@ -2214,6 +2349,7 @@
         <value xml:lang="fr">Destinataire</value>
         <value xml:lang="it">Destinatario</value>
         <value xml:lang="ja">宛先</value>
+        <value xml:lang="ko">수신인</value>
         <value xml:lang="nl">Geaddresseerde</value>
         <value xml:lang="pt-BR">Destinatário</value>
         <value xml:lang="vi">Địa chỉ</value>
@@ -2229,6 +2365,7 @@
         <value xml:lang="hi-IN">प्रशासक</value>
         <value xml:lang="it">Amministratore</value>
         <value xml:lang="ja">管理者</value>
+        <value xml:lang="ko">관리자</value>
         <value xml:lang="pt-BR">Administrador</value>
         <value xml:lang="ro">Administrator</value>
         <value xml:lang="ru">Администратор</value>
@@ -2246,6 +2383,7 @@
         <value xml:lang="hi-IN">संबद्ध</value>
         <value xml:lang="it">Affiliato</value>
         <value xml:lang="ja">アフィリエイト</value>
+        <value xml:lang="ko">제휴사</value>
         <value xml:lang="nl">Filiaal</value>
         <value xml:lang="pt-BR">Afiliado</value>
         <value xml:lang="ro">Afiliat</value>
@@ -2264,6 +2402,7 @@
         <value xml:lang="hi-IN">एजेंट</value>
         <value xml:lang="it">Agente</value>
         <value xml:lang="ja">代理人</value>
+        <value xml:lang="ko">대리인</value>
         <value xml:lang="nl">Agent/vertegenwoordiger</value>
         <value xml:lang="pt-BR">Representante</value>
         <value xml:lang="ro">Agent</value>
@@ -2282,6 +2421,7 @@
         <value xml:lang="hi-IN">अनुमोदक</value>
         <value xml:lang="it">Approvatore</value>
         <value xml:lang="ja">承認者</value>
+        <value xml:lang="ko">승인자</value>
         <value xml:lang="nl">Fiatteur</value>
         <value xml:lang="pt-BR">Responsável pela aprovação</value>
         <value xml:lang="ro">Aprobat</value>
@@ -2299,6 +2439,7 @@
         <value xml:lang="hi-IN">संघ</value>
         <value xml:lang="it">Associazione</value>
         <value xml:lang="ja">関連</value>
+        <value xml:lang="ko">연관</value>
         <value xml:lang="nl">Associatie</value>
         <value xml:lang="pt-BR">Associação</value>
         <value xml:lang="ro">Asociatie</value>
@@ -2317,6 +2458,7 @@
         <value xml:lang="hi-IN">स्वचालित(Automated) एजेंट</value>
         <value xml:lang="it">Agento automatizzato</value>
         <value xml:lang="ja">自動エージェント</value>
+        <value xml:lang="ko">자동 에이전트</value>
         <value xml:lang="pt-BR">Agente automático</value>
         <value xml:lang="ro">Agent Automatizat</value>
         <value xml:lang="ru">Автоматический агент</value>
@@ -2333,6 +2475,7 @@
         <value xml:lang="hi-IN">ब्लाइंड कॉपी(BCC)</value>
         <value xml:lang="it">Copia nascosta</value>
         <value xml:lang="ja">ブラインドコピー(BCC)</value>
+        <value xml:lang="ko">숨은참조</value>
         <value xml:lang="nl">BCC ontvanger(s)</value>
         <value xml:lang="pt-BR">Cópia oculta</value>
         <value xml:lang="vi">Tự động sao chép</value>
@@ -2347,6 +2490,7 @@
         <value xml:lang="hi-IN">विक्रेता-से-बिल</value>
         <value xml:lang="it">Fatturare dal fornitore</value>
         <value xml:lang="ja">ベンダからの請求先</value>
+        <value xml:lang="ko">공급업체 청구처</value>
         <value xml:lang="nl">Zendende partij (leverancier) factuur</value>
         <value xml:lang="pt-BR">Fatura do fornecedor</value>
         <value xml:lang="ro">Factura De la Furnizor</value>
@@ -2364,6 +2508,7 @@
         <value xml:lang="hi-IN">ग्राहक को बिल</value>
         <value xml:lang="it">Fatturare al cliente</value>
         <value xml:lang="ja">請求先顧客</value>
+        <value xml:lang="ko">고객 청구처</value>
         <value xml:lang="nl">Ontvangende partij (klant) factuur</value>
         <value xml:lang="pt-BR">Nota para o cliente</value>
         <value xml:lang="ro">Factura la Client</value>
@@ -2381,6 +2526,7 @@
         <value xml:lang="hi-IN">ब्लॉग</value>
         <value xml:lang="it">Blog</value>
         <value xml:lang="ja">ブログ</value>
+        <value xml:lang="ko">블로그</value>
         <value xml:lang="pt-BR">Blog</value>
         <value xml:lang="ro">Blog</value>
         <value xml:lang="ru">Блог</value>
@@ -2397,6 +2543,7 @@
         <value xml:lang="hi-IN">ब्लॉग प्रशासक</value>
         <value xml:lang="it">Amministratore blog</value>
         <value xml:lang="ja">ブログ管理者</value>
+        <value xml:lang="ko">블로그 관리자</value>
         <value xml:lang="pt-BR">Administrador do blog</value>
         <value xml:lang="ro">Blog Administrator</value>
         <value xml:lang="ru">Администратор блога</value>
@@ -2413,6 +2560,7 @@
         <value xml:lang="hi-IN">ब्लॉग लेखक</value>
         <value xml:lang="it">Autore blog</value>
         <value xml:lang="ja">ブログ作者</value>
+        <value xml:lang="ko">블로그 작성자</value>
         <value xml:lang="pt-BR">Autor do Blog</value>
         <value xml:lang="ro">Blog Autor</value>
         <value xml:lang="ru">Автор блога</value>
@@ -2429,6 +2577,7 @@
         <value xml:lang="hi-IN">ब्लॉग संपादक</value>
         <value xml:lang="it">Editor blog</value>
         <value xml:lang="ja">ブログ編集者</value>
+        <value xml:lang="ko">블로그 편집자</value>
         <value xml:lang="pt-BR">Editor do blog</value>
         <value xml:lang="ro">Blog Editor</value>
         <value xml:lang="ru">Редактор блога</value>
@@ -2445,6 +2594,7 @@
         <value xml:lang="hi-IN">ब्लॉग अतिथि</value>
         <value xml:lang="it">Ospite blog</value>
         <value xml:lang="ja">ブログゲスト</value>
+        <value xml:lang="ko">블로그 게스트</value>
         <value xml:lang="pt-BR">Visitante do blog</value>
         <value xml:lang="ro">Blog Oaspete</value>
         <value xml:lang="ru">Гость блога</value>
@@ -2461,6 +2611,7 @@
         <value xml:lang="hi-IN">ब्लॉग प्रकाशक</value>
         <value xml:lang="it">Pubblicatore blog</value>
         <value xml:lang="ja">ブログ公開者</value>
+        <value xml:lang="ko">블로그 게시자</value>
         <value xml:lang="pt-BR">Editor do blog (publicação)</value>
         <value xml:lang="ro">Blog Publicator</value>
         <value xml:lang="ru">Издатель блога</value>
@@ -2477,6 +2628,7 @@
         <value xml:lang="hi-IN">ब्लॉग उपयोगकर्ता</value>
         <value xml:lang="it">Utente blog</value>
         <value xml:lang="ja">ブログユーザ</value>
+        <value xml:lang="ko">블로그 사용자</value>
         <value xml:lang="pt-BR">Usuário do blog</value>
         <value xml:lang="ro">Blog Utilizator</value>
         <value xml:lang="ru">Пользователь блога</value>
@@ -2491,6 +2643,7 @@
         <value xml:lang="hi-IN">थोक ग्राहक</value>
         <value xml:lang="it">Grosso cliente</value>
         <value xml:lang="ja">大口顧客</value>
+        <value xml:lang="ko">대량 고객</value>
         <value xml:lang="nl">Bulk klant</value>
         <value xml:lang="pt-BR">Cliente de volume</value>
         <value xml:lang="vi">Khách hàng tạm thời (Bulk)</value>
@@ -2506,6 +2659,7 @@
         <value xml:lang="hi-IN">क्रेता</value>
         <value xml:lang="it">Compratore </value>
         <value xml:lang="ja">バイヤー</value>
+        <value xml:lang="ko">구매자</value>
         <value xml:lang="nl">Inkoper</value>
         <value xml:lang="pt-BR">Comprador</value>
         <value xml:lang="ro">Cumparator </value>
@@ -2523,6 +2677,7 @@
         <value xml:lang="hi-IN">कैलेंडर</value>
         <value xml:lang="it">Calendario</value>
         <value xml:lang="ja">時程表</value>
+        <value xml:lang="ko">일정</value>
         <value xml:lang="pt-BR">Agenda</value>
         <value xml:lang="ro">Calendar</value>
         <value xml:lang="ru">Календарь</value>
@@ -2539,6 +2694,7 @@
         <value xml:lang="hi-IN">कैलेंडर अटेंडी</value>
         <value xml:lang="it">Membro del calendario</value>
         <value xml:lang="ja">時程表参加者</value>
+        <value xml:lang="ko">일정 참석자</value>
         <value xml:lang="pt-BR">Membro da agenda</value>
         <value xml:lang="ro">Membru din Calendar</value>
         <value xml:lang="ru">Назначение в календаре</value>
@@ -2555,6 +2711,7 @@
         <value xml:lang="hi-IN">कैलेंडर प्रतिनिधि</value>
         <value xml:lang="it">Delegato del calendario</value>
         <value xml:lang="ja">時程表代表</value>
+        <value xml:lang="ko">일정 대리인</value>
         <value xml:lang="pt-BR">Representante de agenda</value>
         <value xml:lang="ro">Delegat din Calendar</value>
         <value xml:lang="ru">Делегирование в календаре</value>
@@ -2570,6 +2727,7 @@
         <value xml:lang="hi-IN">कैलेंडर मेजबान</value>
         <value xml:lang="it">Ospite calendario</value>
         <value xml:lang="ja">時程表ホスト</value>
+        <value xml:lang="ko">일정 호스트</value>
         <value xml:lang="pt-BR">Anfitrião de agenda</value>
         <value xml:lang="vi">Địa điểm hội thảo</value>
         <value xml:lang="zh">日历主机</value>
@@ -2583,6 +2741,7 @@
         <value xml:lang="hi-IN">कैलेंडर आयोजक</value>
         <value xml:lang="it">Organizzatore del calendario</value>
         <value xml:lang="ja">時程表主催者</value>
+        <value xml:lang="ko">일정 주최자</value>
         <value xml:lang="pt-BR">Organizador da agenda</value>
         <value xml:lang="ro">Organizatorul Calendarului</value>
         <value xml:lang="ru">Календарный организатор</value>
@@ -2599,6 +2758,7 @@
         <value xml:lang="hi-IN">कैलेंडर स्वामी</value>
         <value xml:lang="it">Proprietario del calendario</value>
         <value xml:lang="ja">時程表所有者</value>
+        <value xml:lang="ko">일정 소유자</value>
         <value xml:lang="pt-BR">Dono da agenda</value>
         <value xml:lang="ro">Proprietaul Calendarului</value>
         <value xml:lang="ru">Владелец календаря</value>
@@ -2615,6 +2775,7 @@
         <value xml:lang="hi-IN">वाहक</value>
         <value xml:lang="it">Corriere</value>
         <value xml:lang="ja">運送業者</value>
+        <value xml:lang="ko">운송업체</value>
         <value xml:lang="nl">Transporteur</value>
         <value xml:lang="pt-BR">Transportador</value>
         <value xml:lang="ro">Corier</value>
@@ -2633,6 +2794,7 @@
         <value xml:lang="hi-IN">खजांची</value>
         <value xml:lang="it">Cassiere </value>
         <value xml:lang="ja">出納係</value>
+        <value xml:lang="ko">출납원</value>
         <value xml:lang="nl">Kassier</value>
         <value xml:lang="pt-BR">Caixa</value>
         <value xml:lang="ro">Casier </value>
@@ -2649,6 +2811,7 @@
         <value xml:lang="hi-IN">कार्बन कॉपी</value>
         <value xml:lang="it">Copia conoscenza</value>
         <value xml:lang="ja">カーボンコピー(CC)</value>
+        <value xml:lang="ko">참조</value>
         <value xml:lang="pt-BR">Cópia carbono</value>
         <value xml:lang="vi">Sao chép giấy than</value>
         <value xml:lang="zh">复印</value>
@@ -2663,6 +2826,7 @@
         <value xml:lang="hi-IN">ग्राहक</value>
         <value xml:lang="it">Client</value>
         <value xml:lang="ja">クライアント</value>
+        <value xml:lang="ko">고객사</value>
         <value xml:lang="nl">Client/klant</value>
         <value xml:lang="pt-BR">Cliente</value>
         <value xml:lang="ro">Client</value>
@@ -2681,6 +2845,7 @@
         <value xml:lang="hi-IN">ग्राहक विश्लेषक</value>
         <value xml:lang="it">Analista della clientela</value>
         <value xml:lang="ja">クライアント分析</value>
+        <value xml:lang="ko">고객사 분석자</value>
         <value xml:lang="pt-BR">Analista de clientes</value>
         <value xml:lang="vi">Phân tích khách hàng</value>
         <value xml:lang="zh">客户分析员</value>
@@ -2694,6 +2859,7 @@
         <value xml:lang="hi-IN">ग्राहक बिलिंग</value>
         <value xml:lang="it">Fatturazione clientela</value>
         <value xml:lang="ja">クライアント請求</value>
+        <value xml:lang="ko">고객사 청구 담당</value>
         <value xml:lang="pt-BR">Cobrança de clientes</value>
         <value xml:lang="vi">Thanh toán</value>
         <value xml:lang="zh">客户收款员</value>
@@ -2707,6 +2873,7 @@
         <value xml:lang="hi-IN">ग्राहक प्रबंधक</value>
         <value xml:lang="it">Responsabile della clientela</value>
         <value xml:lang="ja">クライアント管理者</value>
+        <value xml:lang="ko">고객사 관리자</value>
         <value xml:lang="pt-BR">Gerente de clientes</value>
         <value xml:lang="vi">Quản lý khách hàng</value>
         <value xml:lang="zh">客户经理</value>
@@ -2721,6 +2888,7 @@
         <value xml:lang="hi-IN">संचार भागीदार</value>
         <value xml:lang="it">Partecipante alle comunicazioni</value>
         <value xml:lang="ja">通信参与者</value>
+        <value xml:lang="ko">커뮤니케이션 참여자</value>
         <value xml:lang="pt-BR">Participante de comunicação</value>
         <value xml:lang="vi">Nguyên tắc phối hợp</value>
         <value xml:lang="zh">沟通参与人</value>
@@ -2735,6 +2903,7 @@
         <value xml:lang="hi-IN">प्रतिद्वंद्वी</value>
         <value xml:lang="it">Competitore</value>
         <value xml:lang="ja">競合</value>
+        <value xml:lang="ko">경쟁업체</value>
         <value xml:lang="nl">Concurrent</value>
         <value xml:lang="pt-BR">Competidor</value>
         <value xml:lang="ro">Concurent</value>
@@ -2753,6 +2922,7 @@
         <value xml:lang="hi-IN">उपभोक्ता</value>
         <value xml:lang="it">Consumatore</value>
         <value xml:lang="ja">消費者</value>
+        <value xml:lang="ko">소비자</value>
         <value xml:lang="nl">Consument</value>
         <value xml:lang="pt-BR">Consumidor</value>
         <value xml:lang="ro">Consumator</value>
@@ -2770,6 +2940,7 @@
         <value xml:lang="hi-IN">संपर्क</value>
         <value xml:lang="it">Contatto</value>
         <value xml:lang="ja">連絡</value>
+        <value xml:lang="ko">연락처</value>
         <value xml:lang="nl">Contact</value>
         <value xml:lang="pt-BR">Contato</value>
         <value xml:lang="ro">Contat</value>
@@ -2786,6 +2957,7 @@
         <value xml:lang="hi-IN">सामग्री(Content) के सदस्य</value>
         <value xml:lang="it">Membro contenuto</value>
         <value xml:lang="ja">コンテンツメンバ</value>
+        <value xml:lang="ko">콘텐츠 멤버</value>
         <value xml:lang="pt-BR">Membro de conteúdo</value>
         <value xml:lang="vi">Thành viên nội dung tin tức</value>
         <value xml:lang="zh">内容成员</value>
@@ -2798,6 +2970,7 @@
         <value xml:lang="hi-IN">सामग्री(Content) प्रशासक</value>
         <value xml:lang="it">Amministratore contenuto</value>
         <value xml:lang="ja">コンテンツ管理者</value>
+        <value xml:lang="ko">콘텐츠 관리자</value>
         <value xml:lang="nl">Content administrateur</value>
         <value xml:lang="pt-BR">Administrador de conteúdo</value>
         <value xml:lang="vi">Quản trị nội dung</value>
@@ -2811,6 +2984,7 @@
         <value xml:lang="hi-IN">सामग्री(Content) लेखक</value>
         <value xml:lang="it">Autore contenuto</value>
         <value xml:lang="ja">コンテンツ作者</value>
+        <value xml:lang="ko">콘텐츠 작성자</value>
         <value xml:lang="pt-BR">Autor de conteúdo</value>
         <value xml:lang="vi">Tác giả nội dung</value>
         <value xml:lang="zh">内容作者</value>
@@ -2823,6 +2997,7 @@
         <value xml:lang="hi-IN">सामग्री(Content) संपादक</value>
         <value xml:lang="it">Redattore contenuto</value>
         <value xml:lang="ja">コンテンツ編集者</value>
+        <value xml:lang="ko">콘텐츠 편집자</value>
         <value xml:lang="nl">Content auteur</value>
         <value xml:lang="pt-BR">Editor de conteúdo</value>
         <value xml:lang="vi">Người viết nội dung</value>
@@ -2836,6 +3011,7 @@
         <value xml:lang="hi-IN">सामग्री(Content) अतिथि</value>
         <value xml:lang="it">Ospite contenuto</value>
         <value xml:lang="ja">コンテンツゲスト</value>
+        <value xml:lang="ko">콘텐츠 게스트</value>
         <value xml:lang="pt-BR">Visitante de conteúdo</value>
         <value xml:lang="vi">Khách</value>
         <value xml:lang="zh">内容访客</value>
@@ -2848,6 +3024,7 @@
         <value xml:lang="hi-IN">सामग्री(Content) प्रकाशक</value>
         <value xml:lang="it">Editore contenuto</value>
         <value xml:lang="ja">コンテンツ公開者</value>
+        <value xml:lang="ko">콘텐츠 게시자</value>
         <value xml:lang="pt-BR">Editor de conteúdo(Publicação)</value>
         <value xml:lang="vi">Xuất bản nội dung tin tức</value>
         <value xml:lang="zh">内容发布者</value>
@@ -2860,6 +3037,7 @@
         <value xml:lang="hi-IN">सामग्री(Content) उपयोगकर्ता</value>
         <value xml:lang="it">Utente contenuto</value>
         <value xml:lang="ja">コンテンツユーザ</value>
+        <value xml:lang="ko">콘텐츠 사용자</value>
         <value xml:lang="pt-BR">Usuário de conteúdo</value>
         <value xml:lang="vi">Người dùng nội dung</value>
         <value xml:lang="zh">内容用户</value>
@@ -2873,6 +3051,7 @@
         <value xml:lang="hi-IN">ठेकेदार</value>
         <value xml:lang="it">Contrattatore</value>
         <value xml:lang="ja">契約先</value>
+        <value xml:lang="ko">계약업체</value>
         <value xml:lang="nl">Aannemer</value>
         <value xml:lang="pt-BR">Empreiteiro</value>
         <value xml:lang="ro">Contract</value>
@@ -2891,6 +3070,7 @@
         <value xml:lang="hi-IN">ग्राहक</value>
         <value xml:lang="it">Cliente</value>
         <value xml:lang="ja">顧客</value>
+        <value xml:lang="ko">고객</value>
         <value xml:lang="nl">Client/klant</value>
         <value xml:lang="pt-BR">Cliente</value>
         <value xml:lang="ro">Client</value>
@@ -2908,6 +3088,7 @@
         <value xml:lang="hi-IN">विभाग</value>
         <value xml:lang="it">Reparto </value>
         <value xml:lang="ja">部門</value>
+        <value xml:lang="ko">부서</value>
         <value xml:lang="nl">Afdeling</value>
         <value xml:lang="pt-BR">Departamento</value>
         <value xml:lang="ro">Compartiment </value>
@@ -2925,6 +3106,7 @@
         <value xml:lang="hi-IN">वितरण चैनल</value>
         <value xml:lang="it">Canale di distribuzione</value>
         <value xml:lang="ja">ディストリビューションチャネル</value>
+        <value xml:lang="ko">유통 채널</value>
         <value xml:lang="nl">Distributiekanaal</value>
         <value xml:lang="pt-BR">Rede de distribuição</value>
         <value xml:lang="ro">Canal de Distributie</value>
@@ -2942,6 +3124,7 @@
         <value xml:lang="hi-IN">वितरक</value>
         <value xml:lang="it">Distributore</value>
         <value xml:lang="ja">ディストリビュータ</value>
+        <value xml:lang="ko">유통업체</value>
         <value xml:lang="nl">Distributeur</value>
         <value xml:lang="pt-BR">Distribuidor</value>
         <value xml:lang="ro">Distributor</value>
@@ -2959,6 +3142,7 @@
         <value xml:lang="hi-IN">विभाजन</value>
         <value xml:lang="it">Divisione</value>
         <value xml:lang="ja">部</value>
+        <value xml:lang="ko">사업부</value>
         <value xml:lang="nl">Divisie</value>
         <value xml:lang="pt-BR">Divisão</value>
         <value xml:lang="ro">Diviziune</value>
@@ -2975,6 +3159,7 @@
         <value xml:lang="hi-IN">ईमेल प्रशासक</value>
         <value xml:lang="it">Amministratore email</value>
         <value xml:lang="ja">Eメール管理者</value>
+        <value xml:lang="ko">이메일 관리자</value>
         <value xml:lang="pt-BR">Administrador de e-mail</value>
         <value xml:lang="vi">Thư điện tử quản trị</value>
         <value xml:lang="zh">电子邮件管理员</value>
@@ -2988,6 +3173,7 @@
         <value xml:lang="hi-IN">कर्मचारी</value>
         <value xml:lang="it">Impiegato</value>
         <value xml:lang="ja">従業員</value>
+        <value xml:lang="ko">직원</value>
         <value xml:lang="nl">Medewerker</value>
         <value xml:lang="pt-BR">Empregado</value>
         <value xml:lang="ro">Functionar</value>
@@ -3005,6 +3191,7 @@
         <value xml:lang="hi-IN">अंत-प्रयोक्ता ग्राहक</value>
         <value xml:lang="it">Cliente utente finale</value>
         <value xml:lang="ja">エンドユーザ顧客</value>
+        <value xml:lang="ko">최종사용자 고객</value>
         <value xml:lang="nl">Eindgebruiker</value>
         <value xml:lang="pt-BR">Consumidor final</value>
         <value xml:lang="ro">Utilizator-Final Client</value>
@@ -3022,6 +3209,7 @@
         <value xml:lang="hi-IN">परिवार के सदस्य</value>
         <value xml:lang="it">Membro della famiglia</value>
         <value xml:lang="ja">家族メンバ</value>
+        <value xml:lang="ko">가족 구성원</value>
         <value xml:lang="nl">Familielid</value>
         <value xml:lang="pt-BR">Membro da família</value>
         <value xml:lang="ro">Membru Familie</value>
@@ -3038,6 +3226,7 @@
         <value xml:lang="hi-IN">अचल संपत्ति रखरखाव अनुदिष्ट</value>
         <value xml:lang="it">Assegna manutenzione cespite</value>
         <value xml:lang="ja">固定資産メンテナンス受託者</value>
+        <value xml:lang="ko">고정자산 유지보수 담당자</value>
         <value xml:lang="pt-BR">Encarregado de manutenção</value>
         <value xml:lang="vi">Phụ trách tài sản cố định</value>
         <value xml:lang="zh">固定资产维修保养受托人</value>
@@ -3050,6 +3239,7 @@
         <value xml:lang="hi-IN">अनुरक्षण प्रबंधक अथवा सुपरवाइजर</value>
         <value xml:lang="it">Gestione manutenzione o supervisore</value>
         <value xml:lang="ja">メンテナンス管理者または監督者</value>
+        <value xml:lang="ko">유지보수 관리자 또는 감독자</value>
         <value xml:lang="pt-BR">Gerente ou supervisor de manutenção</value>
         <value xml:lang="vi">Quản lý hỗ trợ bảo hành (Maintenance Manager)</value>
         <value xml:lang="zh">维修保养管理员或监管者</value>
@@ -3062,6 +3252,7 @@
         <value xml:lang="hi-IN">रखरखाव प्रदायक या सेवा</value>
         <value xml:lang="it">Manutenzione fornitore o servizio</value>
         <value xml:lang="ja">メンテナンスサプライヤまたはサービス</value>
+        <value xml:lang="ko">유지보수 공급업체 또는 서비스</value>
         <value xml:lang="pt-BR">Fornecedor ou serviço de manutenção</value>
         <value xml:lang="vi">Nhà cung cấp bảo hành hoặc dịch vụ</value>
         <value xml:lang="zh">维修保养供应商或服务</value>
@@ -3074,6 +3265,7 @@
         <value xml:lang="hi-IN">रखरखाव कार्यकर्ता</value>
         <value xml:lang="it">Impiegato manutenzione</value>
         <value xml:lang="ja">メンテナンス作業員</value>
+        <value xml:lang="ko">유지보수 작업자</value>
         <value xml:lang="pt-BR">Funcionário de manutenção</value>
         <value xml:lang="vi">Công nhân bảo hành</value>
         <value xml:lang="zh">维修保养工人</value>
@@ -3087,6 +3279,7 @@
         <value xml:lang="hi-IN">होस्टिंग सर्वर</value>
         <value xml:lang="it">Hosting server</value>
         <value xml:lang="ja">ホスティングサーバ</value>
+        <value xml:lang="ko">호스팅 서버</value>
         <value xml:lang="pt-BR">Servidor de hospedagem</value>
         <value xml:lang="ro">Hosting Server</value>
         <value xml:lang="ru">Сервер хостинга</value>
@@ -3103,6 +3296,7 @@
         <value xml:lang="hi-IN">घरेलू</value>
         <value xml:lang="it">Famiglia</value>
         <value xml:lang="ja">世帯</value>
+        <value xml:lang="ko">세대</value>
         <value xml:lang="nl">Huishouding</value>
         <value xml:lang="pt-BR">Unidade familiar</value>
         <value xml:lang="ro">Familia</value>
@@ -3120,6 +3314,7 @@
         <value xml:lang="hi-IN">आंतरिक संगठन</value>
         <value xml:lang="it">Organizzazione interna</value>
         <value xml:lang="ja">内部組織</value>
+        <value xml:lang="ko">내부 조직</value>
         <value xml:lang="nl">Interne organisatie</value>
         <value xml:lang="pt-BR">Organização interna</value>
         <value xml:lang="ro">Organizatie Interna</value>
@@ -3135,6 +3330,7 @@
         <value xml:lang="fr">FAI</value>
         <value xml:lang="hi-IN">आईएसपी(ISP)</value>
         <value xml:lang="it">FAI</value>
+        <value xml:lang="ko">ISP</value>
         <value xml:lang="ru">Провайдер Интернет</value>
         <value xml:lang="zh">互联网服务提供商</value>
         <value xml:lang="zh-TW">網際網服務供應商</value>
@@ -3146,6 +3342,7 @@
         <value xml:lang="hi-IN">नेतृत्व</value>
         <value xml:lang="it">Leader</value>
         <value xml:lang="ja">指揮</value>
+        <value xml:lang="ko">리드</value>
         <value xml:lang="nl">Lead (persoon)</value>
         <value xml:lang="pt-BR">Comando</value>
         <value xml:lang="ro">Lead</value>
@@ -3163,6 +3360,7 @@
         <value xml:lang="hi-IN">लॉगड इन</value>
         <value xml:lang="it">Autenticato</value>
         <value xml:lang="ja">ログイン</value>
+        <value xml:lang="ko">로그인</value>
         <value xml:lang="pt-BR">Conectado</value>
         <value xml:lang="ro">Autentic</value>
         <value xml:lang="ru">Зарегистрированный</value>
@@ -3179,6 +3377,7 @@
         <value xml:lang="hi-IN">सीमित प्रशासक</value>
         <value xml:lang="it">Amministratore limitato</value>
         <value xml:lang="ja">制限管理者</value>
+        <value xml:lang="ko">제한 관리자</value>
         <value xml:lang="pt-BR">Administrador limitado</value>
         <value xml:lang="ro">Administrator Limitat</value>
         <value xml:lang="ru">Ограниченный администратор</value>
@@ -3195,6 +3394,7 @@
         <value xml:lang="hi-IN">प्रबंधक</value>
         <value xml:lang="it">Responsabile</value>
         <value xml:lang="ja">マネージャ</value>
+        <value xml:lang="ko">관리자</value>
         <value xml:lang="pt-BR">Gerente</value>
         <value xml:lang="ro">Responsabil</value>
         <value xml:lang="ru">Менеджер</value>
@@ -3210,6 +3410,7 @@
         <value xml:lang="hi-IN">कारख़ानेदार</value>
         <value xml:lang="it">Produttore</value>
         <value xml:lang="ja">生産者</value>
+        <value xml:lang="ko">제조업체</value>
         <value xml:lang="nl">Fabrikant/producent</value>
         <value xml:lang="pt-BR">Fabricante</value>
         <value xml:lang="vi">Nhà sản xuất</value>
@@ -3224,6 +3425,7 @@
         <value xml:lang="hi-IN">आदेश लिपिक</value>
         <value xml:lang="it">Impiegato ordini</value>
         <value xml:lang="ja">注文記入係</value>
+        <value xml:lang="ko">주문 담당자</value>
         <value xml:lang="nl">Inkoopassistent</value>
         <value xml:lang="pt-BR">Empregado comprador</value>
         <value xml:lang="ro">Functionar Comenzi</value>
@@ -3241,6 +3443,7 @@
         <value xml:lang="hi-IN">संगठन</value>
         <value xml:lang="it">Organizzazione</value>
         <value xml:lang="ja">組織</value>
+        <value xml:lang="ko">조직</value>
         <value xml:lang="nl">Organisatie</value>
         <value xml:lang="pt-BR">Organização</value>
         <value xml:lang="ro">Organizatie</value>
@@ -3258,6 +3461,7 @@
         <value xml:lang="hi-IN">संगठन इकाई</value>
         <value xml:lang="it">Unità organizzativa</value>
         <value xml:lang="ja">組織単位(OU)</value>
+        <value xml:lang="ko">조직 단위</value>
         <value xml:lang="nl">Organisatie-onderdeel (OU)</value>
         <value xml:lang="pt-BR">Unidade de organização</value>
         <value xml:lang="ro">Unitate Organizativa</value>
@@ -3274,6 +3478,7 @@
         <value xml:lang="hi-IN">उत्पन्नकर्ता</value>
         <value xml:lang="it">Iniziatore</value>
         <value xml:lang="ja">創作者</value>
+        <value xml:lang="ko">기안자</value>
         <value xml:lang="vi">Người sáng lập</value>
         <value xml:lang="zh">发起人</value>
         <value xml:lang="zh-TW">發起人</value>
@@ -3286,6 +3491,7 @@
         <value xml:lang="hi-IN">अन्य आंतरिक</value>
         <value xml:lang="it">Altri interni</value>
         <value xml:lang="ja">その他内部</value>
+        <value xml:lang="ko">기타 내부</value>
         <value xml:lang="pt-BR">Outro órgão interno</value>
         <value xml:lang="ro">Altre Interioare</value>
         <value xml:lang="ru">Другая внутренняя</value>
@@ -3302,6 +3508,7 @@
         <value xml:lang="hi-IN">अन्य संगठन इकाई</value>
         <value xml:lang="it">Altra unità organizzativa</value>
         <value xml:lang="ja">その他組織単位(OU)</value>
+        <value xml:lang="ko">기타 조직 단위</value>
         <value xml:lang="pt-BR">Outra unidade da organização</value>
         <value xml:lang="ro">Alte Unitati Organizative</value>
         <value xml:lang="ru">Другая организационная единица</value>
@@ -3318,6 +3525,7 @@
         <value xml:lang="hi-IN">स्वामी</value>
         <value xml:lang="it">Proprietario</value>
         <value xml:lang="ja">所有者</value>
+        <value xml:lang="ko">소유자</value>
         <value xml:lang="nl">Eigenaar</value>
         <value xml:lang="pt-BR">Proprietário</value>
         <value xml:lang="ro">Proprietar</value>
@@ -3335,6 +3543,7 @@
         <value xml:lang="hi-IN">पैकर</value>
         <value xml:lang="it">Imballatore</value>
         <value xml:lang="ja">梱包者</value>
+        <value xml:lang="ko">포장 담당자</value>
         <value xml:lang="nl">Embaleur/Packer</value>
         <value xml:lang="pt-BR">Embalador</value>
         <value xml:lang="ro">Ambalator</value>
@@ -3352,6 +3561,7 @@
         <value xml:lang="hi-IN">उच्च स्तरीय(Parent) संगठन</value>
         <value xml:lang="it">Organizzazione padre</value>
         <value xml:lang="ja">上位(親)組織</value>
+        <value xml:lang="ko">상위 조직</value>
         <value xml:lang="pt-BR">Organização superior</value>
         <value xml:lang="ro">Organizatii Parinte</value>
         <value xml:lang="ru">Родительская организация</value>
@@ -3368,6 +3578,7 @@
         <value xml:lang="hi-IN">साथी</value>
         <value xml:lang="it">Socio</value>
         <value xml:lang="ja">パートナー</value>
+        <value xml:lang="ko">파트너</value>
         <value xml:lang="nl">Partner</value>
         <value xml:lang="pt-BR">Sócio</value>
         <value xml:lang="ro">Asociat</value>
@@ -3385,6 +3596,7 @@
         <value xml:lang="hi-IN">अनुमति समूह</value>
         <value xml:lang="it">Gruppo permesso</value>
         <value xml:lang="ja">権限グループ</value>
+        <value xml:lang="ko">권한 그룹</value>
         <value xml:lang="nl">Permissiegroep</value>
         <value xml:lang="pt-BR">Grupo de permissão</value>
         <value xml:lang="ro">Grup Permis</value>
@@ -3402,6 +3614,7 @@
         <value xml:lang="hi-IN">अनुमति समूह के सदस्य</value>
         <value xml:lang="it">Permesso membro gruppo</value>
         <value xml:lang="ja">権限グループメンバ</value>
+        <value xml:lang="ko">권한 그룹 구성원</value>
         <value xml:lang="pt-BR">Membro do grupo de permissão</value>
         <value xml:lang="ro">Membru Grup Permis</value>
         <value xml:lang="ru">Член группы прав</value>
@@ -3418,6 +3631,7 @@
         <value xml:lang="hi-IN">व्यक्ति</value>
         <value xml:lang="it">Persona</value>
         <value xml:lang="ja">人</value>
+        <value xml:lang="ko">개인</value>
         <value xml:lang="nl">Persoon</value>
         <value xml:lang="pt-BR">Pessoa</value>
         <value xml:lang="ro">Persoana</value>
@@ -3435,6 +3649,7 @@
         <value xml:lang="hi-IN">पिक्कर(Picker)</value>
         <value xml:lang="it">Prelevatore</value>
         <value xml:lang="ja">ピッカー</value>
+        <value xml:lang="ko">피킹 담당자</value>
         <value xml:lang="nl">Magazijnmedewerker/Picker</value>
         <value xml:lang="ro">Preluator?</value>
         <value xml:lang="ru">Сортировщик</value>
@@ -3450,6 +3665,7 @@
         <value xml:lang="fr">Client acheteur</value>
         <value xml:lang="it">Cliente che dispone</value>
         <value xml:lang="ja">見込顧客</value>
+        <value xml:lang="ko">주문 고객</value>
         <value xml:lang="pt-BR">Cliente comprador</value>
         <value xml:lang="ro">Dispozitie Client</value>
         <value xml:lang="ru">Placing Customer</value>
@@ -3466,6 +3682,7 @@
         <value xml:lang="hi-IN">परियोजना टीम</value>
         <value xml:lang="it">Capo progetto</value>
         <value xml:lang="ja">プロジェクトチーム</value>
+        <value xml:lang="ko">프로젝트 팀</value>
         <value xml:lang="pt-BR">Equipe de projeto</value>
         <value xml:lang="vi">Đội dự án</value>
         <value xml:lang="zh">项目团体</value>
@@ -3479,6 +3696,7 @@
         <value xml:lang="hi-IN">अपेक्षा</value>
         <value xml:lang="it">Prospetto</value>
         <value xml:lang="ja">潜在顧客</value>
+        <value xml:lang="ko">잠재고객</value>
         <value xml:lang="nl">Prospect (persoon/organisatie)</value>
         <value xml:lang="pt-BR">Cliente em potencial</value>
         <value xml:lang="ro">Prospect</value>
@@ -3496,6 +3714,7 @@
         <value xml:lang="hi-IN">प्रदाता लेखांकन</value>
         <value xml:lang="it">Utenza del provider</value>
         <value xml:lang="ja">プロバイダ会計</value>
+        <value xml:lang="ko">공급자 회계</value>
         <value xml:lang="pt-BR">Contabilidade de fornecedores</value>
         <value xml:lang="vi">Kế toán</value>
         <value xml:lang="zh">供应商会计人员</value>
@@ -3509,6 +3728,7 @@
         <value xml:lang="hi-IN">प्रदाता विश्लेषक</value>
         <value xml:lang="it">Analista del provider</value>
         <value xml:lang="ja">プロバイダ分析者</value>
+        <value xml:lang="ko">공급자 분석자</value>
         <value xml:lang="pt-BR">Analista de fornecedores</value>
         <value xml:lang="vi">Phân tích</value>
         <value xml:lang="zh">供应商分析员</value>
@@ -3522,6 +3742,7 @@
         <value xml:lang="hi-IN">प्रदाता कार्यात्मक</value>
         <value xml:lang="it">Funzionario del provider</value>
         <value xml:lang="ja">プロバイダ機能</value>
+        <value xml:lang="ko">공급자 기능 담당</value>
         <value xml:lang="pt-BR">Funcionário do fornecedor</value>
         <value xml:lang="vi">Chuyên ngành</value>
         <value xml:lang="zh">供应商实现人员</value>
@@ -3535,6 +3756,7 @@
         <value xml:lang="hi-IN">प्रदाता प्रबंधक</value>
         <value xml:lang="it">Responsabile del provider</value>
         <value xml:lang="ja">プロバイダマネージャ</value>
+        <value xml:lang="ko">공급자 관리자</value>
         <value xml:lang="nl">Project Manager</value>
         <value xml:lang="pt-BR">Gerente de fornecedores</value>
         <value xml:lang="vi">Điều hành</value>
@@ -3549,6 +3771,7 @@
         <value xml:lang="hi-IN">प्रदाता परीक्षक</value>
         <value xml:lang="it">Tester del provider</value>
         <value xml:lang="ja">プロバイダテスター</value>
+        <value xml:lang="ko">공급자 테스터</value>
         <value xml:lang="pt-BR">Avaliador de fornecedores</value>
         <value xml:lang="vi">Kiểm thử</value>
         <value xml:lang="zh">供应商测试人员</value>
@@ -3562,6 +3785,7 @@
         <value xml:lang="hi-IN">प्रदाता वेलिडेटर(Validator)</value>
         <value xml:lang="it">Validatore del provider</value>
         <value xml:lang="ja">プロバイダ確認者</value>
+        <value xml:lang="ko">공급자 검증자</value>
         <value xml:lang="pt-BR">Responsável pelo fornecedor</value>
         <value xml:lang="vi">Kiểm định</value>
         <value xml:lang="zh">供应商检验人员</value>
@@ -3575,6 +3799,7 @@
         <value xml:lang="hi-IN">पानेवाला(Receiver)</value>
         <value xml:lang="it">Ricevente</value>
         <value xml:lang="ja">受信者</value>
+        <value xml:lang="ko">수신자</value>
         <value xml:lang="nl">Ontvanger</value>
         <value xml:lang="pt-BR">Destinatário</value>
         <value xml:lang="ro">Primitor</value>
@@ -3592,6 +3817,7 @@
         <value xml:lang="hi-IN">संदर्भ</value>
         <value xml:lang="it">Referente</value>
         <value xml:lang="ja">参照者</value>
+        <value xml:lang="ko">추천인</value>
         <value xml:lang="pt-BR">Referente</value>
         <value xml:lang="ro">Referent</value>
         <value xml:lang="ru">Ссылающийся</value>
@@ -3608,6 +3834,7 @@
         <value xml:lang="hi-IN">नियामक एजेंसी</value>
         <value xml:lang="it">Agenzia regolatrice</value>
         <value xml:lang="ja">取締機関</value>
+        <value xml:lang="ko">규제 기관</value>
         <value xml:lang="pt-BR">Agência reguladora</value>
         <value xml:lang="ro">Agentie Normalizatoare</value>
         <value xml:lang="ru">Регуляторное агентство</value>
@@ -3624,6 +3851,7 @@
         <value xml:lang="hi-IN">अनुरोध प्रबंधक</value>
         <value xml:lang="it">Responsabile delle richieste</value>
         <value xml:lang="ja">リクエスト管理者</value>
+        <value xml:lang="ko">요청 관리자</value>
         <value xml:lang="pt-BR">Gerente de pedidos</value>
         <value xml:lang="ro">Responsabil cu Cererile</value>
         <value xml:lang="ru">Менеджер запроса</value>
@@ -3640,6 +3868,7 @@
         <value xml:lang="hi-IN">अनुरोध पार्टी</value>
         <value xml:lang="it">Soggetto richiesta</value>
         <value xml:lang="ja">リクエスト元取引先</value>
+        <value xml:lang="ko">요청 관계자</value>
         <value xml:lang="pt-BR">Emissor de pedidos</value>
         <value xml:lang="ro">Cerere Subiect</value>
         <value xml:lang="ru">Запрашиваемый участник</value>
@@ -3656,6 +3885,7 @@
         <value xml:lang="hi-IN">अनुरोध लेने वाला</value>
         <value xml:lang="it">Acquirente soggetto</value>
         <value xml:lang="ja">リクエスト対応者</value>
+        <value xml:lang="ko">요청 접수자</value>
         <value xml:lang="pt-BR">Receptor de pedidos</value>
         <value xml:lang="ro">Cerere Cumparare</value>
         <value xml:lang="ru">Получатель запроса</value>
@@ -3672,6 +3902,7 @@
         <value xml:lang="hi-IN">समीक्षक</value>
         <value xml:lang="it">Revisore</value>
         <value xml:lang="ja">レビュー者</value>
+        <value xml:lang="ko">검토자</value>
         <value xml:lang="pt-BR">Revisor</value>
         <value xml:lang="ro">Revizor</value>
         <value xml:lang="ru">Обозреватель</value>
@@ -3688,6 +3919,7 @@
         <value xml:lang="hi-IN">विक्रय प्रतिनिधि</value>
         <value xml:lang="it">Rappresentante di vendita</value>
         <value xml:lang="ja">販売代表者</value>
+        <value xml:lang="ko">영업 담당자</value>
         <value xml:lang="nl">Vertegenwoordiger</value>
         <value xml:lang="pt-BR">Representante de vendas</value>
         <value xml:lang="ro">Reprezentant Vanzare</value>
@@ -3705,6 +3937,7 @@
         <value xml:lang="hi-IN">शेयरधारक</value>
         <value xml:lang="it">Azionista</value>
         <value xml:lang="ja">株主</value>
+        <value xml:lang="ko">주주</value>
         <value xml:lang="nl">Aandeelhouder</value>
         <value xml:lang="pt-BR">Acionista</value>
         <value xml:lang="ro">Actionist</value>
@@ -3722,6 +3955,7 @@
         <value xml:lang="hi-IN">माल(Shipment) लिपिक</value>
         <value xml:lang="it">Impiegato delle spedizioni</value>
         <value xml:lang="ja">発送記入係</value>
+        <value xml:lang="ko">출하 담당자</value>
         <value xml:lang="nl">Expeditie medewerker</value>
         <value xml:lang="pt-BR">Empregado de envio</value>
         <value xml:lang="ro">Functionar Expedieri</value>
@@ -3739,6 +3973,7 @@
         <value xml:lang="hi-IN">विक्रेता से अपवाहन</value>
         <value xml:lang="it">Spedizione dal fornitore</value>
         <value xml:lang="ja">発送元ベンダ</value>
+        <value xml:lang="ko">출하지 공급업체</value>
         <value xml:lang="nl">Leverende partij</value>
         <value xml:lang="pt-BR">Envio de fornecedor</value>
         <value xml:lang="ro">Expediere de la Furnizor</value>
@@ -3756,6 +3991,7 @@
         <value xml:lang="hi-IN">ग्राहक को अपवाहन</value>
         <value xml:lang="it">Spedizione al cliente</value>
         <value xml:lang="ja">発送先顧客</value>
+        <value xml:lang="ko">배송지 고객</value>
         <value xml:lang="nl">Ontvangende partij</value>
         <value xml:lang="pt-BR">Envio para cliente</value>
         <value xml:lang="ro">Expediere la Client</value>
@@ -3772,6 +4008,7 @@
         <value xml:lang="hi-IN">प्रायोजक</value>
         <value xml:lang="it">Sponsorizzatore</value>
         <value xml:lang="ja">スポンサー</value>
+        <value xml:lang="ko">후원자</value>
         <value xml:lang="pt-BR">Patrocinador</value>
         <value xml:lang="vi">Nhà tài trợ</value>
         <value xml:lang="zh">赞助商</value>
@@ -3784,6 +4021,7 @@
         <value xml:lang="hi-IN">पति या पत्नी</value>
         <value xml:lang="it">Sposo</value>
         <value xml:lang="ja">配偶者</value>
+        <value xml:lang="ko">배우자</value>
         <value xml:lang="pt-BR">Esposo</value>
         <value xml:lang="vi">Chồng/Vợ</value>
         <value xml:lang="zh">配偶</value>
@@ -3797,6 +4035,7 @@
         <value xml:lang="hi-IN">भंडारी</value>
         <value xml:lang="it">Magazziniere</value>
         <value xml:lang="ja">保管</value>
+        <value xml:lang="ko">재고 담당자</value>
         <value xml:lang="nl">Magazijn medewerker</value>
         <value xml:lang="pt-BR">Estoquista</value>
         <value xml:lang="ro">Magazin</value>
@@ -3814,6 +4053,7 @@
         <value xml:lang="hi-IN">सदस्य</value>
         <value xml:lang="it">Abbonato</value>
         <value xml:lang="ja">購読者</value>
+        <value xml:lang="ko">구독자</value>
         <value xml:lang="nl">Abonnee</value>
         <value xml:lang="pt-BR">Assinante</value>
         <value xml:lang="ro">Abonat</value>
@@ -3831,6 +4071,7 @@
         <value xml:lang="hi-IN">सहायक</value>
         <value xml:lang="it">Filiale </value>
         <value xml:lang="ja">子会社</value>
+        <value xml:lang="ko">자회사</value>
         <value xml:lang="nl">Filiaal/dochter</value>
         <value xml:lang="pt-BR">Subsidiária</value>
         <value xml:lang="ro">Filiale </value>
@@ -3848,6 +4089,7 @@
         <value xml:lang="hi-IN">प्रदायक</value>
         <value xml:lang="it">Fornitore</value>
         <value xml:lang="ja">サプライヤ</value>
+        <value xml:lang="ko">공급업체</value>
         <value xml:lang="nl">Leverancier</value>
         <value xml:lang="pt-BR">Fornecedor</value>
         <value xml:lang="ro">Furnizor</value>
@@ -3865,6 +4107,7 @@
         <value xml:lang="hi-IN">प्रदायक एजेंट</value>
         <value xml:lang="it">Agente del fornitore</value>
         <value xml:lang="ja">サプライヤ代理人</value>
+        <value xml:lang="ko">공급업체 대리인</value>
         <value xml:lang="nl">Agent leverancier</value>
         <value xml:lang="pt-BR">Representante de fornecedor</value>
         <value xml:lang="ro">Agentul Furnizorului</value>
@@ -3882,6 +4125,7 @@
         <value xml:lang="hi-IN">टैक्स प्राधिकरण</value>
         <value xml:lang="it">Autorità tasse</value>
         <value xml:lang="ja">税務機関</value>
+        <value xml:lang="ko">세무 당국</value>
         <value xml:lang="nl">Belastinginstantie</value>
         <value xml:lang="pt-BR">Agência tributária</value>
         <value xml:lang="ro">Autoritati Taxe</value>
@@ -3899,6 +4143,7 @@
         <value xml:lang="hi-IN">संघ</value>
         <value xml:lang="it">Unione</value>
         <value xml:lang="ja">組合</value>
+        <value xml:lang="ko">조합</value>
         <value xml:lang="nl">Unie/Vakbond</value>
         <value xml:lang="pt-BR">Sindicato</value>
         <value xml:lang="ro">Uniune</value>
@@ -3916,6 +4161,7 @@
         <value xml:lang="hi-IN">विक्रेता</value>
         <value xml:lang="it">Fornitore</value>
         <value xml:lang="ja">ベンダ</value>
+        <value xml:lang="ko">공급업체</value>
         <value xml:lang="nl">Verkoper</value>
         <value xml:lang="pt-BR">Fornecedor</value>
         <value xml:lang="ro">Furnizor</value>
@@ -3933,6 +4179,7 @@
         <value xml:lang="hi-IN">आगंतुक</value>
         <value xml:lang="it">Visitatore</value>
         <value xml:lang="ja">訪問者</value>
+        <value xml:lang="ko">방문자</value>
         <value xml:lang="nl">Bezoeker</value>
         <value xml:lang="pt-BR">Visitante</value>
         <value xml:lang="ro">Vizitator</value>
@@ -3950,6 +4197,7 @@
         <value xml:lang="hi-IN">वेब मास्टर</value>
         <value xml:lang="it">Web master</value>
         <value xml:lang="ja">Webマスタ</value>
+        <value xml:lang="ko">웹 마스터</value>
         <value xml:lang="nl">Webmaster</value>
         <value xml:lang="pt-BR">Web master</value>
         <value xml:lang="ro">Web Master</value>
@@ -3967,6 +4215,7 @@
         <value xml:lang="hi-IN">वर्कफ़्लो स्वामी</value>
         <value xml:lang="it">Proprietario flusso di lavoro</value>
         <value xml:lang="ja">ワークフロー所有者</value>
+        <value xml:lang="ko">워크플로우 소유자</value>
         <value xml:lang="nl">Workflow eigenaar</value>
         <value xml:lang="pt-BR">Proprietário do processo</value>
         <value xml:lang="ro">Proprietar Flux de Lucru</value>
@@ -3984,6 +4233,7 @@
         <value xml:lang="hi-IN">कार्यकर्ता</value>
         <value xml:lang="it">Operaio</value>
         <value xml:lang="ja">作業者</value>
+        <value xml:lang="ko">작업자</value>
         <value xml:lang="nl">Arbeider</value>
         <value xml:lang="pt-BR">Trabalhador</value>
         <value xml:lang="ro">Muncitor</value>
@@ -4001,6 +4251,7 @@
         <value xml:lang="hi-IN">वर्कफ़्लो</value>
         <value xml:lang="it">Flusso di lavoro</value>
         <value xml:lang="ja">ワークフロー</value>
+        <value xml:lang="ko">워크플로우</value>
         <value xml:lang="nl">Workflow rol</value>
         <value xml:lang="pt-BR">Processo de trabalho</value>
         <value xml:lang="ro">Flux de Lucru</value>
@@ -4018,6 +4269,7 @@
         <value xml:lang="hi-IN">लागू नहीं है</value>
         <value xml:lang="it">Non applicabile</value>
         <value xml:lang="ja">適用外</value>
+        <value xml:lang="ko">해당 없음</value>
         <value xml:lang="nl">Niet beschikbaar/niet van toepassing</value>
         <value xml:lang="pt-BR">Não se aplica</value>
         <value xml:lang="ro">Ne Aplicabil</value>
@@ -4035,6 +4287,7 @@
         <value xml:lang="hi-IN">समझौते समाप्ति</value>
         <value xml:lang="it">Termini contratto</value>
         <value xml:lang="ja">契約終了</value>
+        <value xml:lang="ko">계약 종료</value>
         <value xml:lang="nl">Beeindiging contract</value>
         <value xml:lang="pt-BR">Acordo de encerramento</value>
         <value xml:lang="pt-PT">Limitação de Acordo</value>
@@ -4051,6 +4304,7 @@
         <value xml:lang="fr">Incoterm 2010 : chargé dans le bateau, livraison au port de départ, sans assurance</value>
         <value xml:lang="it">Costi e spese di trasporto incoterm 2010</value>
         <value xml:lang="ja">CFR運賃込み渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 운임 포함 인도</value>
         <value xml:lang="nl">INCOTERM 2010: CRF</value>
         <value xml:lang="pt-BR">Incoterm 2010 CFR</value>
         <value xml:lang="vi">Điều khoản: Giá và Chuyên chở</value>
@@ -4063,6 +4317,7 @@
         <value xml:lang="fr">Incoterm 2010 : chargé sur le bateau, frais jusqu'au port d'arrivée, avec assurance</value>
         <value xml:lang="it">Costi, assicurazione e spese di trasporto incoterm 2010</value>
         <value xml:lang="ja">CIF運賃保険料込み渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 운임·보험료 포함 인도</value>
         <value xml:lang="pt-BR">Incoterm 2010 CIF</value>
         <value xml:lang="vi">Điều khoản: Giá , Bảo hiểm và Chuyên chở</value>
         <value xml:lang="zh">国际贸易到岸价格（成本、保险费加运费）</value>
@@ -4074,6 +4329,7 @@
         <value xml:lang="fr">Incoterm 2010 : livraison au premier transporteur, frais jusqu'au déchargement du mode de transport, avec assurance</value>
         <value xml:lang="it">Trasporto e assicurazione pagata incoterm 2010</value>
         <value xml:lang="ja">CIP運送費保険料込み渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 운송비·보험료 지급 인도</value>
         <value xml:lang="pt-BR">Incoterm 2010 CIP</value>
         <value xml:lang="vi">Điều khoản: Giá , Bảo hiểm trả tới</value>
         <value xml:lang="zh">国际贸易运费、保险费付至</value>
@@ -4087,6 +4343,7 @@
         <value xml:lang="hi-IN">नवीनीकरण के लिए खण्ड</value>
         <value xml:lang="it">Clausola per il rinnovo</value>
         <value xml:lang="ja">更新条項</value>
+        <value xml:lang="ko">갱신 조항</value>
         <value xml:lang="nl">Clausule voor verlenging/vernieuwing</value>
         <value xml:lang="pt-BR">Cláusula para renovação</value>
         <value xml:lang="pt-PT">Cláusula para Renovação</value>
@@ -4105,6 +4362,7 @@
         <value xml:lang="hi-IN">दलाली</value>
         <value xml:lang="it">Provvigione</value>
         <value xml:lang="ja">委託手数料</value>
+        <value xml:lang="ko">수수료</value>
         <value xml:lang="nl">Commissie</value>
         <value xml:lang="pt-BR">Comissão</value>
         <value xml:lang="ro">Provizion</value>
@@ -4119,6 +4377,7 @@
         <value xml:lang="en">Incoterm 2010 Carriage Paid To</value>
         <value xml:lang="it">Trasporto pagata incoterm 2010</value>
         <value xml:lang="ja">CPT運送費込み渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 운송비 지급 인도</value>
         <value xml:lang="pt-BR">Incoterm 2010 CPT</value>
         <value xml:lang="vi">Điều khoản phí chuyển thanh toán tới</value>
         <value xml:lang="zh">国际贸易运费付至</value>
@@ -4129,6 +4388,7 @@
         <value xml:lang="en">Incoterm 2000 Delivered At Frontier</value>
         <value xml:lang="it">Consegnato alla frontiera incoterm 2000</value>
         <value xml:lang="ja">DAF国境持込渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2000 국경 인도</value>
         <value xml:lang="pt-BR">Incoterm 2000 DAF</value>
         <value xml:lang="vi">Điều khoản nhận tại biên giới (Delivered At Frontier)</value>
         <value xml:lang="zh">国际贸易边境交货</value>
@@ -4139,6 +4399,7 @@
         <value xml:lang="en">Incoterm 2010 Delivered Duty Paid</value>
         <value xml:lang="it">Dazio pagato alla consegna incoterm 2010</value>
         <value xml:lang="ja">DDP仕向地持込渡し（関税込み）/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 관세지급 인도</value>
         <value xml:lang="pt-BR">Incoterm 2010 DDP</value>
         <value xml:lang="vi">Điều khoản nhận thanh toán thuế</value>
         <value xml:lang="zh">国际贸易完税后交货价</value>
@@ -4149,6 +4410,7 @@
         <value xml:lang="en">Incoterm 2000 Delivered Duty Unpaid</value>
         <value xml:lang="it">Dazio non pagato alla consegna incoterm 2000</value>
         <value xml:lang="ja">DDU仕向地持込渡し（関税抜き）/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2000 관세미지급 인도</value>
         <value xml:lang="pt-BR">Incoterm 2000 DDU</value>
         <value xml:lang="vi">Điều khoản nhận miễn thuế</value>
         <value xml:lang="zh">国际贸易未完税交货价</value>
@@ -4159,6 +4421,7 @@
         <value xml:lang="en">Incoterm 2000 Delivered Ex Quay</value>
         <value xml:lang="it">Consegnato ex banchina incoterm 2000</value>
         <value xml:lang="ja">DEQ埠頭持込渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2000 부두 인도</value>
         <value xml:lang="pt-BR">Incoterm 2000 DEQ</value>
         <value xml:lang="vi">Điều khoản nhận tại cảng</value>
         <value xml:lang="zh">国际贸易目的港码头交货价</value>
@@ -4170,6 +4433,7 @@
         <value xml:lang="fr">Incoterm : livré sur quai</value>
         <value xml:lang="it">Consegnato ex spedizione incoterm 2000</value>
         <value xml:lang="ja">DES本船持込渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2000 본선 인도</value>
         <value xml:lang="pt-BR">Incoterm 2000 DES</value>
         <value xml:lang="vi">Điều khoản nhận tại tàu</value>
         <value xml:lang="zh">国际贸易目的港船上交货</value>
@@ -4183,6 +4447,7 @@
         <value xml:lang="hi-IN">अनन्य संबंध</value>
         <value xml:lang="it">Rapporto esclusivo</value>
         <value xml:lang="ja">排他関係</value>
+        <value xml:lang="ko">배타적 관계</value>
         <value xml:lang="nl">Exclusieve partnerschap</value>
         <value xml:lang="pt-BR">Relação exclusiva</value>
         <value xml:lang="pt-PT">Afinidade Exclusiva</value>
@@ -4199,6 +4464,7 @@
         <value xml:lang="fr">Incoterm 2010 : au départ non chargé, non dédouané</value>
         <value xml:lang="it">Ex fabbrica incoterm 2010</value>
         <value xml:lang="ja">EXW工場渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 공장인도</value>
         <value xml:lang="pt-BR">Incoterm 2010 EXW</value>
         <value xml:lang="vi">Điều khoản Ex Works</value>
         <value xml:lang="zh">国际贸易工厂交货价</value>
@@ -4210,6 +4476,7 @@
         <value xml:lang="fr">Incoterm 2010 : sur le quai du port de départ</value>
         <value xml:lang="it">Gratis accanto alla spedizione incoterm 2010</value>
         <value xml:lang="ja">FAS船側渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 선측인도</value>
         <value xml:lang="pt-BR">Incoterm 2010 FAS</value>
         <value xml:lang="vi">Điều khoản chuyển miễn phí theo dọc thân tàu</value>
         <value xml:lang="zh">国际贸易(启运地)船边交货价格</value>
@@ -4221,6 +4488,7 @@
         <value xml:lang="fr">Incoterm 2010 : marchandises dédouanées et chargées dans le pays de départ</value>
         <value xml:lang="it">Gratis spedizioniere incoterm 2010</value>
         <value xml:lang="ja">FCA運送人渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 운송인인도</value>
         <value xml:lang="pt-BR">Incoterm 2010 FCA</value>
         <value xml:lang="vi">Điều khoản miễn phí chuyên chở</value>
         <value xml:lang="zh">国际贸易离岸价</value>
@@ -4234,6 +4502,7 @@
         <value xml:lang="hi-IN">वित्तीय</value>
         <value xml:lang="it">Finanziario</value>
         <value xml:lang="ja">金融</value>
+        <value xml:lang="ko">금융</value>
         <value xml:lang="nl">Financiele conditie</value>
         <value xml:lang="pt-BR">Financeiro</value>
         <value xml:lang="pt-PT">Financeiro</value>
@@ -4252,6 +4521,7 @@
         <value xml:lang="hi-IN">संग्रह एजेंसी पर जुर्माना</value>
         <value xml:lang="it">Penalità per agenzia collezione</value>
         <value xml:lang="ja">回収代行者に対するペナルティ</value>
+        <value xml:lang="ko">회수 대행 수수료 페널티</value>
         <value xml:lang="nl">Boete incassant</value>
         <value xml:lang="pt-BR">Multa para agência de arrecadação</value>
         <value xml:lang="pt-PT">Taxa Para Agência de Cobrança</value>
@@ -4270,6 +4540,7 @@
         <value xml:lang="hi-IN">प्रति यूनिट निश्चित दलाली की शर्त</value>
         <value xml:lang="it">Provvigione termine fisso per unità</value>
         <value xml:lang="ja">委託手数料条項 単位あたり固定</value>
+        <value xml:lang="ko">단위당 고정 수수료</value>
         <value xml:lang="nl">Standaard commissie per eenheid</value>
         <value xml:lang="pt-BR">Comissão fixa por unidade</value>
         <value xml:lang="ro">Provizion Termen Fix Pe Unitate</value>
@@ -4287,6 +4558,7 @@
         <value xml:lang="hi-IN">दलाली की शर्त अधिकतम प्रति यूनिट</value>
         <value xml:lang="it">Provvigione termine massimo per unità</value>
         <value xml:lang="ja">委託手数料条項 単位あたり最大</value>
+        <value xml:lang="ko">단위당 최대 수수료</value>
         <value xml:lang="nl">Maximale commisie per eenheid</value>
         <value xml:lang="pt-BR">Comissão máxima por unidade</value>
         <value xml:lang="ro">Provizion Termen Maxim Pe Unitate</value>
@@ -4304,6 +4576,7 @@
         <value xml:lang="hi-IN">दलाली की शर्त न्यूनतम प्रति यूनिट</value>
         <value xml:lang="it">Provvigione termine minimo per unità</value>
         <value xml:lang="ja">委託手数料条項 単位あたり最低</value>
+        <value xml:lang="ko">단위당 최소 수수료</value>
         <value xml:lang="nl">Minimale commissie per eenheid</value>
         <value xml:lang="pt-BR">Comissão mínima por unidade</value>
         <value xml:lang="ro">Provizion Termen Minim Pe Unitate</value>
@@ -4321,6 +4594,7 @@
         <value xml:lang="hi-IN">दलाली की शर्त के चर(Variable)</value>
         <value xml:lang="it">Provvigione termine variabile</value>
         <value xml:lang="ja">委託手数料条項 可変</value>
+        <value xml:lang="ko">변동 수수료</value>
         <value xml:lang="nl">Variabele commissie</value>
         <value xml:lang="pt-BR">Comissão variável</value>
         <value xml:lang="ro">Provizion Termen Variabil</value>
@@ -4338,6 +4612,7 @@
         <value xml:lang="hi-IN">देरी शुल्क(प्रतिशत)</value>
         <value xml:lang="it">Tassa ritardata (percentuale)</value>
         <value xml:lang="ja">遅延手数料(%)</value>
+        <value xml:lang="ko">연체 수수료(%)</value>
         <value xml:lang="nl">Boete te late betaling (percentage)</value>
         <value xml:lang="pt-BR">Multa por atraso (%)</value>
         <value xml:lang="pt-PT">Taxa De Atraso (percentagem)</value>
@@ -4356,6 +4631,7 @@
         <value xml:lang="hi-IN">गैर-वापसी की बिक्री मद</value>
         <value xml:lang="it">Riga vendita non-restituibile</value>
         <value xml:lang="ja">返品不可販売アイテム</value>
+        <value xml:lang="ko">반품 불가 판매 품목</value>
         <value xml:lang="nl">Uitverkoopartikel zonder teruggaverecht</value>
         <value xml:lang="pt-BR">Artigos não retornáveis</value>
         <value xml:lang="pt-PT">Item À Venda Sem Devolução </value>
@@ -4374,6 +4650,7 @@
         <value xml:lang="hi-IN">भुगतान(यदि निर्दिष्ट दिनों के भीतर भुगतान कर दिया तो छूट मिल सकती है)</value>
         <value xml:lang="it">Pagamento (sconto se pagato senza giorni specificati)</value>
         <value xml:lang="ja">支払(指定日数内支払時割引)</value>
+        <value xml:lang="ko">결제(지정일 내 결제 시 할인)</value>
         <value xml:lang="nl">Betaling - korting indien betaald binnen aantal dagen</value>
         <value xml:lang="pt-BR">Pagamento (desconto por pagamento no período estabelecido)</value>
         <value xml:lang="ro">Plata (discontinuu daca este platit fara specificarea zilelor)</value>
@@ -4391,6 +4668,7 @@
         <value xml:lang="hi-IN">भुगतान(महीने के निर्धारित दिन पर देय)</value>
         <value xml:lang="it">Pagamento (dovuto ad uno specifico giorno del mese)</value>
         <value xml:lang="ja">支払(支払日DD指定)</value>
+        <value xml:lang="ko">결제(월 지정일 지급)</value>
         <value xml:lang="nl">Betaling - op vaste dag van de maand</value>
         <value xml:lang="pt-BR">Pagamento (no dia marcado do mês)</value>
         <value xml:lang="ro">Plata(une zile specifice a lunii)</value>
@@ -4407,6 +4685,7 @@
         <value xml:lang="fr">Paiement (à date)</value>
         <value xml:lang="it">Pagamento (netto giorni)</value>
         <value xml:lang="ja">支払(営業日数)</value>
+        <value xml:lang="ko">결제(순일수)</value>
         <value xml:lang="nl">Betaling - netto (dagen)</value>
         <value xml:lang="pt-BR">Pagamento (dias corridos)</value>
         <value xml:lang="pt-PT">Pagamento (prazo na internet)(net days)</value>
@@ -4423,6 +4702,7 @@
         <value xml:lang="fr">Paiement net jours, part 1</value>
         <value xml:lang="it">Pagamento netto giorni, parte 1</value>
         <value xml:lang="ja">支払営業日数、第1</value>
+        <value xml:lang="ko">결제 순일수 1</value>
         <value xml:lang="nl">Betaling - netto (dagen), deel 1</value>
         <value xml:lang="pt-BR">Pagamento em dias corridos, parte 1</value>
         <value xml:lang="vi">Ngày thanh toán phí thực giá - không thuế, phần 1</value>
@@ -4435,6 +4715,7 @@
         <value xml:lang="fr">Paiement net jours, part 2</value>
         <value xml:lang="it">Pagamento netto giorni, parte 2</value>
         <value xml:lang="ja">支払営業日数、第2</value>
+        <value xml:lang="ko">결제 순일수 2</value>
         <value xml:lang="nl">Betaling netto (dagen), deel 2</value>
         <value xml:lang="pt-BR">Pagamento em dias corridos, parte 2</value>
         <value xml:lang="vi">Ngày thanh toán phí thực giá - không thuế, phần 2</value>
@@ -4447,6 +4728,7 @@
         <value xml:lang="fr">Paiement net jours, part 3</value>
         <value xml:lang="it">Pagamento netto giorni, parte 3</value>
         <value xml:lang="ja">支払営業日数、第3</value>
+        <value xml:lang="ko">결제 순일수 3</value>
         <value xml:lang="nl">Betaling - netto (daten), deel 3</value>
         <value xml:lang="pt-BR">Pagamento em dias corridos, parte 3</value>
         <value xml:lang="vi">Ngày thanh toán phí thực giá - không thuế, phần 3</value>
@@ -4459,6 +4741,7 @@
         <value xml:lang="fr">Incoterm 2010 chargé sur le bateau</value>
         <value xml:lang="it">Gratis a bordo incoterm 2010</value>
         <value xml:lang="ja">FOB本船甲板渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2010 본선인도</value>
         <value xml:lang="pt-BR">Incoterm 2010 FOB</value>
         <value xml:lang="vi">Điều khoản miễn phí trên tàu</value>
         <value xml:lang="zh">国际贸易离岸价格</value>
@@ -4472,6 +4755,7 @@
         <value xml:lang="hi-IN">प्रोत्साहन</value>
         <value xml:lang="it">Incentivo</value>
         <value xml:lang="ja">奨励金</value>
+        <value xml:lang="ko">인센티브</value>
         <value xml:lang="pt-BR">Incentivo</value>
         <value xml:lang="pt-PT">Incentivo</value>
         <value xml:lang="ro">Incentiv</value>
@@ -4487,6 +4771,7 @@
         <value xml:lang="fr">Incoterm</value>
         <value xml:lang="it">Incoterm</value>
         <value xml:lang="ja">インコタームズ</value>
+        <value xml:lang="ko">Incoterm</value>
         <value xml:lang="pt-BR">Incoterm</value>
         <value xml:lang="vi">Điều khoản</value>
         <value xml:lang="zh">国际贸易</value>
@@ -4500,6 +4785,7 @@
         <value xml:lang="hi-IN">क्षतिपूर्ति</value>
         <value xml:lang="it">Risarcimento</value>
         <value xml:lang="ja">保障金</value>
+        <value xml:lang="ko">면책</value>
         <value xml:lang="nl">Schadeloosstelling</value>
         <value xml:lang="pt-BR">Indenização</value>
         <value xml:lang="pt-PT">Compensação</value>
@@ -4518,6 +4804,7 @@
         <value xml:lang="hi-IN">कानूनी</value>
         <value xml:lang="it">Legale</value>
         <value xml:lang="ja">法律</value>
+        <value xml:lang="ko">법률</value>
         <value xml:lang="nl">Juridische term</value>
         <value xml:lang="pt-BR">Termos legais</value>
         <value xml:lang="pt-PT">Legal</value>
@@ -4536,6 +4823,7 @@
         <value xml:lang="hi-IN">गैर बराबरी का</value>
         <value xml:lang="it">Non-competitivo</value>
         <value xml:lang="ja">競業禁止</value>
+        <value xml:lang="ko">경업 금지</value>
         <value xml:lang="nl">Non-concurrentiebeding</value>
         <value xml:lang="pt-BR">Sem concorrência</value>
         <value xml:lang="pt-PT">Não competitivo</value>
@@ -4554,6 +4842,7 @@
         <value xml:lang="hi-IN">अन्य</value>
         <value xml:lang="it">Altro</value>
         <value xml:lang="ja">その他</value>
+        <value xml:lang="ko">기타</value>
         <value xml:lang="nl">Andere conditie</value>
         <value xml:lang="pt-BR">Outro</value>
         <value xml:lang="pt-PT">Outros</value>
@@ -4571,6 +4860,7 @@
         <value xml:lang="hi-IN">क्रय</value>
         <value xml:lang="it">Acquisto</value>
         <value xml:lang="ja">購入</value>
+        <value xml:lang="ko">구매</value>
         <value xml:lang="nl">Inkoop</value>
         <value xml:lang="pt-BR">Compra</value>
         <value xml:lang="vi">Đang mua</value>
@@ -4584,6 +4874,7 @@
         <value xml:lang="hi-IN">पसंदीदा भाड़ा</value>
         <value xml:lang="it">Spese di trasporto preferite</value>
         <value xml:lang="ja">通常の輸送</value>
+        <value xml:lang="ko">선호 운송</value>
         <value xml:lang="nl">Vracht - voorkeur</value>
         <value xml:lang="pt-BR">Frete preferido</value>
         <value xml:lang="vi">Chuyển hàng tham khảo</value>
@@ -4597,6 +4888,7 @@
         <value xml:lang="hi-IN">विक्रेता ग्राहक क्रमांक</value>
         <value xml:lang="it">Cliente fornitore</value>
         <value xml:lang="ja">ベンダ顧客ID</value>
+        <value xml:lang="ko">공급업체 고객 ID</value>
         <value xml:lang="nl">Verkoper klant ID</value>
         <value xml:lang="pt-BR">Identificação de cliente fornecedor</value>
         <value xml:lang="vi">ID nhà bán hàng của khách hàng</value>
@@ -4611,6 +4903,7 @@
         <value xml:lang="hi-IN">दहलीज़</value>
         <value xml:lang="it">Soglia</value>
         <value xml:lang="ja">しきい値</value>
+        <value xml:lang="ko">임계값</value>
         <value xml:lang="nl">Drempel</value>
         <value xml:lang="pt-BR">Limiar</value>
         <value xml:lang="pt-PT">Base</value>
@@ -4627,6 +4920,7 @@
         <value xml:lang="fr">Incoterm 2020 : au départ non chargé, non dédouané</value>
         <value xml:lang="it">Ex fabbrica incoterm 2020</value>
         <value xml:lang="ja">EXW工場渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 공장인도</value>
         <value xml:lang="pt-BR">Incoterm 2020 EXW</value>
         <value xml:lang="vi">Điều khoản Ex Works</value>
         <value xml:lang="zh">国际贸易工厂交货价</value>
@@ -4638,6 +4932,7 @@
         <value xml:lang="fr">Incoterm 2020 : marchandises dédouanées et chargées dans le pays de départ</value>
         <value xml:lang="it">Gratis spedizioniere incoterm 2020</value>
         <value xml:lang="ja">FCA運送人渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 운송인인도</value>
         <value xml:lang="pt-BR">Incoterm 2020 FCA</value>
         <value xml:lang="vi">Điều khoản miễn phí chuyên chở</value>
         <value xml:lang="zh">国际贸易离岸价</value>
@@ -4649,6 +4944,7 @@
         <value xml:lang="fr">Incoterm 2020 : sur le quai du port de départ</value>
         <value xml:lang="it">Gratis accanto alla spedizione incoterm 2020</value>
         <value xml:lang="ja">FAS船側渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 선측인도</value>
         <value xml:lang="pt-BR">Incoterm 2020 FAS</value>
         <value xml:lang="vi">Điều khoản chuyển miễn phí theo dọc thân tàu</value>
         <value xml:lang="zh">国际贸易(启运地)船边交货价格</value>
@@ -4660,6 +4956,7 @@
         <value xml:lang="fr">Incoterm 2020 chargé sur le bateau</value>
         <value xml:lang="it">Gratis a bordo incoterm 2020</value>
         <value xml:lang="ja">FOB本船甲板渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 본선인도</value>
         <value xml:lang="pt-BR">Incoterm 2020 FOB</value>
         <value xml:lang="vi">Điều khoản miễn phí trên tàu</value>
         <value xml:lang="zh">国际贸易离岸价格</value>
@@ -4670,6 +4967,7 @@
         <value xml:lang="en">Incoterm 2020 Carriage Paid To</value>
         <value xml:lang="it">Trasporto pagata incoterm 2020</value>
         <value xml:lang="ja">CPT運送費込み渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 운송비 지급 인도</value>
         <value xml:lang="pt-BR">Incoterm 2020 CPT</value>
         <value xml:lang="vi">Điều khoản phí chuyển thanh toán tới</value>
         <value xml:lang="zh">国际贸易运费付至</value>
@@ -4681,6 +4979,7 @@
         <value xml:lang="fr">Incoterm 2020 : chargé dans le bateau, livraison au port de départ, sans assurance</value>
         <value xml:lang="it">Costi e spese di trasporto incoterm 2020</value>
         <value xml:lang="ja">CFR運賃込み渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 운임 포함 인도</value>
         <value xml:lang="nl">INCOTERM 2020: CRF</value>
         <value xml:lang="pt-BR">Incoterm 2020 CFR</value>
         <value xml:lang="vi">Điều khoản: Giá và Chuyên chở</value>
@@ -4694,6 +4993,7 @@
         <value xml:lang="fr">Incoterm 2020 : chargé sur le bateau, frais jusqu'au port d'arrivée, avec assurance</value>
         <value xml:lang="it">Costi, assicurazione e spese di trasporto incoterm 2020</value>
         <value xml:lang="ja">CIF運賃保険料込み渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 운임·보험료 포함 인도</value>
         <value xml:lang="pt-BR">Incoterm 2020 CIF</value>
         <value xml:lang="vi">Điều khoản: Giá , Bảo hiểm và Chuyên chở</value>
         <value xml:lang="zh">国际贸易到岸价格（成本、保险费加运费）</value>
@@ -4705,6 +5005,7 @@
         <value xml:lang="fr">Incoterm 2020 : livraison au premier transporteur, frais jusqu'au déchargement du mode de transport, avec assurance</value>
         <value xml:lang="it">Trasporto e assicurazione pagata incoterm 2020</value>
         <value xml:lang="ja">CIP運送費保険料込み渡し/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 운송비·보험료지급인도</value>
         <value xml:lang="pt-BR">Incoterm 2020 CIP</value>
         <value xml:lang="vi">Điều khoản: Giá , Bảo hiểm trả tới</value>
         <value xml:lang="zh">国际贸易运费、保险费付至</value>
@@ -4712,15 +5013,18 @@
     </property>
     <property key="TermType.description.INCO_TERM_2020_DPU">
         <value xml:lang="en">Incoterm 2020 Delivered at Place Unloaded</value>
+        <value xml:lang="ko">Incoterm 2020 도착지양하인도</value>
     </property>
     <property key="TermType.description.INCO_TERM_2020_DAP">
         <value xml:lang="en">Incoterm 2020 Delivered at Place</value>
+        <value xml:lang="ko">Incoterm 2020 도착지인도</value>
     </property>
     <property key="TermType.description.INCO_TERM_2020_DDP">
         <value xml:lang="de">Incoterm 2020 Geliefert Zoll bezahlt</value>
         <value xml:lang="en">Incoterm 2020 Delivered Duty Paid</value>
         <value xml:lang="it">Dazio pagato alla consegna incoterm 2020</value>
         <value xml:lang="ja">DDP仕向地持込渡し（関税込み）/インコタームズ</value>
+        <value xml:lang="ko">Incoterm 2020 관세지급인도</value>
         <value xml:lang="pt-BR">Incoterm 2020 DDP</value>
         <value xml:lang="vi">Điều khoản nhận thanh toán thuế</value>
         <value xml:lang="zh">国际贸易完税后交货价</value>

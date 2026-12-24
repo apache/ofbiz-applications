@@ -25,6 +25,7 @@
         <value xml:lang="fr">Annonce</value>
         <value xml:lang="it">Annunci</value>
         <value xml:lang="ja">告知</value>
+        <value xml:lang="ko">공지</value>
         <value xml:lang="nl">Aankondiging</value>
         <value xml:lang="pt-BR">Anúncio</value>
         <value xml:lang="ro">Anunturi</value>
@@ -39,6 +40,7 @@
         <value xml:lang="fr">Marketing</value>
         <value xml:lang="it">Vendite</value>
         <value xml:lang="ja">マーケティング</value>
+        <value xml:lang="ko">마케팅</value>
         <value xml:lang="nl">Marketing</value>
         <value xml:lang="pt-BR">Marketing</value>
         <value xml:lang="ro">Vanzari</value>
@@ -53,6 +55,7 @@
         <value xml:lang="fr">Lettre d'information</value>
         <value xml:lang="it">Newsletter</value>
         <value xml:lang="ja">ニュースレター</value>
+        <value xml:lang="ko">뉴스레터</value>
         <value xml:lang="nl">Nieuwsbrief</value>
         <value xml:lang="pt-BR">Mala direta</value>
         <value xml:lang="ro">Noutati</value>
@@ -67,6 +70,7 @@
         <value xml:lang="fr">Segment de marché</value>
         <value xml:lang="it">Segmento di Mercato</value>
         <value xml:lang="ja">市場セグメント</value>
+        <value xml:lang="ko">시장 세그먼트</value>
         <value xml:lang="nl">Marktsegment</value>
         <value xml:lang="pt-BR">Segmento de marketing</value>
         <value xml:lang="ro">Segment de Piata</value>
@@ -81,6 +85,7 @@
         <value xml:lang="fr">Segment de vente</value>
         <value xml:lang="it">Segmento di Vendita</value>
         <value xml:lang="ja">販売セグメント</value>
+        <value xml:lang="ko">영업 세그먼트</value>
         <value xml:lang="nl">Salessegment</value>
         <value xml:lang="pt-BR">Segmento de vendas</value>
         <value xml:lang="ro">Segment de Vanzare</value>
@@ -94,6 +99,7 @@
         <value xml:lang="fr">Code d'accès</value>
         <value xml:lang="it">Codice di accesso</value>
         <value xml:lang="ja">アクセスコード</value>
+        <value xml:lang="ko">액세스 코드</value>
         <value xml:lang="pt-BR">Código de acesso</value>
         <value xml:lang="vi">Mã truy nhập</value>
         <value xml:lang="zh">访问码</value>
@@ -105,6 +111,7 @@
         <value xml:lang="fr">Externe</value>
         <value xml:lang="it">Esterno</value>
         <value xml:lang="ja">外部</value>
+        <value xml:lang="ko">외부</value>
         <value xml:lang="nl">Extern</value>
         <value xml:lang="pt-BR">Externo</value>
         <value xml:lang="ro">Extern</value>
@@ -119,6 +126,7 @@
         <value xml:lang="fr">Interne</value>
         <value xml:lang="it">Interno</value>
         <value xml:lang="ja">内部</value>
+        <value xml:lang="ko">내부</value>
         <value xml:lang="nl">Intern</value>
         <value xml:lang="pt-BR">Interno</value>
         <value xml:lang="ro">Intern</value>
@@ -133,6 +141,7 @@
         <value xml:lang="fr">Géré par un tiers</value>
         <value xml:lang="it">Gestito da un Partner</value>
         <value xml:lang="ja">パートナー</value>
+        <value xml:lang="ko">파트너 관리</value>
         <value xml:lang="nl">Partner</value>
         <value xml:lang="pt-BR">Parceiro</value>
         <value xml:lang="ro">Gestit de un Partener</value>
