@@ -319,6 +319,17 @@ Map createNoteByParty() {
 }
 
 /**
+ * Create a user login for a party
+ */
+Map createPartyUserLogin() {
+    run service: 'createUserLogin', with: parameters.findAll { it.key != 'partyId' }
+    GenericValue newUserLogin = from('UserLogin').where(userLoginId: parameters.userLoginId).queryOne()
+    newUserLogin.partyId = parameters.partyId
+    newUserLogin.store()
+    return success()
+}
+
+/**
  * Send Mail from Email Template Setting to a party, at its main email address when sendTo is not given
  */
 Map sendMailFromTemplateSettingToParty() {

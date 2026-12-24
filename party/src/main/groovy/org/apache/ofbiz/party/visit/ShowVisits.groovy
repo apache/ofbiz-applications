@@ -47,7 +47,7 @@ try {
     lowIndex = (((viewIndex - 1) * viewSize) + 1)
     highIndex = viewIndex * viewSize
 
-    EntityQuery visitQuery = from('Visit').orderBy(sortList).cursorScrollInsensitive().maxRows(highIndex).distinct()
+    EntityQuery visitQuery = from('VisitAndUserLogin').orderBy(sortList).cursorScrollInsensitive().maxRows(highIndex).distinct()
     if (partyId) {
         visitQuery.where('partyId', partyId)
     } else if (!showAll.equalsIgnoreCase('true')) {

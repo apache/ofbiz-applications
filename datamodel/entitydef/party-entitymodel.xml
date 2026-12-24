@@ -2969,7 +2969,6 @@ under the License.
     </extend-entity>
     <extend-entity entity-name="ServerHit">
         <field name="internalContentId" type="id"></field>
-        <field name="partyId" type="id"></field>
         <field name="idByIpContactMechId" type="id"></field>
         <field name="refByWebContactMechId" type="id"></field>
     </extend-entity>
@@ -2978,11 +2977,7 @@ under the License.
     </extend-entity>
     <extend-entity entity-name="Visit">
         <field name="contactMechId" type="id"></field>
-        <field name="partyId" type="id"></field>
         <field name="roleTypeId" type="id"></field>
-    </extend-entity>
-    <extend-entity entity-name="Visitor">
-        <field name="partyId" type="id"></field>
     </extend-entity>
     <extend-entity entity-name="UserLogin">
         <field name="partyId" type="id"></field>
@@ -2996,12 +2991,17 @@ under the License.
             <key-map field-name="partyId"/>
         </relation>
     </extend-entity>
-    <extend-entity entity-name="UserLoginHistory">
-        <field name="partyId" type="id"></field>
-        <relation type="one" fk-name="USER_LH_PARTY" rel-entity-name="Party">
-            <key-map field-name="partyId"/>
-        </relation>
-    </extend-entity>
+    <view-entity entity-name="VisitAndUserLogin"
+            package-name="org.apache.ofbiz.party.party"
+            title="Visit with the party of its UserLogin">
+      <member-entity entity-alias="VI" entity-name="Visit"/>
+      <member-entity entity-alias="UL" entity-name="UserLogin"/>
+      <alias-all entity-alias="VI"/>
+      <alias entity-alias="UL" name="partyId"/>
+      <view-link entity-alias="VI" rel-entity-alias="UL" rel-optional="true">
+        <key-map field-name="userLoginId"/>
+      </view-link>
+    </view-entity>
     <view-entity entity-name="PartyExport" package-name="org.apache.ofbiz.accounting.reports">
         <member-entity entity-alias="PRT" entity-name="Party"/>
         <member-entity entity-alias="GRP" entity-name="PartyGroup"/>

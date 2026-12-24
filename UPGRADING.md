@@ -105,6 +105,14 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
   `UserAuthenticationEvent` instead of being called by the framework
   ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)), and checks
   `security.login.authFactor.notify.email.onLogin` itself. It takes the reason of the event as `reason`, as before.
+* The new `createPartyUserLogin` service of party creates a user login for a party
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)). It checks that the party is the user's own or
+  that the user has `SECURITY_CREATE`, and sets the `partyId` of the login. `createUserLogin` of the framework made the
+  same check only when the party already existed. The party profile and `createPersonAndUserLogin` call it: call it
+  instead of `createUserLogin` where you pass a `partyId`.
+* `updateUserLoginId` is now a service of party ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)),
+  with the same name and attributes. Its implementation moved from `LoginServices` of the framework to
+  `PartyServices`.
 
 ### Custom code
 
@@ -185,6 +193,10 @@ no replacement in OFBiz; a project that still uses one has to keep its own copy.
 
 ### Data
 
+* `UserLoginHistory`, `Visit`, `Visitor` and `ServerHit` no longer have a `partyId` field
+  ([OFBIZ-13960](https://issues.apache.org/jira/browse/OFBIZ-13960)): the party of a login is the `partyId` of its
+  `UserLogin`. Query the new `VisitAndUserLogin` view for the party of a visit, and go through `UserLogin` for the
+  others. The entity engine does not drop columns, so existing databases keep the old values.
 * Run `migratePersonMaritalStatusType` to move `Person.maritalStatusEnumId`, now `oldMaritalStatusEnumId`, to the
   new `MaritalStatusType` ([OFBIZ-13329](https://issues.apache.org/jira/browse/OFBIZ-13329)). The `MARITAL_STATUS`
   enumerations are removed.
