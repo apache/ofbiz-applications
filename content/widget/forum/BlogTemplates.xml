@@ -18,16 +18,18 @@ specific language governing permissions and limitations
 under the License.
 -->
 
-<screens xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ofbiz.apache.org/Widget-Screen" xsi:schemaLocation="http://ofbiz.apache.org/Widget-Screen http://ofbiz.apache.org/dtds/widget-screen.xsd">
+<screens xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ofbiz.apache.org/Widget-Screen" xsi:schemaLocation="http://ofbiz.apache.org/Widget-Screen http://ofbiz.apache.org/dtds/widget-screen.xsd
+        http://ofbiz.apache.org/Widget-Content http://ofbiz.apache.org/dtds/widget-content.xsd"
+        xmlns:content="http://ofbiz.apache.org/Widget-Content">
     <!-- Templates of blog entries, used through the BLOG_TPL_TOPLEFT and BLOG_TPL_TOPCENTER data resources -->
     <screen name="FloatLeft">
         <section>
             <widgets>
                 <container style="floatleft">
-                    <sub-content content-id="${contentId}" map-key="IMAGE"/>
+                    <content:sub-content content-id="${contentId}" map-key="IMAGE"/>
                 </container>
-                <sub-content content-id="${contentId}" map-key="MAIN"/>
-                <sub-content content-id="${contentId}" map-key="ARTICLE"/>
+                <content:sub-content content-id="${contentId}" map-key="MAIN"/>
+                <content:sub-content content-id="${contentId}" map-key="ARTICLE"/>
             </widgets>
         </section>
     </screen>
@@ -36,12 +38,12 @@ under the License.
         <section>
             <widgets>
                 <container style="topcentered">
-                    <sub-content content-id="${contentId}" map-key="IMAGE"/>
+                    <content:sub-content content-id="${contentId}" map-key="IMAGE"/>
                 </container>
                 <label text="&lt;p/&gt;"/>
                 <label text="&lt;br/&gt;"/>
-                <sub-content content-id="${contentId}" map-key="MAIN"/>
-                <sub-content content-id="${contentId}" map-key="ARTICLE"/>
+                <content:sub-content content-id="${contentId}" map-key="MAIN"/>
+                <content:sub-content content-id="${contentId}" map-key="ARTICLE"/>
             </widgets>
         </section>
     </screen>

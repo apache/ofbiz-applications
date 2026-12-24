@@ -693,8 +693,8 @@ Map autoCreateQuoteAdjustments() {
  */
 Map createQuoteNote() {
     // Passed in field will be noteInfo, which matches entity, but service expects field called note.
-    Map serviceContext = dctx.makeValidContext('createNote', ModelService.IN_PARAM, [*: parameters, note: parameters.noteInfo])
-    Map serviceResult = dispatcher.runSync('createNote', serviceContext)
+    Map serviceContext = dctx.makeValidContext('createNoteByParty', ModelService.IN_PARAM, [*: parameters, note: parameters.noteInfo])
+    Map serviceResult = dispatcher.runSync('createNoteByParty', serviceContext)
     if (ServiceUtil.isError(serviceResult)) {
         return serviceResult
     }

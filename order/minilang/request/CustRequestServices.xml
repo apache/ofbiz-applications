@@ -228,7 +228,7 @@ under the License.
         <make-value entity-name="CustRequestNote" value-field="newEntity"/>
         <set from-field="parameters.custRequestId" field="newEntity.custRequestId"/>
         <set from-field="parameters.noteInfo" field="newNoteMap.note"/>
-        <call-service service-name="createNote" in-map-name="newNoteMap">
+        <call-service service-name="createNoteByParty" in-map-name="newNoteMap">
             <result-to-field result-name="noteId" field="newEntity.noteId"/>
         </call-service>
         <create-value value-field="newEntity"/>
@@ -254,7 +254,7 @@ under the License.
         <set from-field="parameters.custRequestItemSeqId" field="newEntity.custRequestItemSeqId"/>
         <set from-field="parameters.note" field="newNoteMap.note"/>
         <set from-field="parameters.partyId" field="newNoteMap.partyId"/>
-        <call-service service-name="createNote" in-map-name="newNoteMap">
+        <call-service service-name="createNoteByParty" in-map-name="newNoteMap">
             <result-to-field result-name="noteId" field="newEntity.noteId"/>
             <result-to-result result-name="partyId"/><!-- for notification services -->
         </call-service>

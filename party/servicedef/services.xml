@@ -240,6 +240,13 @@ under the License.
         <attribute name="siteVisitors" type="String" mode="IN" optional="true"/>
     </service>
 
+    <service name="createNoteByParty" engine="groovy"
+            location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyServicesScript.groovy" invoke="createNoteByParty">
+        <description>Create a note written by a party, the party of the user when partyId is not given</description>
+        <implements service="createNote"/>
+        <attribute name="partyId" type="String" mode="INOUT" optional="true"/>
+    </service>
+
     <service name="createPartyNote" engine="java"
             location="org.apache.ofbiz.party.party.PartyServices" invoke="createPartyNote" auth="true">
         <description>Create a note item and associate with a party. If a noteId is passed, creates an assoication to that note instead.</description>
@@ -254,6 +261,7 @@ under the License.
 
     <service name="createRoleType" default-entity-name="RoleType" engine="entity-auto" invoke="create" auth="true">
         <description>Create a new role type</description>
+        <permission-service service-name="partyBasePermissionCheck" main-action="CREATE"/>
         <auto-attributes include="pk" mode="INOUT" optional="false"/>
         <auto-attributes include="nonpk" mode="IN" optional="true"/>
         <override name="description" optional="false"/>
@@ -965,6 +973,12 @@ under the License.
         <auto-attributes include="pk" mode="IN" optional="true"/>
         <override name="communicationEventId" optional="false"/>
     </service>
+    <service name="setOwnCommEventRoleToRead" engine="groovy"
+             location="component://party/src/main/groovy/org/apache/ofbiz/party/communication/CommunicationEventServicesScript.groovy" invoke="setOwnCommEventRoleToRead" auth="true">
+        <description>Marks a communication event as read for the logged in party's own role, regardless of any partyId supplied to the request</description>
+        <attribute name="communicationEventId" type="String" mode="IN" optional="false"/>
+        <attribute name="roleTypeId" type="String" mode="IN" optional="true"/>
+    </service>
     <service name="sendCommEventAsEmail" engine="java"
             location="org.apache.ofbiz.party.communication.CommunicationEventServices" invoke="sendCommEventAsEmail" auth="true"
             transaction-timeout="7200">  <!-- set transaction time out for 2 hours, since this sometimes may run as an async service to send emails to lots of people -->
@@ -1107,6 +1121,14 @@ under the License.
          </attribute>
         <attribute name="emailAddress" type="String" mode="OUT" optional="true"/>
         <attribute name="contactMechId" type="String" mode="OUT" optional="true"/>
+    </service>
+
+    <service name="sendMailFromTemplateSettingToParty" engine="groovy"
+        location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyServicesScript.groovy" invoke="sendMailFromTemplateSettingToParty">
+        <description>Send Email From Email Template Setting to a party, at its main email address when sendTo is not given</description>
+        <implements service="sendMailFromTemplateSetting"/>
+        <attribute name="partyIdTo" type="String" mode="IN" optional="false"/>
+        <override name="sendTo" optional="true"/>
     </service>
 
     <service name="getPartyTelephone" engine="groovy"
@@ -1397,6 +1419,13 @@ under the License.
         <attribute name="partyIdFrom" type="String" mode="IN" optional="true"/>
         <attribute name="partyIdTo" type="String" mode="IN" optional="true"/>
     </service>
+    <service name="commEventContentAssocPermissionCheck" engine="groovy"
+            location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyPermissionServices.groovy" invoke="commEventContentAssocPermissionCheck">
+        <description>CommEventContentAssoc Permission Checking Logic -- resolves the parent CommunicationEvent's
+            partyIdFrom/partyIdTo before delegating to partyCommunicationEventPermissionCheck</description>
+        <implements service="permissionInterface"/>
+        <attribute name="communicationEventId" type="String" mode="IN" optional="true"/>
+    </service>
     <service name="createPostalAddressAndPurposes" engine="simple" location="component://party/minilang/contact/PartyContactMechServices.xml" invoke="createPostalAddressAndPurposes">
         <description>Create postal address, purposes and set them defaults</description>
         <implements service="createPartyPostalAddress"/>
@@ -1596,11 +1625,13 @@ under the License.
     <!-- Party Role services -->
     <service name="updateRoleType" default-entity-name="RoleType" engine="entity-auto" invoke="update" auth="true">
         <description>Update a RoleType Record</description>
+        <permission-service service-name="partyBasePermissionCheck" main-action="UPDATE"/>
         <auto-attributes mode="IN" include="pk"/>
         <auto-attributes mode="IN" include="nonpk" optional="true"/>
     </service>
     <service name="deleteRoleType" default-entity-name="RoleType" engine="entity-auto" invoke="delete" auth="true">
         <description>Delete a RoleType Record</description>
+        <permission-service service-name="partyBasePermissionCheck" main-action="DELETE"/>
         <auto-attributes mode="IN" include="pk"/>
     </service>
     <service name="createRoleTypeAttr" default-entity-name="RoleTypeAttr" engine="entity-auto" invoke="create" auth="true">
@@ -1682,6 +1713,18 @@ under the License.
     <service name="migratePersonMaritalStatusType" engine="groovy" auth="true"
         location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyServicesScript.groovy" invoke="migratePersonMaritalStatusType">
         <description>For each person move value present on oldMaritalStatusEnumId to maritalStatusTypeId</description>
+    </service>
+
+    <!-- use-transaction="false": the table is dropped and recreated, which cannot happen inside a transaction that read it;
+         the service runs its own transactions, and transaction-timeout applies to the one that reads the table -->
+    <service name="migrateEmailAddressVerification" engine="groovy" auth="true" use-transaction="false" transaction-timeout="7200"
+            location="component://party/src/main/groovy/org/apache/ofbiz/party/contact/ContactMechServicesScript.groovy" invoke="migrateEmailAddressVerification">
+        <description>One-time migration (OFBIZ-13948): rebuild the EmailAddressVerification table with its primary key on
+            partyId and contactMechId instead of emailAddress, keeping the pending verifications issued for a party contact
+            mech that have not expired. Safe to run more than once.</description>
+        <required-permissions join-type="AND">
+            <check-permission permission="ENTITY_MAINT"/>
+        </required-permissions>
     </service>
 
     <service name="createMaritalStatusType" engine="entity-auto" default-entity-name="MaritalStatusType" invoke="create">

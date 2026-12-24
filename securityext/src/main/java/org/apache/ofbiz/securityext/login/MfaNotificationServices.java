@@ -73,6 +73,13 @@ public final class MfaNotificationServices {
         if (!emailEnabled) {
             return ServiceUtil.returnSuccess();
         }
+        if ("LOGIN_COMMITTED".equals(eventType)) {
+            boolean notifyOnLogin = Boolean.parseBoolean(EntityUtilProperties.getPropertyValue("security",
+                    "security.login.authFactor.notify.email.onLogin", "false", delegator));
+            if (!notifyOnLogin || factorType == null) {
+                return ServiceUtil.returnSuccess();
+            }
+        }
 
         try {
             GenericValue userLogin = EntityQuery.use(delegator).from("UserLogin")

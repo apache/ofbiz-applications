@@ -35,6 +35,7 @@ import org.apache.ofbiz.base.util.Debug;
 import org.apache.ofbiz.base.util.UtilHttp;
 import org.apache.ofbiz.base.util.UtilValidate;
 import org.apache.ofbiz.common.UrlServletHelper;
+import org.apache.ofbiz.content.webapp.WebSitePathAliasWorker;
 import org.apache.ofbiz.entity.Delegator;
 import org.apache.ofbiz.entity.GenericEntityException;
 import org.apache.ofbiz.entity.GenericValue;
@@ -92,7 +93,7 @@ public class ContentUrlFilter implements Filter {
             }
 
             //Check path alias
-            UrlServletHelper.checkPathAlias(request, httpResponse, delegator, pathInfo);
+            WebSitePathAliasWorker.checkPathAlias(request, httpResponse, delegator, pathInfo);
         }
         // we're done checking; continue on
         chain.doFilter(request, response);
