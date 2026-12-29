@@ -12251,6 +12251,9 @@
         <value xml:lang="zh">已发送的支付</value>
         <value xml:lang="zh-TW">已發送的支付</value>
     </property>
+    <property key="AccountingPaymentVoided">
+        <value xml:lang="en">Payment [${paymentId}] is voided and cannot be applied</value>
+    </property>
     <property key="AccountingPeriod1Credit_Disbursement">
         <value xml:lang="ar">الفترة 1 الدائن (إنفاق)</value>
         <value xml:lang="de">Periode 1 Haben (Auszahlung)</value>
