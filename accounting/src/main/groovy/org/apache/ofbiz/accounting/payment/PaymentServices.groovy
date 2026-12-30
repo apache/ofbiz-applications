@@ -740,6 +740,7 @@ Map createPaymentApplication() {
 
     GenericValue payment = from('Payment').where('paymentId', parameters.paymentId).queryOne()
     require(payment as boolean, label('AccountingUiLabels', 'AccountingPaymentApplicationParameterMissing'))
+    require(payment.statusId != 'PMNT_CANCELLED', label('AccountingUiLabels', 'AccountingPaymentCancelled', parameters))
 
     BigDecimal notAppliedPayment = PaymentWorker.getPaymentNotApplied(payment)
 
@@ -766,6 +767,8 @@ Map createPaymentApplication() {
     if (parameters.toPaymentId) {
         // get the to payment and check the parent types are compatible
         GenericValue toPayment = from('Payment').where('paymentId', parameters.toPaymentId).queryOne()
+        require(toPayment?.statusId != 'PMNT_CANCELLED',
+                label('AccountingUiLabels', 'AccountingPaymentCancelled', [paymentId: parameters.toPaymentId]))
         //  when amount not provided use the the lowest value available
         if (!parameters.amountApplied) {
             notAppliedPayment = PaymentWorker.getPaymentNotApplied(payment)
