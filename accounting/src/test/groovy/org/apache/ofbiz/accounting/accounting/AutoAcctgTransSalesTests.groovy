@@ -155,6 +155,9 @@ class AutoAcctgTransSalesTests implements JupiterTestHelper {
         List<GenericValue> salesAccountEntries = EntityUtil.filterByAnd(acctgTransEntryList, [glAccountId: '401000'])
         assert salesAccountEntries
 
+        // DEMO10090 has no sales tax adjustments.
+        assert !acctgTransEntryList.any { it.roleTypeId == 'TAX_AUTHORITY' || it.glAccountTypeId == 'TAX_ACCOUNT' }
+
         // Check the payment transaction
         GenericValue paymentAcctgTrans = EntityUtil.getFirst(EntityUtil.filterByAnd(acctgTransList, [acctgTransTypeId: 'PAYMENT_APPL']))
         assert paymentAcctgTrans
@@ -171,6 +174,48 @@ class AutoAcctgTransSalesTests implements JupiterTestHelper {
         accountsReceivableEntries.clear()
         accountsReceivableEntries = EntityUtil.filterByAnd(acctgTransEntryList, [glAccountTypeId: 'ACCOUNTS_RECEIVABLE', glAccountId: '120000'])
         assert accountsReceivableEntries
+    }
+
+    @Test
+    @Order(4)
+    void testAcctgTransOnTaxedSalesInvoice() {
+        Map result = dispatcher.runSync('createInvoice', [invoiceTypeId: 'SALES_INVOICE', partyIdFrom: 'Company',
+                partyId: 'DemoCustomer', currencyUomId: 'USD', userLogin: userLogin])
+        assert ServiceUtil.isSuccess(result)
+        String invoiceId = result.invoiceId
+        assert invoiceId
+
+        List<Map> items = [
+                [invoiceItemTypeId: 'INV_FPROD_ITEM', quantity: 1.0G, amount: 100.00G],
+                [invoiceItemTypeId: 'ITM_SALES_TAX', quantity: 1.0G, amount: 3.00G, taxAuthPartyId: 'CA_BOE', taxAuthGeoId: 'CA'],
+                [invoiceItemTypeId: 'INV_SALES_TAX', quantity: 1.0G, amount: 1.50G, taxAuthPartyId: 'CA_BOE', taxAuthGeoId: 'CA'],
+                [invoiceItemTypeId: 'ITM_SALES_TAX', quantity: 1.0G, amount: 4.00G, taxAuthPartyId: 'UT_TAXMAN', taxAuthGeoId: 'UT']
+        ]
+        items.each { item ->
+            result = dispatcher.runSync('createInvoiceItem', item + [invoiceId: invoiceId, userLogin: userLogin])
+            assert ServiceUtil.isSuccess(result)
+        }
+
+        result = dispatcher.runSync('setInvoiceStatus', [invoiceId: invoiceId, statusId: 'INVOICE_READY', userLogin: userLogin])
+        assert ServiceUtil.isSuccess(result)
+
+        GenericValue transaction = from('AcctgTrans').where('invoiceId', invoiceId, 'acctgTransTypeId', 'SALES_INVOICE').queryOne()
+        assert transaction
+        assert transaction.glJournalId != 'ERROR_JOURNAL'
+        List<GenericValue> entries = from('AcctgTransEntry').where('acctgTransId', transaction.acctgTransId).queryList()
+        assert entries
+        checkEntriesBalance(entries)
+
+        List<GenericValue> taxEntries = entries.findAll { it.roleTypeId == 'TAX_AUTHORITY' || it.glAccountTypeId == 'TAX_ACCOUNT' }
+        assert taxEntries.size() == 2
+        GenericValue californiaTax = taxEntries.find { it.partyId == 'CA_BOE' }
+        assert californiaTax && californiaTax.glAccountId == '224106'
+        assert californiaTax.debitCreditFlag == 'C' && californiaTax.origAmount == 4.50G
+        GenericValue utahTax = taxEntries.find { it.partyId == 'UT_TAXMAN' }
+        assert utahTax && utahTax.glAccountId == '224153'
+        assert utahTax.debitCreditFlag == 'C' && utahTax.origAmount == 4.00G
+        GenericValue receivable = entries.find { it.glAccountTypeId == 'ACCOUNTS_RECEIVABLE' }
+        assert receivable && receivable.debitCreditFlag == 'D' && receivable.origAmount == 108.50G
     }
 
     @Test

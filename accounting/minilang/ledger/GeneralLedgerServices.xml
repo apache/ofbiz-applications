@@ -474,6 +474,14 @@ under the License.
                     </or>
                     <not><if-empty field="parameters.invoiceId"/></not>
                     <not><if-empty field="parameters.glAccountTypeId"/></not>
+                    <not>
+                        <!-- Taxes for purchases are consolidated into one GL entry with a glAccountTypeId of TAX_ACCOUNT,
+                        so we can't look up individual GL accounts for different taxes. -->
+                        <and>
+                            <if-compare field="parameters.acctgTransTypeId" operator="equals" value="PURCHASE_INVOICE"/>
+                            <if-compare field="parameters.glAccountTypeId" operator="equals" value="TAX_ACCOUNT"/>
+                        </and>
+                    </not>
                 </and>
             </condition>
             <then>

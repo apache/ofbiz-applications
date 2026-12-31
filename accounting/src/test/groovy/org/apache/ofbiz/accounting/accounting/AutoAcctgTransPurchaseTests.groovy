@@ -18,6 +18,7 @@
  */
 package org.apache.ofbiz.accounting.accounting
 
+import org.apache.ofbiz.base.util.UtilDateTime
 import org.apache.ofbiz.entity.GenericValue
 import org.apache.ofbiz.service.ServiceUtil
 import org.apache.ofbiz.testtools.JunitJupiterTest
@@ -181,6 +182,67 @@ class AutoAcctgTransPurchaseTests implements JupiterTestHelper {
                 assert acctgTransEntry.glAccountTypeId == 'ACCPAYABLE_UNAPPLIED'
                 assert acctgTransEntry.glAccountId == '216000'
             }
+        }
+    }
+
+    @Test
+    void testPurchaseInvoiceWithTax() {
+        assertPurchaseInvoiceTax(12.50G)
+    }
+
+    @Test
+    void testPurchaseInvoiceWithoutTax() {
+        assertPurchaseInvoiceTax(null)
+    }
+
+    private void assertPurchaseInvoiceTax(BigDecimal taxAmount) {
+        GenericValue taxAccount = from('GlAccountTypeDefault')
+                .where('organizationPartyId', 'Company', 'glAccountTypeId', 'TAX_ACCOUNT')
+                .queryOne()
+        assert taxAccount
+        String originalAccountId = taxAccount.glAccountId
+        try {
+            taxAccount.glAccountId = '150000'
+            taxAccount.store()
+
+            Map invoiceResult = dispatcher.runSync('createInvoice', [invoiceTypeId: 'PURCHASE_INVOICE',
+                    partyIdFrom: 'DemoSupplier', partyId: 'Company', invoiceDate: UtilDateTime.nowTimestamp(),
+                    currencyUomId: 'USD', userLogin: userLogin])
+            assert ServiceUtil.isSuccess(invoiceResult)
+            String invoiceId = invoiceResult.invoiceId
+
+            Map itemResult = dispatcher.runSync('createInvoiceItem', [invoiceId: invoiceId,
+                    invoiceItemTypeId: 'PINV_FXASTPRD_ITEM', quantity: BigDecimal.ONE,
+                    amount: 100.00G, userLogin: userLogin])
+            assert ServiceUtil.isSuccess(itemResult)
+            if (taxAmount != null) {
+                itemResult = dispatcher.runSync('createInvoiceItem', [invoiceId: invoiceId,
+                        invoiceItemTypeId: 'PINV_SALES_TAX', quantity: BigDecimal.ONE,
+                        amount: taxAmount, userLogin: userLogin])
+                assert ServiceUtil.isSuccess(itemResult)
+            }
+
+            Map statusResult = dispatcher.runSync('setInvoiceStatus', [invoiceId: invoiceId,
+                    statusId: 'INVOICE_READY', userLogin: userLogin])
+            assert ServiceUtil.isSuccess(statusResult)
+            GenericValue transaction = from('AcctgTrans').where('invoiceId', invoiceId).queryOne()
+            assert transaction
+            List<GenericValue> entries = from('AcctgTransEntry').where('acctgTransId', transaction.acctgTransId).queryList()
+            assert transaction.glJournalId != 'ERROR_JOURNAL': dispatcher.runSync('postAcctgTrans',
+                    [acctgTransId: transaction.acctgTransId, verifyOnly: 'Y', userLogin: userLogin])
+            checkEntriesBalance(entries)
+            List<GenericValue> taxEntries = entries.findAll { it.glAccountTypeId == 'TAX_ACCOUNT' }
+            if (taxAmount != null) {
+                assert taxEntries.size() == 1
+                assert taxEntries[0].glAccountId == '150000'
+                assert taxEntries[0].debitCreditFlag == 'D'
+                assert taxEntries[0].origAmount == taxAmount
+            } else {
+                assert taxEntries.empty
+            }
+        } finally {
+            taxAccount.glAccountId = originalAccountId
+            taxAccount.store()
         }
     }
 
