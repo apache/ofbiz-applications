@@ -114,7 +114,8 @@ Map getPartyNameForDate() {
             resultMap.gender = gender
         }
 
-        resultMap.fullName = PartyHelper.getPartyName(person, parameters.lastNameFirst == 'Y')
+        // person can be a PartyNameHistory value here, so format the value itself instead of looking up the current name of the party
+        resultMap.fullName = PartyHelper.formatPartyNameObject(person, parameters.lastNameFirst == 'Y')
     } else if (partyGroup) {
         resultMap.groupName = partyGroup.groupName
         resultMap.fullName = partyGroup.groupName
@@ -599,7 +600,7 @@ Map sendCreatePartyEmailNotification() {
                    sendBcc: storeEmail.bccAddress,
                    contentType: storeEmail.contentType,
                    bodyScreenUri: storeEmail.bodyScreenLocation,
-                   webSiteId: webSite.webSiteId,
+                   webSiteId: webSite?.webSiteId,
                    emailType: lookupMap.emailType]
     }
     return resultMap
@@ -655,7 +656,7 @@ Map sendUpdatePersonalInfoEmailNotification() {
                        sendBcc: storeEmail.bccAddress,
                        contentType: storeEmail.contentType,
                        bodyScreenUri: storeEmail.bodyScreenLocation,
-                       webSiteId: webSite.webSiteId,
+                       webSiteId: webSite?.webSiteId,
                        emailType: lookupMap.emailType]
         } else {
             logWarning('No email found.')
@@ -712,7 +713,7 @@ Map sendAccountActivatedEmailNotification() {
                        sendBcc: storeEmail.bccAddress,
                        contentType: storeEmail.contentType,
                        bodyScreenUri: storeEmail.bodyScreenLocation,
-                       webSiteId: webSite.webSiteId,
+                       webSiteId: webSite?.webSiteId,
                        emailType: lookupMap.emailType]
         } else {
             logWarning('No email found.')
@@ -800,7 +801,8 @@ Map quickCreateCustomer() {
 
     // Create the PartyRole
     serviceResult = run service: 'createPartyRole', with: [partyId: partyId,
-                                                           roleTypeId: 'CUSTOMER']
+                                                           roleTypeId: 'CUSTOMER',
+                                                           userLogin: userLogin]
     if (ServiceUtil.isError(serviceResult)) {
         return serviceResult
     }
@@ -901,11 +903,10 @@ Map followPartyRelationshipsInline(List relatedPartyIdList, String partyRelation
  * Follow PartyRelationships Recurse
  */
 Map followPartyRelationshipsInlineRecurse (List relatedPartyIdList, List roleTypeIdFromList, List roleTypeIdToList, String partyRelationshipTypeId,
-     String includeFromToSwitched, String recurse, Timestamp searchTimestamp, String useCache) {
+     String includeFromToSwitched, String recurse, Timestamp searchTimestamp, String useCache, List relatedPartyIdAlreadySearchedList = []) {
 
     Map resultMap = success()
     List newRelatedPartyIdList = []
-    List relatedPartyIdAlreadySearchedList = []
     for (String relatedPartyId : relatedPartyIdList) {
         if (!relatedPartyIdAlreadySearchedList.contains(relatedPartyId)) {
             relatedPartyIdAlreadySearchedList.add(relatedPartyId)
@@ -937,10 +938,10 @@ Map followPartyRelationshipsInlineRecurse (List relatedPartyIdList, List roleTyp
             if (includeFromToSwitched == 'Y') {
                 entityConditionList = [EntityCondition.makeCondition('partyIdTo', relatedPartyId)]
                 // The roles are reversed
-                if (roleTypeIdFromList) {
+                if (roleTypeIdToList) {
                     entityConditionList << EntityCondition.makeCondition('roleTypeIdFrom', EntityOperator.IN, roleTypeIdToList)
                 }
-                if (roleTypeIdToList) {
+                if (roleTypeIdFromList) {
                     entityConditionList << EntityCondition.makeCondition('roleTypeIdTo', EntityOperator.IN, roleTypeIdFromList)
                 }
                 if (partyRelationshipTypeId) {
@@ -964,11 +965,11 @@ Map followPartyRelationshipsInlineRecurse (List relatedPartyIdList, List roleTyp
 
     // if we found new ones, add them to the master list and if recurse=Y then recurse
     if (newRelatedPartyIdList) {
-        relatedPartyIdList = newRelatedPartyIdList
+        relatedPartyIdList = relatedPartyIdList + newRelatedPartyIdList
         if (recurse == 'Y') {
             logVerbose("Recursively calling followPartyRelationshipsInlineRecurse NewRelatedPartyIdList=${newRelatedPartyIdList}")
             Map res = followPartyRelationshipsInlineRecurse(relatedPartyIdList, roleTypeIdFromList, roleTypeIdToList,
-                partyRelationshipTypeId, includeFromToSwitched, recurse, searchTimestamp, useCache)
+                partyRelationshipTypeId, includeFromToSwitched, recurse, searchTimestamp, useCache, relatedPartyIdAlreadySearchedList)
             for (String newPartyId : res.NewRelatedPartyIdList) {
                 if ( !newRelatedPartyIdList.contains(newPartyId)) {
                     newRelatedPartyIdList << newPartyId
