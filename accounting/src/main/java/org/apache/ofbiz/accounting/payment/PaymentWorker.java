@@ -404,10 +404,10 @@ public final class PaymentWorker {
      * Returns the amount of a payment that is not applied yet: its {@code amount} minus {@link #getPaymentApplied(GenericValue)}.
      * @param payment the {@code Payment}; may be null
      * @return the amount not applied, scaled and rounded with the {@code invoice.decimals} and {@code invoice.rounding} settings, or
-     *     zero when the payment is null
+     *     zero when the payment is null or cancelled
      */
     public static BigDecimal getPaymentNotApplied(GenericValue payment) {
-        if (payment != null) {
+        if (payment != null && !isCancelled(payment)) {
             return payment.getBigDecimal("amount").subtract(getPaymentApplied(payment)).setScale(DECIMALS, ROUNDING_MODE);
         }
         return BigDecimal.ZERO;
@@ -418,9 +418,13 @@ public final class PaymentWorker {
      * payment has an {@code actualCurrencyAmount}, in its actual currency.
      * @param payment the {@code Payment}, not null
      * @param actual true for the actual currency, false for the currency of the payment; not null
-     * @return the amount not applied, scaled and rounded with the {@code invoice.decimals} and {@code invoice.rounding} settings
+     * @return the amount not applied, scaled and rounded with the {@code invoice.decimals} and {@code invoice.rounding} settings, or zero
+     *     when the payment is cancelled
      */
     public static BigDecimal getPaymentNotApplied(GenericValue payment, Boolean actual) {
+        if (isCancelled(payment)) {
+            return BigDecimal.ZERO;
+        }
         if (actual.equals(Boolean.TRUE) && UtilValidate.isNotEmpty(payment.getBigDecimal("actualCurrencyAmount"))) {
             return payment.getBigDecimal("actualCurrencyAmount").subtract(getPaymentApplied(payment, actual)).setScale(DECIMALS, ROUNDING_MODE);
         }
@@ -444,7 +448,8 @@ public final class PaymentWorker {
      * @param delegator the delegator used to read the payment, not null
      * @param paymentId the id of an existing payment
      * @param actual passed to {@link #getPaymentApplied(Delegator, String, Boolean)} for the applied total
-     * @return the amount not applied, scaled and rounded with the {@code invoice.decimals} and {@code invoice.rounding} settings
+     * @return the amount not applied, scaled and rounded with the {@code invoice.decimals} and {@code invoice.rounding} settings, or zero
+     *     when the payment is cancelled
      * @throws IllegalArgumentException if the delegator is null or the payment does not exist
      */
     public static BigDecimal getPaymentNotApplied(Delegator delegator, String paymentId, Boolean actual) {
@@ -462,6 +467,13 @@ public final class PaymentWorker {
         if (payment == null) {
             throw new IllegalArgumentException("The paymentId passed does not match an existing payment");
         }
+        if (isCancelled(payment)) {
+            return BigDecimal.ZERO;
+        }
         return payment.getBigDecimal("amount").subtract(getPaymentApplied(delegator, paymentId, actual)).setScale(DECIMALS, ROUNDING_MODE);
+    }
+
+    private static boolean isCancelled(GenericValue payment) {
+        return "PMNT_CANCELLED".equals(payment.getString("statusId"));
     }
 }
