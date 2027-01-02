@@ -69,6 +69,25 @@ Map basePlusPartyIdPermissionCheck() {
     return result
 }
 
+//Returns hasPermission=true if userLogin partyId equals partyId parameter OR
+//      user has the SECURITY_CREATE permission
+/**
+ * Permission to create a user login for a party
+ */
+Map partyUserLoginPermissionCheck() {
+    Map result = success()
+    boolean hasPermission = (parameters.partyId && parameters.partyId == userLogin.partyId)
+            || security.hasEntityPermission('SECURITY', '_CREATE', userLogin)
+    if (!hasPermission) {
+        String resourceDescription = parameters.resourceDescription ?: UtilProperties.getPropertyValue('CommonUiLabels',
+                'CommonPermissionThisOperation')
+        result.failMessage = UtilProperties.getMessage('PartyUiLabels',
+                'PartyPermissionErrorPartyId', [resourceDescription: resourceDescription], parameters.locale)
+    }
+    result.hasPermission = hasPermission
+    return result
+}
+
 //Returns hasPermission=true if the userLogin party has the EMPLOYEE role OR
 //      user has the PORTALPAGE_ADMIN permission
 /**

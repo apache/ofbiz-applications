@@ -52,7 +52,7 @@ if (orderHeader) {
     // This is related with OFBIZ-11836 "IDOR vulnerability in the order processing feature"
     if (customerOrderView == 'Y') {
         List errMsgList = []
-        if (orderHeader.createdBy == person.partyId
+        if (orderHeader.createdBy == userLogin.partyId
         || (orderHeader.createdBy == 'anonymous' && allowAnonymousView == 'Y')) {
             hasPermission = true
             canViewInternalDetails = true

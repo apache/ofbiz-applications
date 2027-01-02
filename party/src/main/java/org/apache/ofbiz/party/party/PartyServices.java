@@ -28,6 +28,7 @@ import java.sql.Timestamp;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Locale;
@@ -53,11 +54,13 @@ import org.apache.ofbiz.entity.condition.EntityExpr;
 import org.apache.ofbiz.entity.condition.EntityFunction;
 import org.apache.ofbiz.entity.condition.EntityOperator;
 import org.apache.ofbiz.entity.model.DynamicViewEntity;
+import org.apache.ofbiz.entity.model.ModelEntity;
 import org.apache.ofbiz.entity.model.ModelKeyMap;
 import org.apache.ofbiz.entity.util.EntityListIterator;
 import org.apache.ofbiz.entity.util.EntityQuery;
 import org.apache.ofbiz.entity.util.EntityTypeUtil;
 import org.apache.ofbiz.entity.util.EntityUtil;
+import org.apache.ofbiz.entity.util.EntityUtilProperties;
 import org.apache.ofbiz.security.Security;
 import org.apache.ofbiz.service.DispatchContext;
 import org.apache.ofbiz.service.GenericServiceException;
@@ -73,6 +76,7 @@ public class PartyServices {
     private static final String MODULE = PartyServices.class.getName();
     private static final String RESOURCE = "PartyUiLabels";
     private static final String RES_ERROR = "PartyErrorUiLabels";
+    private static final String RES_SECURITYEXT = "SecurityextUiLabels";
 
     /**
      * Creates a Person.
@@ -2777,6 +2781,109 @@ public class PartyServices {
 
         result = ServiceUtil.returnSuccess(UtilProperties.getMessage(RESOURCE, "PartyNewPartiesCreated",
                 UtilMisc.toMap("partiesCreated", partiesCreated), locale));
+        return result;
+    }
+
+    /**
+     * Updates the UserLoginId for a party, replicating password, etc from current login and expiring the old login.
+     * @param ctx
+     *            The DispatchContext that this service is operating in
+     * @param context
+     *            Map containing the input parameters
+     * @return Map with the result of the service, the output parameters
+     */
+    public static Map<String, Object> updateUserLoginId(DispatchContext ctx, Map<String, ?> context) {
+        Map<String, Object> result = new LinkedHashMap<>();
+        Delegator delegator = ctx.getDelegator();
+        GenericValue loggedInUserLogin = (GenericValue) context.get("userLogin");
+        List<String> errorMessageList = new LinkedList<>();
+        Locale locale = (Locale) context.get("locale");
+
+        String userLoginId = (String) context.get("userLoginId");
+        String errMsg = null;
+
+        if ((userLoginId != null) && ("true".equals(EntityUtilProperties.getPropertyValue("security", "username.lowercase", delegator)))) {
+            userLoginId = userLoginId.toLowerCase(Locale.getDefault());
+        }
+        ModelEntity modelUserLogin = loggedInUserLogin.getModelEntity();
+
+        String partyId = null;
+        if (modelUserLogin.isField("partyId")) {
+            partyId = loggedInUserLogin.getString("partyId");
+        }
+        String password = loggedInUserLogin.getString("currentPassword");
+        String passwordHint = loggedInUserLogin.getString("passwordHint");
+
+        if (loggedInUserLogin.isEmpty()) {
+            errMsg = UtilProperties.getMessage(RES_SECURITYEXT, "loginservices.must_logged_in_have_permission_create_user_login_exists", locale);
+            errorMessageList.add(errMsg);
+        }
+
+        GenericValue newUserLogin = null;
+        boolean doCreate = true;
+
+        // check to see if there's a matching login and use it if it's for the same party
+        try {
+            newUserLogin = EntityQuery.use(delegator).from("UserLogin").where("userLoginId", userLoginId).queryOne();
+        } catch (GenericEntityException e) {
+            Debug.logWarning(e, "", MODULE);
+            Map<String, String> messageMap = UtilMisc.toMap("errorMessage", e.getMessage());
+            errMsg = UtilProperties.getMessage(RES_SECURITYEXT, "loginservices.could_not_create_login_user_read_failure", messageMap, locale);
+            errorMessageList.add(errMsg);
+        }
+
+        if (newUserLogin != null) {
+            if (modelUserLogin.isField("partyId") && UtilValidate.isNotEmpty(partyId) && !partyId.equals(newUserLogin.get("partyId"))) {
+                Map<String, String> messageMap = UtilMisc.toMap("userLoginId", userLoginId);
+                errMsg = UtilProperties.getMessage(RES_SECURITYEXT, "loginservices.could_not_create_login_user_with_ID_exists", messageMap, locale);
+                errorMessageList.add(errMsg);
+            } else {
+                doCreate = false;
+            }
+        } else {
+            newUserLogin = delegator.makeValue("UserLogin", UtilMisc.toMap("userLoginId", userLoginId));
+        }
+
+        newUserLogin.set("passwordHint", passwordHint);
+        if (modelUserLogin.isField("partyId")) {
+            newUserLogin.set("partyId", partyId);
+        }
+        newUserLogin.set("currentPassword", password);
+        newUserLogin.set("enabled", "Y");
+        newUserLogin.set("disabledDateTime", null);
+
+        if (!errorMessageList.isEmpty()) {
+            return ServiceUtil.returnError(errorMessageList);
+        }
+
+        try {
+            if (doCreate) {
+                newUserLogin.create();
+            } else {
+                newUserLogin.store();
+            }
+        } catch (GenericEntityException e) {
+            Debug.logWarning(e, "", MODULE);
+            Map<String, String> messageMap = UtilMisc.toMap("errorMessage", e.getMessage());
+            errMsg = UtilProperties.getMessage(RES_SECURITYEXT, "loginservices.could_not_create_login_user_write_failure", messageMap, locale);
+            return ServiceUtil.returnError(errMsg);
+        }
+
+        // Deactivate 'old' UserLogin and do not set disabledDateTime here, otherwise the 'old' UserLogin would be reenabled by next login
+        loggedInUserLogin.set("enabled", "N");
+        loggedInUserLogin.set("disabledDateTime", null);
+
+        try {
+            loggedInUserLogin.store();
+        } catch (GenericEntityException e) {
+            Debug.logWarning(e, "", MODULE);
+            Map<String, String> messageMap = UtilMisc.toMap("errorMessage", e.getMessage());
+            errMsg = UtilProperties.getMessage(RES_SECURITYEXT, "loginservices.could_not_disable_old_login_user_write_failure", messageMap, locale);
+            return ServiceUtil.returnError(errMsg);
+        }
+
+        result.put(ModelService.RESPONSE_MESSAGE, ModelService.RESPOND_SUCCESS);
+        result.put("newUserLogin", newUserLogin);
         return result;
     }
 }

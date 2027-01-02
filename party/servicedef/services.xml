@@ -78,6 +78,18 @@ under the License.
 <!--        <override name="firstName" optional="false"/>
         <override name="lastName" optional="false"/>
 -->    </service>
+    <service name="createPartyUserLogin" engine="groovy"
+            location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyServicesScript.groovy" invoke="createPartyUserLogin" auth="true">
+        <description>Create a UserLogin for a party</description>
+        <permission-service service-name="partyUserLoginPermissionCheck" main-action="CREATE"/>
+        <implements service="createUserLogin"/>
+        <attribute name="partyId" type="String" mode="IN" optional="false"/>
+    </service>
+    <service name="updateUserLoginId" engine="java" location="org.apache.ofbiz.party.party.PartyServices" invoke="updateUserLoginId" auth="true">
+        <description>Update a UserLoginId by creating a new one and expiring the old one</description>
+        <attribute name="userLoginId" type="String" mode="IN" optional="false"/>
+        <attribute name="newUserLogin" type="org.apache.ofbiz.entity.GenericValue" mode="OUT" optional="false"/>
+    </service>
     <service name="createPersonAndUserLogin" engine="simple" require-new-transaction="true"
             location="component://party/minilang/party/PartySimpleMethods.xml" invoke="createPersonAndUserLogin" auth="false">
         <description>Create a Person and UserLogin</description>
@@ -1321,6 +1333,15 @@ under the License.
         </description>
         <implements service="permissionInterface"/>
         <attribute name="partyId" type="String" mode="INOUT" optional="true"/>
+    </service>
+    <service name="partyUserLoginPermissionCheck" engine="groovy"
+            location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyPermissionServices.groovy" invoke="partyUserLoginPermissionCheck">
+        <description>
+            Performs the security check for creating a user login for a party. The userLogin partyId must equal
+            the partyId parameter, or the logged-in user must have the SECURITY_CREATE permission.
+        </description>
+        <implements service="permissionInterface"/>
+        <attribute name="partyId" type="String" mode="IN" optional="true"/>
     </service>
     <service name="employeePermissionCheck" engine="groovy"
             location="component://party/src/main/groovy/org/apache/ofbiz/party/party/PartyPermissionServices.groovy" invoke="employeePermissionCheck">

@@ -240,8 +240,8 @@ under the License.
                 </entity-options>
             </drop-down>
         </field>
-        <field name="statusId" use-when="person==null"><hidden/></field>
-        <field name="statusId" use-when="person!=null &amp;&amp; leadDescription==null">
+        <field name="statusId" use-when="personInfo==null"><hidden/></field>
+        <field name="statusId" use-when="personInfo!=null &amp;&amp; leadDescription==null">
             <drop-down allow-empty="false">
                 <entity-options entity-name="StatusItem">
                     <entity-constraint name="statusTypeId" value="PARTY_STATUS"/>
@@ -249,7 +249,7 @@ under the License.
                 </entity-options>
             </drop-down>
         </field>
-        <field name="statusId" use-when="person!=null &amp;&amp; leadDescription!=null">
+        <field name="statusId" use-when="personInfo!=null &amp;&amp; leadDescription!=null">
             <drop-down allow-empty="false">
                 <entity-options entity-name="StatusItem">
                     <entity-constraint name="statusId" operator="in" value="LEAD_ASSIGNED,PARTY_ENABLED,PARTY_DISABLED"/>
@@ -351,37 +351,22 @@ under the License.
         <field name="changed" title="${uiLabelMap.PartyHistoryChanged}"><display description="${changeDate}"/></field>
     </form>
 
-    <form name="AddUserLogin" type="single" target="createUserLogin"
+    <form name="AddUserLogin" type="single" target="ProfileCreateUserLogin"
         focus-field-name="userLoginId" header-row-style="header-row" default-table-style="basic-table">
-        <auto-fields-service service-name="createUserLogin"/>
+        <auto-fields-service service-name="createPartyUserLogin"/>
         <field name="partyId"><hidden/></field>
         <field name="enabled"><hidden/></field>
-        <field name="currentPassword"><password/></field>
-        <field name="currentPasswordVerify"><password/></field>
+        <field name="currentPassword" required-field="true"><password/></field>
+        <field name="currentPasswordVerify" required-field="true"><password/></field>
         <field name="requirePasswordChange">
             <drop-down allow-empty="false" no-current-selected-key="N"><option key="Y" description="${uiLabelMap.CommonY}"/><option key="N" description="${uiLabelMap.CommonN}"/></drop-down>
         </field>
         <field name="submitButton" title="${uiLabelMap.CommonSave}" widget-style="smallSubmit"><submit button-type="text-link"/></field>
-        <field name="cancelLink" title=" " widget-style="smallSubmit"><hyperlink description="${uiLabelMap.CommonCancelDone}" target="backHome" also-hidden="false"/></field>
+        <field name="cancelLink" title=" " widget-style="smallSubmit"><hyperlink description="${uiLabelMap.CommonCancelDone}" target="${cancelPage}" also-hidden="false"/></field>
     </form>
 
-    <form name="UpdatePassword" type="single" target="updatePassword"
-        focus-field-name="currentPassword" header-row-style="header-row" default-table-style="basic-table">
-        <actions>
-            <set field="passwordHint" from-field="editUserLogin.passwordHint"/>
-        </actions>
-        <auto-fields-service service-name="updatePassword"/>
+    <form name="UpdatePassword" extends="UpdatePassword" extends-resource="component://common/widget/SecurityForms.xml">
         <field name="partyId"><hidden/></field>
-        <field name="userLoginId"><hidden/></field>
-        <field name="currentPassword"><password/></field>
-        <field name="newPassword"><password/></field>
-        <field name="newPasswordVerify"><password/></field>
-        <field name="submitButton" title="${uiLabelMap.CommonSave}" widget-style="smallSubmit"><submit button-type="text-link"/></field>
-        <field name="cancelLink" title=" " widget-style="smallSubmit">
-            <hyperlink description="${uiLabelMap.CommonCancelDone}" target="${donePage}" also-hidden="false">
-                <parameter param-name="partyId"/>
-            </hyperlink>
-        </field>
     </form>
 
     <form name="UpdateUserLoginSecurity" type="single" target="updateUserLoginSecurity" default-map-name="editUserLogin"
