@@ -255,7 +255,9 @@ under the License.
     <service name="createAcctgTransAndEntries" engine="simple"
         location="component://accounting/minilang/ledger/GeneralLedgerServices.xml" invoke="createAcctgTransAndEntries" default-entity-name="AcctgTrans">
         <description>
-            Takes a list of AcctgTransEntry entries, verifies that the list of entries are valid (GL account and organizationParty exist),
+            Takes a list of AcctgTransEntry GenericValues or mutable maps of AcctgTransEntry fields. A map may also contain an optional
+            invoiceItemTypeId used for GL account lookup when glAccountId is absent; this field is not persisted. Each entry can have
+            a different invoiceItemTypeId. Existing glAccountId values take precedence. The service verifies the entries,
             and then creates an AcctgTrans entry and stores all the AcctgTransEntries with the acctgTransId.  Note that this does not actually
             check that the debits and credits balance out.  The idea is that unbalanced transactions can be created here, but they will need
             to be created before they are actually posted, and a later posting service will actually check that the transaction is balanced.
@@ -335,6 +337,7 @@ under the License.
         <attribute name="productId" type="String" mode="IN" optional="true"/>
         <attribute name="paymentId" type="String" mode="IN" optional="true"/>
         <attribute name="invoiceId" type="String" mode="IN" optional="true"/>
+        <attribute name="invoiceItemTypeId" type="String" mode="IN" optional="true"/>
         <attribute name="fixedAssetId" type="String" mode="IN" optional="true"/>
         <attribute name="glAccountId" type="String" mode="OUT" optional="true"/>
     </service>

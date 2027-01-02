@@ -18,6 +18,7 @@
  */
 package org.apache.ofbiz.accounting.accounting
 
+import org.apache.ofbiz.base.util.UtilDateTime
 import org.apache.ofbiz.entity.GenericValue
 import org.apache.ofbiz.entity.transaction.TransactionUtil
 import org.apache.ofbiz.service.ServiceUtil
@@ -73,6 +74,44 @@ class AcctgTransBalanceTests implements JupiterTestHelper {
             }
         } finally {
             TransactionUtil.rollback(began, 'Discard accounting balance fixture', null)
+        }
+    }
+
+    @Test
+    void testCreateEntriesWithInvoiceItemTypes() {
+        boolean began = TransactionUtil.begin()
+        assert began
+        try {
+            String invoiceId = delegator.getNextSeqId('Invoice')
+            delegator.create('Invoice', [invoiceId: invoiceId, invoiceTypeId: 'PURCHASE_INVOICE',
+                    partyIdFrom: 'DemoCustomer', partyId: 'Company', statusId: 'INVOICE_IN_PROCESS',
+                    invoiceDate: UtilDateTime.nowTimestamp(), currencyUomId: 'USD'])
+            ['PINV_FXASTPRD_ITEM': '111100', 'PINV_DPROD_ITEM': '112000'].each { String type, String account ->
+                delegator.createOrStore(delegator.makeValue('InvoiceItemTypeGlAccount', [invoiceItemTypeId: type,
+                        organizationPartyId: 'Company', glAccountId: account]))
+            }
+            List entries = [
+                [organizationPartyId: 'Company', invoiceItemTypeId: 'PINV_FXASTPRD_ITEM', debitCreditFlag: 'D',
+                        acctgTransEntryTypeId: '_NA_', amount: 10.00G, currencyUomId: 'USD'],
+                [organizationPartyId: 'Company', invoiceItemTypeId: 'PINV_DPROD_ITEM', debitCreditFlag: 'D',
+                        acctgTransEntryTypeId: '_NA_', amount: 20.00G, currencyUomId: 'USD'],
+                [organizationPartyId: 'Company', invoiceItemTypeId: 'PINV_DPROD_ITEM', glAccountId: '111100', debitCreditFlag: 'D',
+                        acctgTransEntryTypeId: '_NA_', amount: 30.00G, currencyUomId: 'USD'],
+                delegator.makeValue('AcctgTransEntry', [organizationPartyId: 'Company', glAccountTypeId: 'ACCOUNTS_RECEIVABLE',
+                        debitCreditFlag: 'C', acctgTransEntryTypeId: '_NA_', amount: 60.00G, currencyUomId: 'USD'])
+            ]
+            Map result = dispatcher.runSync('createAcctgTransAndEntries', [userLogin: userLogin, invoiceId: invoiceId,
+                    acctgTransTypeId: 'PURCHASE_INVOICE', glFiscalTypeId: 'ACTUAL', acctgTransEntries: entries])
+            assert ServiceUtil.isSuccess(result): result
+            assert result.acctgTransId
+            List<GenericValue> saved = from('AcctgTransEntry').where('acctgTransId', result.acctgTransId).queryList()
+            assert saved.size() == 4
+            assert saved.find { it.amount == 10.00G && it.glAccountId == '111100' && it.debitCreditFlag == 'D' }
+            assert saved.find { it.amount == 20.00G && it.glAccountId == '112000' && it.debitCreditFlag == 'D' }
+            assert saved.find { it.amount == 30.00G && it.glAccountId == '111100' && it.debitCreditFlag == 'D' }
+            assert saved.find { it.amount == 60.00G && it.glAccountId == '120000' && it.debitCreditFlag == 'C' }
+        } finally {
+            TransactionUtil.rollback(began, 'Discard invoice item accounting fixture', null)
         }
     }
 
