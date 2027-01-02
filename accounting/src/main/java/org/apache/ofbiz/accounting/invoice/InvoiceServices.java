@@ -2950,6 +2950,10 @@ public class InvoiceServices {
                 errorMessageList.add(UtilProperties.getMessage(RESOURCE,
                         "AccountingPaymentCancelled", UtilMisc.toMap("paymentId", paymentId), locale));
             }
+            if ("PMNT_VOID".equals(payment.getString("statusId"))) {
+                errorMessageList.add(UtilProperties.getMessage(RESOURCE,
+                        "AccountingPaymentVoided", UtilMisc.toMap("paymentId", paymentId), locale));
+            }
             if ("PMNT_CONFIRMED".equals(payment.getString("statusId"))) {
                 errorMessageList.add(UtilProperties.getMessage(RESOURCE,
                         "AccountingPaymentConfirmed", UtilMisc.toMap("paymentId", paymentId), locale));
@@ -2979,6 +2983,10 @@ public class InvoiceServices {
             if ("PMNT_CANCELLED".equals(toPayment.getString("statusId"))) {
                 errorMessageList.add(UtilProperties.getMessage(RESOURCE,
                         "AccountingPaymentCancelled", UtilMisc.toMap("paymentId", paymentId), locale));
+            }
+            if ("PMNT_VOID".equals(toPayment.getString("statusId"))) {
+                errorMessageList.add(UtilProperties.getMessage(RESOURCE,
+                        "AccountingPaymentVoided", UtilMisc.toMap("paymentId", toPaymentId), locale));
             }
             if ("PMNT_CONFIRMED".equals(toPayment.getString("statusId"))) {
                 errorMessageList.add(UtilProperties.getMessage(RESOURCE,

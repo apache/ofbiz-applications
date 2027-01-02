@@ -404,10 +404,10 @@ public final class PaymentWorker {
      * Returns the amount of a payment that is not applied yet: its {@code amount} minus {@link #getPaymentApplied(GenericValue)}.
      * @param payment the {@code Payment}; may be null
      * @return the amount not applied, scaled and rounded with the {@code invoice.decimals} and {@code invoice.rounding} settings, or
-     *     zero when the payment is null
+     *     zero when the payment is null or voided
      */
     public static BigDecimal getPaymentNotApplied(GenericValue payment) {
-        if (payment != null) {
+        if (payment != null && !isVoided(payment)) {
             return payment.getBigDecimal("amount").subtract(getPaymentApplied(payment)).setScale(DECIMALS, ROUNDING_MODE);
         }
         return BigDecimal.ZERO;
@@ -421,6 +421,9 @@ public final class PaymentWorker {
      * @return the amount not applied, scaled and rounded with the {@code invoice.decimals} and {@code invoice.rounding} settings
      */
     public static BigDecimal getPaymentNotApplied(GenericValue payment, Boolean actual) {
+        if (isVoided(payment)) {
+            return BigDecimal.ZERO;
+        }
         if (actual.equals(Boolean.TRUE) && UtilValidate.isNotEmpty(payment.getBigDecimal("actualCurrencyAmount"))) {
             return payment.getBigDecimal("actualCurrencyAmount").subtract(getPaymentApplied(payment, actual)).setScale(DECIMALS, ROUNDING_MODE);
         }
@@ -462,6 +465,13 @@ public final class PaymentWorker {
         if (payment == null) {
             throw new IllegalArgumentException("The paymentId passed does not match an existing payment");
         }
+        if (isVoided(payment)) {
+            return BigDecimal.ZERO;
+        }
         return payment.getBigDecimal("amount").subtract(getPaymentApplied(delegator, paymentId, actual)).setScale(DECIMALS, ROUNDING_MODE);
+    }
+
+    private static boolean isVoided(GenericValue payment) {
+        return "PMNT_VOID".equals(payment.getString("statusId"));
     }
 }
