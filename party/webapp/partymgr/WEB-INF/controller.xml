@@ -1390,7 +1390,7 @@ under the License.
     </request-map>
     <request-map uri="ProfileCreateUserLogin">
         <security https="true" auth="true"/>
-        <event type="service" path="" invoke="createUserLogin"/>
+        <event type="service" path="" invoke="createPartyUserLogin"/>
         <response name="success" type="view" value="ProfileEditUserLogin"/>
         <response name="error" type="view" value="ProfileCreateNewLogin"/>
     </request-map>

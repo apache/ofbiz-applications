@@ -86,7 +86,7 @@ under the License.
     </simple-method>
 
     <simple-method method-name="createPersonAndUserLogin" short-description="Creates a person and userlogin" login-required="false">
-        <set-service-fields service-name="createUserLogin" map="parameters" to-map="createUlInMap"/>
+        <set-service-fields service-name="createPartyUserLogin" map="parameters" to-map="createUlInMap"/>
 
         <set-service-fields service-name="createPerson" map="parameters" to-map="createPersonCtx"/>
         <call-service service-name="createPerson" in-map-name="createPersonCtx">
@@ -98,7 +98,7 @@ under the License.
             <field-map field-name="userLoginId" value="system"/>
         </entity-one>
 
-        <call-service service-name="createUserLogin" in-map-name="createUlInMap"/>
+        <call-service service-name="createPartyUserLogin" in-map-name="createUlInMap"/>
         <entity-one entity-name="UserLogin" value-field="newUserLogin"/>
 
         <field-to-result field="newUserLogin"/>

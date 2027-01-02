@@ -24,7 +24,7 @@ visitId = parameters.visitId
 visit = null
 serverHits = null
 if (visitId) {
-    visit = from('Visit').where('visitId', visitId).queryOne()
+    visit = from('VisitAndUserLogin').where('visitId', visitId).queryOne()
     if (visit) {
         serverHits = from('ServerHit').where('visitId', visitId).orderBy('-hitStartDateTime').queryList()
     }

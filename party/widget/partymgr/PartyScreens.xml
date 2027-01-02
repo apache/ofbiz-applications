@@ -552,7 +552,7 @@ under the License.
                         </container>
                         <include-form name="UpdateUserLoginSecurity" location="component://common/widget/SecurityForms.xml"/>
                         <screenlet title="${uiLabelMap.UserLoginChangePassword}">
-                            <include-form name="UpdatePassword" location="component://common/widget/SecurityForms.xml"/>
+                            <include-form name="UpdatePassword" location="component://party/widget/partymgr/PartyForms.xml"/>
                         </screenlet>
                         <section>
                             <condition><if-service-permission service-name="securityPermissionCheck" main-action="UPDATE"/></condition>
@@ -574,14 +574,13 @@ under the License.
                 <set field="tabButtonItem" value="viewprofile"/>
                 <set field="labelTitleProperty" value="CreateUserLogin"/>
                 <set field="cancelPage" from-field="parameters.CANCEL_PAGE" default-value="viewprofile"/>
-                <set field="createUserLoginURI" value="ProfileCreateUserLogin"/>
                 <set field="partyId" from-field="parameters.partyId"/>
             </actions>
             <widgets>
                 <decorator-screen name="CommonPartyDecorator" location="${parameters.mainDecoratorLocation}">
                     <decorator-section name="body">
                         <screenlet title="${uiLabelMap.CreateUserLogin}">
-                            <include-form name="AddUserLogin" location="component://common/widget/SecurityForms.xml"/>
+                            <include-form name="AddUserLogin" location="component://party/widget/partymgr/PartyForms.xml"/>
                         </screenlet>
                     </decorator-section>
                 </decorator-screen>
