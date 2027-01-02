@@ -263,7 +263,9 @@ under the License.
                                                 </#list>
                                                 <tr valign="top">
                                                     <td><b>${uiLabelMap.CommonRequired}</b></td>
-                                                    <td>${requiredQuantity}</td>
+                                                    <td><span>${requiredQuantity}</span>
+                                                        <i class="hoverTooltip" title="${uiLabelMap.OrderItemRequiredTooltip}"></i>
+                                                    </td>
                                                     <#if "PURCHASE_ORDER" == orderHeader.orderTypeId>
                                                         <td><b>${uiLabelMap.OrderPlannedInReceive}</b></td>
                                                         <td>${totalReceived}</td>
@@ -304,9 +306,12 @@ under the License.
                                                 </tr>
                                                 <tr valign="top">
                                                     <td><b>${uiLabelMap.OrderShortfalled}</b></td>
-                                                    <td>${shortfalledQuantity}</td>
+                                                    <td><span>${shortfalledQuantity}</span>
+                                                        <i class="hoverTooltip" title="${uiLabelMap.OrderItemShortfalledTooltip}"></i>
+                                                    </td>
                                                     <td><b>${uiLabelMap.OrderOutstanding}</b></td>
                                                     <td>
+                                                        <span>
                                                         <#-- Make sure digital goods without shipments don't always remainn "outstanding": if item is completed, it must have no outstanding quantity.  -->
                                                         <#if (orderItem.statusId?has_content) && ("ITEM_COMPLETED" == orderItem.statusId)>
                                                             0
@@ -315,6 +320,8 @@ under the License.
                                                         <#elseif "SALES_ORDER" == orderHeader.orderTypeId>
                                                             ${(orderItem.quantity?default(0) - orderItem.cancelQuantity?default(0)) - shippedQuantity?double}
                                                         </#if>
+                                                        </span>
+                                                        <i class="hoverTooltip" title="${uiLabelMap.OrderItemOutstandingTooltip}"></i>
                                                     </td>
                                                 </tr>
                                                 <tr valign="top">
